@@ -12,11 +12,12 @@
    "category": "hvac",
    "officialDomains": [
     "goodmanmfg.com",
-    "mobile.goodmanmfg.com"
+    "mobile.goodmanmfg.com",
+    "daikincomfort.com"
    ],
    "manualsUrl": "https://www.goodmanmfg.com/support/literature-library",
    "manualsUrlTemplate": null,
-   "partsUrl": null,
+   "partsUrl": "https://www.goodmanmfg.com/support/find-a-dealer",
    "partsUrlTemplate": null,
    "serialDecode": null
   },
@@ -32,11 +33,12 @@
    "officialDomains": [
     "amana-hac.com",
     "goodmanmfg.com",
-    "mobile.goodmanmfg.com"
+    "mobile.goodmanmfg.com",
+    "daikincomfort.com"
    ],
-   "manualsUrl": "https://www.amana-hac.com/",
+   "manualsUrl": "https://www.amana-hac.com/resources/literature-library",
    "manualsUrlTemplate": null,
-   "partsUrl": null,
+   "partsUrl": "https://www.amana-hac.com/resources/find-a-dealer",
    "partsUrlTemplate": null,
    "serialDecode": null
   },
@@ -56,7 +58,7 @@
    ],
    "manualsUrl": "https://daikincomfort.com/my-daikin-systems/owner-support-center",
    "manualsUrlTemplate": null,
-   "partsUrl": null,
+   "partsUrl": "https://daikincomfort.com/find-contractor",
    "partsUrlTemplate": null,
    "serialDecode": null
   }
@@ -66,7 +68,8 @@
    "id": "goodman-furnace-idl",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -79,7 +82,7 @@
     "I dL"
    ],
    "title": "Idle - normal standby",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The control is powered and waiting for a call from the thermostat. This is normal, not a fault.",
    "checks": [
     "If the furnace will not start while IdL shows, check the thermostat setting and thermostat wiring."
@@ -124,6 +127,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -132,7 +139,8 @@
    "id": "goodman-furnace-ee0",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -141,7 +149,7 @@
    "code": "EE0",
    "altCodes": [],
    "title": "Lockout - too many ignition retries",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The furnace locked out after 3 failed ignition tries: flame did not light, or flame was lost after lighting.",
    "checks": [
     "Gas supply interrupted or gas pressure wrong",
@@ -204,6 +212,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -212,7 +224,8 @@
    "id": "goodman-furnace-ee1",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -221,7 +234,7 @@
    "code": "EE1",
    "altCodes": [],
    "title": "Pressure switch closed at start of heat cycle",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The (low-stage) pressure switch circuit is already closed when a heat cycle begins, before the inducer runs.",
    "checks": [
     "Pressure switch contacts sticking",
@@ -273,6 +286,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -281,7 +298,8 @@
    "id": "goodman-furnace-ee2",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -290,7 +308,7 @@
    "code": "EE2",
    "altCodes": [],
    "title": "Pressure switch open",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The (low-stage) pressure switch did not close. The inducer may run continuously with no further furnace operation.",
    "checks": [
     "Pressure switch hose blocked, pinched or connected wrong",
@@ -356,6 +374,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -364,7 +386,8 @@
    "id": "goodman-furnace-ee3",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -373,7 +396,7 @@
    "code": "EE3",
    "altCodes": [],
    "title": "Primary limit open",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The primary (high) limit circuit opened, usually from overheating caused by too little air over the heat exchanger. The circulator blower may run continuously with no burner operation.",
    "checks": [
     "Dirty or blocked filters",
@@ -435,6 +458,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -443,7 +470,8 @@
    "id": "goodman-furnace-ee4",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -452,7 +480,7 @@
    "code": "EE4",
    "altCodes": [],
    "title": "Flame sensed with no call for heat",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The control detects flame when none should be present. Inducer and circulator may run continuously with no normal operation.",
    "checks": [
     "Short to ground in the flame sense circuit",
@@ -507,6 +535,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -515,7 +547,8 @@
    "id": "goodman-furnace-ee5",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -524,7 +557,7 @@
    "code": "EE5",
    "altCodes": [],
    "title": "Open fuse",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The low-voltage fuse on the control is open.",
    "checks": [
     "Blown fuse",
@@ -576,6 +609,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -584,7 +621,8 @@
    "id": "goodman-furnace-ee6",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -593,7 +631,7 @@
    "code": "EE6",
    "altCodes": [],
    "title": "Low flame signal",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The flame sense micro-amp signal is low or minimal. The furnace may still run normally for now.",
    "checks": [
     "Flame sensor coated or oxidized",
@@ -651,6 +689,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -725,7 +767,8 @@
    "id": "goodman-furnace-ee8",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -734,7 +777,7 @@
    "code": "EE8",
    "altCodes": [],
    "title": "High-stage pressure switch closed at start",
-   "appliesTo": "R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The high-stage pressure switch circuit is already closed when a heat cycle begins. The furnace may run on low stage only.",
    "checks": [
     "High-stage pressure switch contacts sticking",
@@ -774,6 +817,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -782,7 +829,8 @@
    "id": "goodman-furnace-ee9",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -791,7 +839,7 @@
    "code": "EE9",
    "altCodes": [],
    "title": "High-stage pressure switch open",
-   "appliesTo": "R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The high-stage pressure switch does not close while the inducer runs. The furnace may run on low stage only.",
    "checks": [
     "Pressure switch hose blocked, pinched or misconnected",
@@ -844,6 +892,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -852,7 +904,8 @@
    "id": "goodman-furnace-eel",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -861,7 +914,7 @@
    "code": "EEL",
    "altCodes": [],
    "title": "Igniter circuit / igniter relay problem",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "Problem in the igniter circuit: the igniter is miswired or shorted, the furnace ground is poor, or the igniter relay on the control has failed.",
    "checks": [
     "Wiring from the control to the igniter",
@@ -910,6 +963,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -918,7 +975,8 @@
    "id": "goodman-furnace-eea",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -927,7 +985,7 @@
    "code": "EEA",
    "altCodes": [],
    "title": "Reversed polarity or poor ground",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The 115 V AC supply polarity is reversed or the furnace ground is poor.",
    "checks": [
     "Hot and neutral connections at the furnace and control",
@@ -971,6 +1029,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1019,7 +1081,8 @@
    "id": "goodman-furnace-eeb",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1028,7 +1091,7 @@
    "code": "EEb",
    "altCodes": [],
    "title": "Gas valve not energized when it should be",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The control is not powering the gas valve when it should.",
    "checks": [
     "Miswired or open gas valve circuit",
@@ -1082,6 +1145,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1090,7 +1157,8 @@
    "id": "goodman-furnace-eec",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1099,7 +1167,7 @@
    "code": "EEC",
    "altCodes": [],
    "title": "Gas valve energized when it should be off",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The gas valve is powered when it should not be.",
    "checks": [
     "Miswired or shorted gas valve wiring",
@@ -1152,6 +1220,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1160,7 +1232,8 @@
    "id": "goodman-furnace-e10",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1171,7 +1244,7 @@
     "E 10"
    ],
    "title": "Grounding fault",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "Grounding fault caused by a poor neutral connection.",
    "checks": [
     "Neutral wire connection to the furnace",
@@ -1217,6 +1290,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1225,7 +1302,8 @@
    "id": "goodman-furnace-e11",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1236,7 +1314,7 @@
     "E 11"
    ],
    "title": "Open rollout switch",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "A flame rollout switch has opened.",
    "checks": [
     "Gas pressure too high",
@@ -1292,6 +1370,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1300,7 +1382,8 @@
    "id": "goodman-furnace-een",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1309,7 +1392,7 @@
    "code": "EEn",
    "altCodes": [],
    "title": "Igniter open",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The igniter circuit is open: loose or wrong igniter wiring or a damaged igniter.",
    "checks": [
     "Igniter wiring from the control"
@@ -1348,6 +1431,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1356,7 +1443,8 @@
    "id": "goodman-furnace-eej",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1365,7 +1453,7 @@
    "code": "EEJ",
    "altCodes": [],
    "title": "Inducer relay error",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The inducer motor relay on the integrated control board has a problem.",
    "checks": [
     "Code still present after power cycle"
@@ -1403,6 +1491,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1411,7 +1503,8 @@
    "id": "goodman-furnace-eeh",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1420,7 +1513,7 @@
    "code": "EEH",
    "altCodes": [],
    "title": "Twinning error",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "Error with the twinning function between two furnaces.",
    "checks": [
     "Both furnaces on the same 120 V supply from the breaker panel",
@@ -1463,6 +1556,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1471,7 +1568,8 @@
    "id": "goodman-furnace-eee",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1480,7 +1578,7 @@
    "code": "EEE",
    "altCodes": [],
    "title": "Control board internal fault",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The furnace control detected an internal fault.",
    "checks": [
     "120 V and 24 V wiring loose, damaged or miswired",
@@ -1520,6 +1618,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1528,7 +1630,8 @@
    "id": "goodman-furnace-ebl",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1537,7 +1640,7 @@
    "code": "EbL",
    "altCodes": [],
    "title": "Circulator blower current too low",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The circulator blower motor draws very little current after the heat-on delay (below expected). The furnace may go to hard lockout.",
    "checks": [
     "Loose motor wiring",
@@ -1581,6 +1684,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1589,7 +1696,8 @@
    "id": "goodman-furnace-ebu",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1598,7 +1706,7 @@
    "code": "EbU",
    "altCodes": [],
    "title": "Circulator blower current too high during pre-purge",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The circulator blower motor draws more current than expected during the inducer pre-purge. The furnace may go to hard lockout.",
    "checks": [
     "Loose motor wiring",
@@ -1635,6 +1743,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1684,7 +1796,8 @@
    "id": "goodman-furnace-eaf",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1693,7 +1806,7 @@
    "code": "EAF",
    "altCodes": [],
    "title": "Lost communication with R-32 sensor",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The furnace lost communication with the R-32 refrigerant sensor and is in mitigation mode (heat stops, blower runs).",
    "checks": [
     "Furnace may not be paired with an R-32 cooling unit (see manual R-32 section)",
@@ -1737,6 +1850,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1745,7 +1862,8 @@
    "id": "goodman-furnace-eal",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1754,7 +1872,7 @@
    "code": "EAL",
    "altCodes": [],
    "title": "R-32 refrigerant leak detected",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The R-32 sensor detected a refrigerant leak; the furnace is in mitigation mode (heat stops, blower runs).",
    "checks": [
     "Indoor coil for a refrigerant leak"
@@ -1791,6 +1909,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1799,7 +1921,8 @@
    "id": "goodman-furnace-eas",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1808,7 +1931,7 @@
    "code": "EAS",
    "altCodes": [],
    "title": "R-32 sensor fault",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The R-32 sensor reported a fault; the furnace is in mitigation mode.",
    "checks": [
     "R-32 sensor condition"
@@ -1849,6 +1972,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1857,7 +1984,8 @@
    "id": "goodman-furnace-ear",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1869,7 +1997,7 @@
     "EAR"
    ],
    "title": "A2L relay fault",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "The control detected a problem with its internal A2L relay and is in mitigation mode.",
    "checks": [
     "Wiring connected to the control's ALARM terminal"
@@ -1911,6 +2039,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -1919,7 +2051,8 @@
    "id": "goodman-furnace-no-display",
    "brands": [
     "goodman",
-    "amana_hvac"
+    "amana_hvac",
+    "daikin"
    ],
    "types": [
     "furnace"
@@ -1928,7 +2061,7 @@
    "code": null,
    "altCodes": [],
    "title": "Furnace control display blank / no power",
-   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana; Daikin DR96TN / DD96TN two-stage gas furnaces (manual IOD-2038B)",
    "meaning": "No display on the control (shown as None or nonE in the charts): no 115 V to the furnace or no 24 V to the control.",
    "checks": [
     "Furnace breaker tripped or fuse blown",
@@ -1961,7 +2094,6 @@
     "dead",
     "no power",
     "nothing happens",
-    "none",
     "none"
    ],
    "sources": [
@@ -1992,6 +2124,10 @@
     {
      "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
      "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    },
+    {
+     "title": "Daikin installation instructions IOD-2038B, DR96TN & DD96TN two-stage gas furnaces",
+     "url": "https://daikincomfort.com/docs/default-source/dr96tn/im-iod-2038b.pdf"
     }
    ],
    "verified": "2026-11-29"
@@ -2754,6 +2890,2451 @@
     }
    ],
    "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-ac-e11",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E11",
+   "altCodes": [],
+   "title": "Run system test (start-up)",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The required start-up system test has not been completed, or it is running now. The display clears when the test finishes.",
+   "checks": [
+    "Whether the SYSTEM TEST has been run since installation"
+   ],
+   "steps": [
+    "In the ComfortNet user menu choose Air Conditioner > EQUIP TEST > SYSTEM TEST and set it ON.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "system test",
+    "startup",
+    "commissioning",
+    "test"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e12",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E12",
+   "altCodes": [
+    "12"
+   ],
+   "title": "Outdoor control failure 1 (memory error)",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "General memory error on the outdoor control board.",
+   "checks": [
+    "High electrical noise",
+    "Faulty control board"
+   ],
+   "steps": [
+    "Replace the outdoor control board if the fault continues.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "control board",
+    "memory",
+    "outdoor"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e13",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E13",
+   "altCodes": [
+    "13"
+   ],
+   "title": "High pressure (critical)",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The unit is having frequent high-pressure faults.",
+   "checks": [
+    "Condenser coil or lines blocked/restricted",
+    "Service (stop) valves fully open",
+    "Overcharge",
+    "Outdoor fan running",
+    "High pressure switch working",
+    "TXV",
+    "Control board"
+   ],
+   "steps": [
+    "Clean the condenser coil.",
+    "Open the stop valves fully.",
+    "Correct the charge.",
+    "Repair the outdoor fan motor or wiring.",
+    "Replace the TXV, pressure switch or board if faulty.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present.",
+    "Refrigerant handling, charging and leak repair must be done by qualified, certified personnel (R-410A system)."
+   ],
+   "keywords": [
+    "high pressure",
+    "dirty coil",
+    "outdoor fan",
+    "overcharge"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e15",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E15",
+   "altCodes": [
+    "15"
+   ],
+   "title": "Low pressure (critical)",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The unit is having frequent low-pressure faults.",
+   "checks": [
+    "Stop valves fully open",
+    "Restriction in refrigerant lines",
+    "Low charge or refrigerant leak",
+    "Low pressure sensor connection",
+    "Indoor blower working",
+    "TXV",
+    "Control board"
+   ],
+   "steps": [
+    "Open stop valves fully.",
+    "Clear restrictions.",
+    "Leak test and correct the charge.",
+    "Repair the sensor connection.",
+    "Repair indoor blower or wiring.",
+    "Replace TXV or board if faulty.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present.",
+    "Refrigerant handling, charging and leak repair must be done by qualified, certified personnel (R-410A system)."
+   ],
+   "keywords": [
+    "low pressure",
+    "low charge",
+    "leak",
+    "indoor blower",
+    "freezing"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e17",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E17",
+   "altCodes": [
+    "17"
+   ],
+   "title": "Compressor failure",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The unit is having frequent compressor faults.",
+   "checks": [
+    "Stop valves fully open",
+    "Compressor wiring (lost phase) between board and compressor",
+    "Compressor motor"
+   ],
+   "steps": [
+    "Open stop valves fully.",
+    "Repair compressor wiring.",
+    "Replace the compressor if it has failed.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [
+    {
+     "name": "Compressor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present.",
+    "Refrigerant handling, charging and leak repair must be done by qualified, certified personnel (R-410A system)."
+   ],
+   "keywords": [
+    "compressor",
+    "wiring",
+    "phase"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e18",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E18",
+   "altCodes": [
+    "18"
+   ],
+   "title": "Outdoor control failure 2",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The outdoor control board may need replacing.",
+   "checks": [
+    "Outdoor fan motor connection",
+    "Electrical noise",
+    "Control board"
+   ],
+   "steps": [
+    "Repair fan motor wiring to the board.",
+    "Replace the control board if needed.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "control board",
+    "outdoor fan"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e19",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E19",
+   "altCodes": [
+    "19"
+   ],
+   "title": "Outdoor board or fan motor fault",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "Frequent outdoor control board and/or outdoor fan motor faults.",
+   "checks": [
+    "Obstruction stopping fan rotation",
+    "Fan motor wiring to the board",
+    "Fan motor running",
+    "Control board",
+    "Electrical noise"
+   ],
+   "steps": [
+    "Clear debris from the grille.",
+    "Repair wiring.",
+    "Repair or replace the fan motor.",
+    "Replace the board if needed.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor fan motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "outdoor fan",
+    "fan motor",
+    "debris"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e20",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E20",
+   "altCodes": [
+    "20"
+   ],
+   "title": "EEV coil open circuit",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The outdoor electronic expansion valve (EEV) coil is not connected.",
+   "checks": [
+    "Outdoor EEV coil connection",
+    "EEV coil condition"
+   ],
+   "steps": [
+    "Repair the connection or replace the EEV coil.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor EEV coil",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "eev",
+    "expansion valve",
+    "coil"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e21",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E21",
+   "altCodes": [
+    "21"
+   ],
+   "title": "EEV control fault (low discharge superheat)",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "Frequent low discharge-superheat faults.",
+   "checks": [
+    "Thermistor connections",
+    "TXV",
+    "Outdoor EEV and EEV coil",
+    "Overcharge",
+    "Pressure sensor",
+    "Control board"
+   ],
+   "steps": [
+    "Repair thermistor connections.",
+    "Repair/replace TXV, EEV or EEV coil.",
+    "Correct the charge.",
+    "Replace pressure sensor or board if faulty.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present.",
+    "Refrigerant handling, charging and leak repair must be done by qualified, certified personnel (R-410A system)."
+   ],
+   "keywords": [
+    "eev",
+    "superheat",
+    "overcharge",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e22",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E22",
+   "altCodes": [
+    "22"
+   ],
+   "title": "High discharge temperature",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "Frequent high discharge-temperature faults.",
+   "checks": [
+    "Discharge thermistor position, connection and resistance",
+    "Low charge or overcharge",
+    "Compressor"
+   ],
+   "steps": [
+    "Repair/replace or reposition the discharge thermistor.",
+    "Correct the refrigerant charge.",
+    "Check the compressor.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present.",
+    "Refrigerant handling, charging and leak repair must be done by qualified, certified personnel (R-410A system)."
+   ],
+   "keywords": [
+    "discharge temperature",
+    "hot",
+    "low charge",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e23",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E23",
+   "altCodes": [
+    "23"
+   ],
+   "title": "Discharge temperature sensor fault",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The discharge temperature sensor reading is out of range.",
+   "checks": [
+    "Discharge thermistor resistance and connections"
+   ],
+   "steps": [
+    "Repair or replace the discharge thermistor.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [
+    {
+     "name": "Discharge thermistor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "sensor",
+    "thermistor",
+    "discharge"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e24",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E24",
+   "altCodes": [
+    "24"
+   ],
+   "title": "High pressure switch open",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The high pressure switch is open.",
+   "checks": [
+    "HPS resistance/operation"
+   ],
+   "steps": [
+    "Replace the high pressure switch if it is faulty.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [
+    {
+     "name": "High pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "high pressure switch",
+    "hps"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e25",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E25",
+   "altCodes": [
+    "25"
+   ],
+   "title": "Outdoor air sensor fault",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The outdoor air temperature sensor is open or shorted.",
+   "checks": [
+    "Outdoor air thermistor and connection"
+   ],
+   "steps": [
+    "Test the sensor and replace it if needed.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor air thermistor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "outdoor sensor",
+    "air temperature",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e26",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E26",
+   "altCodes": [
+    "26"
+   ],
+   "title": "Pressure sensor fault",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The pressure sensor is not reacting properly.",
+   "checks": [
+    "Low pressure sensor connection and operation"
+   ],
+   "steps": [
+    "Repair the connection or replace the sensor.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [
+    {
+     "name": "Low pressure sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "pressure sensor"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e27",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E27",
+   "altCodes": [
+    "27"
+   ],
+   "title": "Outdoor defrost sensor fault",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The outdoor defrost sensor reading is out of range.",
+   "checks": [
+    "Outdoor defrost thermistor connection"
+   ],
+   "steps": [
+    "Repair the connection.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "defrost sensor",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e28",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E28",
+   "altCodes": [
+    "28"
+   ],
+   "title": "Outdoor coil sensor fault",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The outdoor coil temperature sensor reading is out of range.",
+   "checks": [
+    "Outdoor coil thermistor connection"
+   ],
+   "steps": [
+    "Repair or replace the thermistor.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "coil sensor",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e29",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E29",
+   "altCodes": [
+    "29"
+   ],
+   "title": "Liquid temperature sensor fault",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The liquid line temperature sensor reading is out of range.",
+   "checks": [
+    "Liquid thermistor connection"
+   ],
+   "steps": [
+    "Repair or replace the thermistor.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "liquid sensor",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e30",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E30",
+   "altCodes": [
+    "30"
+   ],
+   "title": "Outdoor control failure 3",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The outdoor control board may need replacing.",
+   "checks": [
+    "Wiring to the control board disconnected",
+    "Electrical noise",
+    "Control board"
+   ],
+   "steps": [
+    "Repair wiring.",
+    "Replace the board if needed.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "control board",
+    "wiring"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e31",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E31",
+   "altCodes": [
+    "31"
+   ],
+   "title": "High leakage current",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The control detected high leakage current.",
+   "checks": [
+    "Ground screws, lugs and wiring",
+    "Compressor"
+   ],
+   "steps": [
+    "Repair grounding.",
+    "Repair or replace the compressor if faulty.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "ground",
+    "leakage",
+    "compressor"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e32",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E32",
+   "altCodes": [
+    "32"
+   ],
+   "title": "Outdoor control board over-temperature",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "Frequent high-temperature faults on the outdoor control board.",
+   "checks": [
+    "Very high outdoor air temperature",
+    "Cooling bracket screws and thermal grease on the board (2-4 ton)",
+    "Outdoor fan low speed (5 ton)",
+    "Line restriction",
+    "Refrigerant charge and stop valves (2-4 ton)"
+   ],
+   "steps": [
+    "Secure bracket fasteners and add thermal grease as needed.",
+    "Repair outdoor fan or wiring.",
+    "Clear restrictions.",
+    "Correct charge; open stop valves fully.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present.",
+    "Refrigerant handling, charging and leak repair must be done by qualified, certified personnel (R-410A system)."
+   ],
+   "keywords": [
+    "overheat",
+    "control board",
+    "high temperature"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e34",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E34",
+   "altCodes": [
+    "34"
+   ],
+   "title": "Current spike",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The board detected a current spike, which may mean a short circuit.",
+   "checks": [
+    "In-rush current at start-up or while running",
+    "Stop valves fully open",
+    "Compressor wiring (lost phase)",
+    "Control board",
+    "Compressor"
+   ],
+   "steps": [
+    "Check the power supply.",
+    "Open stop valves fully.",
+    "Repair compressor wiring.",
+    "Replace board or compressor if faulty.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "current",
+    "short",
+    "compressor"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e35",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E35",
+   "altCodes": [
+    "35"
+   ],
+   "title": "High current",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The board detected a high current condition.",
+   "checks": [
+    "Short circuit",
+    "Installation clearances",
+    "Stop valves fully open",
+    "Overcharge",
+    "Control board",
+    "Compressor"
+   ],
+   "steps": [
+    "Correct clearances.",
+    "Open stop valves fully.",
+    "Correct charge.",
+    "Replace board or compressor if faulty.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present.",
+    "Refrigerant handling, charging and leak repair must be done by qualified, certified personnel (R-410A system)."
+   ],
+   "keywords": [
+    "high current",
+    "amps",
+    "compressor"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e36",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E36",
+   "altCodes": [
+    "36"
+   ],
+   "title": "Start-up error",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "Abnormal condition during compressor start-up.",
+   "checks": [
+    "Condenser coil or lines blocked",
+    "Compressor wiring (lost phase)",
+    "Uneven compressor load",
+    "Control board"
+   ],
+   "steps": [
+    "Clean the coil.",
+    "Repair compressor wiring.",
+    "Replace the board if needed.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "startup",
+    "compressor",
+    "wont start"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e37",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E37",
+   "altCodes": [
+    "37"
+   ],
+   "title": "Outdoor control failure 4",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The outdoor control board may need replacing.",
+   "checks": [
+    "Outdoor fan motor connection",
+    "Control board"
+   ],
+   "steps": [
+    "Repair fan motor wiring.",
+    "Replace the board if needed.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "control board",
+    "outdoor fan"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e38",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E38",
+   "altCodes": [
+    "38"
+   ],
+   "title": "Compressor voltage fault",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "Voltage-related problem with the compressor.",
+   "checks": [
+    "Supply voltage high or low",
+    "Compressor wiring (lost phase)",
+    "Control board"
+   ],
+   "steps": [
+    "Correct the supply voltage (contact the utility if needed).",
+    "Repair compressor wiring.",
+    "Replace the board if needed.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "voltage",
+    "compressor"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e39",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E39",
+   "altCodes": [
+    "39"
+   ],
+   "title": "Outdoor control failure 5",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The outdoor control board may need replacing.",
+   "checks": [
+    "Thermistor connections",
+    "Control board"
+   ],
+   "steps": [
+    "Repair thermistor connections.",
+    "Replace the board if needed.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "control board",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e40",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E40",
+   "altCodes": [
+    "40"
+   ],
+   "title": "Compressor mismatch",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The board's compressor setting does not match the installed compressor.",
+   "checks": [
+    "Data in the Bluetooth Shared Data Loader BTSDL01",
+    "Control board size vs. unit model"
+   ],
+   "steps": [
+    "Correct the shared data.",
+    "Replace the control board if it is the wrong size.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "mismatch",
+    "shared data",
+    "control board"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e41",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E41",
+   "altCodes": [
+    "41"
+   ],
+   "title": "Low refrigerant",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The control detected a low refrigerant condition.",
+   "checks": [
+    "Refrigerant leak",
+    "Charge level",
+    "Thermistor connections"
+   ],
+   "steps": [
+    "Leak test and repair.",
+    "Correct the charge.",
+    "Repair thermistor connections.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present.",
+    "Refrigerant handling, charging and leak repair must be done by qualified, certified personnel (R-410A system)."
+   ],
+   "keywords": [
+    "low refrigerant",
+    "leak",
+    "not cooling",
+    "low charge"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e42",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E42",
+   "altCodes": [
+    "42"
+   ],
+   "title": "Low line voltage",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "Supply voltage to the unit is too low.",
+   "checks": [
+    "Breakers and fuses",
+    "Supply matches the rating plate"
+   ],
+   "steps": [
+    "Replace failed fuses/breakers.",
+    "Correct the low voltage (contact the utility if needed).",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "low voltage",
+    "power",
+    "brownout"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e43",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E43",
+   "altCodes": [
+    "43"
+   ],
+   "title": "High line voltage",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "Supply voltage to the unit is too high.",
+   "checks": [
+    "Supply matches the rating plate"
+   ],
+   "steps": [
+    "Correct the high voltage (contact the utility if needed).",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "high voltage",
+    "power"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e44",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E44",
+   "altCodes": [
+    "44"
+   ],
+   "title": "Outside operating temperature range",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "Outdoor temperature is outside the recommended range. The unit may keep running normally.",
+   "checks": [
+    "Outdoor temperature"
+   ],
+   "steps": [
+    "Cycle power and retry when the outdoor temperature is in range.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "temperature",
+    "ambient",
+    "too cold",
+    "too hot"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e50",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E50",
+   "altCodes": [
+    "50"
+   ],
+   "title": "Control board line voltage problem",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "Voltage problem on the control board.",
+   "checks": [
+    "Supply voltage high or low",
+    "Control board"
+   ],
+   "steps": [
+    "Correct the line voltage.",
+    "Replace the board if needed.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "voltage",
+    "control board"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-e51",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E51",
+   "altCodes": [
+    "51"
+   ],
+   "title": "Outdoor communication error",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The outdoor board detected communication problems.",
+   "checks": [
+    "Communication wiring (terminals 1 and 2) disconnected, reversed or damaged"
+   ],
+   "steps": [
+    "Repair the communication wiring.",
+    "Press the Learn button about 5 seconds to reset the network after changes.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "communication",
+    "network",
+    "wiring",
+    "thermostat"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-eb0",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Eb0",
+   "altCodes": [
+    "B0"
+   ],
+   "title": "No indoor airflow",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "Estimated airflow from the indoor unit is near 0 CFM.",
+   "checks": [
+    "Indoor blower motor wiring and connectors",
+    "Indoor blower motor",
+    "Excess static pressure"
+   ],
+   "steps": [
+    "Repair wiring.",
+    "Replace the indoor blower motor if failed.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "airflow",
+    "indoor blower",
+    "no air"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-eb9",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Eb9",
+   "altCodes": [
+    "B9"
+   ],
+   "title": "Low indoor airflow",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "Indoor airflow is lower than required.",
+   "checks": [
+    "Indoor blower motor wiring and connectors",
+    "Indoor blower motor",
+    "Excess static pressure"
+   ],
+   "steps": [
+    "Repair wiring.",
+    "Replace the indoor blower motor if failed.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "airflow",
+    "indoor blower",
+    "filter",
+    "static"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-ed0",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Ed0",
+   "altCodes": [
+    "D0"
+   ],
+   "title": "No network data",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The control board does not have the shared data it needs (communicating system).",
+   "checks": [
+    "Shared data present in the control"
+   ],
+   "steps": [
+    "Re-write shared data with the Bluetooth Shared Data Loader BTSDL01.",
+    "Replace the control board if necessary.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "shared data",
+    "network",
+    "setup"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-ed1",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Ed1",
+   "altCodes": [
+    "D1"
+   ],
+   "title": "Invalid data",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The control has invalid shared data, or the network data is invalid for it.",
+   "checks": [
+    "Shared data for this model"
+   ],
+   "steps": [
+    "Re-write shared data with the BTSDL01 loader.",
+    "Replace the control board if necessary.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "shared data",
+    "invalid"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-ed2",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Ed2",
+   "altCodes": [
+    "D2"
+   ],
+   "title": "Invalid system (airflow)",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "The outdoor unit needs more airflow than the indoor unit can supply, or shared data is incompatible or missing.",
+   "checks": [
+    "Shared data correct for the model",
+    "Communication wiring connections"
+   ],
+   "steps": [
+    "Re-populate correct shared data.",
+    "Repair communication wiring.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "airflow",
+    "shared data",
+    "mismatch",
+    "indoor unit"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-ed3",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Ed3",
+   "altCodes": [
+    "D3"
+   ],
+   "title": "Invalid configuration",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "Shared data does not match the control hardware.",
+   "checks": [
+    "Shared data for the specific model"
+   ],
+   "steps": [
+    "Re-populate correct shared data.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "configuration",
+    "shared data",
+    "mismatch"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-ed4",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Ed4",
+   "altCodes": [
+    "D4"
+   ],
+   "title": "Invalid loader data",
+   "appliesTo": "Inverter outdoor units with 3-digit 7-segment display on the outdoor control board: *SXV9 air conditioner (IOG-4041) and *SZV9 heat pump (IOG-4042), R-410A, Goodman and Amana brands",
+   "meaning": "Shared data from the Bluetooth Shared Data Loader BTSDL01 was rejected.",
+   "checks": [
+    "Shared data on the loader for the specific model"
+   ],
+   "steps": [
+    "Re-populate correct shared data.",
+    "View the active fault and up to 6 stored faults on the outdoor board display (Screen 0 = fault code, Screen 1 = fault history) or on a ComfortBridge/ClimateTalk thermostat."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power before servicing; multiple power sources may be present."
+   ],
+   "keywords": [
+    "shared data",
+    "loader",
+    "btsdl01"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-furnace-no-heat-no-power",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Furnace no heat - nothing starts",
+   "appliesTo": "Single-stage 90% furnaces GR9S92, GR9S96, GD9S96 (Goodman) and AR9S92, AR9S96, AD9S96 (Amana) - no-heat troubleshooting chart in service manual RS6612301",
+   "meaning": "No heat and the inducer does not start. The chart starts with power, the transformer, the fuse and the thermostat circuit.",
+   "checks": [
+    "Furnace power switch and breaker on; thermostat set to heat",
+    "115 V between line H and line N on the control (if not: breaker, switch, door switch)",
+    "115 V at the transformer primary (if not: primary wiring to the board)",
+    "24 V at the transformer secondary (if not: replace transformer after checking for a short)",
+    "24 V between R and C (if not: replace the board fuse)",
+    "24 V between W and C on a call for heat (if not: thermostat circuit is open)"
+   ],
+   "steps": [
+    "Turn power on and set the thermostat to heat.",
+    "Repair the first failed point found in the checks above."
+   ],
+   "parts": [
+    {
+     "name": "Transformer",
+     "number": null
+    },
+    {
+     "name": "Control board fuse",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "Gas, ignition and venting repairs must be done by a qualified, trained service technician."
+   ],
+   "keywords": [
+    "no heat",
+    "furnace wont start",
+    "nothing happens",
+    "cold",
+    "fuse",
+    "transformer",
+    "thermostat"
+   ],
+   "sources": [
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-furnace-inducer-runs-no-ignition",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Inducer runs but burners do not light",
+   "appliesTo": "Single-stage 90% furnaces GR9S92, GR9S96, GD9S96 (Goodman) and AR9S92, AR9S96, AD9S96 (Amana) - no-heat troubleshooting chart in service manual RS6612301",
+   "meaning": "Call for heat is present but the furnace does not light. The chart checks the inducer, pressure switch, igniter and gas valve in order.",
+   "checks": [
+    "Inducer running? If not, 115 V at the inducer (no voltage: board or wiring; voltage present: inducer bad or off on thermal protector)",
+    "Pressure switch closed? If not, enough negative pressure at the switch? (no: check venting, drainage, condensate in the inducer, plugged switch port; yes: replace the switch)",
+    "Board sends 115 V to the hot surface igniter? (no: replace the board)",
+    "Igniter glows? (no: replace igniter) Glows for the whole 17-second warm-up? (no: check for the pressure switch opening during warm-up)",
+    "Gas valve opens with proper manifold pressure for at least 4 seconds? Check house gas pressure, 24 V at the valve wires and between HI and common; on 90% models check the front cover pressure switch in series with the valve",
+    "Burners light? If not, check burners for dirt, burner alignment and orifice plate position"
+   ],
+   "steps": [
+    "Fix the first failed item; replace the gas valve only if it has 24 V and still does not open."
+   ],
+   "parts": [
+    {
+     "name": "Hot surface igniter",
+     "number": null
+    },
+    {
+     "name": "Pressure switch",
+     "number": null
+    },
+    {
+     "name": "Gas valve",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "Gas, ignition and venting repairs must be done by a qualified, trained service technician."
+   ],
+   "keywords": [
+    "no heat",
+    "wont light",
+    "igniter",
+    "inducer",
+    "pressure switch",
+    "gas valve",
+    "no ignition"
+   ],
+   "sources": [
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-furnace-burners-go-out",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Burners light then go out",
+   "appliesTo": "Single-stage 90% furnaces GR9S92, GR9S96, GD9S96 (Goodman) and AR9S92, AR9S96, AD9S96 (Amana) - no-heat troubleshooting chart in service manual RS6612301",
+   "meaning": "Burners light but do not stay on.",
+   "checks": [
+    "Flame stable, wrapping the flame sensor rod and drawn into the heat exchanger tubes?",
+    "If not: orifice plate alignment with heat exchanger tubes; flooded or obstructed heat exchanger",
+    "If yes: flame signal, ground wires, and that all pressure switches stay closed"
+   ],
+   "steps": [
+    "Correct the cause found; clean or reposition the flame sensor if the signal is weak."
+   ],
+   "parts": [
+    {
+     "name": "Flame sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "Gas, ignition and venting repairs must be done by a qualified, trained service technician."
+   ],
+   "keywords": [
+    "burners go out",
+    "short cycle",
+    "flame sensor",
+    "lockout",
+    "shuts off"
+   ],
+   "sources": [
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-furnace-blower-not-starting",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Blower does not come on after burners light",
+   "appliesTo": "Single-stage 90% furnaces GR9S92, GR9S96, GD9S96 (Goodman) and AR9S92, AR9S96, AD9S96 (Amana) - no-heat troubleshooting chart in service manual RS6612301",
+   "meaning": "Burners light but the circulator blower does not start after about 30 seconds.",
+   "checks": [
+    "115 V from the board to the motor: check voltage between CIRC-H and neutral, and at L and N on the blower",
+    "If 115 V is present: 24 V between motor common (C) and one of the T fan-speed terminals?",
+    "If no 24 V: wiring harness at motor and board; check for a fault code",
+    "If 24 V is present: motor and controller"
+   ],
+   "steps": [
+    "Repair wiring, or replace the motor and/or its controller as needed."
+   ],
+   "parts": [
+    {
+     "name": "Circulator blower motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "blower",
+    "fan not running",
+    "no air",
+    "hot furnace",
+    "motor"
+   ],
+   "sources": [
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-furnace-shuts-off-early",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Furnace shuts off before thermostat is satisfied",
+   "appliesTo": "Single-stage 90% furnaces GR9S92, GR9S96, GD9S96 (Goodman) and AR9S92, AR9S96, AD9S96 (Amana) - no-heat troubleshooting chart in service manual RS6612301",
+   "meaning": "Burners run but shut off before the house reaches the set temperature.",
+   "checks": [
+    "Fault code shown on the control display",
+    "Actual temperature rise against the rating plate range"
+   ],
+   "steps": [
+    "Follow the displayed fault code.",
+    "Correct airflow (filter, ducts, blower speed) if the temperature rise is out of range."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "Gas, ignition and venting repairs must be done by a qualified, trained service technician."
+   ],
+   "keywords": [
+    "short cycle",
+    "shuts off",
+    "limit",
+    "temperature rise",
+    "not warm enough"
+   ],
+   "sources": [
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-not-running",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "AC or heat pump not running",
+   "appliesTo": "Goodman and Amana *SXV9 air conditioners and *SZV9 heat pumps - homeowner 'Before calling your servicer' section of IOG-4041 / IOG-4042",
+   "meaning": "The outdoor unit is not running when it should.",
+   "checks": [
+    "Thermostat set correctly",
+    "Wait 15 minutes: built-in delays or utility load-control devices can hold off the compressor and then reset on their own",
+    "Tripped breakers or failed fuses in the electrical panel",
+    "Disconnect switch near the indoor furnace or blower is closed"
+   ],
+   "steps": [
+    "Reset the breaker or replace the fuse with the same amperage.",
+    "If the breaker or fuse opens again within 30 days, call a qualified servicer."
+   ],
+   "parts": [],
+   "safety": [
+    "Do not keep resetting a breaker or replacing a fuse without fixing the cause; it risks severe equipment damage."
+   ],
+   "keywords": [
+    "not running",
+    "wont start",
+    "ac not working",
+    "no cooling",
+    "no heat",
+    "breaker",
+    "outdoor unit off"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-poor-airflow",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Weak cooling or heating - airflow blocked",
+   "appliesTo": "Goodman and Amana *SXV9 air conditioners and *SZV9 heat pumps - homeowner 'Before calling your servicer' section of IOG-4041 / IOG-4042",
+   "meaning": "System runs but heats or cools poorly; restricted airflow is a common cause.",
+   "checks": [
+    "Indoor air filter dirty (check at least monthly)",
+    "Indoor supply and return grilles blocked by rugs, curtains or furniture",
+    "Outdoor unit covered or blocked on the sides or top; leaves or debris on the coil"
+   ],
+   "steps": [
+    "Clean or replace the filter.",
+    "Clear indoor grilles.",
+    "Remove obstructions from the outdoor unit that can be removed safely.",
+    "Have a qualified servicer clean a dirty outdoor coil."
+   ],
+   "parts": [],
+   "safety": [
+    "Outdoor coil cleaning is for a qualified servicer only; a punctured coil tube can leak refrigerant."
+   ],
+   "keywords": [
+    "not cooling",
+    "weak air",
+    "poor cooling",
+    "poor heating",
+    "filter",
+    "dirty coil",
+    "airflow"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-unusual-noise",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Unusual noise from outdoor unit",
+   "appliesTo": "Goodman and Amana *SXV9 air conditioners and *SZV9 heat pumps - homeowner 'Before calling your servicer' section of IOG-4041 / IOG-4042",
+   "meaning": "Noise from the outdoor unit other than normal operating sound.",
+   "checks": [
+    "Listen for noise that is not normal operating sound"
+   ],
+   "steps": [
+    "Call a qualified servicer."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off and call a qualified servicer for unusual noises."
+   ],
+   "keywords": [
+    "noise",
+    "loud",
+    "rattle",
+    "grinding",
+    "outdoor unit"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "goodman-ac-breaker-trips",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Breaker trips or fuse blows repeatedly",
+   "appliesTo": "Goodman and Amana *SXV9 air conditioners and *SZV9 heat pumps - homeowner 'Before calling your servicer' section of IOG-4041 / IOG-4042",
+   "meaning": "The unit's breaker or fuse keeps opening.",
+   "checks": [
+    "Same-amperage breaker or fuse installed",
+    "Has it opened again within 30 days?"
+   ],
+   "steps": [
+    "Contact a qualified servicer to find and correct the cause."
+   ],
+   "parts": [],
+   "safety": [
+    "Repeated resetting without a repair risks severe equipment damage or fire."
+   ],
+   "keywords": [
+    "breaker",
+    "fuse",
+    "trips",
+    "blows",
+    "power"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana *SXV9 inverter air conditioner installation & service reference IOG-4041",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4041.pdf"
+    },
+    {
+     "title": "Goodman/Amana *SZV9 inverter heat pump installation & service reference IOG-4042",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-4042.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
   }
  ]
 }

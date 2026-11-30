@@ -1,0 +1,62 @@
+Source check 2026-11-30: 881 pages, 881 downloaded, 0 could not be downloaded
+bosch        codes  106  confirmed  104  NOT-on-page   2  page-not-checkable    0  symptoms 19
+carrier      codes   91  confirmed   91  NOT-on-page   0  page-not-checkable    0  symptoms 7
+frigidaire   codes   79  confirmed   75  NOT-on-page   4  page-not-checkable    0  symptoms 35
+ge           codes   91  confirmed   91  NOT-on-page   0  page-not-checkable    0  symptoms 30
+goodman      codes   84  confirmed   84  NOT-on-page   0  page-not-checkable    0  symptoms 10
+lennox       codes   90  confirmed   83  NOT-on-page   7  page-not-checkable    0  symptoms 17
+lg           codes  119  confirmed  115  NOT-on-page   4  page-not-checkable    0  symptoms 8
+rheem        codes   82  confirmed   54  NOT-on-page  28  page-not-checkable    0  symptoms 18
+samsung      codes  111  confirmed  108  NOT-on-page   3  page-not-checkable    0  symptoms 34
+trane        codes   84  confirmed   84  NOT-on-page   0  page-not-checkable    0  symptoms 16
+whirlpool    codes   89  confirmed   89  NOT-on-page   0  page-not-checkable    0  symptoms 27
+
+NOT FOUND ON SOURCE: bosch-dishwasher-4-leds-beeping code=4 LEDs Flashing with Beeping sources=['https://www.bosch-home.com/us/owner-support/error-codes/dishwashers']
+NOT FOUND ON SOURCE: bosch-range-all-indicators-flashing code=All indicators flashing sources=['https://www.bosch-home.com/us/owner-support/error-codes/cooktops-and-rangetops']
+NOT FOUND ON SOURCE: frigidaire-dishwasher-flash-power code=Hi-Temp Wash + Heat Dry lights flashing sources=['https://owner.frigidaire.com/support-articles/article/1829621-dishwashers-flashing-lights', 'https://owner.electrolux.com/support-articles/article/1829621-dishwashers-flashing-lights']
+NOT FOUND ON SOURCE: frigidaire-dishwasher-flash-door code=Cycles + Option + Washing lights flashing sources=['https://owner.frigidaire.com/support-articles/article/1829621-dishwashers-flashing-lights', 'https://owner.electrolux.com/support-articles/article/1829621-dishwashers-flashing-lights']
+NOT FOUND ON SOURCE: frigidaire-dishwasher-flash-keypad code=Status lights flashing after drain sources=['https://owner.frigidaire.com/support-articles/article/1829621-dishwashers-flashing-lights', 'https://owner.electrolux.com/support-articles/article/1829621-dishwashers-flashing-lights']
+NOT FOUND ON SOURCE: frigidaire-refrigerator-er-t2 code=Er T2 sources=['https://owner.frigidaire.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-', 'https://owner.electrolux.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-']
+NOT FOUND ON SOURCE: lennox-heat-pump-a108-off-off code=Green OFF, Red OFF sources=['https://www.lennox.com/dA/6439f628e4/100108.pdf']
+NOT FOUND ON SOURCE: lennox-heat-pump-a108-alt-slow code=Alternating slow flash sources=['https://www.lennox.com/dA/6439f628e4/100108.pdf']
+NOT FOUND ON SOURCE: lennox-heat-pump-a108-alt-fast code=Alternating fast flash sources=['https://www.lennox.com/dA/6439f628e4/100108.pdf']
+NOT FOUND ON SOURCE: lennox-heat-pump-a108-on-on code=Green ON, Red ON sources=['https://www.lennox.com/dA/6439f628e4/100108.pdf']
+NOT FOUND ON SOURCE: lennox-heat-pump-a108-lp-fault code=Green OFF, Red slow flash sources=['https://www.lennox.com/dA/6439f628e4/100108.pdf']
+NOT FOUND ON SOURCE: lennox-heat-pump-a108-hp-fault code=Green slow flash, Red OFF sources=['https://www.lennox.com/dA/6439f628e4/100108.pdf']
+NOT FOUND ON SOURCE: lennox-heat-pump-a108-hp-lockout code=Green ON, Red OFF sources=['https://www.lennox.com/dA/6439f628e4/100108.pdf']
+NOT FOUND ON SOURCE: lg-washer-ed4 code=Ed4 sources=['https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141', 'https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078']
+NOT FOUND ON SOURCE: lg-washer-ed5 code=Ed5 sources=['https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141']
+NOT FOUND ON SOURCE: lg-dryer-te5 code=tE5 sources=['https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141']
+NOT FOUND ON SOURCE: lg-dryer-te6 code=tE6 sources=['https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141']
+NOT FOUND ON SOURCE: rheem-furnace-801t-flame-led-slow code=Flame LED slow blink sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-801t-flame-led-rapid code=Flame LED rapid flash sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf']
+NOT FOUND ON SOURCE: rheem-hp-dfc-off-off code=LED1 OFF / LED2 OFF sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf']
+NOT FOUND ON SOURCE: rheem-hp-dfc-on-on code=LED1 ON / LED2 ON sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf']
+NOT FOUND ON SOURCE: rheem-hp-dfc-off-on code=LED1 OFF / LED2 ON sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf']
+NOT FOUND ON SOURCE: rheem-hp-dfc-flash-flash code=LED1 FLASH / LED2 FLASH sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf']
+NOT FOUND ON SOURCE: rheem-hp-dfc-off-flash code=LED1 OFF / LED2 FLASH sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf']
+NOT FOUND ON SOURCE: rheem-hp-dfc-flash-off code=LED1 FLASH / LED2 OFF sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf']
+NOT FOUND ON SOURCE: rheem-hp-dfc-on-flash code=LED1 ON / LED2 FLASH sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf']
+NOT FOUND ON SOURCE: rheem-hp-dfc-flash-on code=LED1 FLASH / LED2 ON sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-10 code=10 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-11 code=11 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-12 code=12 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-13 code=13 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-14 code=14 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-20 code=20 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-22 code=22 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-26 code=26 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-33 code=33 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-44 code=44 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-45 code=45 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-46 code=46 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-55 code=55 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-57 code=57 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-58 code=58 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-59 code=59 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-61 code=61 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: rheem-furnace-96t-93 code=93 sources=['https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf']
+NOT FOUND ON SOURCE: samsung-dishwasher-lights-door code=Delicate + Quick lights blinking sources=['https://www.samsung.com/us/support/troubleshoot/TSG10002410/']
+NOT FOUND ON SOURCE: samsung-dishwasher-lights-no-heat code=Heavy + Express 60 lights blinking sources=['https://www.samsung.com/us/support/troubleshoot/TSG10002410/']
+NOT FOUND ON SOURCE: samsung-dishwasher-lights-thermistor code=Normal + Heavy lights blinking sources=['https://www.samsung.com/us/support/troubleshoot/TSG10002410/']
+

@@ -33,7 +33,7 @@
     "rheem.com",
     "myrheem.com"
    ],
-   "manualsUrl": null,
+   "manualsUrl": "https://www.ruud.com/products/hvac/",
    "manualsUrlTemplate": null,
    "partsUrl": null,
    "partsUrlTemplate": null,
@@ -54,7 +54,7 @@
    "code": "10",
    "altCodes": [],
    "title": "One-hour lockout",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The control has entered a one-hour soft lockout and will not start a heat cycle. The display alternates 10 with the code of the fault that caused it. It resets on its own after one hour.",
    "checks": [
     "Read the code shown alternately with 10: 11 = no flame after 4 ignition tries, 13 = flame lost 5 times in one heat call, 14 = unexpected flame, 61 = blower not running (main limit open over 150 s).",
@@ -97,7 +97,7 @@
    "code": "11",
    "altCodes": [],
    "title": "Failed ignition",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "No flame was sensed during an ignition trial. The control tries up to 4 times (30 s pre-purge, then up to 8 s looking for flame); after 4 failures it enters a one-hour lockout and shows 10 and 11 alternately.",
    "checks": [
     "Is the spark igniter sparking? Check that it is connected, check its wires, look for cracks or fractures, and check its placement.",
@@ -156,7 +156,7 @@
    "code": "12",
    "altCodes": [],
    "title": "Low flame sense",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The control is sensing only a weak flame signal. The amber flame LED blinks 1 to 4 times per second when the flame signal is weak.",
    "checks": [
     "Check the flame sensor for dirt; a dirty flame sensor can prevent flame sensing.",
@@ -214,7 +214,7 @@
    "code": "13",
    "altCodes": [],
    "title": "Flame lost",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The flame went out during a heat call. If flame is lost five times in a row, the control enters a one-hour lockout and shows 10 and 13 alternately.",
    "checks": [
     "Check whether the limit circuit is opening during the cycle (airflow restrictions such as a dirty filter, closed dampers or registers).",
@@ -256,7 +256,7 @@
    "code": "14",
    "altCodes": [],
    "title": "Unexpected flame",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The control sensed flame when there should be none. It enters a one-hour lockout (shows 14 and 10 alternately); the one-hour period starts after the flame is no longer sensed. The amber flame LED flashes rapidly for unexpected flame.",
    "checks": [
     "Check whether the gas valve shuts off immediately when the heat call ends.",
@@ -306,7 +306,7 @@
    "code": "20",
    "altCodes": [],
    "title": "Twinning fault",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "Twinning (two furnaces on one thermostat) was detected and then lost during the same power cycle.",
    "checks": [
     "Only twin furnaces that have identical control boards.",
@@ -348,7 +348,7 @@
    "code": "22",
    "altCodes": [],
    "title": "Main limit or heat-assist limit (HALC) open",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The main limit or heat assist limit control is open, usually because the furnace is overheating. If the main limit stays open more than 150 seconds during a heat call, the display alternates 61 and 22 until the limit closes.",
    "checks": [
     "Check airflow: dirty filter, blocked supply or return ducts, closed dampers or registers, poor duct design.",
@@ -407,7 +407,7 @@
    "code": "26",
    "altCodes": [],
    "title": "Line and neutral reversed",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The control has detected that the 115 V line and neutral wires are reversed (wrong polarity). Polarity problems can also stop the control from sensing flame.",
    "checks": [
     "With a meter: L1 to neutral should read about 115 V, L1 to cabinet ground about 115 V, neutral to ground 0 V.",
@@ -453,7 +453,7 @@
    "code": "33",
    "altCodes": [],
    "title": "Manual reset limit (rollout) open",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The manual reset limit control (flame rollout switch) is open. It must be reset by hand after the cause is fixed.",
    "checks": [
     "Look for flame rollout in the burner area caused by a blocked flue or heat exchanger.",
@@ -506,7 +506,7 @@
    "code": "55",
    "altCodes": [],
    "title": "Pressure switch stuck closed",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The pressure switch is closed when it should be open (before the inducer starts). The furnace will not begin the ignition sequence until the switch opens.",
    "checks": [
     "Check whether the pressure switch contacts are welded or stuck closed.",
@@ -556,7 +556,7 @@
    "code": "57",
    "altCodes": [],
    "title": "Pressure switch stuck open",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The pressure switch did not close when the inducer was running. If it fails to close after 60 seconds of inducer operation at the start of a heat cycle, the control enters a five-minute lockout that resets itself.",
    "checks": [
     "Check for a blocked or undersized vent.",
@@ -615,7 +615,7 @@
    "code": "61",
    "altCodes": [],
    "title": "Blower fault - blower unable to run",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The control declared the blower dead because the main limit stayed open more than 150 seconds. It enters a one-hour lockout (61 and 10 alternate); after four of these in one heat call it goes into hard lockout, which can be reset by cycling the heat call.",
    "checks": [
     "Check line voltage between HEAT and NEUTRAL on the furnace control.",
@@ -666,7 +666,7 @@
    "code": "93",
    "altCodes": [],
    "title": "Internal control fault",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "Hard lockout. Either the control found an internal fault, or it detected voltage on the gas valve contacts (welded relay) that did not clear. This lockout cannot be reset by cycling the heat call.",
    "checks": [
     "Most failures are not the furnace control; double-check all other causes, including the ground connection, before replacing it."
@@ -715,7 +715,7 @@
     "flame light blinking"
    ],
    "title": "Marginal flame sense (amber LED)",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The amber flame LED blinks 1 to 4 times per second when only a weak flame is sensed. Steady on = normal flame; off = no flame.",
    "checks": [
     "Check the flame sensor, ground connection, wiring and gas pressure (see code 12)."
@@ -758,7 +758,7 @@
     "flame light flashing fast"
    ],
    "title": "Unexpected flame (amber LED)",
-   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The amber flame LED flashes rapidly when flame is sensed but not expected.",
    "checks": [
     "Check that the gas valve closes when the heat call ends (see code 14)."
@@ -1048,7 +1048,7 @@
     "both leds off"
    ],
    "title": "Defrost control has no power",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "Both diagnostic LEDs on the defrost control are off: the control has no power.",
    "checks": [
     "Check for 24 V at the defrost control from the indoor unit.",
@@ -1092,7 +1092,7 @@
     "both leds on"
    ],
    "title": "Coil sensor failure",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "Both LEDs on steady: the defrost (coil) sensor has failed.",
    "checks": [
     "Check the sensor resistance against the manual's table: about 10,000 ohms at 77 F, 32,650 at 32 F, 19,903 at 50 F, 12,493 at 68 F, 8,056 at 86 F, 5,324 at 104 F.",
@@ -1137,7 +1137,7 @@
    "code": "LED1 OFF / LED2 ON",
    "altCodes": [],
    "title": "Ambient sensor failure",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "LED 1 off and LED 2 on steady: the outdoor ambient sensor has failed.",
    "checks": [
     "Check the sensor resistance against the manual's table: about 10,000 ohms at 77 F, 32,650 at 32 F, 19,903 at 50 F, 12,493 at 68 F, 8,056 at 86 F, 5,324 at 104 F."
@@ -1183,7 +1183,7 @@
     "both leds flashing"
    ],
    "title": "Normal operation",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "Both LEDs flashing together means the defrost control is operating normally.",
    "checks": [],
    "steps": [
@@ -1219,7 +1219,7 @@
    "code": "LED1 OFF / LED2 FLASH",
    "altCodes": [],
    "title": "Low pressure lockout",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The control has locked out the compressor and outdoor fan after repeated low-pressure control trips. The low-pressure control opens at about 15 psig and closes at about 40 psig. In heating, 3 trips within 120 minutes of operation during one call cause lockout; if this happens below 5 F outdoors, the control leaves lockout by itself when the outdoor temperature rises 5 F.",
    "checks": [
     "Check system charge; the manual lists low charge as a cause of short cycling and high superheat.",
@@ -1260,7 +1260,7 @@
    "code": "LED1 FLASH / LED2 OFF",
    "altCodes": [],
    "title": "High pressure lockout",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The high-pressure control opened 3 times during one call for heating or cooling, so the control locked out the compressor and outdoor fan. The high-pressure control opens at about 610 psig and closes at about 420 psig.",
    "checks": [
     "Cooling: check for a dirty outdoor coil, an outdoor fan not running, refrigerant overcharge, or air/noncondensables in the system."
@@ -1300,7 +1300,7 @@
    "code": "LED1 ON / LED2 FLASH",
    "altCodes": [],
    "title": "Low pressure control open",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The low-pressure control is open right now (opens at about 15 psig, closes at about 40 psig). The compressor and fan stop and restart when the control resets.",
    "checks": [
     "Check system charge and indoor airflow (dirty filter or coil, restricted duct, blower speed)."
@@ -1338,7 +1338,7 @@
    "code": "LED1 FLASH / LED2 ON",
    "altCodes": [],
    "title": "High pressure control open",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The high-pressure control is open right now (opens at about 610 psig, closes at about 420 psig). The compressor and fan stop and restart when the pressure drops and the control resets.",
    "checks": [
     "Check for a dirty outdoor coil, outdoor fan not running (cooling), refrigerant overcharge, or noncondensables."
@@ -1378,7 +1378,7 @@
     "alternate flashing"
    ],
    "title": "5-minute time delay",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The two LEDs flashing alternately means the control's 5-minute time delay is active.",
    "checks": [],
    "steps": [
@@ -1416,7 +1416,7 @@
    "code": "d1",
    "altCodes": [],
    "title": "No model data",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The control has no model data from the memory card.",
    "checks": [],
    "steps": [
@@ -1459,7 +1459,7 @@
    "code": "L8",
    "altCodes": [],
    "title": "Compressor model unknown (inverter identity fault A900-O)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The inverter cannot identify the compressor model (inverter fault A900-O).",
    "checks": [
     "Check that the model data card is properly connected."
@@ -1508,7 +1508,7 @@
     "9"
    ],
    "title": "Low secondary voltage",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The 24 V control voltage at R and C is below 18 VAC.",
    "checks": [
     "Check whether the control transformer is overloaded.",
@@ -1549,7 +1549,7 @@
    "code": "L15",
    "altCodes": [],
    "title": "Inverter fault (T901, A903-A905, A908-A910, T911, T914, T917, T918, T922)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The inverter drive reported one of the listed faults.",
    "checks": [
     "Verify the high-voltage connections at the terminal block, filter and inverter are tight.",
@@ -1605,7 +1605,7 @@
    "code": "L16",
    "altCodes": [],
    "title": "Inverter fault (A912, A913, A919-A921, A929)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The inverter drive reported one of the listed faults.",
    "checks": [
     "Check that the U/V/W output wires are correct.",
@@ -1658,7 +1658,7 @@
    "code": "L17",
    "altCodes": [],
    "title": "Discharge line temperature fault (T916)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The inverter reports a discharge line temperature fault.",
    "checks": [
     "If outdoor temperature is above 125 F, let the unit cool and condensing pressure drop before restarting.",
@@ -1705,7 +1705,7 @@
    "code": "L18",
    "altCodes": [],
    "title": "Inverter communication failure (T915)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The ICC and the inverter are not communicating.",
    "checks": [
     "Verify the communication cable between inverter and ICC is fully connected.",
@@ -1746,7 +1746,7 @@
    "code": "21",
    "altCodes": [],
    "title": "Low pressure control open",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The ICC sees the low-pressure control (LPC) open.",
    "checks": [
     "Low refrigerant charge.",
@@ -1791,7 +1791,7 @@
     "L21"
    ],
    "title": "Low pressure lockout (active protection)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The low-pressure control opened 3 times in the same cooling operation and the ICC locked out the compressor. The display flashes.",
    "checks": [
     "Check the causes listed for code 21: low charge, frozen indoor coil, indoor blower not running, expansion valve."
@@ -1830,7 +1830,7 @@
    "code": "27",
    "altCodes": [],
    "title": "AC input under-voltage (A907)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The inverter sees line voltage that is too low.",
    "checks": [
     "Check incoming line voltage to the disconnect and the unit.",
@@ -1870,7 +1870,7 @@
    "code": "28",
    "altCodes": [],
    "title": "AC input over-voltage (A906)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The inverter sees line voltage that is too high.",
    "checks": [
     "Check line voltage.",
@@ -1910,7 +1910,7 @@
    "code": "29",
    "altCodes": [],
    "title": "High pressure control open (T923)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The ICC sees the high-pressure control (HPC) open.",
    "checks": [
     "Outdoor coil dirty or outdoor fan not running (cooling).",
@@ -1955,7 +1955,7 @@
     "L29"
    ],
    "title": "High pressure lockout (active protection, A923)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The high-pressure control opened 3 times in the same cooling operation and the ICC locked out the compressor. The display flashes.",
    "checks": [
     "Check the causes listed for code 29: dirty outdoor coil, outdoor fan, indoor blower (heating), liquid line restriction, overcharge."
@@ -1994,7 +1994,7 @@
    "code": "31",
    "altCodes": [],
    "title": "Compressor envelope protection (T902)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The inverter found the compressor running outside its safe operating range.",
    "checks": [
     "Check charge level; reduce charge if high.",
@@ -2037,7 +2037,7 @@
    "code": "L32",
    "altCodes": [],
    "title": "Compressor temperature thermistor failure (A902)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The compressor temperature thermistor has failed or is out of range.",
    "checks": [
     "Check thermistor continuity; it is a 10k thermistor - compare with the 10k thermistor chart."
@@ -2081,7 +2081,7 @@
    "code": "L36",
    "altCodes": [],
    "title": "Suction pressure sensor failure (A956)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The suction pressure sensor (transducer) reading has failed.",
    "checks": [
     "Check the transducer wiring harness for continuity while attached to the sensor.",
@@ -2135,7 +2135,7 @@
    "code": "L42",
    "altCodes": [],
    "title": "Compressor temperature thermistor failure (T955)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "Compressor temperature thermistor fault.",
    "checks": [
     "Check thermistor continuity; it is a 10k thermistor - compare with the 10k thermistor chart."
@@ -2179,7 +2179,7 @@
    "code": "83",
    "altCodes": [],
    "title": "Condenser coil temperature sensor fault",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The coil sensor reads an abnormally low or high coil temperature.",
    "checks": [
     "Check the sensor is installed correctly on the control."
@@ -2224,7 +2224,7 @@
    "code": "84",
    "altCodes": [],
    "title": "Outdoor ambient temperature sensor fault (T952)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The sensor reads an abnormally low or high outdoor temperature.",
    "checks": [
     "Check unit placement; if the unit is in a very hot spot, wait for the temperature to drop and re-check the reading.",
@@ -2271,7 +2271,7 @@
    "code": "93",
    "altCodes": [],
    "title": "Configuration data restore failure (A950)",
-   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). The manual covers Rheem and Ruud units (it refers to MyRheem.com and MyRuud.com).",
    "meaning": "The control is not working properly (configuration data could not be restored).",
    "checks": [
     "Check the control for proper system operation."
@@ -2314,9 +2314,7 @@
    ],
    "kind": "code",
    "code": "P",
-   "altCodes": [
-    "L5"
-   ],
+   "altCodes": [],
    "title": "Compressor protector trip",
    "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
    "meaning": "A call for compressor operation is present but no current is measured to the compressor. If the protector does not reset within 4 hours, the display changes to L5.",
@@ -2484,7 +2482,8 @@
    "kind": "code",
    "code": "05",
    "altCodes": [
-    "5"
+    "5",
+    "L5"
    ],
    "title": "Open circuit - compressor will not run",
    "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
@@ -3224,7 +3223,7 @@
    "code": null,
    "altCodes": [],
    "title": "Outdoor unit will not run",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. The manual covers Rheem and Ruud units (it refers to MyRuud.com).",
    "meaning": "The outdoor unit does not run on a call from the thermostat.",
    "checks": [
     "Power off or loose electrical connection - check for correct voltage at the line-voltage connections.",
@@ -3270,7 +3269,7 @@
    "code": null,
    "altCodes": [],
    "title": "Outdoor fan runs, compressor doesn't",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. The manual covers Rheem and Ruud units (it refers to MyRuud.com).",
    "meaning": "The outdoor fan runs but the compressor does not start.",
    "checks": [
     "Run or start capacitor defective - replace.",
@@ -3314,7 +3313,7 @@
    "code": null,
    "altCodes": [],
    "title": "Not cooling enough",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. The manual covers Rheem and Ruud units (it refers to MyRuud.com).",
    "meaning": "The system runs but does not cool the home enough.",
    "checks": [
     "Unit sized wrong - recalculate the load.",
@@ -3357,7 +3356,7 @@
    "code": null,
    "altCodes": [],
    "title": "Compressor short cycles",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. The manual covers Rheem and Ruud units (it refers to MyRuud.com).",
    "meaning": "The compressor starts and stops too often.",
    "checks": [
     "Incorrect voltage - at the compressor terminals it must be within 10% of the nameplate while running.",
@@ -3396,7 +3395,7 @@
    "code": null,
    "altCodes": [],
    "title": "Supply registers sweating",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. The manual covers Rheem and Ruud units (it refers to MyRuud.com).",
    "meaning": "Condensation forms on the supply registers.",
    "checks": [
     "Low indoor airflow."
@@ -3435,7 +3434,7 @@
    "code": null,
    "altCodes": [],
    "title": "Iced indoor coil / low suction pressure",
-   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. Leading dash = brand letter (Rheem or Ruud).",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. The manual covers Rheem and Ruud units (it refers to MyRuud.com).",
    "meaning": "Low suction (vapor) pressure, cool compressor and ice on the indoor coil.",
    "checks": [
     "Low indoor airflow - increase blower speed or reduce restriction; replace the air filter.",
@@ -3708,6 +3707,937 @@
     }
    ],
    "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-96t-10",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "10",
+   "altCodes": [],
+   "title": "One-hour lockout",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Critical: no gas heat (cooling still works). The control is in one-hour lockout and shows 10 alternating with the cause: 11 (4 failed ignitions), 13 (flame lost 5 times), 14 (unexpected flame), 59 (water sensed repeatedly), 61 (dead blower) or 93.",
+   "checks": [
+    "Read the code shown alternately with 10 and follow that code's checks."
+   ],
+   "steps": [
+    "Lockouts clear at once if the cause is fixed and power is cycled off and on; a soft lockout also clears if the heat call is turned off for more than 2 but less than 20 seconds. A one-hour lockout resets on its own after one hour."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "lockout",
+    "one hour",
+    "no heat",
+    "10"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-11",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "11",
+   "altCodes": [],
+   "title": "Failed ignition",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Shown after a failed ignition try; the furnace post-purges 20 s and tries again. After the fourth failure it goes into one-hour lockout (11 and 10 alternate).",
+   "checks": [
+    "Flame sense rod dirty or not properly connected.",
+    "Gas valve turned off.",
+    "Igniter not working, not connected, or spark location wrong.",
+    "Flame not spreading from the first burner to the last.",
+    "Furnace control not working."
+   ],
+   "steps": [
+    "Clean or replace the flame rod, check its wiring to the control, and make sure the furnace ground is connected.",
+    "Turn the gas valve on.",
+    "Replace or reposition the igniter and check its wiring.",
+    "Check manifold pressure during ignition: about 3.5 in. w.c. natural gas, about 10 in. w.c. LP. If good and only the first burner lights, the burner may need replacing.",
+    "Replace the furnace control if all else checks out."
+   ],
+   "parts": [
+    {
+     "name": "Flame sensor",
+     "number": null
+    },
+    {
+     "name": "Igniter",
+     "number": null
+    },
+    {
+     "name": "Gas valve",
+     "number": null
+    },
+    {
+     "name": "Furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "ignition",
+    "won't light",
+    "no flame",
+    "11"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-12",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "12",
+   "altCodes": [],
+   "title": "Low flame sense",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Non-critical: heating continues, but the flame signal is weak and may soon become code 13 or 11.",
+   "checks": [
+    "Flame rod dirty, loose, or its wiring shorted/open.",
+    "Flame sensor mounted wrong or poorly grounded."
+   ],
+   "steps": [
+    "Clean or replace the flame rod and check wiring.",
+    "Reinstall or replace the sensor and make sure the furnace is properly grounded."
+   ],
+   "parts": [
+    {
+     "name": "Flame sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "flame sense",
+    "weak flame",
+    "flame rod",
+    "12"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-13",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "13",
+   "altCodes": [],
+   "title": "Flame lost after ignition",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Flame that was sensed is lost during a heat call. The furnace runs a 20 s inducer post-purge and 90 s blower off-delay, then retries ignition. Five losses in one call cause a one-hour lockout.",
+   "checks": [
+    "Flame rod dirty, loose, or wiring shorted/open.",
+    "Flame sensor mounted wrong or poorly grounded.",
+    "Unstable flame pattern."
+   ],
+   "steps": [
+    "Clean or replace the flame rod; check wiring and furnace ground.",
+    "Check burner assembly installation, seals between burner and blower compartments, and that the combustion door gasket and door are in place and sealed."
+   ],
+   "parts": [
+    {
+     "name": "Flame sensor",
+     "number": null
+    },
+    {
+     "name": "Burner door gasket",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "flame lost",
+    "burner goes out",
+    "13"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-14",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "14",
+   "altCodes": [],
+   "title": "Flame present with gas valve off",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Extremely critical: flame is sensed when the gas valve should be off. Blower runs at max heat speed and inducer on high until cleared, then a one-hour lockout (10 and 14 alternate).",
+   "checks": [
+    "Field miswiring of 24 VAC to the gas valve main solenoid.",
+    "Gas valve stuck open.",
+    "Faulty furnace control."
+   ],
+   "steps": [
+    "Correct the wiring.",
+    "Replace the gas valve if it is stuck open.",
+    "Replace the furnace control if it senses flame falsely."
+   ],
+   "parts": [
+    {
+     "name": "Gas valve",
+     "number": null
+    },
+    {
+     "name": "Furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "unexpected flame",
+    "gas valve stuck",
+    "flame with no call",
+    "14"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-20",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "20",
+   "altCodes": [],
+   "title": "Twinning fault",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Critical: twinned furnaces will not run heat. Twinning was detected and then lost in the same power cycle; the control keeps trying and resumes when twin communication returns.",
+   "checks": [
+    "Power removed from one of the two furnaces (check wiring and that both blower doors are installed).",
+    "Transformers out of phase (flame LED will be dim).",
+    "Furnace controls do not match - both units need the same IFC part number.",
+    "Contacts on the board broken or missing."
+   ],
+   "steps": [
+    "Correct wiring, put the transformers in phase, or replace the furnace control."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "twinning",
+    "twin",
+    "20"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-22",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "22",
+   "altCodes": [],
+   "title": "Main limit open",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Critical: no gas heat. The heat exchanger area went above the limit setting. If the limit stays open more than 150 s, the control declares a dead blower and goes to one-hour lockout (10 and 61 alternate).",
+   "checks": [
+    "No airflow - is the blower turning? Check wiring to the motor and the motor.",
+    "Low airflow - check ductwork and filters; static pressure must not exceed published values; check temperature rise on high and low heat against the nameplate.",
+    "Faulty limit control.",
+    "Loose or faulty wiring.",
+    "Input too high - check orifice size and high-fire manifold pressure against the nameplate."
+   ],
+   "steps": [
+    "Correct airflow or firing rate; replace the limit or repair wiring as needed."
+   ],
+   "parts": [
+    {
+     "name": "Main limit control",
+     "number": null
+    },
+    {
+     "name": "Air filter",
+     "number": null
+    },
+    {
+     "name": "Blower motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "limit",
+    "overheat",
+    "airflow",
+    "filter",
+    "22"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-26",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "26",
+   "altCodes": [],
+   "title": "Line and neutral reversed or poor ground",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Critical: no heating or cooling. Line and neutral are reversed, or the control cannot sense ground properly.",
+   "checks": [
+    "Line and neutral swapped at the furnace, or at the disconnect/breaker box - check with a meter.",
+    "Ground wire inside the cabinet attached to sheet metal; ground good at the cabinet and the breaker box."
+   ],
+   "steps": [
+    "Reverse line and neutral where needed; repair the ground connection."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "polarity",
+    "reversed",
+    "ground",
+    "26"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-33",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "33",
+   "altCodes": [],
+   "title": "Rollout (manual reset limit) open",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Critical: no gas heat. A manual-reset rollout limit opened because flame rolled out of the heat exchanger into the burner area. This is a serious problem that must be repaired before operation continues; the switch must be pushed back by hand.",
+   "checks": [
+    "Insufficient venting through the inlet or exhaust: pressure switches welded or bypassed, inducer speed, vent length over maximum, obstructions, inducer gaskets.",
+    "Loose or faulty wiring.",
+    "Unstable flame: burner assembly, compartment seals, burner door seal, and heat exchanger damage (crushed tubes, breached collector box)."
+   ],
+   "steps": [
+    "Repair the cause, then manually reset the rollout limit."
+   ],
+   "parts": [
+    {
+     "name": "Rollout limit (MRLC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk).",
+    "Holes in the vent pipe or heat exchanger can let carbon monoxide into the home; they must be replaced if they leak."
+   ],
+   "keywords": [
+    "rollout",
+    "roll out",
+    "manual reset",
+    "33"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-44",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "44",
+   "altCodes": [],
+   "title": "Low pressure switch closed with inducer off",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Critical: no gas heat. The low pressure switch is closed before the inducer starts - it may be welded closed or bypassed. The control waits for it to open.",
+   "checks": [
+    "Faulty switch.",
+    "Switch bypassed in the field.",
+    "Loose or faulty wiring.",
+    "Abnormal negative pressure in the vent with the inducer off - check venting and terminations."
+   ],
+   "steps": [
+    "Replace the switch or remove any bypass and fix the reason it was bypassed (for example vent too long)."
+   ],
+   "parts": [
+    {
+     "name": "Low pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk).",
+    "A bypassed pressure switch is illegal tampering; the manual says to notify the homeowner and proper authorities if necessary."
+   ],
+   "keywords": [
+    "pressure switch",
+    "stuck closed",
+    "bypassed",
+    "44"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-45",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "45",
+   "altCodes": [],
+   "title": "Low pressure switch open, inducer on high",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Critical: no gas heat. The low pressure switch is open with the inducer on high. Before ignition, if it does not close within 60 s the control stops the inducer for a 5-minute soft lockout and retries.",
+   "checks": [
+    "Blocked or improperly terminated inlet or exhaust vent.",
+    "Vent length or number of elbows over the maximum.",
+    "Inducer faulty or disconnected.",
+    "Control board inducer relay faulty.",
+    "Loose or faulty wiring.",
+    "Pressure switch hoses disconnected, blocked, split or cut.",
+    "Wind gusts (sporadic).",
+    "Faulty pressure switch."
+   ],
+   "steps": [
+    "Clear or correct the vent; remove excess venting; repair the inducer or wiring; replace hoses, switch or control as needed; check termination and whether a high-altitude kit is needed."
+   ],
+   "parts": [
+    {
+     "name": "Low pressure switch",
+     "number": null
+    },
+    {
+     "name": "Inducer motor",
+     "number": null
+    },
+    {
+     "name": "Pressure switch hose",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "pressure switch",
+    "vent",
+    "inducer",
+    "blocked vent",
+    "45"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-46",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "46",
+   "altCodes": [],
+   "title": "Low pressure switch open, inducer on low",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Critical: no gas heat. The low pressure switch opened after the furnace switched to low fire. Gas valve closes, then the furnace retries ignition if the call remains.",
+   "checks": [
+    "Blocked or improperly terminated vents.",
+    "Vent length or elbows over maximum.",
+    "Inducer faulty or disconnected.",
+    "Control board inducer relay faulty.",
+    "High-altitude kit not installed at high elevation.",
+    "Loose or faulty wiring.",
+    "Pressure switch hoses disconnected, blocked, split or cut.",
+    "Wind gusts.",
+    "Faulty pressure switch."
+   ],
+   "steps": [
+    "Correct the vent, inducer, wiring, hoses or switch problem; install a high-altitude kit if the elevation requires it."
+   ],
+   "parts": [
+    {
+     "name": "Low pressure switch",
+     "number": null
+    },
+    {
+     "name": "Inducer motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "pressure switch",
+    "low fire",
+    "vent",
+    "inducer",
+    "46"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-55",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "55",
+   "altCodes": [],
+   "title": "High pressure switch closed with inducer off",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Critical: no gas heat. The high pressure switch is closed before the inducer starts - it may be welded closed or bypassed.",
+   "checks": [
+    "Faulty switch.",
+    "Switch bypassed in the field.",
+    "Loose or faulty wiring.",
+    "Abnormal negative vent pressure with the inducer off."
+   ],
+   "steps": [
+    "Replace the high pressure switch, or remove the bypass and fix the reason for it."
+   ],
+   "parts": [
+    {
+     "name": "High pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk).",
+    "A bypassed pressure switch is illegal tampering; the manual says to notify the homeowner and proper authorities if necessary."
+   ],
+   "keywords": [
+    "pressure switch",
+    "stuck closed",
+    "bypassed",
+    "55"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-57",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "57",
+   "altCodes": [],
+   "title": "High pressure switch open, inducer on high",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Critical for high fire. The high pressure switch is open with the inducer on high. If heat is already established and the low switch stays closed, the furnace drops to low fire and keeps heating (h and 57 alternate).",
+   "checks": [
+    "Blocked or improperly terminated vents.",
+    "Vent length or elbows over maximum.",
+    "Inducer faulty or disconnected.",
+    "Control board inducer relay faulty.",
+    "High-altitude kit not installed.",
+    "Loose or faulty wiring.",
+    "Pressure switch hoses disconnected, blocked, split or cut.",
+    "Wind gusts.",
+    "Faulty pressure switch."
+   ],
+   "steps": [
+    "Correct the vent, inducer, wiring, hoses or switch problem; install a high-altitude kit if needed."
+   ],
+   "parts": [
+    {
+     "name": "High pressure switch",
+     "number": null
+    },
+    {
+     "name": "Inducer motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "pressure switch",
+    "high fire",
+    "vent",
+    "low heat only",
+    "57"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-58",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "58",
+   "altCodes": [],
+   "title": "Water sensor circuit open",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Critical: no gas heat (cooling works). The control finds no continuity between pins 1 and 2 of connector P4, meaning the two water (blocked-drain) sensors are not both in the circuit.",
+   "checks": [
+    "Wiring damaged between the control and a sensor.",
+    "P4 connection at the control or at the sensors not made properly.",
+    "A water sensor has been removed."
+   ],
+   "steps": [
+    "Repair or replace the wiring or connections; replace a missing sensor."
+   ],
+   "parts": [
+    {
+     "name": "Water (blocked drain) sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "drain sensor",
+    "water sensor",
+    "open circuit",
+    "58"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-59",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "59",
+   "altCodes": [],
+   "title": "Water sensed / blocked drain",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Critical: no gas heat (cooling works). Water is detected in the collector box for at least 10 seconds, usually from a blocked condensate drain. Repeated detections lead to one-hour lockout (59 and 10 alternate).",
+   "checks": [
+    "Blocked condensate drain or drain trap.",
+    "Sensor wiring damaged and touching the cabinet sheet metal.",
+    "A water sensor pulled out of the collector box with its probe touching sheet metal."
+   ],
+   "steps": [
+    "Clear the drain blockage.",
+    "Repair the sensor wiring.",
+    "Put the sensor(s) back in the collector box."
+   ],
+   "parts": [
+    {
+     "name": "Condensate trap",
+     "number": null
+    },
+    {
+     "name": "Water (blocked drain) sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "blocked drain",
+    "water",
+    "condensate",
+    "trap",
+    "clogged drain",
+    "59"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-61",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "61",
+   "altCodes": [],
+   "title": "Blower fault - motor cannot run",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Critical: no operation in any mode. The blower has failed or the motor tripped (for example on its thermal limit). After the main limit is open over 150 s four times in one call, the control enters hard lockout needing repair and a power reset.",
+   "checks": [
+    "Motor tripped on thermal limit from a restriction or bad bearings.",
+    "Motor power factor correction (PFC) choke faulty.",
+    "Furnace model data (memory card) faulty or corrupted.",
+    "Wiring to the motor or PFC damaged.",
+    "Blower wheel damaged or loose on the shaft.",
+    "Motor failed."
+   ],
+   "steps": [
+    "Remove the obstruction or replace the motor; replace the PFC choke; replace the memory card with the correct part; repair wiring; fix or replace the blower wheel."
+   ],
+   "parts": [
+    {
+     "name": "Blower motor",
+     "number": null
+    },
+    {
+     "name": "PFC choke",
+     "number": null
+    },
+    {
+     "name": "Furnace memory card",
+     "number": null
+    },
+    {
+     "name": "Blower wheel",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "blower",
+    "fan not running",
+    "motor",
+    "61"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "rheem-furnace-96t-93",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "93",
+   "altCodes": [],
+   "title": "Internal control fault",
+   "appliesTo": "(-)96T and (-)(-)96MDT 4-position condensing two-stage constant-torque gas furnaces with the '90P 2-stage' 7-segment furnace control (manual 92-24161-157-04, Dec 2017, listed on Rheem's R96T support page).",
+   "meaning": "Critical: no operation in any mode. Either the control's microprocessor failed or voltage is on the main gas valve solenoid when there should be none. Hard lockout - cannot be reset by cycling the heat call.",
+   "checks": [
+    "24 VAC (or similar) applied to the gas valve circuit unexpectedly - check for miswiring.",
+    "Furnace control software test failure."
+   ],
+   "steps": [
+    "Correct any miswiring.",
+    "Replace the furnace control."
+   ],
+   "parts": [
+    {
+     "name": "Furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "If the furnace overheats or the gas will not shut off, close the manual gas valve before shutting off the electrical supply (fire/explosion risk)."
+   ],
+   "keywords": [
+    "internal fault",
+    "control board",
+    "93",
+    "93"
+   ],
+   "sources": [
+    {
+     "title": "Rheem (-)96T / (-)(-)96MDT two-stage constant-torque condensing gas furnace installation instructions 92-24161-157-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
   }
  ]
 }

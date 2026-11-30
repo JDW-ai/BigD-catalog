@@ -1,5 +1,5 @@
-Catalog 1.0 built 2026-11-30: 27 brands, 1127 entries, sha256 c3068e404eb11e83d2a3dc6e6c94c60e4de1184c34d08e8c477fdafd68cbaa2f
-By type: air_conditioner 129, dishwasher 162, dryer 107, freezer 25, furnace 214, heat_pump 159, microwave 54, range 135, refrigerator 100, washer 193
+Catalog 1.0 built 2026-11-30: 27 brands, 1247 entries, sha256 c3004292b7e6fa080a4dc5aafa5538a70c140cfe2cc570c03cf182ab4f6bbd40
+By type: air_conditioner 194, dishwasher 162, dryer 107, freezer 25, furnace 243, heat_pump 229, microwave 54, range 135, refrigerator 100, washer 193
 Dropped/changed: 1
 
 brand lg: serialDecode removed by overrides.json

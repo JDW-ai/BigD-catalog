@@ -2,7 +2,7 @@
 really appears on the page it cites. Pages that block scripts or need JavaScript are reported as
 "could not check" (not as passed).
 
-Run:  py -I catalog/verify_sources.py            -> catalog/verify_report.txt
+Run:  py -I verify_sources.py   -> verify_report.txt
 Skip rules: no connect in 30 s / no data 60 s -> skip; 404/410/401/403 -> skip; 429 -> wait 60 s, retry once;
 5xx -> retry twice. Every skip is appended to logs/skipped.log.
 """
@@ -19,10 +19,10 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-CATALOG = ROOT / "app" / "src" / "main" / "assets" / "catalog" / "catalog.json"
-REPORT = ROOT / "catalog" / "verify_report.txt"
-SKIPLOG = ROOT / "logs" / "skipped.log"
+HERE = Path(__file__).resolve().parent
+CATALOG = HERE / "dist" / "catalog.json"
+REPORT = HERE / "verify_report.txt"
+SKIPLOG = (HERE.parent / "logs" if (HERE.parent / "app").exists() else HERE / "logs") / "skipped.log"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) BigD-catalog-check/1.0"
 
 

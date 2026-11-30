@@ -1,0 +1,16 @@
+2026-11-29 20:05 | https://parts.rheem.com/ | no response within 60 s (timeout)
+2026-11-29 20:09 | https://my.rheem.com/pts/ | 403 forbidden (directory listing)
+2026-11-29 20:09 | https://my.rheem.com/pts/Furnace/ | 403 forbidden (directory listing)
+2026-11-29 20:12 | https://pts.myrheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-124-08_R96V_Multi_Reduced.pdf | no response within 60 s over https (same files used from pts.rheem.com instead)
+2026-11-29 20:12 | https://pts.myrheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/R96V/G11-540%20Rev%209.pdf | no response within 60 s over https (opened on pts.rheem.com instead)
+2026-11-29 20:20 | https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Wiring/Serial_Communication/Comfort_Control2_Diagnostics_PRL-C.pdf | opened but text layer is garbled (overlapping revisions); codes not used
+2026-11-29 20:30 | https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-20522-63-04_PRL-EC.pdf | opened but diagnostic code pages garbled (overlapping text); codes not used
+2026-11-29 20:31 | https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/R92P/R92PA_Trouble-Shooting_Chart.pdf | opened but flowchart text not extractable; not used
+2026-11-29 20:31 | https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-103343-01-00_Fault_Code_Label.pdf | fault label does not name the furnace series it belongs to; not used
+2026-11-29 20:40 | https://my.rheem.com/pts/Furnace/R98V/R98V_IO.asp | 404 not found
+2026-11-29 20:40 | https://my.rheem.com/pts/Furnace/R801T/R801T_IO.asp | 404 not found
+2026-11-29 20:40 | https://my.rheem.com/pts/Furnace/R802V/R802V_IO.asp | 404 not found
+2026-11-30 05:53 | https://parts.rheem.com/ | retry: no response within 60 s (timeout) - partsUrl left null
+2026-11-30 05:53 | https://parts.ruud.com/ | no response within 60 s (timeout) - partsUrl left null
+2026-11-30 05:55 | https://www.ruud.com/for-owners/ | 404 not found
+2026-11-30 05:54 | https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/R96T_92-24161-157-04.pdf | NOTE: support page listed 33.6 MB but the file was 194 MB (over the 100 MB limit); text was extracted once and the PDF deleted

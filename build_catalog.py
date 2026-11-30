@@ -1,10 +1,10 @@
 """Merge catalog/src/*.json into the app's bundled catalog, keeping only entries that pass the accuracy rules.
 
-Run:  py catalog/build_catalog.py
+Run:  py build_catalog.py   (from this folder or anywhere)
 Writes:
-  app/src/main/assets/catalog/catalog.json   (bundled offline catalog)
-  catalog/dist/catalog.json + latest.json    (files published to the public BigD-catalog repo)
-  catalog/build_report.txt                   (what was kept / dropped and why)
+  dist/catalog.json + dist/latest.json        (what the app downloads each quarter)
+  build_report.txt                            (what was kept / dropped and why)
+  ../app/src/main/assets/catalog/catalog.json (bundled offline copy - only inside the app project)
 Rules match app/src/main/java/com/wulser/bigd/catalog/CatalogValidator.kt (the app re-checks too).
 """
 import datetime as dt
@@ -15,14 +15,16 @@ import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
-ROOT = Path(__file__).resolve().parent.parent
-SRC = ROOT / "catalog" / "src"
-ASSET = ROOT / "app" / "src" / "main" / "assets" / "catalog" / "catalog.json"
-DIST = ROOT / "catalog" / "dist"
-REPORT = ROOT / "catalog" / "build_report.txt"
-VERSION_FILE = ROOT / "catalog" / "VERSION"
+# Works in the app project (catalog/ folder) and in the public BigD-catalog repo (same files at its root).
+HERE = Path(__file__).resolve().parent
+SRC = HERE / "src"
+APP_ASSETS = HERE.parent / "app" / "src" / "main" / "assets"
+ASSET = APP_ASSETS / "catalog" / "catalog.json"  # only written when building inside the app project
+DIST = HERE / "dist"  # published: the app downloads dist/latest.json and dist/catalog.json
+REPORT = HERE / "build_report.txt"
+VERSION_FILE = HERE / "VERSION"
 # Brand-level fields removed on purpose after review (source didn't clearly cover these products).
-OVERRIDES_FILE = ROOT / "catalog" / "overrides.json"
+OVERRIDES_FILE = HERE / "overrides.json"
 
 TYPES = {"washer", "dryer", "refrigerator", "freezer", "dishwasher", "range", "microwave",
          "furnace", "air_conditioner", "heat_pump"}
@@ -151,9 +153,19 @@ def main():
         raw_entries += [(f.name, e) for e in data.get("entries", [])]
 
     seen = set()
+    drop = dict(overrides.get("dropEntries", {}))
+    # Results of the manual source check (verify_sources.py flags -> human/agent review).
+    manual = HERE / "manual_check.json"
+    if manual.exists():
+        for k, v in json.loads(manual.read_text(encoding="utf-8")).items():
+            if str(v).lower().startswith("drop"):
+                drop[k] = "manual source check: " + str(v)
     for fname, e in raw_entries:
         eid = e.get("id", "")
         where = f"{fname}: entry {eid}"
+        if eid in drop:
+            report.append(f"{where} DROPPED by overrides.json: {drop[eid]}")
+            continue
         bl = [brands.get(b) for b in e.get("brands", [])]
         domains = [d for b in bl if b for d in b["officialDomains"]]
         problem = None
@@ -198,8 +210,9 @@ def main():
     text = json.dumps(catalog, ensure_ascii=False, separators=(",", ":"))
     data = text.encode("utf-8")
     sha = hashlib.sha256(data).hexdigest()
-    ASSET.parent.mkdir(parents=True, exist_ok=True)
-    ASSET.write_bytes(data)
+    if APP_ASSETS.exists():
+        ASSET.parent.mkdir(parents=True, exist_ok=True)
+        ASSET.write_bytes(data)
     DIST.mkdir(parents=True, exist_ok=True)
     (DIST / "catalog.json").write_bytes(data)
     (DIST / "latest.json").write_text(json.dumps(
