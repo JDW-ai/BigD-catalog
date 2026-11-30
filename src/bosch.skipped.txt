@@ -1,0 +1,6 @@
+2026-11-29 20:05 | https://www.bosch-home.com/us/owner-support/error-codes/dryers | redirects to general services page; no official Bosch US dryer error-code list found
+2026-11-29 20:30 | https://www.bosch-home.com/us/en/productservice/WQB235B0UC-01 | 404 not found
+2026-11-29 20:32 | https://media3.bsh-group.com/Documents/8001013017_A.pdf | WTG86403UC manual text not extractable (font encoding); skipped
+2026-11-29 20:33 | https://www.bosch-home.com/us/en/productservice/{model} | manuals URL template needs the production index suffix (e.g. -01); plain model returns 404, so no template set
+2026-11-29 20:34 | https://media3.bsh-group.com/Documents/9001538672_A.pdf | WTW87NH1UC dryer manual has no numeric error codes (symptom table only)
+2026-11-30 09:00 | https://www.thermador.com/us/support/dishwashers/error-codes | rinse-aid '5' / salt '6' indicator entries left out: page text contradicts itself

@@ -1,0 +1,6451 @@
+{
+ "group": "samsung",
+ "brands": [
+  {
+   "id": "samsung",
+   "name": "Samsung",
+   "family": "samsung",
+   "aliases": [
+    "Samsung Electronics",
+    "Samsung Home Appliances",
+    "Samsung Bespoke"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "samsung.com",
+    "www.samsung.com",
+    "image-us.samsung.com",
+    "samsungparts.com"
+   ],
+   "manualsUrl": "https://www.samsung.com/us/support/downloads/",
+   "manualsUrlTemplate": null,
+   "partsUrl": "https://samsungparts.com/",
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "samsung-washer-lc",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "LC",
+   "altCodes": [
+    "1E",
+    "LE",
+    "1C",
+    "LC1",
+    "1 1C",
+    "1 LC"
+   ],
+   "title": "Water level or leak error",
+   "appliesTo": null,
+   "meaning": "Moisture is sensed where it should not be, or the leak/water level sensor has a problem.",
+   "checks": [
+    "Look closely for any leak, even a small one; fixing the leak clears the code.",
+    "Check that the supply hoses and drain hose behind the washer are not kinked.",
+    "Check that the drain hose holder screw on the back is in place."
+   ],
+   "steps": [
+    "Run an empty cycle with no detergent or other additives and watch for suds.",
+    "If suds appear, too much or non-HE detergent was used. Keep running empty cycles until no suds appear, then see if the code returns.",
+    "If there are no suds and the code keeps coming back, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Do not remove the screw on the back that holds the drain hose against the washer. If it was removed, put the holder back with any screw that fits. If the holder is missing, service is needed."
+   ],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water level",
+    "sensor",
+    "suds",
+    "lc",
+    "le"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-4c",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "4C",
+   "altCodes": [
+    "1 4C",
+    "nF",
+    "4E",
+    "Extra Large light blinking",
+    "Extra High light blinking",
+    "Large light blinking",
+    "High light blinking"
+   ],
+   "title": "Not filling with water",
+   "appliesTo": "Display models show the codes; models without a display blink the Extra Large, Extra High, Large or High light.",
+   "meaning": "Water is not coming into the washer correctly.",
+   "checks": [
+    "Hot hose on the hot inlet and cold on cold; hoses not bent or kinked. If no hot line is connected, the washer errors when it calls for hot water, even on some Cold cycles.",
+    "Do not use Flood Safe hoses.",
+    "Both water valves fully open and left open while running.",
+    "Drain hose 6 to 8 inches into the drain pipe and not kinked."
+   ],
+   "steps": [
+    "Unplug the washer or switch off its breaker for 1 minute, then restore power and try a cycle.",
+    "To check for debris: shut the water valves, take the hoses off the back of the washer, and look in the inlet connections. If dirty, carefully remove and clean the inlet filters.",
+    "Reconnect the hoses and open the valves fully again.",
+    "If the code continues, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Do not remove the screw on the back that holds the drain hose against the washer. If it was removed, put the holder back with any screw that fits. If the holder is missing, service is needed."
+   ],
+   "keywords": [
+    "fill",
+    "no water",
+    "water supply",
+    "inlet",
+    "valve",
+    "hose",
+    "4c",
+    "nf"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    },
+    {
+     "title": "Water fill issues with Samsung washing machines (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007295/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-4c2",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "4C2",
+   "altCodes": [
+    "4E2",
+    "CE",
+    "14C2",
+    "nF1",
+    "Hot and Small lights blinking",
+    "Hot and Low lights blinking"
+   ],
+   "title": "Hot and cold hoses swapped",
+   "appliesTo": "Older models may show nF or 4E for this condition. Blinking-light models blink Hot and Small, or Hot and Low.",
+   "meaning": "The cold water supply is very hot, which means the hot and cold supply hoses are connected to the wrong inlets.",
+   "checks": [
+    "Check which supply hose goes to which inlet (usually blue to blue, red to red)."
+   ],
+   "steps": [
+    "Connect cold supply to the cold inlet and hot supply to the hot inlet.",
+    "This code does not mean the washer needs service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "hot",
+    "cold",
+    "swapped",
+    "reversed",
+    "hoses",
+    "temperature",
+    "4c2"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    },
+    {
+     "title": "Water fill issues with Samsung washing machines (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007295/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-nd",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "nd",
+   "altCodes": [
+    "5E",
+    "SE",
+    "5C",
+    "SC",
+    "1 5C",
+    "Small light blinking",
+    "Low light blinking"
+   ],
+   "title": "Not draining",
+   "appliesTo": "Blinking-light models blink the Small or Low light.",
+   "meaning": "Water is not draining out of the washer fast enough, or at all.",
+   "checks": [
+    "Make sure the washer is level.",
+    "Drain hose goes 6 to 8 inches into the standpipe or sink, and is secured so it can't slide farther in.",
+    "Drain hose does not make an airtight seal in the standpipe.",
+    "Drain hose is not kinked, bent or damaged.",
+    "Drain hose height is 18 to 96 inches (24 to 35 inches when draining into a sink or wash basin).",
+    "No drain hose extension kit is used.",
+    "Front loaders: check whether the pump filter is clogged."
+   ],
+   "steps": [
+    "Turn the washer off.",
+    "Fix any drain hose installation problem (the most common cause; service is rarely needed).",
+    "Front loaders only: open the pump filter door at the bottom front.",
+    "Put down a towel and a large pan, pull out the small drain hose, twist off its cap and drain the water.",
+    "Twist the pump filter counter-clockwise to remove it (some push in and twist like a pill bottle cap).",
+    "Brush the filter clean and check that the drain pump impeller inside the housing is clean.",
+    "Reinstall the filter clockwise until it sits vertical, recap the small hose, clip it in and close the panel.",
+    "Turn the washer on and start a cycle. It should drain at the start. If it does not, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "If a hot cycle (such as Sanitize or Pure Cycle) ran recently, wait about an hour for the water to cool before draining.",
+    "Do not remove the screw on the back that holds the drain hose against the washer. If it was removed, put the holder back with any screw that fits. If the holder is missing, service is needed."
+   ],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "standing water",
+    "pump",
+    "filter",
+    "clog",
+    "5c",
+    "5e",
+    "nd"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    },
+    {
+     "title": "Samsung washing machine will not drain (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007110/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-oe",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "OE",
+   "altCodes": [
+    "0E",
+    "OC",
+    "0C",
+    "1 OC",
+    "1 0C",
+    "Tap Cold light blinking",
+    "Cool light blinking",
+    "Medium light blinking",
+    "Mid light blinking"
+   ],
+   "title": "Overflow (too much water)",
+   "appliesTo": "Blinking-light models blink the Tap Cold, Cool, Medium or Mid light.",
+   "meaning": "There is too much water in the washer.",
+   "checks": [
+    "If the washer keeps filling nonstop, turn off the water valves right away and request service.",
+    "Make sure the washer is level.",
+    "Drain hose goes 6 to 8 inches into the standpipe or sink, and is secured so it can't slide farther in.",
+    "Drain hose does not make an airtight seal in the standpipe.",
+    "Drain hose is not kinked, bent or damaged.",
+    "Drain hose height is 18 to 96 inches (24 to 35 inches when draining into a sink or wash basin).",
+    "No drain hose extension kit is used."
+   ],
+   "steps": [
+    "Follow Samsung's not-draining steps: correct the drain hose installation and, on front loaders, clean the pump filter.",
+    "Start a cycle; if it still does not drain correctly, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Do not remove the screw on the back that holds the drain hose against the washer. If it was removed, put the holder back with any screw that fits. If the holder is missing, service is needed."
+   ],
+   "keywords": [
+    "overflow",
+    "too much water",
+    "overfill",
+    "flood",
+    "oe",
+    "oc"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    },
+    {
+     "title": "Samsung washing machine will not drain (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007110/"
+    },
+    {
+     "title": "Water fill issues with Samsung washing machines (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007295/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-e2",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E2",
+   "altCodes": [
+    "bE2",
+    "6E2",
+    "BE2",
+    "8E2",
+    "Cold light blinking",
+    "Eco Warm light blinking"
+   ],
+   "title": "Button stuck",
+   "appliesTo": "On some models BE2 (8E2) means a jammed button; on others it is a MEMS sensor error. Check the model's user manual.",
+   "meaning": "A control panel button is sensed as stuck or held down.",
+   "checks": [
+    "Look for damaged buttons."
+   ],
+   "steps": [
+    "Turn the washer off.",
+    "Press each button one at a time, working it back and forth to all of its edges before letting go.",
+    "If a button is damaged or the code comes back after power-on, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "button",
+    "stuck",
+    "jammed",
+    "panel",
+    "keypad",
+    "e2",
+    "be2"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-9c1",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "9C1",
+   "altCodes": [
+    "9C2",
+    "PF",
+    "3E",
+    "2E",
+    "9E1",
+    "9E2",
+    "UC",
+    "19C1",
+    "19C2"
+   ],
+   "title": "Power supply (voltage) error",
+   "appliesTo": "3E is a voltage error on some models and a motor error on others; check the model's user manual.",
+   "meaning": "The electrical supply to the washer is irregular. PF (power failure) shows if power was lost before the washer turned itself off, such as an outage, unplugging or a tripped breaker.",
+   "checks": [
+    "Washer is on its own circuit.",
+    "No extension cord is used.",
+    "A washer used outside the country it was sold for may show this code because power grids differ."
+   ],
+   "steps": [
+    "Correct the power supply issues above.",
+    "If the code continues, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "voltage",
+    "power",
+    "outage",
+    "pf",
+    "electrical",
+    "circuit",
+    "9c1",
+    "uc"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-dc",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dC",
+   "altCodes": [
+    "dS",
+    "d5",
+    "FL",
+    "LO",
+    "L0",
+    "dE",
+    "dE1",
+    "dE2",
+    "dC1",
+    "dL",
+    "1 dC",
+    "1dC4",
+    "1dC1",
+    "Hot light blinking",
+    "Hot and Extra Large lights blinking",
+    "Hot and Extra High lights blinking",
+    "Hot and Large lights blinking",
+    "Hot and High lights blinking"
+   ],
+   "title": "Door not closed or locked",
+   "appliesTo": "On some models dC is a door error; on others it is an unbalanced load error. Check the model's user manual.",
+   "meaning": "The washer does not sense the door as closed and locked.",
+   "checks": [
+    "Latch is secure.",
+    "No laundry or other items are caught in the door.",
+    "Door is fully closed.",
+    "With Child Lock on and water in the tub, this code can show even with no cycle running; if the door is not closed or Child Lock turned off within 30 seconds, the washer drains the tub.",
+    "FlexWash models: 1dC4 means the rubber button next to the upper washer latch is missing; replacing the button fixes it, no service needed."
+   ],
+   "steps": [
+    "Close the door securely and restart.",
+    "If the code will not clear, or the door or latch is damaged, request service."
+   ],
+   "parts": [
+    {
+     "name": "FlexWash upper latch rubber button (for 1dC4)",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "door",
+    "lock",
+    "latch",
+    "won't lock",
+    "dc",
+    "de",
+    "ds",
+    "lo"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-sdc",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "SDC",
+   "altCodes": [
+    "5DC"
+   ],
+   "title": "Detergent drawer open",
+   "appliesTo": null,
+   "meaning": "The detergent drawer is not fully closed.",
+   "checks": [],
+   "steps": [
+    "Push the drawer in until it clicks; it clicks when fully closed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "detergent",
+    "drawer",
+    "dispenser",
+    "sdc"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-sud",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "SUd",
+   "altCodes": [
+    "5UD",
+    "Sd",
+    "5d",
+    "SUdS",
+    "5Ud5"
+   ],
+   "title": "Too many suds",
+   "appliesTo": null,
+   "meaning": "The washer sensed over-sudsing and pauses so the suds can settle, then continues on its own. The code may flash again at the end as a reminder.",
+   "checks": [],
+   "steps": [
+    "No service is needed; it is caused by detergent use.",
+    "Use HE detergent only, in the smallest amount that cleans; do not pass the MAX line or the detergent maker's maximum."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "suds",
+    "soap",
+    "foam",
+    "detergent",
+    "sud",
+    "sd"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    },
+    {
+     "title": "Samsung washing machine is leaking (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001007/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-ddc",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "ddC",
+   "altCodes": [
+    "dC3"
+   ],
+   "title": "AddWash door open",
+   "appliesTo": "Models with an AddWash (Add Door).",
+   "meaning": "The small Add Door is not sensed as closed and locked.",
+   "checks": [
+    "Latch is secure.",
+    "Nothing is caught in the Add Door.",
+    "Add Door is fully closed."
+   ],
+   "steps": [
+    "Close the Add Door securely.",
+    "If it can't be corrected, or the Add Door or latch is damaged, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "addwash",
+    "add door",
+    "door",
+    "ddc",
+    "dc3"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-ue",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "UE",
+   "altCodes": [
+    "dc",
+    "Ub",
+    "U6",
+    "Ur",
+    "1 Ub",
+    "1U6",
+    "Hot and Warm lights blinking"
+   ],
+   "title": "Unbalanced load",
+   "appliesTo": "On some models dC is an unbalanced load error; on others it is a door error. Check the model's user manual.",
+   "meaning": "The load is off balance in the tub, so the cycle will not finish. Ur (unbalanced load retry) is not a fault: the washer adds water, rebalances and retries the spin, which makes the cycle longer.",
+   "checks": [
+    "Load not tangled or bunched on one side.",
+    "Small loads clump; add items or lower the spin speed.",
+    "Large absorbent items (sheets, blankets) tangle; spread them out or lower the spin speed."
+   ],
+   "steps": [
+    "Untangle and spread out the laundry in the tub.",
+    "Close the door and press Start.",
+    "If it keeps happening, follow the washer won't spin / shaking steps (level the washer, check shipping bolts, calibrate)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "unbalanced",
+    "off balance",
+    "spin",
+    "ub",
+    "ur",
+    "ue",
+    "shaking"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    },
+    {
+     "title": "Samsung washing machine is shaking too much (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007111/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-cb",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Cb",
+   "altCodes": [
+    "C6"
+   ],
+   "title": "Calibration mode",
+   "appliesTo": null,
+   "meaning": "Not a fault. The washer is recalibrating its load-weight sensing, which sets how much water it uses. Normally done at the end of installation.",
+   "checks": [],
+   "steps": [
+    "Empty the drum completely.",
+    "Most models: press and hold Temp. and Delay End together for 3 seconds until Cb shows (some models must be off first, then press Power while holding the two buttons). Other models: see the user manual.",
+    "Press Start/Pause. The tub turns back and forth 1-3 minutes, shows En, End or 0, then shuts off.",
+    "If anything was in the drum, remove it and run calibration again with the washer empty."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "calibration",
+    "cb",
+    "weight",
+    "sensing"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    },
+    {
+     "title": "Samsung washing machine does not spin at all (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003486/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-dn",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dn",
+   "altCodes": [],
+   "title": "Software update downloading",
+   "appliesTo": null,
+   "meaning": "The washer is installing a software update. Controls (including the dial) do not respond. It takes about 15 minutes and clears when finished.",
+   "checks": [],
+   "steps": [
+    "Leave the washer powered on until the update finishes.",
+    "If dn stays more than 30 minutes with power on and no Wi-Fi problems, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "download",
+    "update",
+    "software",
+    "firmware",
+    "dn"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-cl",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "CL",
+   "altCodes": [],
+   "title": "Child Lock",
+   "appliesTo": null,
+   "meaning": "On newer models, shows after Child Lock drained the tub because the water level was unsafe and the door was opened.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off and back on, or turn Child Lock off."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "child lock",
+    "locked",
+    "cl"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-9c6",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "9C6",
+   "altCodes": [],
+   "title": "High temperature circuit error",
+   "appliesTo": null,
+   "meaning": "High temperature circuit error. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "temperature",
+    "circuit",
+    "9c6"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-9c7",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "9C7",
+   "altCodes": [],
+   "title": "Hardware overcurrent error",
+   "appliesTo": null,
+   "meaning": "Hardware overcurrent error. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overcurrent",
+    "9c7"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-9c8",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "9C8",
+   "altCodes": [],
+   "title": "Software overcurrent error",
+   "appliesTo": null,
+   "meaning": "Software overcurrent error. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overcurrent",
+    "software",
+    "9c8"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-18-8j",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "18:8J",
+   "altCodes": [],
+   "title": "Model option error",
+   "appliesTo": null,
+   "meaning": "Model option error. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "model option",
+    "18:8j"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-3c",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "3C",
+   "altCodes": [
+    "3E",
+    "E3",
+    "1 3C",
+    "Hot and Cold lights blinking",
+    "Hot and Eco Warm lights blinking"
+   ],
+   "title": "Motor error",
+   "appliesTo": "3E is a motor error on some models and a voltage error on others; check the model's user manual.",
+   "meaning": "Motor error. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "3c",
+    "3e"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-ac",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "AC",
+   "altCodes": [
+    "AE",
+    "AE6",
+    "AEb",
+    "AC6",
+    "ACb",
+    "AC4",
+    "AC3",
+    "AC5",
+    "AE8",
+    "AEB",
+    "AE4",
+    "AE5",
+    "1AC6",
+    "1 AC",
+    "AC7",
+    "Warm light blinking"
+   ],
+   "title": "Communication error",
+   "appliesTo": null,
+   "meaning": "The washer's internal components are not communicating (communication error). Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "communication",
+    "control",
+    "ac",
+    "ae"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-ae3",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "AE3",
+   "altCodes": [],
+   "title": "DR Ready modem error / communication error",
+   "appliesTo": null,
+   "meaning": "Samsung lists AE3 as a DR Ready modem error and also among the communication error codes. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "modem",
+    "dr ready",
+    "communication",
+    "ae3"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-8e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "8E",
+   "altCodes": [
+    "8E1",
+    "BE",
+    "BE1",
+    "8C",
+    "BC",
+    "8C1",
+    "8C2",
+    "BC1",
+    "BC2",
+    "1 8C",
+    "1 BC",
+    "18C1",
+    "1BC1",
+    "18C2",
+    "1BC2",
+    "8E2",
+    "BE2",
+    "Hot and Tap Cold lights blinking",
+    "Hot and Cool lights blinking"
+   ],
+   "title": "MEMS (vibration) sensor error",
+   "appliesTo": "BE2 (8E2) is a MEMS sensor error on some models and a jammed button error on others; check the model's user manual.",
+   "meaning": "MEMS sensor error; on some models 8E and BE are called a vibration sensor error. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "mems",
+    "vibration",
+    "sensor",
+    "8e",
+    "be"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-te",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "tE",
+   "altCodes": [
+    "tE1",
+    "tC"
+   ],
+   "title": "Temperature sensor error",
+   "appliesTo": null,
+   "meaning": "Temperature sensor error. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "temperature",
+    "sensor",
+    "thermistor",
+    "te",
+    "tc"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-hc",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "HC",
+   "altCodes": [
+    "HE",
+    "HE1",
+    "Hr",
+    "1 HC",
+    "Hot and Medium lights blinking",
+    "Hot and Mid lights blinking"
+   ],
+   "title": "Heater error",
+   "appliesTo": null,
+   "meaning": "Heater error. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "heater",
+    "heat",
+    "hc",
+    "he"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-pc",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "PC",
+   "altCodes": [
+    "PE"
+   ],
+   "title": "Clutch position error",
+   "appliesTo": null,
+   "meaning": "Clutch position error. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "clutch",
+    "position",
+    "pc",
+    "pe"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-pc1",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "PC1",
+   "altCodes": [
+    "PE1"
+   ],
+   "title": "Clutch hall signal error",
+   "appliesTo": null,
+   "meaning": "Clutch hall sensor signal error. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "clutch",
+    "hall",
+    "sensor",
+    "pc1"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-sf",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "SF",
+   "altCodes": [
+    "IE",
+    "5F",
+    "SF1",
+    "SF2",
+    "SF3",
+    "5F1",
+    "5F2",
+    "5F3",
+    "1 SF"
+   ],
+   "title": "System error",
+   "appliesTo": null,
+   "meaning": "System error. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "system",
+    "sf",
+    "ie"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-sr",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Sr",
+   "altCodes": [
+    "5r"
+   ],
+   "title": "System relay error",
+   "appliesTo": null,
+   "meaning": "System relay error. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "relay",
+    "sr"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-be",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "bE",
+   "altCodes": [
+    "6E"
+   ],
+   "title": "Motor speed sensor error",
+   "appliesTo": null,
+   "meaning": "Motor speed sensor error. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "speed",
+    "sensor",
+    "hall",
+    "be",
+    "6e"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-7e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "7E",
+   "altCodes": [],
+   "title": "SilverCare error",
+   "appliesTo": null,
+   "meaning": "SilverCare error. Samsung lists this code without specific troubleshooting; only the basic reset steps apply.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off for 2-3 minutes.",
+    "Turn it back on and restart the cycle.",
+    "If the error comes back, Samsung says to request service (no specific user fix is listed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "silvercare",
+    "silver",
+    "7e"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine information and error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshooting/TSG01108764/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-wont-drain",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer won't drain",
+   "appliesTo": null,
+   "meaning": "Water stays in the tub or drains too slowly. Wrong drain hose installation is the most common cause; service is rarely needed.",
+   "checks": [
+    "Washer is level.",
+    "Drain hose goes 6 to 8 inches into the standpipe or sink, and is secured so it can't slide farther in.",
+    "Drain hose does not make an airtight seal in the standpipe.",
+    "Drain hose is not kinked, bent or damaged.",
+    "Drain hose height is 18 to 96 inches (24 to 35 inches when draining into a sink or wash basin).",
+    "No drain hose extension kit is used."
+   ],
+   "steps": [
+    "Turn the washer off and fix any drain hose problem.",
+    "Front loaders only: open the pump filter door at the bottom front.",
+    "Put down a towel and a large pan, pull out the small drain hose, twist off its cap and drain the water.",
+    "Twist the pump filter counter-clockwise to remove it (some push in and twist like a pill bottle cap).",
+    "Brush the filter clean and check that the drain pump impeller inside the housing is clean.",
+    "Reinstall the filter clockwise until it sits vertical, recap the small hose, clip it in and close the panel.",
+    "Turn the washer on and start a cycle; it should drain at the start. If not, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "If a hot cycle ran recently, wait about an hour for the water to cool first.",
+    "Do not remove the screw on the back that holds the drain hose against the washer. If it was removed, put the holder back with any screw that fits. If the holder is missing, service is needed."
+   ],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "water in tub",
+    "standing water",
+    "slow drain",
+    "pump"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine will not drain (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007110/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-wont-spin",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer won't spin at all",
+   "appliesTo": null,
+   "meaning": "The washer never spins. It may need motor service, but a drain problem can also stop the spin, because the washer drains before it spins. If it spun and then stopped mid-cycle, see Samsung's separate 'spins poorly' guide.",
+   "checks": [
+    "Front loaders: pump filter cleaned within the last month or 40 washes.",
+    "Drain hose goes 6 to 8 inches into the standpipe or sink, and is secured so it can't slide farther in.",
+    "Drain hose does not make an airtight seal in the standpipe.",
+    "Drain hose is not kinked, bent or damaged.",
+    "Drain hose height is 18 to 96 inches (24 to 35 inches when draining into a sink or wash basin).",
+    "No drain hose extension kit is used.",
+    "Drain hose holder is in place on the back (removing it can cause self-draining and LC or 4C codes)."
+   ],
+   "steps": [
+    "Front loaders only: open the pump filter door at the bottom front.",
+    "Put down a towel and a large pan, pull out the small drain hose, twist off its cap and drain the water.",
+    "Twist the pump filter counter-clockwise to remove it (some push in and twist like a pill bottle cap).",
+    "Brush the filter clean and check that the drain pump impeller inside the housing is clean.",
+    "Reinstall the filter clockwise until it sits vertical, recap the small hose, clip it in and close the panel.",
+    "Empty the drum completely.",
+    "Most models: press and hold Temp. and Delay End together for 3 seconds until Cb shows (some models must be off first, then press Power while holding the two buttons). Other models: see the user manual.",
+    "Press Start/Pause. The tub turns back and forth 1-3 minutes, shows En, End or 0, then shuts off.",
+    "If the tub does not turn during calibration, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Do not remove the screw on the back that holds the drain hose against the washer. If it was removed, put the holder back with any screw that fits. If the holder is missing, service is needed."
+   ],
+   "keywords": [
+    "spin",
+    "won't spin",
+    "no spin",
+    "wet clothes",
+    "motor"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine does not spin at all (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003486/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-shaking",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer shakes or vibrates too much",
+   "appliesTo": null,
+   "meaning": "Heavy shaking, moving or noise during spin. Usually the legs are not all solid on the floor, the load is very large or bulky, or (new front loaders) the shipping bolts were not removed. Slight vibration at the start during weight sensing is normal.",
+   "checks": [
+    "Front loaders: push the drum by hand. It should feel springy; if it feels rigid, the shipping bolts are still in (most have 3 or 4, FlexWash has 7; top loaders have none).",
+    "Load size: small is 3-5 lb (about 1/3 full), large is 6-16 lb (about 3/4 full). Small loads and big absorbent items cause imbalance.",
+    "Right cycle for the load.",
+    "One inch of space from the dryer and walls; floor is solid and not slippery.",
+    "All four corners solid; no rocking."
+   ],
+   "steps": [
+    "Remove shipping bolts with the supplied spanner, fit the plastic hole covers, and keep the bolts for moving.",
+    "Redistribute the load or lower the spin speed.",
+    "Level the washer: loosen the leg lock nuts (front load), turn legs clockwise to raise or counter-clockwise to lower, keep legs as short as possible, then tighten the lock nuts.",
+    "Run calibration mode.",
+    "Run a test cycle (such as Rinse & Spin). If vibration continues, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "shaking",
+    "vibration",
+    "noisy",
+    "walking",
+    "moving",
+    "banging",
+    "level",
+    "shipping bolts"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine is shaking too much (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007111/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-leaking",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer is leaking",
+   "appliesTo": null,
+   "meaning": "Water on the floor. Leaks are usually caused by fixable conditions. On front loaders some dripping when the door is opened is normal.",
+   "checks": [
+    "Every hose and both ends: rubber, the o-rings inside the hose ends, and the connections. Replace damaged hoses or o-rings.",
+    "Front loaders: fold back the door seal and look for debris (even a hair or thread) or damage.",
+    "Door fully closed with nothing in the way.",
+    "Drain hose goes 6 to 8 inches into the standpipe or sink, and is secured so it can't slide farther in.",
+    "Drain hose does not make an airtight seal in the standpipe.",
+    "Drain hose is not kinked, bent or damaged.",
+    "Drain hose height is 18 to 96 inches (24 to 35 inches when draining into a sink or wash basin).",
+    "No drain hose extension kit is used.",
+    "Front loaders: pump filter clean.",
+    "Leak from the detergent drawer: use less HE detergent, make sure any drawer cover is sealed and the drawer is clean.",
+    "Washer not overloaded; washer is level."
+   ],
+   "steps": [
+    "Fix any hose, seal or drain hose problem found.",
+    "Run empty cycles with no additives until no suds appear, to clear detergent residue.",
+    "Use the liquid detergent tray only with liquid detergent; remove it for powder.",
+    "Run a test cycle (such as Rinse & Spin). If it still leaks, request service. A damaged door seal or washer needs service."
+   ],
+   "parts": [
+    {
+     "name": "Water supply hose / hose o-ring",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Do not remove the screw on the back that holds the drain hose against the washer. If it was removed, put the holder back with any screw that fits. If the holder is missing, service is needed."
+   ],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water on floor",
+    "puddle",
+    "seal",
+    "gasket",
+    "hose"
+   ],
+   "sources": [
+    {
+     "title": "Samsung washing machine is leaking (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001007/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-wont-fill",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer does not fill with water",
+   "appliesTo": null,
+   "meaning": "No water enters the washer. It will usually also show a fill code (nF or 4C) or blinking lights.",
+   "checks": [
+    "Supply hoses not bent, kinked or pinched; replace damaged hoses.",
+    "Water valves fully open.",
+    "Not using Flood Safe hoses.",
+    "Hot on hot, cold on cold. A washer with only a cold line can error in winter, because even Cold settings mix in hot water when the water is below 60 F (some models have Tap Cold or Coldest settings).",
+    "Drain hose 6 to 8 inches deep, not airtight, 18 to 96 inches high (24 to 35 inches for a sink), not kinked.",
+    "ActiveWash sink not filling: the top door must be open; the jet uses cold water only."
+   ],
+   "steps": [
+    "Fix any hose problem.",
+    "Unplug the washer or turn off its breaker for 1 minute, then restore power.",
+    "If it still will not fill, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "If the washer keeps filling nonstop, turn off the water valves and request service."
+   ],
+   "keywords": [
+    "fill",
+    "no water",
+    "won't fill",
+    "water supply",
+    "inlet"
+   ],
+   "sources": [
+    {
+     "title": "Water fill issues with Samsung washing machines (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007295/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-washer-wrong-temp-or-low-water",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Wrong water temperature or not enough water",
+   "appliesTo": null,
+   "meaning": "The washer mixes hot and cold automatically and some cycle parts use only one; Warm uses cold until the final rinse. With no error code, it is usually working as designed. Dry spots can be normal with overloaded or very bulky items.",
+   "checks": [
+    "Check for an error code first (nF1, 4C2, 4E2, CE, 14C2 = hoses swapped).",
+    "Hot line really supplies hot water: water heater set to at least 120 F and not run out (it can take up to 30 minutes to recover)."
+   ],
+   "steps": [
+    "Run calibration mode so the washer weighs loads correctly.",
+    "Use the Bedding cycle for comforters, blankets and sheets (liquid detergent for comforters); use Waterproof for water-resistant items, or Delicates with Warm and Low spin if there is no Waterproof cycle.",
+    "Use options such as Extra Rinse, Aqua Jet or Deep Fill, or set a higher soil level, to add water.",
+    "If laundry still comes out nearly dry after all steps, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "temperature",
+    "cold water",
+    "hot water",
+    "not enough water",
+    "low water",
+    "dry spots"
+   ],
+   "sources": [
+    {
+     "title": "Water fill issues with Samsung washing machines (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007295/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-9c1",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "9C1",
+   "altCodes": [
+    "9E",
+    "2E",
+    "9E1",
+    "80 min light blinking"
+   ],
+   "title": "Voltage error",
+   "appliesTo": "Blinking-light models blink the 80 min light.",
+   "meaning": "The voltage supplied to the dryer is abnormal.",
+   "checks": [
+    "Dryer is on its own circuit with no extension cord.",
+    "Electric dryers: power cord installed correctly and the correct voltage supplied.",
+    "A dryer used outside the country it was sold for may show this code.",
+    "Stacked with a multi-control kit: the washer can report 9C1 for the dryer if the dryer is controlled within 5 seconds of turning on the washer. A fix is available as a software update through the SmartThings app (about 20 minutes; dryer unresponsive while updating)."
+   ],
+   "steps": [
+    "Correct the power supply issue.",
+    "If the error continues, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Switch off the circuit breaker before handling the dryer's power cord."
+   ],
+   "keywords": [
+    "voltage",
+    "power",
+    "electrical",
+    "9c1",
+    "9e",
+    "multi-control"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    },
+    {
+     "title": "Blinking lights on Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007302/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-be",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "bE",
+   "altCodes": [
+    "bE2",
+    "bC2",
+    "6E",
+    "6E2",
+    "6C2",
+    "Low light blinking"
+   ],
+   "title": "Button stuck",
+   "appliesTo": "Blinking-light models blink the Low light.",
+   "meaning": "A control panel button is sensed as stuck or held down.",
+   "checks": [],
+   "steps": [
+    "Turn the dryer off.",
+    "Press and release each button one at a time, working it back and forth to reach all of its edges.",
+    "If a button is damaged or the code returns after power-on, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "button",
+    "stuck",
+    "jammed",
+    "panel",
+    "be",
+    "6e"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    },
+    {
+     "title": "Blinking lights on Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007302/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-dc",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "dC",
+   "altCodes": [
+    "dE",
+    "dF",
+    "do",
+    "d0",
+    "1 DC",
+    "1 dF",
+    "High light blinking",
+    "40 min light blinking"
+   ],
+   "title": "Door error",
+   "appliesTo": "Blinking-light models blink the High or 40 min light. During a vent blockage test, dc means the door is open.",
+   "meaning": "Problem with the door, its latch, or the sensors that detect them, such as a door that won't close, latch, or stay closed.",
+   "checks": [
+    "Latch is secure.",
+    "No laundry or other items caught in the door.",
+    "Door fully closed."
+   ],
+   "steps": [
+    "Close and secure the door and restart.",
+    "If it can't be corrected, or the door or latch is damaged, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "latch",
+    "won't close",
+    "dc",
+    "de",
+    "df"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    },
+    {
+     "title": "Blinking lights on Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007302/"
+    },
+    {
+     "title": "Clothes are not dry after using Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001001/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-ts",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "tS",
+   "altCodes": [
+    "t5",
+    "tC",
+    "tO",
+    "t0",
+    "tE",
+    "tE3",
+    "tC5",
+    "tCS",
+    "1 tC",
+    "1tC5",
+    "1tCS"
+   ],
+   "title": "Temperature sensor error",
+   "appliesTo": null,
+   "meaning": "A problem with the dryer temperature or the sensors that measure it. Most often a clogged lint screen or vent is trapping heat. A character that looks like an upside-down F is a t.",
+   "checks": [
+    "Lint screen clean.",
+    "Exhaust vent clean and not blocked."
+   ],
+   "steps": [
+    "Clean the lint screen (before or after every cycle) and clean the exhaust vent.",
+    "If the error continues after cleaning the lint screen and exhaust vent, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "temperature",
+    "sensor",
+    "thermistor",
+    "lint",
+    "vent",
+    "ts",
+    "tc",
+    "te"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-hc",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "HC",
+   "altCodes": [
+    "hE",
+    "HC4",
+    "1 HC",
+    "60 min light blinking",
+    "Extra Low light blinking"
+   ],
+   "title": "Heating error (overheating)",
+   "appliesTo": "Blinking-light models blink the 60 min light or the Extra Low light (Samsung also lists Extra Low together with 20 min as a frequency error).",
+   "meaning": "The dryer is getting too hot, most often because a clogged lint screen or vent traps heat. In some cases the heater is not hot enough because of low voltage on an electric dryer.",
+   "checks": [
+    "Lint screen clean.",
+    "Exhaust vent clean and meets requirements.",
+    "Electric dryers: have an electrician check the supply voltage."
+   ],
+   "steps": [
+    "Clean the lint screen (before or after every cycle) and clean the exhaust vent.",
+    "If the error continues, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "heat",
+    "overheat",
+    "hot",
+    "lint",
+    "vent",
+    "hc",
+    "he"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    },
+    {
+     "title": "Blinking lights on Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007302/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-ac",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "AC",
+   "altCodes": [
+    "Et",
+    "AE",
+    "EEE",
+    "AE4",
+    "AE3",
+    "AE5",
+    "E3",
+    "1 AC",
+    "Medium light blinking"
+   ],
+   "title": "Communication error",
+   "appliesTo": "Blinking-light models blink the Medium light.",
+   "meaning": "The dryer's internal components cannot communicate with each other.",
+   "checks": [],
+   "steps": [
+    "Turn the dryer off for 60 seconds, then back on.",
+    "If the code remains, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "communication",
+    "control board",
+    "ac",
+    "ae",
+    "et",
+    "eee"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    },
+    {
+     "title": "Blinking lights on Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007302/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-fc",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "FC",
+   "altCodes": [
+    "FE",
+    "1 FC",
+    "Extra Low and 20 min lights blinking"
+   ],
+   "title": "Power frequency error",
+   "appliesTo": "Blinking-light models blink the Extra Low and 20 min lights.",
+   "meaning": "The power source frequency is invalid.",
+   "checks": [],
+   "steps": [
+    "Restart the cycle.",
+    "If the code remains, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "frequency",
+    "power",
+    "fc",
+    "fe"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    },
+    {
+     "title": "Blinking lights on Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007302/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-clg",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "CLg",
+   "altCodes": [
+    "Cl9",
+    "Cg"
+   ],
+   "title": "Vent blockage test: vent clogged",
+   "appliesTo": null,
+   "meaning": "Shown only after a vent blockage test: the exhaust vent is clogged.",
+   "checks": [
+    "Exhaust vent fitted and sealed with no gaps where lint can collect.",
+    "Vent is the proper material, not plastic or foil.",
+    "Vent is not longer than the maximum length in the user manual; each 90-degree turn cuts the maximum by 6 feet.",
+    "Vent is not kinked, crushed or flattened anywhere."
+   ],
+   "steps": [
+    "Clean the lint filter and the exhaust vent.",
+    "Run the vent blockage test again until it passes.",
+    "Vent blockage test: with the drum cool and empty, press Adjust Time Up + Dry Level until Ins or In shows (if not, try Cycle 1 + Wrinkle Prevent, or Air Fluff + Wrinkle Prevent), then hold Start/Pause. Don't open the door during the test. Results show for 5 minutes; 0 or End means the duct is not clogged."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "vent",
+    "clogged",
+    "blocked",
+    "lint",
+    "duct",
+    "clg",
+    "cg"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    },
+    {
+     "title": "Clothes are not dry after using Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001001/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-c80",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "C80",
+   "altCodes": [
+    "C8o",
+    "C8"
+   ],
+   "title": "Vent blockage test: about 80% clogged",
+   "appliesTo": null,
+   "meaning": "Shown only after a vent blockage test: about 80% of the exhaust vent is clogged.",
+   "checks": [
+    "Exhaust vent fitted and sealed with no gaps where lint can collect.",
+    "Vent is the proper material, not plastic or foil.",
+    "Vent is not longer than the maximum length in the user manual; each 90-degree turn cuts the maximum by 6 feet.",
+    "Vent is not kinked, crushed or flattened anywhere."
+   ],
+   "steps": [
+    "Clean the lint filter and the exhaust vent.",
+    "Run the vent blockage test again until it passes.",
+    "Vent blockage test: with the drum cool and empty, press Adjust Time Up + Dry Level until Ins or In shows (if not, try Cycle 1 + Wrinkle Prevent, or Air Fluff + Wrinkle Prevent), then hold Start/Pause. Don't open the door during the test. Results show for 5 minutes; 0 or End means the duct is not clogged."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "vent",
+    "clogged",
+    "80",
+    "lint",
+    "duct",
+    "c80"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    },
+    {
+     "title": "Clothes are not dry after using Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001001/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-c90",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "C90",
+   "altCodes": [
+    "C9o",
+    "C9"
+   ],
+   "title": "Vent blockage test: over 90% clogged",
+   "appliesTo": null,
+   "meaning": "Shown only after a vent blockage test: more than 90% of the exhaust vent is clogged.",
+   "checks": [
+    "Exhaust vent fitted and sealed with no gaps where lint can collect.",
+    "Vent is the proper material, not plastic or foil.",
+    "Vent is not longer than the maximum length in the user manual; each 90-degree turn cuts the maximum by 6 feet.",
+    "Vent is not kinked, crushed or flattened anywhere."
+   ],
+   "steps": [
+    "Clean the lint filter and the exhaust vent.",
+    "Run the vent blockage test again until it passes.",
+    "Vent blockage test: with the drum cool and empty, press Adjust Time Up + Dry Level until Ins or In shows (if not, try Cycle 1 + Wrinkle Prevent, or Air Fluff + Wrinkle Prevent), then hold Start/Pause. Don't open the door during the test. Results show for 5 minutes; 0 or End means the duct is not clogged."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "vent",
+    "clogged",
+    "90",
+    "lint",
+    "duct",
+    "c90"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    },
+    {
+     "title": "Clothes are not dry after using Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001001/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-c1",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "C1",
+   "altCodes": [
+    "CL1"
+   ],
+   "title": "Vent blockage test: laundry in drum",
+   "appliesTo": null,
+   "meaning": "Shown after a vent blockage test: laundry was detected in the drum.",
+   "checks": [],
+   "steps": [
+    "Empty the drum and run the test again.",
+    "If this shows with an empty drum, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "vent test",
+    "laundry",
+    "drum",
+    "c1",
+    "cl1"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    },
+    {
+     "title": "Clothes are not dry after using Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001001/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-ct",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Ct",
+   "altCodes": [],
+   "title": "Vent blockage test: dryer too cold or hot",
+   "appliesTo": null,
+   "meaning": "Shown after a vent blockage test: the dryer is below freezing (32 F) or above 104 F.",
+   "checks": [],
+   "steps": [
+    "Leave the dryer at room temperature for one hour and test again.",
+    "If the error continues, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "vent test",
+    "temperature",
+    "cold",
+    "freezing",
+    "ct"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    },
+    {
+     "title": "Clothes are not dry after using Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001001/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-dn",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "dn",
+   "altCodes": [],
+   "title": "Software download in progress",
+   "appliesTo": null,
+   "meaning": "A firmware download is in progress; time depends on file size and connection speed. The dryer restarts itself when done.",
+   "checks": [],
+   "steps": [
+    "Wait for the download to finish.",
+    "If dn still shows after 24 hours, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Do not unplug or cut power while dn is shown; that can make the dryer inoperable and need service."
+   ],
+   "keywords": [
+    "download",
+    "update",
+    "firmware",
+    "software",
+    "dn"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-cl",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "CL",
+   "altCodes": [],
+   "title": "Child Lock on",
+   "appliesTo": null,
+   "meaning": "Child Lock disables the control panel buttons; on some models it also locks the door.",
+   "checks": [],
+   "steps": [
+    "Turn off Child Lock as described in the user manual or Samsung's Child Lock guide."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "child lock",
+    "locked",
+    "buttons",
+    "cl"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-3c",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "3C",
+   "altCodes": [],
+   "title": "Motor error",
+   "appliesTo": null,
+   "meaning": "Motor error. Samsung gives only basic reset steps for this code.",
+   "checks": [],
+   "steps": [
+    "Turn the dryer off for 2-3 minutes, turn it back on and restart the cycle.",
+    "If that does not work, check the model's user manual for exact steps.",
+    "If the error returns, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "3c",
+    "won't tumble"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-od",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "oD",
+   "altCodes": [],
+   "title": "Dry time error",
+   "appliesTo": null,
+   "meaning": "Dry time error. Samsung gives only basic reset steps for this code.",
+   "checks": [],
+   "steps": [
+    "Turn the dryer off for 2-3 minutes, turn it back on and restart the cycle.",
+    "If that does not work, check the model's user manual for exact steps.",
+    "If the error returns, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dry time",
+    "od"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-1-ac7",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "1 AC7",
+   "altCodes": [
+    "1AC7"
+   ],
+   "title": "Electronic control error",
+   "appliesTo": null,
+   "meaning": "Electronic control error. Samsung gives only basic reset steps for this code.",
+   "checks": [],
+   "steps": [
+    "Turn the dryer off for 2-3 minutes, turn it back on and restart the cycle.",
+    "If that does not work, check the model's user manual for exact steps.",
+    "If the error returns, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "control",
+    "electronic",
+    "ac7"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-hc2",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "HC2",
+   "altCodes": [],
+   "title": "Gas ignition error",
+   "appliesTo": "Gas dryers.",
+   "meaning": "Gas ignition error. Samsung gives only basic reset steps for this code.",
+   "checks": [],
+   "steps": [
+    "Turn the dryer off for 2-3 minutes, turn it back on and restart the cycle.",
+    "If that does not work, check the model's user manual for exact steps.",
+    "If the error returns, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "gas",
+    "ignition",
+    "igniter",
+    "no heat",
+    "hc2"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer displays an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001006/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-no-heat",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer has no heat at all",
+   "appliesTo": null,
+   "meaning": "Dryer runs but never gets warm. If it never heated since it was installed or the install changed, installation is the likely cause.",
+   "checks": [
+    "Any error code showing (it may mean service is needed).",
+    "Eco Dry is off; Eco Dry runs parts of the cycle (like the start) with no heat.",
+    "Test: Time Dry with Eco Dry off, open the door after 30 seconds and feel for any warmth (any warmth = not-hot-enough troubleshooting instead).",
+    "Electric dryers need a 240 V outlet; low voltage can let the panel and motor run but not the heater. Check the power cord install.",
+    "Gas dryers: gas line connected properly and turned on.",
+    "Exhaust vent meets the dryer's requirements.",
+    "Exhaust vent fitted and sealed with no gaps where lint can collect.",
+    "Vent is the proper material, not plastic or foil.",
+    "Vent is not longer than the maximum length in the user manual; each 90-degree turn cuts the maximum by 6 feet.",
+    "Vent is not kinked, crushed or flattened anywhere."
+   ],
+   "steps": [
+    "Turn the breaker off for 30 seconds and back on. Electric dryers have two circuits; if only one trips, the dryer runs and tumbles but does not heat.",
+    "Vent blockage test: with the drum cool and empty, press Adjust Time Up + Dry Level until Ins or In shows (if not, try Cycle 1 + Wrinkle Prevent, or Air Fluff + Wrinkle Prevent), then hold Start/Pause. Don't open the door during the test. Results show for 5 minutes; 0 or End means the duct is not clogged.",
+    "If a clog is shown (CLg, Cg, C80, C90), clean the vent (once or twice a year anyway) and repeat the test until it passes.",
+    "If the vent test passes and there is still no heat, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Switch off the circuit breaker before handling the dryer's power cord."
+   ],
+   "keywords": [
+    "no heat",
+    "not heating",
+    "cold",
+    "won't heat",
+    "heater",
+    "gas",
+    "breaker"
+   ],
+   "sources": [
+    {
+     "title": "Clothes are not dry after using Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001001/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-not-hot-enough",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer not hot enough",
+   "appliesTo": null,
+   "meaning": "Dryer has some warmth but heat is weak. Service is almost never needed when there is some heat; a heater failure usually means no heat at all.",
+   "checks": [
+    "Lint filter clean.",
+    "Eco Dry off (it turns on automatically on some models for Normal or Time Dry and cuts heat, especially at the start).",
+    "Exhaust vent fitted and sealed with no gaps where lint can collect.",
+    "Vent is the proper material, not plastic or foil.",
+    "Vent is not longer than the maximum length in the user manual; each 90-degree turn cuts the maximum by 6 feet.",
+    "Vent is not kinked, crushed or flattened anywhere."
+   ],
+   "steps": [
+    "Clean the lint filter.",
+    "Turn off Eco Dry or use another cycle.",
+    "Vent blockage test: with the drum cool and empty, press Adjust Time Up + Dry Level until Ins or In shows (if not, try Cycle 1 + Wrinkle Prevent, or Air Fluff + Wrinkle Prevent), then hold Start/Pause. Don't open the door during the test. Results show for 5 minutes; 0 or End means the duct is not clogged.",
+    "Clean the vent and repeat the test until it passes.",
+    "If the vent test passes and you are sure there is a defect, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "weak heat",
+    "not hot",
+    "lukewarm",
+    "eco dry",
+    "vent",
+    "lint"
+   ],
+   "sources": [
+    {
+     "title": "Clothes are not dry after using Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001001/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-ends-too-quickly",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer cycle ends too quickly / clothes still damp",
+   "appliesTo": null,
+   "meaning": "On Sensor Dry cycles the moisture sensor bars stop the cycle when they sense dry laundry; dirty sensors or very small loads can end it early. Steam dry cycles can leave laundry damp by design.",
+   "checks": [
+    "Moisture sensors (two curved metal bars inside the front of the drum, near the lint filter) are free of dryer-sheet residue.",
+    "Load is at least about 4 bath towels."
+   ],
+   "steps": [
+    "Clean the sensor bars with a soft cloth and a drop of dish soap.",
+    "Set a higher Dry Level.",
+    "For mixed loads use Damp Alert (Mixed Load Bell on older models): it signals at about 80% dry so dry items can be removed.",
+    "For very small loads, add a few wet towels.",
+    "Service is very rarely needed unless an error code shows."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "damp",
+    "wet",
+    "ends early",
+    "short cycle",
+    "moisture sensor",
+    "sensor bars"
+   ],
+   "sources": [
+    {
+     "title": "Clothes are not dry after using Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001001/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-takes-too-long",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer takes too long to dry",
+   "appliesTo": null,
+   "meaning": "Long Sensor Dry cycles are most often caused by moisture not leaving the dryer. If it feels warm, service is almost never needed.",
+   "checks": [
+    "Dryer is heating at all (if not, use no-heat troubleshooting).",
+    "Lint filter clean.",
+    "Eco Dry off (it lengthens cycles to save energy).",
+    "Clothes not coming out of the washer soaking wet (fix the washer spin).",
+    "Large items such as comforters take longer; use the right cycle.",
+    "Exhaust vent fitted and sealed with no gaps where lint can collect.",
+    "Vent is the proper material, not plastic or foil.",
+    "Vent is not longer than the maximum length in the user manual; each 90-degree turn cuts the maximum by 6 feet.",
+    "Vent is not kinked, crushed or flattened anywhere."
+   ],
+   "steps": [
+    "Clean the lint filter.",
+    "Turn off Eco Dry.",
+    "Clean the exhaust vent (once or twice a year anyway).",
+    "Vent blockage test: with the drum cool and empty, press Adjust Time Up + Dry Level until Ins or In shows (if not, try Cycle 1 + Wrinkle Prevent, or Air Fluff + Wrinkle Prevent), then hold Start/Pause. Don't open the door during the test. Results show for 5 minutes; 0 or End means the duct is not clogged."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "long",
+    "takes forever",
+    "slow drying",
+    "vent",
+    "lint",
+    "eco dry"
+   ],
+   "sources": [
+    {
+     "title": "Clothes are not dry after using Samsung dryer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001001/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-wont-turn-on",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer won't turn on or loses power",
+   "appliesTo": null,
+   "meaning": "Usually caused by how power is supplied to the dryer.",
+   "checks": [
+    "With the breaker off and dryer unplugged, inspect plug, cord and outlet for burn marks, damage or loose/incorrect electric cord install; if found, call an electrician.",
+    "Gas dryers need a 15 A circuit and a standard 3-prong outlet; electric dryers use a two-part 30 A circuit and a 240 V outlet.",
+    "Gas dryers: test the outlet with another device (a drum light that comes on also proves the outlet works)."
+   ],
+   "steps": [
+    "Turn the breaker fully off, wait 30 seconds, turn it back on (electric dryers can be half-tripped), plug in and try again.",
+    "If the breaker keeps tripping, call a licensed electrician.",
+    "If the dryer shuts off mid-cycle, run a vent blockage test; the dryer can shut itself off when the vent is blocked. Clean the vent if a blockage is found.",
+    "If it still will not turn on or stay on, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Switch off the circuit breaker before handling the dryer's power cord."
+   ],
+   "keywords": [
+    "won't turn on",
+    "no power",
+    "dead",
+    "shuts off",
+    "breaker",
+    "outlet"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer loses power or won't turn on (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10000730/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dryer-noisy",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer is too noisy",
+   "appliesTo": null,
+   "meaning": "Most dryer sounds are normal or easy to fix. Humming or buzzing is normal (blower motor).",
+   "checks": [
+    "Rattling: dryer level, exhaust vent secure, nothing rattling against the dryer (like the power cord), no loose objects in the drum.",
+    "Thumping: overloaded, or large buttons, snaps or zippers hitting the drum (turn items inside out).",
+    "Squealing, squeaking or grinding: load too heavy."
+   ],
+   "steps": [
+    "Level the dryer: retract the feet fully, check with a carpenter's level, adjust the feet with a wrench as little as needed.",
+    "For squealing or grinding, stop the cycle right away and reduce the load weight (spin items in the washer first).",
+    "Request service if rattling continues, if thumping happens with the drum empty, or if squealing happens with a normal load (about four wet towels)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "noise",
+    "noisy",
+    "rattle",
+    "thump",
+    "squeal",
+    "grinding",
+    "loud"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dryer is too noisy (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007109/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-ap",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "AP",
+   "altCodes": [],
+   "title": "Access point mode (Wi-Fi setup)",
+   "appliesTo": null,
+   "meaning": "Not a fault. The refrigerator is acting as a Wi-Fi access point for SmartThings setup, usually after holding the button named in the setup steps.",
+   "checks": [],
+   "steps": [
+    "Finish SmartThings setup; AP goes away when setup completes, or on its own after a while if setup is not completed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "ap",
+    "wifi",
+    "smartthings",
+    "access point"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-21e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "21E",
+   "altCodes": [],
+   "title": "Freezer fan error",
+   "appliesTo": null,
+   "meaning": "The control does not sense the freezer fan turning when it should. Usually the fan is frozen (door left open, or a gap in the door gasket); it can also be a failed fan motor.",
+   "checks": [
+    "Freezer not packed so full that the doors can't close completely.",
+    "Door gaskets touch fully all the way around the door."
+   ],
+   "steps": [
+    "Defrost the unit if you choose to; otherwise request service."
+   ],
+   "parts": [
+    {
+     "name": "Freezer fan motor (if failed)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unless Samsung's steps say to, do not unplug the refrigerator or press panel buttons to make the code go away; that makes it harder for a technician to diagnose."
+   ],
+   "keywords": [
+    "freezer fan",
+    "fan",
+    "frozen",
+    "ice",
+    "21e",
+    "not cooling"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-22e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "22E",
+   "altCodes": [
+    "22C"
+   ],
+   "title": "Fridge fan error",
+   "appliesTo": null,
+   "meaning": "Fridge compartment fan error; can be caused by running with the door open too long.",
+   "checks": [],
+   "steps": [
+    "Unplug the refrigerator and leave the doors open for a few hours.",
+    "Plug it back in, close the doors and use normally.",
+    "If the error returns, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fridge fan",
+    "fan",
+    "22e",
+    "22c",
+    "not cooling"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-41",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "41",
+   "altCodes": [
+    "42"
+   ],
+   "title": "Family Hub error with blue interior lights flashing",
+   "appliesTo": "Family Hub models.",
+   "meaning": "Code 41 or 42 together with flashing blue interior lights on a Family Hub refrigerator.",
+   "checks": [],
+   "steps": [
+    "Reboot the Family Hub with the power switch inside at the top of the right door.",
+    "If it continues, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "family hub",
+    "blue lights",
+    "flashing",
+    "41",
+    "42",
+    "screen"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-41c",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "41C",
+   "altCodes": [],
+   "title": "Family Hub error 41C",
+   "appliesTo": "3-door French door Family Hub models only.",
+   "meaning": "Error 41C on 3-door French door Family Hub models.",
+   "checks": [],
+   "steps": [
+    "Make sure the latest software update has been downloaded and installed.",
+    "The first time the error appears after the update, tap OK.",
+    "If it appears more than once after the update, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "family hub",
+    "41c",
+    "update",
+    "software"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-76c",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "76C",
+   "altCodes": [
+    "Autofill indicator blinking"
+   ],
+   "title": "Water in Autofill compartment",
+   "appliesTo": "Models with an Autofill water pitcher.",
+   "meaning": "Water is detected in the Autofill pitcher compartment (the Autofill indicator may blink instead).",
+   "checks": [],
+   "steps": [
+    "Remove the pitcher and dry it with a towel; have a towel or container ready.",
+    "If there is a rubber drain cap under the Autofill compartment (older models have none), remove it and drain all water; the drain area must be dry for Autofill to work.",
+    "Check the pitcher and lid for cracks; replace damaged pieces.",
+    "Dry everything and reassemble the lid correctly (pour spout faces away from the handle).",
+    "Press the spring-loaded button behind the pitcher spot to make sure it is not stuck.",
+    "If the pitcher keeps leaking (even out of the fridge), replace it. If the leak is not the pitcher, request service."
+   ],
+   "parts": [
+    {
+     "name": "Autofill pitcher / lid",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The Autofill pitcher is not dishwasher safe; hand wash with mild soap."
+   ],
+   "keywords": [
+    "autofill",
+    "pitcher",
+    "water",
+    "leak",
+    "76c"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    },
+    {
+     "title": "Water leaks in a Samsung refrigerator (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003766/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-85c",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "85C",
+   "altCodes": [],
+   "title": "Low voltage detected (Family Hub)",
+   "appliesTo": "Family Hub models.",
+   "meaning": "Shown on Family Hub when low supply voltage is detected, for example after a brief power outage. Harmless.",
+   "checks": [],
+   "steps": [
+    "Press OK for 3 seconds to clear it."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "voltage",
+    "power",
+    "outage",
+    "85c",
+    "family hub"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-88-88",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "88 88",
+   "altCodes": [
+    "8888"
+   ],
+   "title": "Communication fault after power disruption",
+   "appliesTo": null,
+   "meaning": "Communication fault that can happen if power is disrupted while the refrigerator is booting, or after a surge or brownout.",
+   "checks": [],
+   "steps": [
+    "Unplug the refrigerator or turn off its breaker for 60 seconds, then restore power.",
+    "If the code returns, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "88 88",
+    "8888",
+    "power",
+    "surge",
+    "communication"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-83e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "83E",
+   "altCodes": [],
+   "title": "Compressor abnormal current",
+   "appliesTo": null,
+   "meaning": "Abnormal current to the compressor was detected; a power surge or other electrical problem may have happened.",
+   "checks": [],
+   "steps": [
+    "Unplug the refrigerator or turn off its breaker for 60 seconds, then restore power.",
+    "If the code returns, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "compressor",
+    "current",
+    "surge",
+    "83e"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-85e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "85E",
+   "altCodes": [],
+   "title": "Compressor under-voltage",
+   "appliesTo": null,
+   "meaning": "Compressor low-voltage error; a brownout may have happened.",
+   "checks": [],
+   "steps": [
+    "Unplug the refrigerator or turn off its breaker for 60 seconds, then restore power.",
+    "If the code returns, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "compressor",
+    "low voltage",
+    "brownout",
+    "85e"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-86e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "86E",
+   "altCodes": [],
+   "title": "Compressor over-voltage",
+   "appliesTo": null,
+   "meaning": "Compressor over-voltage error; a power surge (such as in a thunderstorm) may have happened.",
+   "checks": [],
+   "steps": [
+    "Unplug the refrigerator or turn off its breaker for 60 seconds, then restore power.",
+    "If the code returns, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "compressor",
+    "over voltage",
+    "surge",
+    "storm",
+    "86e"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-pc-er",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "PC ER",
+   "altCodes": [
+    "PC CH",
+    "PCER",
+    "PCCH"
+   ],
+   "title": "Communication error between components",
+   "appliesTo": null,
+   "meaning": "Components in the refrigerator are not communicating. Can follow a power surge, or happen when the doors are not connected properly.",
+   "checks": [],
+   "steps": [
+    "Unplug the refrigerator or turn off its breaker.",
+    "Disconnect and reconnect the wire harness above the door.",
+    "Restore power."
+   ],
+   "parts": [],
+   "safety": [
+    "Remove power before touching the door wire harness."
+   ],
+   "keywords": [
+    "communication",
+    "pc er",
+    "pc ch",
+    "harness",
+    "door wiring"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-of-of",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "OF OF",
+   "altCodes": [
+    "O FF",
+    "OFF OFF",
+    "OFOF",
+    "scrolling temperature bars"
+   ],
+   "title": "Cooling Off (demo / shop) mode",
+   "appliesTo": null,
+   "meaning": "The refrigerator is in Cooling Off mode (also called Demo or Shop mode) and will not cool. Also shown as O FF, OFF OFF, or scrolling temperature bars. Service is not needed.",
+   "checks": [],
+   "steps": [
+    "Steps vary by model (see the user manual). Most common: on an outside front panel, touch and hold the top two buttons on the left side together for 5-8 seconds until a distinct chime sounds.",
+    "Some newer models also need the top right button (try two buttons first).",
+    "Wait a moment and confirm the display does not go back to Cooling Off; repeat if it does."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "of of",
+    "off",
+    "demo mode",
+    "shop mode",
+    "cooling off",
+    "not cooling",
+    "display"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    },
+    {
+     "title": "Samsung refrigerator shows code OF OF, O FF, or scrolling bars (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007337/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-ice-off-blinking",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Ice Off blinking",
+   "altCodes": [],
+   "title": "Ice bucket not inserted",
+   "appliesTo": null,
+   "meaning": "The Ice Off indicator blinks when the ice bucket is missing or not inserted correctly.",
+   "checks": [],
+   "steps": [
+    "Insert the ice bucket fully and correctly."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "ice off",
+    "blinking",
+    "ice bucket"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-5e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "5E",
+   "altCodes": [],
+   "title": "Fridge defrost sensor error",
+   "appliesTo": null,
+   "meaning": "Fridge defrost sensor error.",
+   "checks": [],
+   "steps": [
+    "Samsung lists no user fix for this code: request service.",
+    "Family Hub models: see current and past codes under Apps > Fridge Manager > Fridge Settings > Self Check > Start."
+   ],
+   "parts": [],
+   "safety": [
+    "Unless Samsung's steps say to, do not unplug the refrigerator or press panel buttons to make the code go away; that makes it harder for a technician to diagnose."
+   ],
+   "keywords": [
+    "defrost",
+    "sensor",
+    "5e",
+    "frost"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-8e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "8E",
+   "altCodes": [],
+   "title": "Ice maker (freezer) sensor error",
+   "appliesTo": null,
+   "meaning": "Ice maker sensor error (freezer ice maker).",
+   "checks": [],
+   "steps": [
+    "Samsung lists no user fix for this code: request service.",
+    "Family Hub models: see current and past codes under Apps > Fridge Manager > Fridge Settings > Self Check > Start."
+   ],
+   "parts": [],
+   "safety": [
+    "Unless Samsung's steps say to, do not unplug the refrigerator or press panel buttons to make the code go away; that makes it harder for a technician to diagnose."
+   ],
+   "keywords": [
+    "ice maker",
+    "sensor",
+    "8e"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-14e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "14E",
+   "altCodes": [],
+   "title": "Ice maker sensor error",
+   "appliesTo": null,
+   "meaning": "Ice maker sensor error.",
+   "checks": [],
+   "steps": [
+    "Samsung lists no user fix for this code: request service.",
+    "Family Hub models: see current and past codes under Apps > Fridge Manager > Fridge Settings > Self Check > Start."
+   ],
+   "parts": [],
+   "safety": [
+    "Unless Samsung's steps say to, do not unplug the refrigerator or press panel buttons to make the code go away; that makes it harder for a technician to diagnose."
+   ],
+   "keywords": [
+    "ice maker",
+    "sensor",
+    "14e"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-33e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "33E",
+   "altCodes": [],
+   "title": "Ice pipe heater error",
+   "appliesTo": null,
+   "meaning": "Ice pipe heater error.",
+   "checks": [],
+   "steps": [
+    "Samsung lists no user fix for this code: request service.",
+    "Family Hub models: see current and past codes under Apps > Fridge Manager > Fridge Settings > Self Check > Start."
+   ],
+   "parts": [],
+   "safety": [
+    "Unless Samsung's steps say to, do not unplug the refrigerator or press panel buttons to make the code go away; that makes it harder for a technician to diagnose."
+   ],
+   "keywords": [
+    "ice pipe",
+    "heater",
+    "33e"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-39e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "39E",
+   "altCodes": [
+    "39C"
+   ],
+   "title": "Ice maker function error",
+   "appliesTo": null,
+   "meaning": "Ice maker function error.",
+   "checks": [],
+   "steps": [
+    "Samsung lists no user fix for this code: request service.",
+    "Family Hub models: see current and past codes under Apps > Fridge Manager > Fridge Settings > Self Check > Start."
+   ],
+   "parts": [],
+   "safety": [
+    "Unless Samsung's steps say to, do not unplug the refrigerator or press panel buttons to make the code go away; that makes it harder for a technician to diagnose."
+   ],
+   "keywords": [
+    "ice maker",
+    "39e",
+    "39c",
+    "no ice"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-40e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "40E",
+   "altCodes": [
+    "40C"
+   ],
+   "title": "Ice room fan error",
+   "appliesTo": null,
+   "meaning": "Ice room (ice compartment) fan error.",
+   "checks": [],
+   "steps": [
+    "Samsung lists no user fix for this code: request service.",
+    "Family Hub models: see current and past codes under Apps > Fridge Manager > Fridge Settings > Self Check > Start."
+   ],
+   "parts": [],
+   "safety": [
+    "Unless Samsung's steps say to, do not unplug the refrigerator or press panel buttons to make the code go away; that makes it harder for a technician to diagnose."
+   ],
+   "keywords": [
+    "ice room",
+    "fan",
+    "40e",
+    "40c"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-84c",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "84C",
+   "altCodes": [],
+   "title": "Compressor lock",
+   "appliesTo": null,
+   "meaning": "Compressor lock error.",
+   "checks": [],
+   "steps": [
+    "Samsung lists no user fix for this code: request service.",
+    "Family Hub models: see current and past codes under Apps > Fridge Manager > Fridge Settings > Self Check > Start."
+   ],
+   "parts": [],
+   "safety": [
+    "Unless Samsung's steps say to, do not unplug the refrigerator or press panel buttons to make the code go away; that makes it harder for a technician to diagnose."
+   ],
+   "keywords": [
+    "compressor",
+    "lock",
+    "84c",
+    "not cooling"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007315/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-not-cooling-enough",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Fridge, freezer or FlexZone not cold enough",
+   "appliesTo": null,
+   "meaning": "Compartment is not as cold as set. Most cases are fixed with settings, use and care, door seals, or a reset. After a change it can take up to 4 hours for the display and up to 28 hours for the temperature to settle.",
+   "checks": [
+    "Any error code, including after a power cycle (unplug or breaker off 2 minutes; the fridge self-tests on restart).",
+    "Display blinking 28 hours after a temperature change means request service.",
+    "Feel food (metal or glass containers), not the air, to judge coldness.",
+    "2 inches clearance at back, top and sides; food 2 inches from interior vents; fridge at least 2/3 stocked.",
+    "Room not too warm, out of sun and away from oven/cooktop; below 55 F room makes it work harder.",
+    "Door seals clean (monthly with a damp cloth and dish soap); frost or condensation at a seal edge marks a leak spot.",
+    "Paper (dollar bill) test: close the door on a bill placed halfway in and pull it out; slight drag means the seal works. If it slides out easily, clean the seal and retest. Doors that are not level left to right can also fail this test."
+   ],
+   "steps": [
+    "Set the temperature colder; use Power Cool or Power Freeze if needed.",
+    "Let hot food cool before putting it in; keep doors shut.",
+    "Warped or damaged seals need service.",
+    "If food spoils early after all steps, request service. If food keeps normally and no code shows, service is not needed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not cooling",
+    "warm",
+    "not cold",
+    "freezer not freezing",
+    "temperature",
+    "flexzone",
+    "seal"
+   ],
+   "sources": [
+    {
+     "title": "Cooling issues with Samsung refrigerator or freezer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-not-cooling-at-all",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Fridge or freezer not cooling at all",
+   "appliesTo": null,
+   "meaning": "One or both compartments do not cool at all.",
+   "checks": [
+    "Top freezer models: no compartment is set to Off mode.",
+    "Power: lights come on when the door opens (except Sabbath mode) and the panel has lights.",
+    "Display shows OF OF, O FF, OFF OFF or scrolling bars: Cooling Off mode; turn it off.",
+    "Doors closed and seals passing the paper test (clean the seals; if it still fails, request service)."
+   ],
+   "steps": [
+    "Unplug or turn off the breaker for 2 minutes, restore power and recheck settings.",
+    "Wait about 3 hours (2 hours with Power Cool on) to see if the temperature drops.",
+    "If it starts cooling but not enough, follow the not-cooling-enough steps.",
+    "If it still does not cool, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not cooling",
+    "warm",
+    "dead",
+    "no cooling",
+    "freezer warm",
+    "off mode"
+   ],
+   "sources": [
+    {
+     "title": "Cooling issues with Samsung refrigerator or freezer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-items-freezing",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Food freezing in the fridge compartment",
+   "appliesTo": null,
+   "meaning": "Fridge compartment is overcooling and freezing food.",
+   "checks": [
+    "Power Cool is off (light out).",
+    "Vents on the back wall are not covered in ice or frost (frost-blocked vents cause overcooling).",
+    "Food kept 2 inches from vents and away from the back and bottom; high-water foods kept in their drawers.",
+    "Room temperature between 50 F and 110 F."
+   ],
+   "steps": [
+    "Turn off Power Cool: hold the Fridge button 3 seconds, or on Family Hub use Fridge Manager > fridge temperature > Power Cool > Save.",
+    "Clear frost from the vents and move food away from them.",
+    "If food still freezes, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "freezing food",
+    "too cold",
+    "frozen",
+    "overcooling",
+    "power cool"
+   ],
+   "sources": [
+    {
+     "title": "Cooling issues with Samsung refrigerator or freezer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-soft-ice-cream",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "freezer",
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Ice cream soft or melting in freezer",
+   "appliesTo": null,
+   "meaning": "Ice cream softens at about 3 F or warmer; melting point varies by product.",
+   "checks": [
+    "Ice cream not stored in or near the door.",
+    "Freezer set below 3 F (Samsung suggests -2 F as a default; food should be 0 F or below)."
+   ],
+   "steps": [
+    "Move ice cream away from the door.",
+    "Lower the freezer setting; adjust as needed for desired hardness.",
+    "Cover the opening with plastic wrap under the lid to limit freezer burn.",
+    "If other freezer items are also not cold enough, follow the not-cooling-enough steps."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "ice cream",
+    "soft",
+    "melting",
+    "freezer"
+   ],
+   "sources": [
+    {
+     "title": "Cooling issues with Samsung refrigerator or freezer (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003479/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-doors-wont-close",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Fridge or freezer door won't close",
+   "appliesTo": null,
+   "meaning": "A door that does not close hurts cooling and causes frost. If doors have not closed right since they were removed or adjusted, re-check the user manual procedure; service is not needed for that.",
+   "checks": [
+    "Door seal not warped or damaged (damaged seal needs service).",
+    "Nothing (food, frost) blocking the door; for pull-out doors, pull the drawer fully out and look behind it.",
+    "Shelves and drawers installed correctly.",
+    "French door fridge: door hinges and the center flap are not loose; press the flap top tab to free it."
+   ],
+   "steps": [
+    "French door freezer drawer: remove the drawer and storage bin; slide the auto close springs at the back of both rails fully forward until they lock.",
+    "Check the index roller bar between the two gears; if it fell out, find its plastic clip, put the end with the hole into the right gear and the other end into the left gear, and refit the clip.",
+    "Refit the bin and drawer, slide the door to 6-8 inches open and close it firmly without slamming.",
+    "Check the outer door latch is straight and the inner door latch tab is not loose or broken (about 1 mm of play is normal).",
+    "If the door still will not close, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "won't close",
+    "seal",
+    "gasket",
+    "drawer",
+    "freezer drawer",
+    "flap",
+    "frost"
+   ],
+   "sources": [
+    {
+     "title": "Samsung refrigerator or freezer doors will not close (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007112/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-leaking",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Refrigerator leaking water",
+   "appliesTo": null,
+   "meaning": "Water inside or under the fridge is often condensation or a spill. Most common spot is under the crisper drawers.",
+   "checks": [
+    "Water filter and its housing for damage; filter is genuine Samsung.",
+    "Fridge tilts slightly back (if the front rollers still touch the floor, raise the front).",
+    "Dispenser drips: a few drips right after dispensing are normal.",
+    "RS27T/RS22T: the two water lines are not swapped (swapped lines make the ice maker leak when dispensing water)."
+   ],
+   "steps": [
+    "Filter leak: replace a damaged or non-genuine filter; if the housing is damaged or it leaks with the filter out, request service.",
+    "Under drawers or fridge: level it, wipe up the water and see if it returns; if so, request service.",
+    "Dispenser drip: clear ice from the chute, check the chute gasket seals flush to the ice bucket, purge air by dispensing water until it runs steady.",
+    "Check water pressure: 6 oz (3/4 cup) should dispense in under 10 seconds; pressure should be 30-130 psi; well systems need a working air eliminator.",
+    "If it still drips or sputters, request service."
+   ],
+   "parts": [
+    {
+     "name": "Samsung water filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water on floor",
+    "drip",
+    "dispenser",
+    "filter",
+    "puddle"
+   ],
+   "sources": [
+    {
+     "title": "Water leaks in a Samsung refrigerator (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003766/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-refrigerator-ice-maker-no-ice",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Ice maker not making ice",
+   "appliesTo": null,
+   "meaning": "No ice production. Common causes are a freezer that is not cold enough, the ice maker turned off, low water pressure or an old filter.",
+   "checks": [
+    "Freezer is at 0 F or colder (needed even for fridge-compartment ice makers).",
+    "Ice bucket fully seated and locked, or freezer door closing; no frost on the bucket.",
+    "Ice maker turned on (Ice Off icon not lit; top freezer models: Ice On lit; Family Hub: Fridge Manager).",
+    "Only ice in the bucket (a scoop or food makes it think the bucket is full).",
+    "Dual ice-bites ice makers: bucket inserted with the scoop holder at the front."
+   ],
+   "steps": [
+    "If the freezer is above 0 F, set it to 0 F or lower, turn on Power Freeze and wait 3 hours.",
+    "Remove the ice bucket and hold the ice maker Test button until it chimes (up to 10 seconds). If no chime, power cycle 2 minutes and retry. The test runs about 6 minutes (fridge compartment) or 30 seconds (freezer) and should end with water filling the tray.",
+    "If no water fills: dispenser should fill 6 oz in under 10 seconds; retest with the filter removed; open the house valve fully. Water supply must be at least 20 psi.",
+    "Filters are rated for 300 gallons (about 6 months); replace with a Samsung filter if needed.",
+    "Allow 3 hours for ice to start; full output (about 2 trays every 3 hours) can take 24 hours.",
+    "If the ice maker does not react at all to the Test button, request service."
+   ],
+   "parts": [
+    {
+     "name": "Samsung water filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "ice maker",
+    "no ice",
+    "not making ice",
+    "ice",
+    "test button",
+    "water pressure"
+   ],
+   "sources": [
+    {
+     "title": "Samsung ice maker is not working (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002387/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-1e-waterwall",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "1E",
+   "altCodes": [
+    "IE"
+   ],
+   "title": "Clogged filter (WaterWall models)",
+   "appliesTo": "WaterWall models. On Rotary models 1E/IE means a high temperature heater error.",
+   "meaning": "On WaterWall models, water is not getting through the filter.",
+   "checks": [],
+   "steps": [
+    "Clean the fine filter at the bottom of the dishwasher (see the user manual).",
+    "If the code returns after cleaning, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "filter",
+    "clogged",
+    "1e",
+    "ie",
+    "waterwall"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-1e-rotary",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "1E",
+   "altCodes": [
+    "IE"
+   ],
+   "title": "High temperature heater error (Rotary models)",
+   "appliesTo": "Rotary models. On WaterWall models 1E/IE means a clogged filter.",
+   "meaning": "On Rotary models, the temperature inside the dishwasher is too hot.",
+   "checks": [],
+   "steps": [
+    "Turn the dishwasher's breaker off for 30 seconds, then back on.",
+    "Empty the dishwasher.",
+    "Fill the detergent dispenser and start a Normal cycle.",
+    "If the error happens again, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "heater",
+    "too hot",
+    "temperature",
+    "1e",
+    "ie",
+    "rotary"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-3c",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "3C",
+   "altCodes": [],
+   "title": "Pump operation error",
+   "appliesTo": null,
+   "meaning": "The pump has failed.",
+   "checks": [],
+   "steps": [
+    "Turn the dishwasher off and try starting the cycle again.",
+    "If the error still occurs, request service."
+   ],
+   "parts": [
+    {
+     "name": "Pump",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "pump",
+    "3c",
+    "wash pump"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-3e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "3E",
+   "altCodes": [
+    "Normal + Delicate + Quick lights blinking",
+    "Normal + Delicate + Smart Auto lights blinking",
+    "Normal + Quick+ + Smart Auto lights blinking",
+    "Smart Auto + Normal + Delicate lights blinking"
+   ],
+   "title": "Supply water too hot",
+   "appliesTo": "Light combinations differ between models; on models without a display these lights blink instead of a code.",
+   "meaning": "The incoming water is too hot.",
+   "checks": [
+    "Hot water supply is not set above 176 F."
+   ],
+   "steps": [
+    "Lower the water heater setting if it is above 176 F.",
+    "If it is not above 176 F and the error continues, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "hot water",
+    "too hot",
+    "water heater",
+    "3e"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    },
+    {
+     "title": "Lights are blinking on the Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002410/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-4c",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "4C",
+   "altCodes": [
+    "4E",
+    "Auto lights blinking",
+    "Express 60 lights blinking",
+    "Normal + Express 60 lights blinking",
+    "Quick lights blinking",
+    "Smart Auto lights blinking"
+   ],
+   "title": "Water supply error",
+   "appliesTo": "Light combinations differ between models; on models without a display these lights blink instead of a code.",
+   "meaning": "The dishwasher is not getting water at the pressure or temperature it needs.",
+   "checks": [
+    "Water pressure and temperature meet the dishwasher's water supply requirements (installation guide)."
+   ],
+   "steps": [
+    "Correct the water supply.",
+    "If the error still occurs, switch off power at the breaker and request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "water supply",
+    "no water",
+    "pressure",
+    "fill",
+    "4c",
+    "4e"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    },
+    {
+     "title": "Lights are blinking on the Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002410/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-5c",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "5C",
+   "altCodes": [
+    "SC",
+    "5E",
+    "SE",
+    "Delicate lights blinking",
+    "Quick+ lights blinking"
+   ],
+   "title": "Drain error",
+   "appliesTo": "Light combinations differ between models; on models without a display these lights blink instead of a code.",
+   "meaning": "The dishwasher can't drain.",
+   "checks": [],
+   "steps": [
+    "Check the sink drain and garbage disposal are not clogged; after a new disposal install, make sure its knockout cap was removed.",
+    "Make sure the dishwasher is not sitting on its own drain hose (most common right after install).",
+    "Drain hose must go to an air gap or have a high loop above the sink connection, per local code; straighten any kinks.",
+    "Run the sink water about 30 seconds; if the sink does not drain, it is a house plumbing problem (call a plumber).",
+    "Clean the filter and drain area and reassemble removable parts exactly as the user manual shows (missing or wrong parts cause drain errors).",
+    "If the drain line may be frozen, let the area warm up (frozen lines are not covered by warranty).",
+    "If it still will not drain, request service. A drain hose too damaged to straighten needs service."
+   ],
+   "parts": [],
+   "safety": [
+    "Use care when cleaning the drain and filter area; debris can be sharp.",
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "standing water",
+    "5c",
+    "5e",
+    "sc",
+    "se"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    },
+    {
+     "title": "Lights are blinking on the Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002410/"
+    },
+    {
+     "title": "Samsung dishwasher is not draining (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004498/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-7e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "7E",
+   "altCodes": [
+    "7C"
+   ],
+   "title": "WaterWall reflector can't move",
+   "appliesTo": "WaterWall models.",
+   "meaning": "The WaterWall reflector (vane) is blocked or held in place, or was not reattached correctly. Service is very rarely needed.",
+   "checks": [
+    "Nothing blocking the reflector (pot handle, big knife, ladle).",
+    "New install: packing tape along the top of the guide rail removed (take out the bottom rack to reach it).",
+    "Reflector installed right: WaterWall logo faces forward and up."
+   ],
+   "steps": [
+    "Clear any obstruction.",
+    "If installed wrong, lift the vane off, turn it around and reseat it on the gray shuttle on the rail.",
+    "Turn the breaker off for two minutes and back on to clear the code.",
+    "If it is damaged, or the code stays after correct assembly and a power cycle, request service (a no-defect visit is not covered by warranty)."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "waterwall",
+    "reflector",
+    "vane",
+    "7e",
+    "7c"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    },
+    {
+     "title": "Waterwall reflector error code 7E on Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007371/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-9e",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "9E",
+   "altCodes": [
+    "Normal + Heavy + Quick lights blinking",
+    "Normal + Heavy + Smart Auto lights blinking"
+   ],
+   "title": "Low water level",
+   "appliesTo": "Light combinations differ between models; on models without a display these lights blink instead of a code.",
+   "meaning": "There is not enough water in the dishwasher.",
+   "checks": [],
+   "steps": [
+    "Empty the dishwasher, add detergent and run a Normal cycle.",
+    "If the error still occurs, switch off power at the breaker and request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "low water",
+    "not enough water",
+    "9e"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    },
+    {
+     "title": "Lights are blinking on the Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002410/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-ap",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "AP",
+   "altCodes": [],
+   "title": "Access point mode",
+   "appliesTo": null,
+   "meaning": "Not a fault: the dishwasher is in access point mode for connecting to a mobile device.",
+   "checks": [],
+   "steps": [
+    "If you are not connecting it, turn the dishwasher off and back on."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "ap",
+    "wifi",
+    "smartthings",
+    "access point"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-be",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "bE",
+   "altCodes": [
+    "6E",
+    "Auto + Express 60 lights blinking",
+    "Auto + Normal + Express 60 lights blinking",
+    "Normal + Delicate lights blinking",
+    "Normal + Quick+ lights blinking"
+   ],
+   "title": "Button stuck",
+   "appliesTo": "Light combinations differ between models; on models without a display these lights blink instead of a code.",
+   "meaning": "The control panel senses a stuck button.",
+   "checks": [],
+   "steps": [
+    "Turn off the dishwasher.",
+    "Touch every button on the panel.",
+    "If any button does not work right, or the code returns after turning it on, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "button",
+    "stuck",
+    "panel",
+    "be",
+    "6e"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    },
+    {
+     "title": "Lights are blinking on the Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002410/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-ce",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "CE",
+   "altCodes": [
+    "All four or more lights blinking"
+   ],
+   "title": "Communication error",
+   "appliesTo": null,
+   "meaning": "The control panel can't communicate with the rest of the dishwasher.",
+   "checks": [],
+   "steps": [
+    "Turn the dishwasher off and start it again (blinking-light models: breaker off 2 minutes, then on).",
+    "If the error continues, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "communication",
+    "control",
+    "ce",
+    "all lights"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    },
+    {
+     "title": "Lights are blinking on the Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002410/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-hc",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "HC",
+   "altCodes": [
+    "Auto + Normal lights blinking",
+    "Normal + Quick lights blinking",
+    "Normal + Smart Auto lights blinking",
+    "Smart Auto + Normal lights blinking"
+   ],
+   "title": "Inside temperature too hot",
+   "appliesTo": "Light combinations differ between models; on models without a display these lights blink instead of a code.",
+   "meaning": "The temperature inside the dishwasher is too hot (high temperature heater error).",
+   "checks": [],
+   "steps": [
+    "Turn the dishwasher's breaker off for 30 seconds, then back on.",
+    "Empty the dishwasher.",
+    "Fill the detergent dispenser and start a Normal cycle.",
+    "If the error happens again, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "too hot",
+    "heater",
+    "temperature",
+    "hc"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    },
+    {
+     "title": "Lights are blinking on the Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002410/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-he",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "HE",
+   "altCodes": [
+    "Heavy + Delicate lights blinking"
+   ],
+   "title": "Heater error",
+   "appliesTo": "Light combinations differ between models; on models without a display these lights blink instead of a code.",
+   "meaning": "Heater error: the temperature inside is being sensed incorrectly. On blinking-light models the matching message is that the heater is failing.",
+   "checks": [],
+   "steps": [
+    "Empty the dishwasher.",
+    "Add detergent and run a Normal cycle.",
+    "If the error still occurs, switch off the dishwasher's power at the circuit breaker and request service."
+   ],
+   "parts": [
+    {
+     "name": "Heater",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "heater",
+    "not heating",
+    "he"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    },
+    {
+     "title": "Lights are blinking on the Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002410/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-lc",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "LC",
+   "altCodes": [
+    "LE",
+    "Normal lights blinking",
+    "Heavy (models without Express 60) lights blinking"
+   ],
+   "title": "Leak detected",
+   "appliesTo": "Light combinations differ between models; on models without a display these lights blink instead of a code.",
+   "meaning": "The leak sensor senses moisture. The dishwasher turns itself on and will not turn off while it tries to drain the water away. On WaterWall models it can also mean the reflector is blocked.",
+   "checks": [
+    "WaterWall models: check that the reflector is not blocked."
+   ],
+   "steps": [
+    "Let it drain.",
+    "Request service if the code continues."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water under",
+    "turns on by itself",
+    "lc",
+    "le"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    },
+    {
+     "title": "Lights are blinking on the Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002410/"
+    },
+    {
+     "title": "Samsung dishwasher turns on by itself (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007199/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-dishwasher-oc",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "OC",
+   "altCodes": [
+    "0C",
+    "oE",
+    "OE",
+    "Auto + Heavy lights blinking",
+    "Heavy + Quick lights blinking",
+    "Heavy + Smart Auto lights blinking",
+    "Smart Auto + Heavy lights blinking",
+    "Heavy (models with Express 60) lights blinking"
+   ],
+   "title": "Too much water (over-level)",
+   "appliesTo": "Light combinations differ between models; on models without a display these lights blink instead of a code.",
+   "meaning": "There is more water in the dishwasher than there should be.",
+   "checks": [],
+   "steps": [
+    "Check the sink drain and garbage disposal are not clogged; after a new disposal install, make sure its knockout cap was removed.",
+    "Make sure the dishwasher is not sitting on its own drain hose (most common right after install).",
+    "Drain hose must go to an air gap or have a high loop above the sink connection, per local code; straighten any kinks.",
+    "Run the sink water about 30 seconds; if the sink does not drain, it is a house plumbing problem (call a plumber).",
+    "Clean the filter and drain area and reassemble removable parts exactly as the user manual shows (missing or wrong parts cause drain errors).",
+    "If the drain line may be frozen, let the area warm up (frozen lines are not covered by warranty).",
+    "If it still will not drain, request service. A drain hose too damaged to straighten needs service."
+   ],
+   "parts": [],
+   "safety": [
+    "Use care when cleaning the drain and filter area; debris can be sharp.",
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "overflow",
+    "too much water",
+    "over level",
+    "oc",
+    "oe"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    },
+    {
+     "title": "Lights are blinking on the Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002410/"
+    },
+    {
+     "title": "Samsung dishwasher is not draining (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004498/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-pc",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "PC",
+   "altCodes": [],
+   "title": "Zone Wash error",
+   "appliesTo": "Models with Zone Wash.",
+   "meaning": "The Zone Wash function is not working correctly.",
+   "checks": [],
+   "steps": [
+    "Turn the dishwasher off and start the cycle again.",
+    "If the error still occurs, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "zone wash",
+    "pc"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-pe",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "PE",
+   "altCodes": [],
+   "title": "Half load function error",
+   "appliesTo": null,
+   "meaning": "The half load function is not working correctly.",
+   "checks": [],
+   "steps": [
+    "Empty the dishwasher.",
+    "Add detergent and run a half load cycle.",
+    "If the error still occurs, switch off power at the breaker and request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "half load",
+    "pe"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-te",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "tE",
+   "altCodes": [
+    "Heavy + Delicate + Quick lights blinking",
+    "Heavy + Delicate + Smart Auto lights blinking",
+    "Heavy + Quick+ + Smart Auto lights blinking",
+    "Smart Auto + Heavy + Delicate lights blinking"
+   ],
+   "title": "Temperature sensor error",
+   "appliesTo": "Light combinations differ between models; on models without a display these lights blink instead of a code.",
+   "meaning": "The temperature inside the dishwasher is being sensed incorrectly (temperature sensor failing).",
+   "checks": [],
+   "steps": [
+    "Empty the dishwasher.",
+    "Add detergent and run a Normal cycle.",
+    "If the error still occurs, switch off the dishwasher's power at the circuit breaker and request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "temperature sensor",
+    "thermistor",
+    "te"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is displaying an error code (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004499/"
+    },
+    {
+     "title": "Lights are blinking on the Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002410/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-lights-door",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "Delicate + Quick lights blinking",
+   "altCodes": [],
+   "title": "Door not sensed closed",
+   "appliesTo": "Models without a digital display.",
+   "meaning": "Blinking-light models: the sensor can't detect that the door is closed.",
+   "checks": [],
+   "steps": [
+    "Close the door properly.",
+    "If it is closed properly, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "door",
+    "latch",
+    "won't start",
+    "blinking"
+   ],
+   "sources": [
+    {
+     "title": "Lights are blinking on the Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002410/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-lights-no-heat",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "Heavy + Express 60 lights blinking",
+   "altCodes": [
+    "Heavy + Quick+ lights blinking"
+   ],
+   "title": "Unable to heat",
+   "appliesTo": "Models without a digital display.",
+   "meaning": "Blinking-light models: the dishwasher is unable to heat.",
+   "checks": [],
+   "steps": [
+    "Request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "no heat",
+    "not heating",
+    "heater",
+    "blinking"
+   ],
+   "sources": [
+    {
+     "title": "Lights are blinking on the Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002410/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-lights-thermistor",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "Normal + Heavy lights blinking",
+   "altCodes": [
+    "Normal + Heavy + Express 60 lights blinking"
+   ],
+   "title": "Thermistor fault",
+   "appliesTo": "Models without a digital display.",
+   "meaning": "Blinking-light models: Normal + Heavy means the thermistor is not working correctly; Normal + Heavy + Express 60 means the thermistor has short-circuited.",
+   "checks": [],
+   "steps": [
+    "Request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Troubleshoot the cause before resetting the dishwasher or clearing the code; otherwise the error can return or the dishwasher can be harmed."
+   ],
+   "keywords": [
+    "thermistor",
+    "temperature sensor",
+    "blinking"
+   ],
+   "sources": [
+    {
+     "title": "Lights are blinking on the Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002410/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-wont-drain",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher won't drain",
+   "appliesTo": null,
+   "meaning": "Water left in the tub, with or without a drain or overflow code (5C, 5E, OC, OE). Often the sink drain or drain hose is the cause.",
+   "checks": [],
+   "steps": [
+    "Check the sink drain and garbage disposal are not clogged; after a new disposal install, make sure its knockout cap was removed.",
+    "Make sure the dishwasher is not sitting on its own drain hose (most common right after install).",
+    "Drain hose must go to an air gap or have a high loop above the sink connection, per local code; straighten any kinks.",
+    "Run the sink water about 30 seconds; if the sink does not drain, it is a house plumbing problem (call a plumber).",
+    "Clean the filter and drain area and reassemble removable parts exactly as the user manual shows (missing or wrong parts cause drain errors).",
+    "If the drain line may be frozen, let the area warm up (frozen lines are not covered by warranty).",
+    "If it still will not drain, request service. A drain hose too damaged to straighten needs service."
+   ],
+   "parts": [],
+   "safety": [
+    "Use care when cleaning the drain and filter area; debris can be sharp."
+   ],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "standing water",
+    "disposal",
+    "air gap",
+    "high loop"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is not draining (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10004498/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-dishes-not-clean",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishes not clean (film or food left)",
+   "appliesTo": null,
+   "meaning": "Dishes come out with white film or food particles. Check power loss, error codes and detergent dispensing first.",
+   "checks": [
+    "Lemon juice or vinegar wipe test on a glass: film wipes off = hard water; film stays = permanent etching.",
+    "Detergent fully dispensed and dissolved.",
+    "Water supply 120-149 F."
+   ],
+   "steps": [
+    "Hard water: use a water softener (not below 7 gpg), good detergent, rinse aid, a monthly hot cycle with a cup of white vinegar on the top rack, and Self Clean with a dishwasher cleaner, vinegar or citric acid (no detergent).",
+    "Etching: stop pre-rinsing, use less detergent, keep water 120-149 F, limit softened water.",
+    "Food left: scrape but don't pre-rinse, use Heavy for pots and pans, use rinse aid, load correctly, use the recommended detergent amount.",
+    "Clean the dishwasher interior about every 24th cycle or monthly.",
+    "If dishes still are not clean, contact Samsung."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not clean",
+    "dirty dishes",
+    "white film",
+    "cloudy",
+    "food left",
+    "hard water",
+    "etching",
+    "spots"
+   ],
+   "sources": [
+    {
+     "title": "Dishwasher cycle ends before dishes are clean (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10000118/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-dishwasher-detergent-not-dispensing",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Detergent not dispensing or dissolving",
+   "appliesTo": null,
+   "meaning": "The detergent cup does not open or detergent is left behind. Fix any error code first.",
+   "checks": [
+    "Dispenser filled only to the fill line; tablets placed right and the door closed.",
+    "No detergent buildup around the dispenser door.",
+    "Water at least 120 F (hotter if the detergent maker says).",
+    "No dishes blocking nozzles, reflector or dispenser; spray arms turn freely and nozzles are not clogged."
+   ],
+   "steps": [
+    "Clean the dispenser with warm water.",
+    "Clear obstructions.",
+    "Run an empty cycle with detergent. If it dispenses, no service is needed; if the cycle finishes and it does not dispense, request service; if the cycle stops, troubleshoot the code shown."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "detergent",
+    "soap",
+    "dispenser",
+    "won't open",
+    "tablet",
+    "pod"
+   ],
+   "sources": [
+    {
+     "title": "Detergent does not dispense in Samsung dishwasher (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007107/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-dishwasher-wont-turn-on",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher won't turn on",
+   "appliesTo": null,
+   "meaning": "No response to the Power button. If it has never worked since installation, have the installer verify the electrical requirements; service is not needed for that.",
+   "checks": [
+    "Press Power with clean, dry hands; wipe a dirty Power button with a soft damp cloth.",
+    "No tripped circuit breaker.",
+    "Wall switch near the dishwasher (if present) is on."
+   ],
+   "steps": [
+    "Reset a tripped breaker fully off then on; if it keeps tripping, call an electrician.",
+    "If it powers on but won't start, use Samsung's won't-start/fill troubleshooting.",
+    "If it still will not turn on, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't turn on",
+    "dead",
+    "no power",
+    "breaker",
+    "switch"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher will not turn on (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007200/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-dishwasher-turns-on-by-itself",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher turns on by itself",
+   "appliesTo": null,
+   "meaning": "The touch buttons are very sensitive; brushing the panel while loading can set a cycle that starts when the door closes. A leak code (LE, LC or matching lights) also turns it on until the water is drained.",
+   "checks": [
+    "Any error code (troubleshoot it first).",
+    "Display is off when not in use.",
+    "Panel free of detergent or residue."
+   ],
+   "steps": [
+    "Press Power to turn the display off.",
+    "Clean the control panel with a warm damp cloth.",
+    "If it still turns on by itself, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "turns on by itself",
+    "starts by itself",
+    "ghost",
+    "panel",
+    "touch"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher turns on by itself (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007199/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-dishwasher-noisy",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher is noisy",
+   "appliesTo": null,
+   "meaning": "Some sound is normal (low hum, water spray, WaterWall vane moving). Recording the noise helps if service is needed.",
+   "checks": [
+    "Loud hum, buzz or grind: something caught in the drain pump impeller under the filter; also check the water supply is connected and on.",
+    "Outer cabinet insulation blanket in good shape.",
+    "Tapping, knocking or banging: dishes or utensils hitting spray arms, or a loose removable filter.",
+    "Clicking or popping when opening the door: a loose kickplate touching the door.",
+    "Whistling during the dry phase: plastic or debris at the bottom of the tub."
+   ],
+   "steps": [
+    "Clean the filter and drain pump opening (if accessible on your model); if not accessible and grinding happens every cycle, request service.",
+    "Reload dishes securely and lock the filter in place per the user manual.",
+    "Squeaky hinge: use a food-safe lubricant (not WD-40).",
+    "Move the kickplate down toward the floor and tighten its screws, or reinstall it.",
+    "If noise continues on an empty clean run, request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Debris in the pump or filter can be sharp (glass, bone, plastic).",
+    "Do not use WD-40 on the dishwasher."
+   ],
+   "keywords": [
+    "noise",
+    "noisy",
+    "grinding",
+    "humming",
+    "banging",
+    "squeak",
+    "whistle",
+    "loud"
+   ],
+   "sources": [
+    {
+     "title": "Samsung dishwasher is too noisy (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007165/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "samsung-range-underlined-u",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "u",
+   "altCodes": [
+    "underlined u",
+    "_u"
+   ],
+   "title": "Pan detection error (induction)",
+   "appliesTo": "Induction cooktops and ranges only.",
+   "meaning": "Underlined u: the cookware on that induction element is unsuitable (size, material or position), so it will not heat. If not corrected, the element turns off after 1 minute.",
+   "checks": [],
+   "steps": [
+    "Use cookware of a suitable size and material and center it on the element."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "induction",
+    "pan",
+    "pot",
+    "pan detection",
+    "u",
+    "not heating",
+    "cooktop"
+   ],
+   "sources": [
+    {
+     "title": "Samsung range or wall oven error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003529/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-cooktop-in-use",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Cooktop in use",
+   "altCodes": [],
+   "title": "Cooktop in use (Self Clean blocked)",
+   "appliesTo": null,
+   "meaning": "Shown when starting Self Clean while one or more burners or elements are on; Self Clean can't run with the cooktop in use.",
+   "checks": [],
+   "steps": [
+    "Turn off all burners or elements, then start Self Clean."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "self clean",
+    "cooktop",
+    "burner",
+    "in use"
+   ],
+   "sources": [
+    {
+     "title": "Samsung range or wall oven error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003529/"
+    },
+    {
+     "title": "Self Clean or other buttons do not light up or respond, or panel is locked on Samsung oven (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002418/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-de",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "-dE-",
+   "altCodes": [
+    "-dC-",
+    "dE",
+    "dC"
+   ],
+   "title": "Oven partition (divider) not installed right",
+   "appliesTo": "Ranges with a removable oven partition (Flex Duo / Twin Mode).",
+   "meaning": "The partition (divider) is not installed properly, or cooking was started before inserting it.",
+   "checks": [
+    "See the user manual for which modes work in Twin Mode."
+   ],
+   "steps": [
+    "If the partition is in: remove it and push it all the way in on the correct rack position (3rd from top on electric and dual fuel, 4th from top on gas).",
+    "If the partition is not in: make sure nothing presses on the partition switch at the back of the oven."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "partition",
+    "divider",
+    "flex duo",
+    "twin",
+    "de",
+    "dc"
+   ],
+   "sources": [
+    {
+     "title": "Samsung range or wall oven error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003529/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-door",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "door",
+   "altCodes": [],
+   "title": "Oven door not closed",
+   "appliesTo": null,
+   "meaning": "The oven senses the door as open.",
+   "checks": [
+    "Door plunger switch (round black cap with a pin sticking out about 3/4 inch when the door is open) moves freely by finger.",
+    "Door closes all the way."
+   ],
+   "steps": [
+    "If the plunger does not extend with the door open, or is stiff, request service.",
+    "If the door won't close fully, follow the door-won't-close steps.",
+    "If the code continues with the door closed, request service."
+   ],
+   "parts": [
+    {
+     "name": "Door plunger switch",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "door",
+    "plunger",
+    "switch",
+    "latch",
+    "open"
+   ],
+   "sources": [
+    {
+     "title": "Samsung range or wall oven error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003529/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-test",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "tESt",
+   "altCodes": [
+    "tE5t",
+    "tE 5t",
+    "DEMO",
+    "D icon"
+   ],
+   "title": "Demo mode (will not heat)",
+   "appliesTo": null,
+   "meaning": "The range is in Demo mode: oven and cooktop will not heat (gas burners still light). Some models show a d or D icon; LCD wall ovens show DEMO.",
+   "checks": [],
+   "steps": [
+    "Turn off Demo mode using the steps in the model's user manual (if missing, contact Samsung with the model number)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "demo",
+    "test",
+    "showroom",
+    "not heating",
+    "test"
+   ],
+   "sources": [
+    {
+     "title": "Samsung range or wall oven error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003529/"
+    },
+    {
+     "title": "Samsung oven temperature issues (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001298/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-bad-line",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "bAd LinE",
+   "altCodes": [],
+   "title": "Power connection wrong",
+   "appliesTo": null,
+   "meaning": "The power connection is not plugged in or wired properly.",
+   "checks": [],
+   "steps": [
+    "Reconnect the power connection correctly per the installation manual, or have a professional installer do it."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "bad line",
+    "power",
+    "wiring",
+    "installation"
+   ],
+   "sources": [
+    {
+     "title": "Samsung range or wall oven error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003529/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-c-10",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "C-10",
+   "altCodes": [
+    "C10"
+   ],
+   "title": "Code during SmartThings self diagnosis",
+   "appliesTo": null,
+   "meaning": "Can show while running self diagnosis in the SmartThings app if the oven starts very cold or very hot (a sensor limit, not a defect). It should not appear during normal cooking.",
+   "checks": [],
+   "steps": [
+    "If it shows only during the diagnosis test and the oven heats normally, ignore it.",
+    "If it shows by itself during cooking, reset the oven (power off/on, then breaker off 30 seconds), and request service if it returns."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "c-10",
+    "c10",
+    "diagnosis",
+    "smartthings",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Samsung range or wall oven error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003529/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-c-24",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "C-24",
+   "altCodes": [
+    "C24"
+   ],
+   "title": "Oven temperature rising too fast",
+   "appliesTo": null,
+   "meaning": "The temperature sensor sees the oven heating faster than normal, usually because the vent at the back of the cooktop is fully or partly blocked.",
+   "checks": [
+    "Nothing (such as a pan) covering the oven vent at the back of the cooktop."
+   ],
+   "steps": [
+    "Remove anything covering the vent.",
+    "While cooking, open and close the door a few times for about 3 seconds each to let hot air out and clear the code.",
+    "Or turn the oven off and leave the door open 1 minute to cool."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "c-24",
+    "c24",
+    "overheat",
+    "vent",
+    "blocked"
+   ],
+   "sources": [
+    {
+     "title": "Samsung range or wall oven error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003529/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-c-f0",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "C-F0",
+   "altCodes": [
+    "CF0",
+    "C-FO"
+   ],
+   "title": "Electronics communication error",
+   "appliesTo": null,
+   "meaning": "Components in the range electronics are not communicating.",
+   "checks": [],
+   "steps": [
+    "Induction models NSI6D*9100, NSI6D*9300, NSI6D*9500: reset power, connect the range to SmartThings, then restart the range (if not connected before: settings menu, hold Light more than 3 seconds, choose Restart). It updates within 30 minutes (shows Upgrading, then Completed, then restarts). Firmware should be DE92-04769A_24052400 or later.",
+    "Other models, or if the update is not possible or the error returns: request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "c-f0",
+    "cf0",
+    "communication",
+    "induction",
+    "firmware",
+    "update"
+   ],
+   "sources": [
+    {
+     "title": "Samsung range or wall oven error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003529/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-hot",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Hot",
+   "altCodes": [],
+   "title": "Oven too hot for that function",
+   "appliesTo": null,
+   "meaning": "The oven is too hot for the panel or the selected function (for example Self Clean). The oven light also does not work during very hot cycles such as Self Clean.",
+   "checks": [],
+   "steps": [
+    "Let the oven cool, then try again."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "hot",
+    "self clean",
+    "panel",
+    "buttons"
+   ],
+   "sources": [
+    {
+     "title": "Self Clean or other buttons do not light up or respond, or panel is locked on Samsung oven (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002418/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-loc",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Loc",
+   "altCodes": [
+    "LOC",
+    "padlock icon"
+   ],
+   "title": "Control Lock on",
+   "appliesTo": null,
+   "meaning": "Control Lock is on (padlock icon and/or Loc), so the panel ignores touches.",
+   "checks": [],
+   "steps": [
+    "Turn off Control Lock using the instructions printed on the panel or in the user manual."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lock",
+    "loc",
+    "control lock",
+    "child lock",
+    "buttons"
+   ],
+   "sources": [
+    {
+     "title": "Self Clean or other buttons do not light up or respond, or panel is locked on Samsung oven (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002418/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-not-cooking-well",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Oven doesn't cook well / temperature seems off",
+   "appliesTo": null,
+   "meaning": "Food cooks unevenly or the oven seems too hot or cool. Convection Auto Conversion lowers the entered temperature by 25 F. Oven thermometers are not reliable; the oven normally swings above and below the set point (about 330-370 F at a 350 F setting).",
+   "checks": [
+    "Rack position and cookware as the manual recommends (dark pans brown faster).",
+    "At least 1 inch of space around each item; no aluminum foil blocking airflow.",
+    "Door not opened often during cooking."
+   ],
+   "steps": [
+    "Calibrate the oven by up to 35 F hotter or cooler: Thermostat Adjustment in the Settings/Options menu, or hold two buttons (such as Broil and 1) until ADJ 0 shows (see the manual). A minus sign means cooler.",
+    "Test with a trusted recipe and adjust again as needed.",
+    "If it still does not cook right after calibration, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "uneven",
+    "burning",
+    "undercooked",
+    "temperature",
+    "thermometer",
+    "calibrate",
+    "too hot",
+    "too cold"
+   ],
+   "sources": [
+    {
+     "title": "Samsung oven temperature issues (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001298/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-no-heat",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Oven won't heat",
+   "appliesTo": null,
+   "meaning": "Display stays at 150 F (preheat starts at 150 F and rises once the oven is hotter).",
+   "checks": [
+    "Door not left open (the oven shuts off if it is open too long).",
+    "Not in Demo mode (tESt, tE 5t, d or D icon, or DEMO).",
+    "Gas ranges: if the oven won't light, light a cooktop burner and try again. Burners won't light = check house gas. Oven heats only with a burner lit = gas pressure too high (call the installer or gas company)."
+   ],
+   "steps": [
+    "Turn the breaker off 30 seconds and back on (a tripped breaker can look normal).",
+    "If the oven still won't heat (or gas oven won't heat even with a burner on), request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no heat",
+    "won't heat",
+    "not heating",
+    "cold oven",
+    "gas",
+    "igniter",
+    "150"
+   ],
+   "sources": [
+    {
+     "title": "Samsung oven temperature issues (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001298/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-slow-preheat",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Oven takes too long to preheat",
+   "appliesTo": null,
+   "meaning": "Preheat test: an empty oven at room temperature with one bare rack, set to 350 F, should beep within 20 minutes.",
+   "checks": [
+    "Run the test without opening the door; time the beep, don't use a thermometer.",
+    "Electric ranges need 240 V; lower voltage still works but preheats slower (no service needed for that)."
+   ],
+   "steps": [
+    "If it takes over 20 minutes to beep at 350 F with one rack, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "slow preheat",
+    "takes long",
+    "preheat",
+    "voltage"
+   ],
+   "sources": [
+    {
+     "title": "Samsung oven temperature issues (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10001298/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-door-wont-close",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Oven door won't close",
+   "appliesTo": null,
+   "meaning": "The door may have been reattached wrong, or the door latch is stuck in the locked position.",
+   "checks": [
+    "Racks (and any partition) pushed all the way in at the same position on both sides.",
+    "If the door was removed: reattached per the manual with hinges not left unlocked, extended or bent."
+   ],
+   "steps": [
+    "Reset a stuck latch: hold the door plunger switch (small button near the top of the door frame) in while pressing Child Lock for 3 seconds.",
+    "Press lightly on the latch for about 20 seconds until it moves back to the open position.",
+    "If the door still won't close, request service (physical damage is not covered by warranty)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "won't close",
+    "latch",
+    "hinge",
+    "stuck"
+   ],
+   "sources": [
+    {
+     "title": "Door will not close on Samsung oven (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007374/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-panel-problem",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Control panel blank, locked or not responding",
+   "appliesTo": null,
+   "meaning": "Wall oven displays go blank after a while with no use. Some buttons are unavailable during certain functions (Self Clean, Twin Cooking, probe).",
+   "checks": [
+    "Range or oven connected to power (review the installation guide if it never worked).",
+    "Function available: Self Clean and probe don't work with a partition in; Twin Cooking needs the partition; Self Clean won't run with the warming drawer or cooktop on or the probe in; a running Kitchen Timer must be cancelled (hold Off 3 seconds).",
+    "Panel not showing Hot or Loc / padlock.",
+    "Panel clean of grease and fingerprints."
+   ],
+   "steps": [
+    "Wipe the panel with a soft cloth.",
+    "Turn the breaker off 30-60 seconds, then back on.",
+    "If the panel still is blank, wrong or unresponsive, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "display",
+    "blank",
+    "panel",
+    "buttons",
+    "not responding",
+    "locked",
+    "self clean"
+   ],
+   "sources": [
+    {
+     "title": "Samsung range or wall oven panel is blank, blinking, or incorrect (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007329/"
+    },
+    {
+     "title": "Self Clean or other buttons do not light up or respond, or panel is locked on Samsung oven (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10002418/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-range-other-error-code",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Other range error code not listed",
+   "appliesTo": null,
+   "meaning": "Samsung lists only codes with user troubleshooting; all other codes use the same reset steps.",
+   "checks": [],
+   "steps": [
+    "Turn the range off and on with the Power button.",
+    "If the error returns, turn the circuit breaker off for 30 seconds, then back on.",
+    "If it returns again, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "code",
+    "err",
+    "fault"
+   ],
+   "sources": [
+    {
+     "title": "Samsung range or wall oven error codes (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10003529/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-microwave-c-d0-door-key",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "C-d0",
+   "altCodes": [
+    "C-d1",
+    "C-d2",
+    "E-36",
+    "E-47",
+    "Cd0",
+    "Cd1",
+    "Cd2",
+    "E36",
+    "E47"
+   ],
+   "title": "Door or key error",
+   "appliesTo": null,
+   "meaning": "Samsung code meanings: C-d0 = door or key error; C-d1 = door or key error; C-d2 = door or key error; E-36 = door open error; E-47 = door open error.",
+   "checks": [],
+   "steps": [
+    "Unplug the microwave or turn it off at the circuit breaker.",
+    "If the electronics got wet recently (a spill, or steam from the cooktop below), let it dry first; otherwise wait 60 seconds and turn it back on.",
+    "If the code returns, request service (Samsung says a returning code almost always needs service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "key",
+    "button",
+    "c-d0",
+    "cd0",
+    "e-36",
+    "e-47"
+   ],
+   "sources": [
+    {
+     "title": "What does the error code on my Samsung microwave mean? (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007495/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-microwave-se-key-short",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "-SE-",
+   "altCodes": [
+    "SE"
+   ],
+   "title": "Key short error",
+   "appliesTo": null,
+   "meaning": "Samsung code meanings: -SE- = key short error.",
+   "checks": [],
+   "steps": [
+    "Unplug the microwave or turn it off at the circuit breaker.",
+    "If the electronics got wet recently (a spill, or steam from the cooktop below), let it dry first; otherwise wait 60 seconds and turn it back on.",
+    "If the code returns, request service (Samsung says a returning code almost always needs service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "se",
+    "-se-",
+    "key",
+    "button",
+    "touch pad",
+    "keypad",
+    "beeping"
+   ],
+   "sources": [
+    {
+     "title": "What does the error code on my Samsung microwave mean? (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007495/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-microwave-c-10-cooking-sensors",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "C-10",
+   "altCodes": [
+    "C-11",
+    "C-12",
+    "C-70",
+    "C-71",
+    "C-72",
+    "E-11",
+    "E-12",
+    "E-13",
+    "E-14",
+    "E-31",
+    "E-32",
+    "E-41",
+    "E-42",
+    "E-43",
+    "E-44",
+    "E-61",
+    "E-62",
+    "E-63",
+    "E-71",
+    "E-72",
+    "C10",
+    "C11",
+    "C12",
+    "C70",
+    "C71",
+    "C72",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E31",
+    "E32",
+    "E41",
+    "E42",
+    "E43",
+    "E44",
+    "E61",
+    "E62",
+    "E63",
+    "E71",
+    "E72"
+   ],
+   "title": "Cooking sensor error (gas, easy/PH, humidity, steam)",
+   "appliesTo": null,
+   "meaning": "Samsung code meanings: C-10 = gas/easy/PH sensor error; C-11 = gas/easy/PH sensor error; C-12 = gas/easy/PH sensor error; C-70 = steam sensor error; C-71 = steam sensor error; C-72 = steam sensor error; E-11 = open gas sensor; E-12 = short gas sensor; E-13 = T1 max time gas sensor error; E-14 = dry up / no load gas sensor error; E-31 = open gas sensor; E-32 = short gas sensor; E-41 = open easy/PH sensor; E-42 = short easy/PH sensor; E-43 = T1 max time easy/PH sensor error; E-44 = dry up easy/PH sensor error; E-61 = open humidity sensor; E-62 = short humidity sensor; E-63 = T1 max time humidity sensor error; E-71 = steam sensor open; E-72 = steam sensor short.",
+   "checks": [],
+   "steps": [
+    "Unplug the microwave or turn it off at the circuit breaker.",
+    "If the electronics got wet recently (a spill, or steam from the cooktop below), let it dry first; otherwise wait 60 seconds and turn it back on.",
+    "If the code returns, request service (Samsung says a returning code almost always needs service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "sensor",
+    "gas sensor",
+    "humidity",
+    "steam",
+    "sensor cook",
+    "c-10",
+    "e-11",
+    "e-14",
+    "e-41",
+    "e-61"
+   ],
+   "sources": [
+    {
+     "title": "What does the error code on my Samsung microwave mean? (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007495/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-microwave-c-20-temperature",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "C-20",
+   "altCodes": [
+    "C-21",
+    "C-22",
+    "E-21",
+    "E-22",
+    "E-23",
+    "E-24",
+    "E-25",
+    "E-26",
+    "C20",
+    "C21",
+    "C22",
+    "E21",
+    "E22",
+    "E23",
+    "E24",
+    "E25",
+    "E26"
+   ],
+   "title": "Temperature sensor or temperature error",
+   "appliesTo": null,
+   "meaning": "Samsung code meanings: C-20 = temperature sensor error; C-21 = temperature sensor error; C-22 = temperature sensor error; E-21 = open temperature sensor; E-22 = short temperature sensor; E-23 = T1 max time error; E-24 = over temperature error; E-25 = micro cook abnormal temperature error; E-26 = temperature not over AD error.",
+   "checks": [],
+   "steps": [
+    "Unplug the microwave or turn it off at the circuit breaker.",
+    "If the electronics got wet recently (a spill, or steam from the cooktop below), let it dry first; otherwise wait 60 seconds and turn it back on.",
+    "If the code returns, request service (Samsung says a returning code almost always needs service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "temperature",
+    "sensor",
+    "overheat",
+    "c-20",
+    "e-21",
+    "e-24"
+   ],
+   "sources": [
+    {
+     "title": "What does the error code on my Samsung microwave mean? (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007495/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-microwave-c-f0-communication",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "C-F0",
+   "altCodes": [
+    "C-F1",
+    "C-F2",
+    "E-81",
+    "E-82",
+    "E-83",
+    "TE",
+    "CF0",
+    "CF1",
+    "CF2",
+    "E81",
+    "E82",
+    "E83"
+   ],
+   "title": "Communication error",
+   "appliesTo": null,
+   "meaning": "Samsung code meanings: C-F0 = communication error; C-F1 = communication error; C-F2 = communication error; E-81 = communication open error; E-82 = communication short error; E-83 = communication error; TE = touch communication error.",
+   "checks": [],
+   "steps": [
+    "Unplug the microwave or turn it off at the circuit breaker.",
+    "If the electronics got wet recently (a spill, or steam from the cooktop below), let it dry first; otherwise wait 60 seconds and turn it back on.",
+    "If the code returns, request service (Samsung says a returning code almost always needs service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "communication",
+    "control board",
+    "c-f0",
+    "e-81",
+    "te"
+   ],
+   "sources": [
+    {
+     "title": "What does the error code on my Samsung microwave mean? (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007495/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-microwave-c-a0-functional",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "C-A0",
+   "altCodes": [
+    "C-A1",
+    "C-A2",
+    "E-51",
+    "E-52",
+    "E-53",
+    "E-54",
+    "CA0",
+    "CA1",
+    "CA2",
+    "E51",
+    "E52",
+    "E53",
+    "E54"
+   ],
+   "title": "Functional or control memory error",
+   "appliesTo": null,
+   "meaning": "Samsung code meanings: C-A0 = functional error; C-A1 = functional error; C-A2 = functional error; E-51 = sense failure; E-52 = EEPROM short error; E-53 = read/write error; E-54 = zero error.",
+   "checks": [],
+   "steps": [
+    "Unplug the microwave or turn it off at the circuit breaker.",
+    "If the electronics got wet recently (a spill, or steam from the cooktop below), let it dry first; otherwise wait 60 seconds and turn it back on.",
+    "If the code returns, request service (Samsung says a returning code almost always needs service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "functional",
+    "eeprom",
+    "memory",
+    "control",
+    "c-a0",
+    "e-51",
+    "e-52"
+   ],
+   "sources": [
+    {
+     "title": "What does the error code on my Samsung microwave mean? (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007495/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-microwave-e-01-open-circuit",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "E-01",
+   "altCodes": [
+    "E-46",
+    "E-X1",
+    "E-X2",
+    "E-06",
+    "E-45",
+    "E01",
+    "E46",
+    "EX1",
+    "EX2",
+    "E06",
+    "E45"
+   ],
+   "title": "Open/short circuit or component error",
+   "appliesTo": null,
+   "meaning": "Samsung code meanings: E-01 = open error; E-46 = primary open error; E-X1 = additional open error; E-X2 = additional short error; E-06 = swing heater error; E-45 = cooling error.",
+   "checks": [],
+   "steps": [
+    "Unplug the microwave or turn it off at the circuit breaker.",
+    "If the electronics got wet recently (a spill, or steam from the cooktop below), let it dry first; otherwise wait 60 seconds and turn it back on.",
+    "If the code returns, request service (Samsung says a returning code almost always needs service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "open",
+    "short",
+    "heater",
+    "cooling",
+    "e-01",
+    "e-06",
+    "e-45",
+    "e-46"
+   ],
+   "sources": [
+    {
+     "title": "What does the error code on my Samsung microwave mean? (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007495/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-microwave-e-02-cook-time-over",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "E-02",
+   "altCodes": [
+    "E-03",
+    "E-04",
+    "E-05",
+    "E02",
+    "E03",
+    "E04",
+    "E05"
+   ],
+   "title": "Cooking time setting over limit",
+   "appliesTo": null,
+   "meaning": "Samsung code meanings: E-02 = cooking time setting over error (microwave); E-03 = cooking time setting over error (grill); E-04 = cooking time setting over error (convection); E-05 = cooking time setting over error (combination).",
+   "checks": [],
+   "steps": [
+    "Unplug the microwave or turn it off at the circuit breaker.",
+    "If the electronics got wet recently (a spill, or steam from the cooktop below), let it dry first; otherwise wait 60 seconds and turn it back on.",
+    "If the code returns, request service (Samsung says a returning code almost always needs service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "cook time",
+    "timer",
+    "time over",
+    "e-02",
+    "e-03",
+    "e-04",
+    "e-05"
+   ],
+   "sources": [
+    {
+     "title": "What does the error code on my Samsung microwave mean? (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007495/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-microwave-e-33-weight",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "E-33",
+   "altCodes": [
+    "E-34",
+    "E-35",
+    "E33",
+    "E34",
+    "E35"
+   ],
+   "title": "Weight sensing error",
+   "appliesTo": null,
+   "meaning": "Samsung code meanings: E-33 = under weight error; E-34 = over weight error; E-35 = invalid weight error.",
+   "checks": [],
+   "steps": [
+    "Unplug the microwave or turn it off at the circuit breaker.",
+    "If the electronics got wet recently (a spill, or steam from the cooktop below), let it dry first; otherwise wait 60 seconds and turn it back on.",
+    "If the code returns, request service (Samsung says a returning code almost always needs service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "weight",
+    "defrost",
+    "e-33",
+    "e-34",
+    "e-35"
+   ],
+   "sources": [
+    {
+     "title": "What does the error code on my Samsung microwave mean? (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007495/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-microwave-no-heat",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Microwave runs but does not heat",
+   "appliesTo": null,
+   "meaning": "Often a setting or installation issue: Demo mode, Kitchen Timer used by mistake, a door not fully closed, or poor venting clearance. Sensor and Auto Cook results vary; if food gets warm, no service is needed.",
+   "checks": [
+    "Demo mode: set a time and start; in Demo mode the timer counts down much faster and the magnetron does not run.",
+    "Kitchen Timer was not used instead of a cook cycle.",
+    "Door closes completely; wipe the door and frame with a damp cloth to remove debris.",
+    "Clearance on left, right, top and back meets the user manual (over-the-range models must be vented per the installation manual)."
+   ],
+   "steps": [
+    "Turn off Demo mode: on models with Options or My Settings, set option 6 to 2; otherwise see the user manual.",
+    "If it counts down fast and does not heat but the manual has no Demo mode, request service.",
+    "For very small amounts of food, a larger quantity can cook better.",
+    "If it still does not heat, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no heat",
+    "not heating",
+    "cold food",
+    "demo",
+    "magnetron",
+    "won't heat"
+   ],
+   "sources": [
+    {
+     "title": "Samsung microwave does not heat (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007304/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-microwave-wont-turn-on",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Microwave won't turn on or shuts off by itself",
+   "appliesTo": null,
+   "meaning": "It may have overheated after long use; let it cool 30 minutes and try again. A dim interior light seen through the tinted door can make it look off.",
+   "checks": [
+    "Interior light comes on when the door opens (if not, with power present, replace the bulb per the manual).",
+    "Breaker not tripped; outlet works with another device.",
+    "No extension cord, GFI outlet or surge protector (Samsung does not recommend them).",
+    "Cord and plug free of cracks, fraying or chafing."
+   ],
+   "steps": [
+    "If the breaker trips even with the microwave unplugged, it is house wiring: call an electrician.",
+    "If the cord is damaged, or the breaker only trips with the microwave plugged in, request service."
+   ],
+   "parts": [
+    {
+     "name": "Interior light bulb",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical repairs should only be done by a licensed electrician."
+   ],
+   "keywords": [
+    "won't turn on",
+    "dead",
+    "no power",
+    "shuts off",
+    "turns off",
+    "overheated",
+    "breaker"
+   ],
+   "sources": [
+    {
+     "title": "Samsung microwave will not turn on or turns off by itself (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007189/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "samsung-microwave-weak-vent-fan",
+   "brands": [
+    "samsung"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Over-the-range vent fan seems weak",
+   "appliesTo": "Over-the-range models.",
+   "meaning": "The vent fan clears smoke and steam and turns on by itself if the microwave gets too hot. It may not feel strong even when working.",
+   "checks": [
+    "Run the fan on every speed; if each speed is clearly different and the sound is normal, no service is needed."
+   ],
+   "steps": [
+    "If the fan acts the same on all speeds or makes an abnormal noise, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "vent fan",
+    "fan",
+    "weak",
+    "exhaust",
+    "hood",
+    "noise"
+   ],
+   "sources": [
+    {
+     "title": "Vent fan is weak on over-the-range Samsung microwave (Samsung US support)",
+     "url": "https://www.samsung.com/us/support/troubleshoot/TSG10007256/"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+2026-11-29 20:10 | https://www.whirlpool.com/services/manuals.html | HTTP 403 to curl (bot block); opened instead in built-in browser
+2026-11-29 20:10 | https://www.whirlpool.com/content/dam/global/documents/201701/owners-manual-W10903644-RevA.pdf | HTTP 403 to curl (bot block); owner's-manual PDFs on whirlpool.com not used
+2026-11-29 20:12 | https://www.whirlpool.com/services/manuals.html | WebFetch: no response in 60 s
+2026-11-29 20:13 | https://www.maytag.com/services/manuals.html | WebFetch: no response in 60 s; opened instead in built-in browser
+2026-11-29 20:25 | https://www.kitchenaid.com/owners/manuals.html | HTTP 404
+2026-11-29 20:25 | https://www.kitchenaid.com/results.html?term=KDTM404KPS&tab=clp&clp=KDTM404KPS | HTTP 404 (searchresult.html works instead)
+2026-11-29 20:25 | https://www.kitchenaid.com/major-appliances/accessories.html | HTTP 404
+2026-11-29 20:28 | https://www.amana.com/services/manuals.html | HTTP 404
+2026-11-29 20:28 | https://www.amana.com/results.html?term=NTW4516FW&tab=clp&clp=NTW4516FW | HTTP 404 (search-results.html works instead)
+2026-11-29 20:32 | https://www.jennair.com/services/manuals.html | HTTP 404
+2026-11-29 20:33 | https://www.jennair.com/owners.html | HTTP 404
+2026-11-29 20:34 | https://www.jennair.com/results.html?term=JDB9600CWS&tab=clp&clp=JDB9600CWS | redirects to home page; no JennAir manuals URL template confirmed
+2026-11-29 20:36 | https://producthelp.jennair.com/Product_Lookup | not an owner manual lookup (internal tool page); not used

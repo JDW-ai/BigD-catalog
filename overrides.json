@@ -1,0 +1,8 @@
+{
+  "_why": {
+    "lg.serialDecode": "Only official source found is LG's product-code page in its vacuum section; not clearly about appliances, so left out (accuracy rule)."
+  },
+  "dropBrandFields": {
+    "lg": ["serialDecode"]
+  }
+}

@@ -1,0 +1,4927 @@
+{
+ "group": "trane",
+ "brands": [
+  {
+   "id": "trane",
+   "name": "Trane",
+   "family": "trane",
+   "aliases": [
+    "Trane Residential"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "trane.com",
+    "tranetechnologies.com",
+    "live-trane-headless-cms.pantheonsite.io"
+   ],
+   "manualsUrl": "https://www.trane.com/residential/en/resources/owners-guides/",
+   "manualsUrlTemplate": null,
+   "partsUrl": "https://www.trane.com/residential/en/dealer-locator/",
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  },
+  {
+   "id": "american_standard",
+   "name": "American Standard",
+   "family": "trane",
+   "aliases": [
+    "American Standard Heating & Air Conditioning",
+    "American Standard Air"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "americanstandardair.com",
+    "tranetechnologies.com",
+    "live-asa-headless-cms.pantheonsite.io"
+   ],
+   "manualsUrl": "https://www.americanstandardair.com/resources/owners-support/",
+   "manualsUrlTemplate": null,
+   "partsUrl": "https://www.americanstandardair.com/find-a-dealer/",
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "trane-furnace-e01",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E01",
+   "altCodes": [
+    "E1",
+    "01"
+   ],
+   "title": "Internal control board failure",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only; also S8V2 (same code and checks in FNR-SVX003A-EN); also S9V2-VS (same code and checks in FNR-SVX001D-EN).",
+   "meaning": "The integrated furnace control (IFC) has an internal failure (loss of IRQ or other internal error).",
+   "checks": [
+    "Read stored codes: press Menu until L6F (last 6 faults) shows, then press Option."
+   ],
+   "steps": [
+    "Replace the IFC."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "board",
+    "control",
+    "internal",
+    "ifc"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX001D-EN, S9V2-VS two-stage condensing variable speed furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX001D-EN_11212026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e2-1",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E2.1",
+   "altCodes": [
+    "E21",
+    "2.1"
+   ],
+   "title": "Ignition retries exceeded - flame never sensed",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only.",
+   "meaning": "Three ignition tries in one call for heat failed and flame was never sensed. The furnace locks out for one hour.",
+   "checks": [
+    "Turn on all gas appliances, then with furnace power off connect a manometer to the inlet pressure tap; inlet pressure must not be above 13.8 in. WC or below the nameplate minimum.",
+    "Restore power, connect the manometer to the manifold tap and call for 1st-stage heat. If there is no gas pressure, check the gas valve switch is ON, that the valve gets voltage, and for debris in the valve.",
+    "If gas flows but does not light, check burner alignment, dirty burners and low manifold pressure.",
+    "All burners must light within 4 seconds; if not, check and correct the igniter position.",
+    "Manifold pressure should be about 1.7 in. WC natural gas / 6.0 in. WC LP (two-stage, 1st stage); single-stage S8X1, S9X1, S9B1 about 3.5 in. WC natural gas / 10 in. WC LP.",
+    "Measure flame current across the two IFC pads marked FP with a meter on DC volts (1 VDC = 1 microamp); typical is 0.75-3.0 microamps. If below 0.5 microamp, check for a dirty sensor, dirty burners, poor ground, sensor location and wire connections."
+   ],
+   "steps": [
+    "Correct inlet or manifold gas pressure as needed, then check operation."
+   ],
+   "parts": [
+    {
+     "name": "Flame sensor",
+     "number": null
+    },
+    {
+     "name": "Igniter",
+     "number": null
+    },
+    {
+     "name": "Gas valve",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death.",
+    "Turn off electrical power before connecting a manometer or opening the gas train; gas pressure work is for qualified technicians."
+   ],
+   "keywords": [
+    "ignition",
+    "lockout",
+    "no heat",
+    "flame",
+    "igniter",
+    "gas"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e2-2",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E2.2",
+   "altCodes": [
+    "E22",
+    "2.2"
+   ],
+   "title": "Flame recycles exceeded - flame lost",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only.",
+   "meaning": "Flame was sensed and then lost 10 times in one call for heat. The furnace locks out for one hour.",
+   "checks": [
+    "Turn on all gas appliances, connect a manometer to the manifold tap and call for 1st-stage heat.",
+    "Measure flame current across the two IFC pads marked FP with a meter on DC volts (1 VDC = 1 microamp); typical is 0.75-3.0 microamps. If not above 0.75 microamp, check for a dirty sensor, dirty burners, poor ground, sensor location and wire connections.",
+    "Manifold pressure should be about 1.7 in. WC natural gas / 6.0 in. WC LP (two-stage, 1st stage); single-stage S8X1, S9X1, S9B1 about 3.5 in. WC natural gas / 10 in. WC LP.",
+    "Check that minimum manifold and inlet gas pressure hold while running; correct the incoming gas supply pressure if inlet pressure drops.",
+    "Other causes the source lists: blower door, wind gusts, power interruptions."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Flame sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death.",
+    "Turn off electrical power before connecting a manometer or opening the gas train; gas pressure work is for qualified technicians."
+   ],
+   "keywords": [
+    "flame",
+    "lost",
+    "lockout",
+    "recycle",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e2-3",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E2.3",
+   "altCodes": [
+    "E23",
+    "2.3"
+   ],
+   "title": "1st-stage gas valve not powered when it should be",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only; also S9V2-VS (same code and checks in FNR-SVX001D-EN).",
+   "meaning": "The IFC did not sense 24 VAC on the 1st-stage gas valve output (MVL) when it should have, 10 times in the same call for heat.",
+   "checks": [
+    "Read stored codes: press Menu until L6F (last 6 faults) shows, then press Option."
+   ],
+   "steps": [
+    "Replace the IFC."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "gas valve",
+    "mvl",
+    "board"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX001D-EN, S9V2-VS two-stage condensing variable speed furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX001D-EN_11212026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e3-1",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E3.1",
+   "altCodes": [
+    "E31",
+    "3.1"
+   ],
+   "title": "Pressure switch 1 (PS1) shorted / stuck closed",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only.",
+   "meaning": "PS1 is closed when it should be open. The source notes the pressure switch itself is usually not the problem.",
+   "checks": [
+    "Verify pressure switch wiring and hose routing are correct.",
+    "Power off, remove the orange wire from PS1 and measure across the switch: 0 ohms (closed) means replace the pressure switch; open means verify wiring, then replace the IFC."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Pressure switch",
+     "number": null
+    },
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "pressure switch",
+    "inducer",
+    "shorted",
+    "closed"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e3-2",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E3.2",
+   "altCodes": [
+    "E32",
+    "3.2"
+   ],
+   "title": "Pressure switch 1 (PS1) open",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only.",
+   "meaning": "PS1 is open when it should be closed. Wind gusts can occasionally cause it; on S8X2 the IFC will try to close both switches and run on 2nd stage during such an event.",
+   "checks": [
+    "Verify pressure switch wiring and hose routing are correct.",
+    "Call for 1st-stage heat and check the inducer runs. If it does not, check for about 120 VAC at the inducer motor within 60 seconds of the W1 call: present means replace the inducer assembly, absent means replace the IFC.",
+    "If the inducer runs, measure across PS1 (orange to yellow): 24 V means the switch is open.",
+    "Measure the pressure: if it is greater than the switch label value, replace the pressure switch; if lower, check the switch hoses are connected and the flue piping is not blocked."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Pressure switch",
+     "number": null
+    },
+    {
+     "name": "Inducer assembly",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "pressure switch",
+    "inducer",
+    "vent",
+    "flue",
+    "open"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e3-3",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E3.3",
+   "altCodes": [
+    "E33",
+    "3.3"
+   ],
+   "title": "Pressure switch 2 (PS2) shorted - two-stage only",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only.",
+   "meaning": "PS2 (2nd stage) is closed when it should be open. Applies to two-stage S8X2/S9X2. The switch itself is usually not the problem.",
+   "checks": [
+    "Verify pressure switch wiring and hose routing are correct.",
+    "Power off, remove the brown wire from PS2 and measure across the switch: 0 ohms means replace the pressure switch; open means verify wiring, then replace the IFC."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "pressure switch",
+    "second stage",
+    "shorted"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e3-4",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E3.4",
+   "altCodes": [
+    "E34",
+    "3.4"
+   ],
+   "title": "Pressure switch 2 (PS2) open - two-stage only",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only.",
+   "meaning": "PS2 (2nd stage) is open when it should be closed. Applies to two-stage S8X2/S9X2; the furnace keeps running on 1st stage.",
+   "checks": [
+    "Verify pressure switch wiring and hose routing are correct.",
+    "Call for 2nd-stage heat. 1st stage must work first; make sure the inter-stage delay is not running.",
+    "Check for about 120 VAC from BK to WH at the inducer motor; per the source flowchart no voltage points to the IFC.",
+    "Measure across PS2 (brown to yellow): 24 V means the switch is open. If measured pressure is greater than the switch label, replace the switch; otherwise check hose routing and the flue for blockage."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Pressure switch",
+     "number": null
+    },
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "pressure switch",
+    "second stage",
+    "high fire",
+    "open"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e04",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E04",
+   "altCodes": [
+    "E4",
+    "4.0",
+    "04"
+   ],
+   "title": "Open limit (main limit, rollout or reverse airflow switch)",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only.",
+   "meaning": "A safety limit opened because of abnormally high temperature: the main thermal limit, a flame rollout switch, or a reverse airflow switch.",
+   "checks": [
+    "Check filters and blower wheel are clean, and that the blower motor runs.",
+    "Check whether either flame rollout switch is tripped (see rollout checks below).",
+    "Check external static pressure is not above the nameplate value and the temperature rise is within the nameplate range.",
+    "Check return air temperature is not above 80 F and there is no loose insulation or other object in the airstream.",
+    "Check manifold gas pressure is within specification.",
+    "If the temperature at the limit is above its setting, replace the high limit switch (measure within 1/4 inch of the limit disc).",
+    "Reverse flow switch: if the motor does not run the whole heating cycle, or the temperature at the switch is too high, increase the blower off delay or replace the switch.",
+    "Rollout: check the flue is not restricted; remove, clean and reinstall burners and press the red reset on both rollout switches; check burner alignment, that all burners light within 5 seconds and flames go straight into the heat exchanger. If flames change when the blower starts, the source says replace the heat exchanger."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "High limit switch",
+     "number": null
+    },
+    {
+     "name": "Flame rollout switch",
+     "number": null
+    },
+    {
+     "name": "Reverse airflow switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death.",
+    "Never leave limit or safety switches jumpered; jumpers are for troubleshooting only."
+   ],
+   "keywords": [
+    "limit",
+    "overheat",
+    "rollout",
+    "airflow",
+    "filter",
+    "high temperature"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e05",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E05",
+   "altCodes": [
+    "E5",
+    "05"
+   ],
+   "title": "Flame sensed when it should not be",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only.",
+   "meaning": "The control senses flame when the gas valve should be closed.",
+   "checks": [
+    "With power off and the gas supply off, remove the gas valve and look for moisture or debris in the inlet screen; if found, inspect the gas supply for leaks and have the gas supplier check gas quality.",
+    "Check a drip leg is installed on the inlet gas piping per the installation instructions and the National Fuel Gas Code; install one if missing."
+   ],
+   "steps": [
+    "Install a new gas valve using a backup wrench, then check operation."
+   ],
+   "parts": [
+    {
+     "name": "Gas valve",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death.",
+    "Turn off electrical power before connecting a manometer or opening the gas train; gas pressure work is for qualified technicians."
+   ],
+   "keywords": [
+    "flame",
+    "gas valve",
+    "leaking",
+    "stays lit"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e6-1",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E6.1",
+   "altCodes": [
+    "E61",
+    "6.1"
+   ],
+   "title": "Reversed polarity on 120 V supply",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only.",
+   "meaning": "The incoming 120 VAC line and neutral are reversed.",
+   "checks": [
+    "Measure between the incoming white (neutral) wire and green earth ground; about 120 VAC there means polarity is reversed.",
+    "Correct any neutral or ground problem; the furnace must be on a dedicated circuit."
+   ],
+   "steps": [
+    "With power off, reverse the incoming 120 VAC leads to the furnace wiring, restore power and check operation."
+   ],
+   "parts": [],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death.",
+    "Electrical shock hazard: disconnect power before changing wiring."
+   ],
+   "keywords": [
+    "polarity",
+    "wiring",
+    "power",
+    "neutral"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e6-2",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E6.2",
+   "altCodes": [
+    "E62",
+    "6.2"
+   ],
+   "title": "Bad ground",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only.",
+   "meaning": "The incoming or chassis ground connection is not sensed.",
+   "checks": [
+    "Measure from the incoming black wire to chassis ground at the burner box; if it is not about 120 VAC, correct the earth ground.",
+    "If it reads about 120 VAC, turn power off and check every ground connection inside the furnace for continuity."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death.",
+    "Electrical shock hazard: disconnect power before working on wiring."
+   ],
+   "keywords": [
+    "ground",
+    "grounding",
+    "wiring"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e6-3",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E6.3",
+   "altCodes": [
+    "E63",
+    "6.3"
+   ],
+   "title": "Igniter circuit fault",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only; also S8V2 (same code and checks in FNR-SVX003A-EN).",
+   "meaning": "The IFC sensed the igniter relay stuck closed, or the igniter circuit is open or shorted.",
+   "checks": [
+    "Call for 1st-stage heat. If the igniter glows, the igniter is good and the IFC igniter relay has failed - replace the IFC.",
+    "If it does not glow, check for 120 VAC between IGN-H and IGN-N on the IFC; no voltage means replace the IFC.",
+    "If voltage is present, check the igniter harness and connectors, then power off, unplug the igniter and measure it: 37-70 ohms at about 75 F is good; otherwise replace the igniter."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Igniter",
+     "number": null
+    },
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "igniter",
+    "ignitor",
+    "no glow",
+    "ignition"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e7-1",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E7.1",
+   "altCodes": [
+    "E07",
+    "E71",
+    "7.1"
+   ],
+   "title": "Gas valve powered when it should be off",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only; also S8V2 (same code and checks in FNR-SVX003A-EN).",
+   "meaning": "24 V is present on the 1st-stage gas valve (MVL) circuit when it should not be.",
+   "checks": [
+    "Set the thermostat to OFF and measure from the red lead at the gas valve to chassis ground: 24 VAC there means correct the wiring; no voltage means replace the IFC."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death.",
+    "Turn off electrical power before connecting a manometer or opening the gas train; gas pressure work is for qualified technicians."
+   ],
+   "keywords": [
+    "gas valve",
+    "wiring",
+    "mvl"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e08",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E08",
+   "altCodes": [
+    "E8",
+    "08"
+   ],
+   "title": "Low flame current",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only; also S8V2 (same code and checks in FNR-SVX003A-EN).",
+   "meaning": "Flame current is low (under 0.5 microamp DC) but still strong enough to run.",
+   "checks": [
+    "Measure flame current across the two IFC pads marked FP with a meter on DC volts (1 VDC = 1 microamp); typical is 0.75-3.0 microamps.",
+    "Confirm the flame sensor is located correctly and burner flames go into the heat exchanger in a tight pattern.",
+    "If flame current stays below 0.5 microamp, replace the flame sensor; if not, check wiring and connections."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Flame sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "flame sensor",
+    "flame current",
+    "weak flame",
+    "microamp"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e11",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E11",
+   "altCodes": [
+    "11"
+   ],
+   "title": "Gas valve relay fault",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only; also S8V2 (same code and checks in FNR-SVX003A-EN).",
+   "meaning": "The IFC detected a failure of its internal gas valve relays (for example 1st-stage valve not powered when it should be, or a relay stuck closed; 2nd-stage relay faults on two-stage models).",
+   "checks": [
+    "Verify all wiring."
+   ],
+   "steps": [
+    "Replace the IFC."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "gas valve",
+    "relay",
+    "board"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e12",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E12",
+   "altCodes": [
+    "12"
+   ],
+   "title": "Open 5 A control fuse",
+   "appliesTo": "Trane / American Standard S-Series gas furnaces with 7-segment LED integrated furnace control (IFC): S8X1, S8X2, S8B1, S9X1, S9X2, S9B1. 2nd-stage items apply to two-stage S8X2/S9X2 only; also S8V2 (same code and checks in FNR-SVX003A-EN); also S9V2-VS (same code and checks in FNR-SVX001D-EN).",
+   "meaning": "The 5 amp fuse on the IFC is open or missing.",
+   "checks": [
+    "Check the fuse is fully seated in its holder, then replace it if blown.",
+    "With accessories off, start the unit and measure current on the transformer 24 VAC red wire; it must be under 5 A, otherwise correct a short in field or unit low-voltage wiring.",
+    "Turn on each accessory and measure again; correct the wiring of any accessory that pushes the draw past the fuse rating.",
+    "If the fault remains after these checks, the source flowchart ends at replacing the IFC."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "5 A fuse",
+     "number": null
+    },
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "fuse",
+    "24v",
+    "low voltage",
+    "short"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX008A-EN, S8X1/S8X2 gas furnaces (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX008A-EN_10312026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard Installer's Guide 18-CE09D1-1E-EN, S8B1 gas furnaces (2020)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/18-CE09D1-1E-EN_05062020.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX001D-EN, S9V2-VS two-stage condensing variable speed furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX001D-EN_11212026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e09",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E09",
+   "altCodes": [
+    "E9",
+    "09"
+   ],
+   "title": "Inducer limit or condensate pressure switch open",
+   "appliesTo": "Trane / American Standard condensing furnaces S9X1, S9X2, S9B1 (7-segment IFC); also S9V2-VS (same code and checks in FNR-SVX001D-EN).",
+   "meaning": "The condensate pressure switch opened because condensate is not draining freely, or the inducer limit opened - normally from improper installation or application of the venting.",
+   "checks": [
+    "Call for heat and measure across the condensate pressure switch; 24 VAC across it (open) means fix the condensate drain system.",
+    "Measure across the inducer limit switch; if open, let it cool and verify the vent pipes and terminations are within allowable lengths and clear of obstructions.",
+    "If the inducer limit stays open when cool, replace it. Other causes the source lists: wrong limit switch installed, inducer malfunction, heat exchanger malfunction.",
+    "If neither switch is open, replace the IFC."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Condensate pressure switch",
+     "number": null
+    },
+    {
+     "name": "Inducer limit switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "condensate",
+    "drain",
+    "inducer limit",
+    "vent",
+    "water"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    },
+    {
+     "title": "Trane/American Standard IOM FNR-SVX001D-EN, S9V2-VS two-stage condensing variable speed furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX001D-EN_11212026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e14",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E14",
+   "altCodes": [
+    "E18",
+    "E14/E18"
+   ],
+   "title": "E14 or E18 shown at first start-up (S9X2)",
+   "appliesTo": "Trane / American Standard S9X2 two-stage condensing furnaces only (7-segment IFC).",
+   "meaning": "The source says E14/E18 have been reported on S9X2 furnaces at initial start-up and are not valid errors.",
+   "checks": [
+    "Cycle power to the furnace and see if the code clears."
+   ],
+   "steps": [
+    "If the code clears, no further action is needed; if it does not, replace the IFC."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "startup",
+    "start-up",
+    "new install"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX002C-EN, S9X1/S9X2/S9B1 condensing furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX002C-EN_11212026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-no-heat-blower-off",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "No heat - blower does not run",
+   "appliesTo": "Trane and American Standard gas furnaces (homeowner checks from the shared owner's information)",
+   "meaning": "The furnace does not heat and the blower does not start. The owner's guide lists simple causes to check before calling for service.",
+   "checks": [
+    "Thermostat set correctly (heat mode, set above room temperature).",
+    "Fuse blown or circuit breaker tripped - replace or reset, or call a servicer.",
+    "Most controls reset automatically and will recycle; if the unit still does not run, call a servicer.",
+    "Burner does not ignite - call a servicer.",
+    "Main gas line turned off - have the gas company check.",
+    "Blower door removed or ajar - close it securely; the door switch cuts power to the blower and gas valve.",
+    "Lockout - switch power on-off-on-off twice within 30 seconds to reset."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "If you smell gas: do not light any appliance, do not touch electrical switches or use a phone in the building, leave and call the gas supplier from a neighbor's phone (or the fire department).",
+    "Never remove furnace panels while it is running; the unit must not be run with the blower door off or ajar."
+   ],
+   "keywords": [
+    "no heat",
+    "blower",
+    "won't start",
+    "not turning on",
+    "lockout",
+    "cold"
+   ],
+   "sources": [
+    {
+     "title": "Gas Heating Systems Owner's Information 32-5083-1C-EN (trane.com owner's manuals)",
+     "url": "https://live-trane-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5083-1C-EN_05212024.pdf"
+    },
+    {
+     "title": "Gas Heating Systems Owner's Information 32-5083-1C-EN (americanstandardair.com owner support)",
+     "url": "https://live-asa-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5083-1C-EN_05212024.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-blower-runs-low-heat",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Not enough heat - blower runs all the time",
+   "appliesTo": "Trane and American Standard gas furnaces (homeowner checks from the shared owner's information)",
+   "meaning": "Heat output is low while the blower runs continuously.",
+   "checks": [
+    "Dirty air filters - clean or replace them (same size and type, arrows toward airflow).",
+    "Supply or return registers blocked - open them and remove anything blocking the air."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Never run the furnace with the filters removed."
+   ],
+   "keywords": [
+    "low heat",
+    "blower",
+    "filter",
+    "registers",
+    "not warm"
+   ],
+   "sources": [
+    {
+     "title": "Gas Heating Systems Owner's Information 32-5083-1C-EN (trane.com owner's manuals)",
+     "url": "https://live-trane-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5083-1C-EN_05212024.pdf"
+    },
+    {
+     "title": "Gas Heating Systems Owner's Information 32-5083-1C-EN (americanstandardair.com owner support)",
+     "url": "https://live-asa-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5083-1C-EN_05212024.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-no-heat-inducer-runs",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "No heat - vent (inducer) motor runs",
+   "appliesTo": "Trane and American Standard gas furnaces (homeowner checks from the shared owner's information)",
+   "meaning": "The vent motor runs but the furnace does not heat.",
+   "checks": [
+    "Condensate drain restricted or plugged - call a servicer.",
+    "Combustion venting restricted or plugged - make sure the vent terminals outside are not blocked (snow, debris)."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Carbon monoxide hazard: keep vent and air intake terminals clear in all seasons and openings around them sealed."
+   ],
+   "keywords": [
+    "no heat",
+    "vent",
+    "inducer",
+    "condensate",
+    "drain",
+    "blocked"
+   ],
+   "sources": [
+    {
+     "title": "Gas Heating Systems Owner's Information 32-5083-1C-EN (trane.com owner's manuals)",
+     "url": "https://live-trane-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5083-1C-EN_05212024.pdf"
+    },
+    {
+     "title": "Gas Heating Systems Owner's Information 32-5083-1C-EN (americanstandardair.com owner support)",
+     "url": "https://live-asa-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5083-1C-EN_05212024.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-cycling-on-limit",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Furnace turns on and off (cycling on limit)",
+   "appliesTo": "Trane and American Standard gas furnaces (homeowner checks from the shared owner's information)",
+   "meaning": "The furnace has an automatic-reset high limit. With poor airflow the unit can cycle on and off as the limit trips and resets.",
+   "checks": [
+    "Inadequate airflow is the cause the source gives - check filters and that registers are open.",
+    "If you suspect the unit is cycling on its limit control, contact a qualified service technician right away."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "If the furnace overheats or the gas will not shut off, shut off the manual gas valve to the furnace before shutting off the electrical supply."
+   ],
+   "keywords": [
+    "short cycling",
+    "cycling",
+    "overheating",
+    "limit",
+    "turns off"
+   ],
+   "sources": [
+    {
+     "title": "Gas Heating Systems Owner's Information 32-5083-1C-EN (trane.com owner's manuals)",
+     "url": "https://live-trane-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5083-1C-EN_05212024.pdf"
+    },
+    {
+     "title": "Gas Heating Systems Owner's Information 32-5083-1C-EN (americanstandardair.com owner support)",
+     "url": "https://live-asa-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5083-1C-EN_05212024.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-light-blinking",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Furnace light blinking",
+   "appliesTo": "Trane gas furnaces (general homeowner guidance, not model-specific)",
+   "meaning": "Many furnaces show status with a light. Slow green blinking can mean no call for heat and faster steady green blinking active heating; red blinking generally signals a problem. Possible causes include lockout, ignition failure, high limit, pressure switch, gas valve, heat exchanger or control board.",
+   "checks": [
+    "Note the light color, blink pattern and any letter/number code shown.",
+    "Check the air filter (standard filters about every 30-90 days).",
+    "Give the light pattern or code and the furnace brand and model to the dealer when booking a repair."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Do not take the front panel off while the furnace runs; some units have a door switch that cuts power and gas.",
+    "Electrical, hazardous gas and explosion risks - do not attempt the repair yourself; self-repair can void the warranty."
+   ],
+   "keywords": [
+    "blinking",
+    "flashing",
+    "light",
+    "led",
+    "code",
+    "red light",
+    "green light"
+   ],
+   "sources": [
+    {
+     "title": "Trane HVAC troubleshooting: furnace light blinking",
+     "url": "https://www.trane.com/residential/en/resources/troubleshooting/gas-furnaces/furnace-light-blinking/"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-weak-heat-cool",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Not enough cooling or heating",
+   "appliesTo": "Trane and American Standard split-system air conditioners, heat pumps and air handlers (shared owner's guide)",
+   "meaning": "The system runs but does not cool or heat enough.",
+   "checks": [
+    "Dirty filters - clean or replace (disposable filters monthly, more often in heavy-use seasons).",
+    "Air not circulating - check supply registers and return grilles are not blocked.",
+    "Outdoor coil blocked - clear leaves and debris; keep shrubs and stored items away and clear snow from around the unit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect power to both the indoor and outdoor units before removing any access panel; there may be more than one disconnect. Electric shock can cause injury or death.",
+    "Repairs beyond simple maintenance need a trained service technician; do-it-yourself repairs on an in-warranty unit may void the warranty."
+   ],
+   "keywords": [
+    "not cooling",
+    "not heating",
+    "weak",
+    "warm air",
+    "filter",
+    "coil",
+    "airflow"
+   ],
+   "sources": [
+    {
+     "title": "Air Handlers, Heat Pumps and Air Conditioners Owner's Guide 32-5084-1B-EN (trane.com owner's manuals)",
+     "url": "https://live-trane-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5084-1B-EN_05212024.pdf"
+    },
+    {
+     "title": "Air Handlers, Heat Pumps and Air Conditioners Owner's Guide 32-5084-1B-EN (americanstandardair.com owner support)",
+     "url": "https://live-asa-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5084-1B-EN_05212024.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-wont-run",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "System does not run at all",
+   "appliesTo": "Trane and American Standard split-system air conditioners, heat pumps and air handlers (shared owner's guide)",
+   "meaning": "Neither the indoor nor outdoor unit starts.",
+   "checks": [
+    "Power off - make sure the main switch is ON.",
+    "Circuit breaker tripped or fuse burned out - reset the breaker or replace the fuse.",
+    "Thermostat not set right - check and adjust the setting."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect power to both the indoor and outdoor units before removing any access panel; there may be more than one disconnect. Electric shock can cause injury or death.",
+    "Repairs beyond simple maintenance need a trained service technician; do-it-yourself repairs on an in-warranty unit may void the warranty."
+   ],
+   "keywords": [
+    "won't turn on",
+    "not running",
+    "dead",
+    "no power",
+    "breaker",
+    "thermostat"
+   ],
+   "sources": [
+    {
+     "title": "Air Handlers, Heat Pumps and Air Conditioners Owner's Guide 32-5084-1B-EN (trane.com owner's manuals)",
+     "url": "https://live-trane-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5084-1B-EN_05212024.pdf"
+    },
+    {
+     "title": "Air Handlers, Heat Pumps and Air Conditioners Owner's Guide 32-5084-1B-EN (americanstandardair.com owner support)",
+     "url": "https://live-asa-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5084-1B-EN_05212024.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-blower-not-running",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "No heating or cooling - indoor blower does not run",
+   "appliesTo": "Trane and American Standard split-system air conditioners, heat pumps and air handlers (shared owner's guide)",
+   "meaning": "The indoor blower does not operate.",
+   "checks": [
+    "Blower door removed or ajar - close it securely to restore power to the blower."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect power to both the indoor and outdoor units before removing any access panel; there may be more than one disconnect. Electric shock can cause injury or death.",
+    "Repairs beyond simple maintenance need a trained service technician; do-it-yourself repairs on an in-warranty unit may void the warranty."
+   ],
+   "keywords": [
+    "blower",
+    "fan not running",
+    "no air",
+    "door switch"
+   ],
+   "sources": [
+    {
+     "title": "Air Handlers, Heat Pumps and Air Conditioners Owner's Guide 32-5084-1B-EN (trane.com owner's manuals)",
+     "url": "https://live-trane-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5084-1B-EN_05212024.pdf"
+    },
+    {
+     "title": "Air Handlers, Heat Pumps and Air Conditioners Owner's Guide 32-5084-1B-EN (americanstandardair.com owner support)",
+     "url": "https://live-asa-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5084-1B-EN_05212024.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-humid-house",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "House feels humid",
+   "appliesTo": "Trane and American Standard split-system air conditioners, heat pumps and air handlers (shared owner's guide)",
+   "meaning": "Indoor air feels uncomfortably humid or is above 60% relative humidity.",
+   "checks": [
+    "Set the indoor fan to AUTO mode instead of ON."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect power to both the indoor and outdoor units before removing any access panel; there may be more than one disconnect. Electric shock can cause injury or death.",
+    "Repairs beyond simple maintenance need a trained service technician; do-it-yourself repairs on an in-warranty unit may void the warranty."
+   ],
+   "keywords": [
+    "humid",
+    "humidity",
+    "clammy",
+    "moisture",
+    "fan on"
+   ],
+   "sources": [
+    {
+     "title": "Air Handlers, Heat Pumps and Air Conditioners Owner's Guide 32-5084-1B-EN (trane.com owner's manuals)",
+     "url": "https://live-trane-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5084-1B-EN_05212024.pdf"
+    },
+    {
+     "title": "Air Handlers, Heat Pumps and Air Conditioners Owner's Guide 32-5084-1B-EN (americanstandardair.com owner support)",
+     "url": "https://live-asa-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5084-1B-EN_05212024.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-heat-pump-aux-heat-light",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Auxiliary heat light is on",
+   "appliesTo": "Trane and American Standard split-system air conditioners, heat pumps and air handlers (shared owner's guide)",
+   "meaning": "The auxiliary (backup) heat indicator lights. Some intermittent lighting is normal when the outdoor temperature falls.",
+   "checks": [
+    "Watch the light: call for service if it stays on continuously when it is above 30 F outside, or if it comes on when it is 50 F outside."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Repairs beyond simple maintenance need a trained service technician; do-it-yourself repairs on an in-warranty unit may void the warranty."
+   ],
+   "keywords": [
+    "aux heat",
+    "auxiliary",
+    "emergency heat",
+    "backup heat",
+    "light"
+   ],
+   "sources": [
+    {
+     "title": "Air Handlers, Heat Pumps and Air Conditioners Owner's Guide 32-5084-1B-EN (trane.com owner's manuals)",
+     "url": "https://live-trane-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5084-1B-EN_05212024.pdf"
+    },
+    {
+     "title": "Air Handlers, Heat Pumps and Air Conditioners Owner's Guide 32-5084-1B-EN (americanstandardair.com owner support)",
+     "url": "https://live-asa-headless-cms.pantheonsite.io/wp-content/uploads/2024/07/32-5084-1B-EN_05212024.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-heat-pump-dfc-1-flash",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "1 Flash",
+   "altCodes": [
+    "1",
+    "1 flashes",
+    "1 blinks"
+   ],
+   "title": "Ambient temperature sensor out of range",
+   "appliesTo": "Trane single-stage heat pumps 5TWR5, 5TWR4 and 5TWA4 - fault LED on the demand defrost control board in the outdoor unit control box (normal: status LED flashes once a second idle, twice a second with a call).",
+   "meaning": "The outdoor ambient sensor reads open or shorted. The control runs an adaptive timed limp mode: defrost after every 60 minutes of run time, ending on coil temperature, until the sensor fault clears.",
+   "checks": [
+    "Test the sensor: measure the temperature where it is mounted, unplug it and read its resistance quickly with an ohmmeter, then compare with the thermistor chart in the IOM (for example about 83,247 ohms at 0 F, 19,405 ohms at 50 F, 10,238 ohms at 75 F).",
+    "Replace the sensor if the reading is far from the chart value."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Outdoor ambient temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power to both the indoor and outdoor units before removing any access panel; there may be more than one disconnect. Electric shock can cause injury or death."
+   ],
+   "keywords": [
+    "defrost",
+    "led",
+    "flash",
+    "blink",
+    "ambient",
+    "sensor",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Trane IOM ODR-SVX003D-EN, 5TWR5 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX003D-EN_04172026.pdf"
+    },
+    {
+     "title": "Trane IOM ODR-SVX004D-EN, 5TWR4 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX004D-EN_04172026.pdf"
+    },
+    {
+     "title": "Trane IOM ODR-SVX008C-EN, 5TWA4 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX008C-EN_04172026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-heat-pump-dfc-2-flash",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "2 Flash",
+   "altCodes": [
+    "2",
+    "2 flashes",
+    "2 blinks"
+   ],
+   "title": "Coil temperature sensor out of range",
+   "appliesTo": "Trane single-stage heat pumps 5TWR5, 5TWR4 and 5TWA4 - fault LED on the demand defrost control board in the outdoor unit control box (normal: status LED flashes once a second idle, twice a second with a call).",
+   "meaning": "The outdoor coil sensor reads open or shorted. The control runs a timed limp mode, forcing a defrost after every 60 minutes of heating run time until the sensor fault clears.",
+   "checks": [
+    "Test the sensor: measure the temperature where it is mounted, unplug it and read its resistance quickly with an ohmmeter, then compare with the thermistor chart in the IOM (for example about 83,247 ohms at 0 F, 19,405 ohms at 50 F, 10,238 ohms at 75 F).",
+    "Replace the sensor if the reading is far from the chart value."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Defrost coil temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power to both the indoor and outdoor units before removing any access panel; there may be more than one disconnect. Electric shock can cause injury or death."
+   ],
+   "keywords": [
+    "defrost",
+    "led",
+    "flash",
+    "blink",
+    "coil",
+    "sensor",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Trane IOM ODR-SVX003D-EN, 5TWR5 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX003D-EN_04172026.pdf"
+    },
+    {
+     "title": "Trane IOM ODR-SVX004D-EN, 5TWR4 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX004D-EN_04172026.pdf"
+    },
+    {
+     "title": "Trane IOM ODR-SVX008C-EN, 5TWA4 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX008C-EN_04172026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-heat-pump-dfc-3-flash",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "3 Flash",
+   "altCodes": [
+    "3",
+    "3 flashes",
+    "3 blinks"
+   ],
+   "title": "Low pressure switch open",
+   "appliesTo": "Trane single-stage heat pumps 5TWR5, 5TWR4 and 5TWA4 - fault LED on the demand defrost control board in the outdoor unit control box (normal: status LED flashes once a second idle, twice a second with a call).",
+   "meaning": "The low-pressure cutout (LPCO) is open. The 3 flash goes away when/if the LPCO closes.",
+   "checks": [
+    "Repeated LPCO trips lead to soft lockouts (15 minutes, then 30 minutes and so on) and on the 9th trip a hard lockout (4 flash)."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Low pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power to both the indoor and outdoor units before removing any access panel; there may be more than one disconnect. Electric shock can cause injury or death.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "defrost",
+    "led",
+    "flash",
+    "blink",
+    "low pressure",
+    "lpco",
+    "refrigerant"
+   ],
+   "sources": [
+    {
+     "title": "Trane IOM ODR-SVX003D-EN, 5TWR5 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX003D-EN_04172026.pdf"
+    },
+    {
+     "title": "Trane IOM ODR-SVX004D-EN, 5TWR4 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX004D-EN_04172026.pdf"
+    },
+    {
+     "title": "Trane IOM ODR-SVX008C-EN, 5TWA4 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX008C-EN_04172026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-heat-pump-dfc-4-flash",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "4 Flash",
+   "altCodes": [
+    "4",
+    "4 flashes",
+    "4 blinks"
+   ],
+   "title": "Hard lockout",
+   "appliesTo": "Trane single-stage heat pumps 5TWR5, 5TWR4 and 5TWA4 - fault LED on the demand defrost control board in the outdoor unit control box (normal: status LED flashes once a second idle, twice a second with a call).",
+   "meaning": "Hard lockout after the 9th LPCO trip. It is not cleared by time or temperature.",
+   "checks": [
+    "Clear it only by cycling the low-voltage (24 V) power."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect power to both the indoor and outdoor units before removing any access panel; there may be more than one disconnect. Electric shock can cause injury or death.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "defrost",
+    "led",
+    "flash",
+    "blink",
+    "lockout",
+    "hard lock",
+    "low pressure"
+   ],
+   "sources": [
+    {
+     "title": "Trane IOM ODR-SVX003D-EN, 5TWR5 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX003D-EN_04172026.pdf"
+    },
+    {
+     "title": "Trane IOM ODR-SVX004D-EN, 5TWR4 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX004D-EN_04172026.pdf"
+    },
+    {
+     "title": "Trane IOM ODR-SVX008C-EN, 5TWA4 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX008C-EN_04172026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-heat-pump-dfc-5-flash",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "5 Flash",
+   "altCodes": [
+    "5",
+    "5 flashes",
+    "5 blinks"
+   ],
+   "title": "Soft lockout",
+   "appliesTo": "Trane single-stage heat pumps 5TWR5, 5TWR4 and 5TWA4 - fault LED on the demand defrost control board in the outdoor unit control box (normal: status LED flashes once a second idle, twice a second with a call).",
+   "meaning": "Soft lockout; the 5 flash goes away when the soft lockout period ends. The first soft lockout is 15 minutes, then 30 minutes and so on. If outdoor temperature stays above 40 F for more than 30 minutes, the fault count clears.",
+   "checks": [
+    "Wait for the lockout period to expire and watch whether it repeats; repeats escalate to a hard lockout (4 flash)."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect power to both the indoor and outdoor units before removing any access panel; there may be more than one disconnect. Electric shock can cause injury or death."
+   ],
+   "keywords": [
+    "defrost",
+    "led",
+    "flash",
+    "blink",
+    "lockout",
+    "soft lock"
+   ],
+   "sources": [
+    {
+     "title": "Trane IOM ODR-SVX003D-EN, 5TWR5 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX003D-EN_04172026.pdf"
+    },
+    {
+     "title": "Trane IOM ODR-SVX004D-EN, 5TWR4 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX004D-EN_04172026.pdf"
+    },
+    {
+     "title": "Trane IOM ODR-SVX008C-EN, 5TWA4 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX008C-EN_04172026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-heat-pump-dfc-6-flash",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "6 Flash",
+   "altCodes": [
+    "6",
+    "6 flashes",
+    "6 blinks"
+   ],
+   "title": "Defrost cycles too close together",
+   "appliesTo": "Trane single-stage heat pumps 5TWR5, 5TWR4 and 5TWA4 - fault LED on the demand defrost control board in the outdoor unit control box (normal: status LED flashes once a second idle, twice a second with a call).",
+   "meaning": "A heating short-cycle fault (defrost again within about 15 minutes of heating) put the control in Adaptive Limp Mode. It runs 10 timed heating cycles, then returns to demand defrost.",
+   "checks": [
+    "Note the code and watch whether the unit returns to normal demand defrost after the 10 timed cycles."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect power to both the indoor and outdoor units before removing any access panel; there may be more than one disconnect. Electric shock can cause injury or death."
+   ],
+   "keywords": [
+    "defrost",
+    "led",
+    "flash",
+    "blink",
+    "short cycle",
+    "limp mode",
+    "frequent defrost"
+   ],
+   "sources": [
+    {
+     "title": "Trane IOM ODR-SVX003D-EN, 5TWR5 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX003D-EN_04172026.pdf"
+    },
+    {
+     "title": "Trane IOM ODR-SVX004D-EN, 5TWR4 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX004D-EN_04172026.pdf"
+    },
+    {
+     "title": "Trane IOM ODR-SVX008C-EN, 5TWA4 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX008C-EN_04172026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-heat-pump-dfc-7-flash",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "7 Flash",
+   "altCodes": [
+    "7",
+    "7 flashes",
+    "7 blinks"
+   ],
+   "title": "Low ambient soft lockout",
+   "appliesTo": "Trane single-stage heat pumps 5TWR5, 5TWR4 and 5TWA4 - fault LED on the demand defrost control board in the outdoor unit control box (normal: status LED flashes once a second idle, twice a second with a call).",
+   "meaning": "Outdoor temperature dropped too low for heat pump operation (the source table lists off at -12 F and back on at 3 F). During this lockout the Y call is passed through to the X2 output.",
+   "checks": [
+    "Normal at very low outdoor temperatures; the unit resumes after the outdoor temperature rises and the lockout period ends."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect power to both the indoor and outdoor units before removing any access panel; there may be more than one disconnect. Electric shock can cause injury or death."
+   ],
+   "keywords": [
+    "defrost",
+    "led",
+    "flash",
+    "blink",
+    "cold",
+    "low ambient",
+    "outdoor temperature",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Trane IOM ODR-SVX003D-EN, 5TWR5 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX003D-EN_04172026.pdf"
+    },
+    {
+     "title": "Trane IOM ODR-SVX004D-EN, 5TWR4 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX004D-EN_04172026.pdf"
+    },
+    {
+     "title": "Trane IOM ODR-SVX008C-EN, 5TWA4 heat pumps (Apr 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/ODR-SVX008C-EN_04172026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-e0",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E0",
+   "altCodes": [],
+   "title": "Personality module (PM) error",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Boot error: the personality module is invalid or its ID storage failed.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Personality module",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "personality module",
+    "boot"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-e1",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E1",
+   "altCodes": [],
+   "title": "Configuration error",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Boot error: communication fault or configuration mismatch found at boot.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "configuration",
+    "boot"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-e2",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E2",
+   "altCodes": [],
+   "title": "AOC application error",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Boot error: AOC software or configuration parameters do not match.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "software",
+    "boot"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-f0",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "F0",
+   "altCodes": [],
+   "title": "AOC-MOC communication fault",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Fault: the AOC board lost communication with the drive (MOC) after boot.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "communication",
+    "drive"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-f1",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "F1",
+   "altCodes": [],
+   "title": "Compressor start-up fault",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Fault: the compressor failed to start.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "compressor",
+    "start"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-f2",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "F2",
+   "altCodes": [],
+   "title": "Compressor over current",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Fault: compressor hardware or software over-current.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "compressor",
+    "current",
+    "amps"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-f3",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "F3",
+   "altCodes": [],
+   "title": "Compressor control fault",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Fault: the drive lost synchronization or lost a phase on the compressor.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "compressor",
+    "phase"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-f4",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "F4",
+   "altCodes": [],
+   "title": "Outdoor fan control fault",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Fault: outdoor fan or fan IPM over-current, fan start-up or rotation fault, or fan lost phase.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "fan",
+    "outdoor fan",
+    "motor"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-f5",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "F5",
+   "altCodes": [],
+   "title": "AC input over current",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Fault: AC input or PFC IGBT over-current, or DC bus hardware over-voltage.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "current",
+    "voltage",
+    "power"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-f6",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "F6",
+   "altCodes": [],
+   "title": "Drive (MOC) high temperature",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Fault: the drive IPM or PFC section is over temperature.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "drive",
+    "overheat",
+    "temperature"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-f7",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "F7",
+   "altCodes": [],
+   "title": "AC input voltage low",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Fault: incoming AC supply voltage is low.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "voltage",
+    "low voltage",
+    "power"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-f8",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "F8",
+   "altCodes": [],
+   "title": "DC output voltage fault",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Fault: drive DC voltage is low or high, or AC input voltage is high.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "voltage",
+    "dc bus",
+    "high voltage"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-f9",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "F9",
+   "altCodes": [],
+   "title": "MOC (drive) fault",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Fault: configuration mismatch or drive (MOC) hardware fault.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "drive",
+    "hardware"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-fa",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "FA",
+   "altCodes": [],
+   "title": "Outdoor ambient temperature sensor fault",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Fault: the AOC outdoor ambient temperature sensor has failed.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Outdoor ambient temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "sensor",
+    "ambient",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-fc",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "FC",
+   "altCodes": [],
+   "title": "Coil temperature sensor fault",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Fault: the AOC coil temperature sensor has failed.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Coil temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "sensor",
+    "coil",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-fd",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Fd",
+   "altCodes": [],
+   "title": "Discharge temperature sensor fault",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Fault: the AOC discharge temperature sensor has failed.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Discharge temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "sensor",
+    "discharge",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-fr",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Fr",
+   "altCodes": [],
+   "title": "No 24 VAC R signal (heat pump)",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Fault: the AOC does not see the 24 VAC control R signal on a heat pump.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "24v",
+    "r wire",
+    "thermostat",
+    "control power"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-lc",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "LC",
+   "altCodes": [],
+   "title": "Lockout - compressor over current",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Lockout: software compressor over-current lockout.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "compressor",
+    "current",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-lf",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "LF",
+   "altCodes": [],
+   "title": "Lockout - outdoor fan over current",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Lockout: outdoor fan over-current lockout.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "fan",
+    "current",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-l5",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "L5",
+   "altCodes": [],
+   "title": "Lockout - drive AC input over current",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Lockout: drive (MOC) AC input over-current lockout.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "current",
+    "power",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-l6",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "L6",
+   "altCodes": [],
+   "title": "Lockout - high drive IPM temperature",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Lockout: drive (MOC) IPM high temperature lockout.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "drive",
+    "overheat",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-l7",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "L7",
+   "altCodes": [],
+   "title": "Lockout - high drive PFC temperature",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Lockout: drive (MOC) PFC high temperature lockout.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "drive",
+    "overheat",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-l8",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "L8",
+   "altCodes": [],
+   "title": "Lockout - high coil temperature",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Lockout: high outdoor coil temperature lockout.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "coil",
+    "overheat",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-ld",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Ld",
+   "altCodes": [],
+   "title": "Lockout - high discharge temperature",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Lockout: high compressor discharge temperature lockout.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "discharge",
+    "overheat",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-ll",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "LL",
+   "altCodes": [],
+   "title": "Lockout - low pressure (LPCO)",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Lockout: low suction pressure lockout from the low-pressure cutout.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "low pressure",
+    "lpco",
+    "refrigerant",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-lh",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "LH",
+   "altCodes": [],
+   "title": "Lockout - high pressure (HPCO/DTC)",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Lockout: the high-pressure switch circuit (HPCO / discharge temperature) opened.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "high pressure",
+    "hpco",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-hc",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "HC",
+   "altCodes": [],
+   "title": "Hard lock - compressor over current",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Hard lock: compressor over-current hard lock.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "compressor",
+    "current",
+    "hard lock"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-hf",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "HF",
+   "altCodes": [],
+   "title": "Hard lock - outdoor fan over current",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Hard lock: outdoor fan over-current hard lock.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "fan",
+    "current",
+    "hard lock"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-h5",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "H5",
+   "altCodes": [],
+   "title": "Hard lock - drive AC input over current",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Hard lock: drive AC input over-current hard lock.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "current",
+    "power",
+    "hard lock"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-h6",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "H6",
+   "altCodes": [],
+   "title": "Hard lock - high drive IPM temperature",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Hard lock: drive IPM high temperature hard lock.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "drive",
+    "overheat",
+    "hard lock"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-h7",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "H7",
+   "altCodes": [],
+   "title": "Hard lock - high drive PFC temperature",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Hard lock: drive PFC high temperature hard lock.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "drive",
+    "overheat",
+    "hard lock"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-h8",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "H8",
+   "altCodes": [],
+   "title": "Hard lock - high coil temperature",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Hard lock: high coil temperature hard lock.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "coil",
+    "overheat",
+    "hard lock"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-hd",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Hd",
+   "altCodes": [],
+   "title": "Hard lock - high discharge temperature",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Hard lock: high discharge temperature hard lock.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "discharge",
+    "overheat",
+    "hard lock"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-hl",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "HL",
+   "altCodes": [],
+   "title": "Hard lock - low pressure (LPCO)",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Hard lock: listed as hard lock for LPCO low pressure (the description column calls it a low suction pressure soft-lock).",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "low pressure",
+    "lpco",
+    "refrigerant",
+    "hard lock"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-ms-hh",
+   "brands": [
+    "trane"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "HH",
+   "altCodes": [],
+   "title": "Hard lock - high pressure (HPCO/DTC)",
+   "appliesTo": "Trane multi-speed outdoor units 5TWR7/5TTR7 (ComfortSeek) and 5TWX7/5TTX7 (WeatherGuard, ComfortSeek), A1000BA models - two 7-segment displays on the AOC control board.",
+   "meaning": "Hard lock: high-pressure switch circuit (HPCO / discharge temperature) open hard lock.",
+   "checks": [
+    "If more than one code is active the display cycles through them every 2 seconds; faults and lockouts are shown first, then derates, special modes, test jumpers and limp modes.",
+    "To review the last 20 stored codes, quickly double-click the forced-defrost button (the display shows how many are stored, then each code from oldest to newest); double-click again to exit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical hazard: wait 2 minutes after disconnecting power - drive parts can hold 400 VDC. Verify less than 42 VDC at the +DC and -DC test points before servicing the board.",
+    "Technicians who handle refrigerant must be certified according to local rules (in the USA, Clean Air Act Section 608)."
+   ],
+   "keywords": [
+    "multi-speed",
+    "aoc",
+    "outdoor",
+    "display",
+    "high pressure",
+    "hpco",
+    "hard lock"
+   ],
+   "sources": [
+    {
+     "title": "Trane Installer's Guide ODR-SVN002F-EN, multi-speed 5TWR7/5TTR7 with ComfortSeek (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN002F-EN_10302026.pdf"
+    },
+    {
+     "title": "Trane Installer's Guide ODR-SVN003E-EN, multi-speed 5TWX7/5TTX7 with WeatherGuard (Oct 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation/ODR-SVN003E-EN_10302026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e2-1-s8v2",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E2.1",
+   "altCodes": [
+    "E21",
+    "2.1"
+   ],
+   "title": "Ignition retries exceeded (S8V2)",
+   "appliesTo": "Trane / American Standard S8V2 two-stage variable speed furnaces (Link communicating or 24 V), 7-segment IFC.",
+   "meaning": "Flame was never sensed after repeated ignition tries in one call for heat; the furnace locks out for one hour. The code table says lockout after 7 tries and the flowchart says 6.",
+   "checks": [
+    "Cycle power, connect a manometer to the manifold tap and call for 1st-stage heat.",
+    "If gas lights, manifold pressure should be about 1.7 in. WC natural gas / 6.0 in. WC LP; adjust if not.",
+    "All burners must light within 4 seconds; otherwise check and correct the igniter position.",
+    "Measure flame current across the two IFC pads marked FP with a meter on DC volts (1 VDC = 1 microamp); typical is 0.75-3.0 microamps. If below 0.5 microamp, check for a dirty sensor, dirty burners, poor ground, sensor location and wire connections."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Flame sensor",
+     "number": null
+    },
+    {
+     "name": "Igniter",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death.",
+    "Turn off electrical power before connecting a manometer or opening the gas train; gas pressure work is for qualified technicians."
+   ],
+   "keywords": [
+    "ignition",
+    "lockout",
+    "no heat",
+    "flame"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e4-0",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E4.0",
+   "altCodes": [
+    "E40",
+    "4.0"
+   ],
+   "title": "Open main thermal limit (S8V2)",
+   "appliesTo": "Trane / American Standard S8V2 two-stage variable speed furnaces (Link communicating or 24 V), 7-segment IFC.",
+   "meaning": "The main high limit opened because it sensed abnormally high temperature.",
+   "checks": [
+    "Verify filters and blower wheel are clean.",
+    "Call for 1st-stage heat and check for 24 VAC across the main thermal limit (24 VAC means it is open); check in both 1st and 2nd stage.",
+    "Check external static pressure is not above the nameplate value.",
+    "Use temperature probes within 1/4 inch of the limit disc when estimating limit temperature."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "High limit switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death.",
+    "Never leave limit or safety switches jumpered; jumpers are for troubleshooting only."
+   ],
+   "keywords": [
+    "limit",
+    "overheat",
+    "high temperature",
+    "airflow",
+    "filter"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e4-1",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E4.1",
+   "altCodes": [
+    "E41",
+    "4.1"
+   ],
+   "title": "Open reverse airflow limit (S8V2)",
+   "appliesTo": "Trane / American Standard S8V2 two-stage variable speed furnaces (Link communicating or 24 V), 7-segment IFC.",
+   "meaning": "The reverse airflow limit switch opened because it sensed abnormally high temperature.",
+   "checks": [
+    "Verify filters and blower wheel are clean.",
+    "Check the blower keeps running during the whole heating cycle; if not, check the motor harness for loose connections.",
+    "If the temperature at the reverse flow switch is above specification, increase the blower off delay; otherwise replace the reverse airflow limit."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Reverse airflow limit switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death.",
+    "Never leave limit or safety switches jumpered; jumpers are for troubleshooting only."
+   ],
+   "keywords": [
+    "reverse airflow",
+    "limit",
+    "blower off delay"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e4-2",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E4.2",
+   "altCodes": [
+    "E42",
+    "4.2"
+   ],
+   "title": "Open flame roll-out limit (S8V2)",
+   "appliesTo": "Trane / American Standard S8V2 two-stage variable speed furnaces (Link communicating or 24 V), 7-segment IFC.",
+   "meaning": "A flame roll-out switch opened because flames were not drawn properly into the heat exchanger.",
+   "checks": [
+    "Check burner orifices: size 56 for natural gas, or matched to the installer guide for LP; install the correct size if wrong.",
+    "Check flue piping is sized and pitched correctly (no long horizontal runs or slope under 1/4 inch per foot).",
+    "Power off, remove, clean and reinstall burners, check alignment, and press the red reset on both roll-out switches.",
+    "Call for heat: all burners must light within 5 seconds with flames going straight into the heat exchanger. Check the combustion air blower, venting and heat exchanger for blockage (sooting).",
+    "If the flames change when the blower starts, the source says replace the heat exchanger; otherwise replace the roll-out switch."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Flame roll-out switch",
+     "number": null
+    },
+    {
+     "name": "Heat exchanger",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death.",
+    "Never leave limit or safety switches jumpered; jumpers are for troubleshooting only.",
+    "Turn off electrical power before connecting a manometer or opening the gas train; gas pressure work is for qualified technicians."
+   ],
+   "keywords": [
+    "rollout",
+    "roll-out",
+    "flame",
+    "burner",
+    "flue"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e7-2",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E7.2",
+   "altCodes": [
+    "E72",
+    "7.2"
+   ],
+   "title": "High limit out (HLO) relay stuck on (S8V2)",
+   "appliesTo": "Trane / American Standard S8V2 two-stage variable speed furnaces (Link communicating or 24 V), 7-segment IFC.",
+   "meaning": "The redundant HLO (High Limit Out) relay on the IFC is energized when it should not be.",
+   "checks": [
+    "Set the thermostat (comfort control) to OFF and measure from HLO to common: 24 VAC means replace the IFC.",
+    "Otherwise cycle power and see whether the error clears."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "relay",
+    "hlo",
+    "board"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e13",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E13",
+   "altCodes": [
+    "13"
+   ],
+   "title": "Blower motor HP / model mismatch (S8V2)",
+   "appliesTo": "Trane / American Standard S8V2 two-stage variable speed furnaces (Link communicating or 24 V), 7-segment IFC.",
+   "meaning": "The horsepower of the blower motor does not match the value programmed in the IFC (blower HP or OEM ID mismatch).",
+   "checks": [
+    "Power off. Check that the model and serial number shown in the Link mobile app match the furnace nameplate; if not, select the correct model and enter the correct serial number in the app.",
+    "If they match, verify the motor HP is correct and the motor is an authorized replacement part."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Blower motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "blower",
+    "motor",
+    "mismatch",
+    "horsepower",
+    "replacement"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e14-s8v2",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E14",
+   "altCodes": [
+    "14"
+   ],
+   "title": "IFC configuration file error (S8V2)",
+   "appliesTo": "Trane / American Standard S8V2 two-stage variable speed furnaces (Link communicating or 24 V), 7-segment IFC.",
+   "meaning": "The IFC detected a configuration file corruption error.",
+   "checks": [
+    "Turn power off to the furnace for one minute, then reapply power and see if E14 clears."
+   ],
+   "steps": [
+    "If it does not clear, replace the IFC."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "configuration",
+    "board",
+    "corrupt"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e17",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E17",
+   "altCodes": [
+    "17"
+   ],
+   "title": "Blower communication error (S8V2)",
+   "appliesTo": "Trane / American Standard S8V2 two-stage variable speed furnaces (Link communicating or 24 V), 7-segment IFC.",
+   "meaning": "The IFC lost communication with the serial (communicating) blower motor, most likely from intermittent low-voltage wiring connections.",
+   "checks": [
+    "Make sure wiring matches the wiring diagram and connections are secure and fully seated, including the serial motor wires at the motor and the IFC.",
+    "Check for 120 VAC at the motor line-voltage connector (5-pin connector terminals 4 and 5); correct or replace wiring if missing.",
+    "Remove the serial motor harness at the IFC and apply 24 VAC to wires 3 and 4: if the motor runs, replace the IFC; if not, replace the motor."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Blower motor",
+     "number": null
+    },
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death.",
+    "Electrical shock hazard: 120 VAC is present at the motor connector."
+   ],
+   "keywords": [
+    "blower",
+    "communication",
+    "motor",
+    "wiring"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e23",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E23",
+   "altCodes": [
+    "23"
+   ],
+   "title": "Menu data not received by CCM (S8V2)",
+   "appliesTo": "Trane / American Standard S8V2 two-stage variable speed furnaces (Link communicating or 24 V), 7-segment IFC.",
+   "meaning": "The combustion control micro (CCM) on the IFC has incomplete menu data.",
+   "checks": [
+    "Turn power off to the furnace for one minute, then reapply power and see if the error clears."
+   ],
+   "steps": [
+    "If it does not clear, replace the IFC."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "menu",
+    "board",
+    "ccm"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e24",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E24",
+   "altCodes": [
+    "24"
+   ],
+   "title": "Internal communication error ACM-CCM (S8V2)",
+   "appliesTo": "Trane / American Standard S8V2 two-stage variable speed furnaces (Link communicating or 24 V), 7-segment IFC.",
+   "meaning": "An internal communication error was detected on the IFC. It shows briefly when a replacement IFC is powered before its model number is programmed.",
+   "checks": [
+    "Turn power off to the furnace for one minute, then reapply power and see if the error clears."
+   ],
+   "steps": [
+    "If it does not clear, replace the IFC."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "communication",
+    "board",
+    "replacement"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e25",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E25",
+   "altCodes": [
+    "25"
+   ],
+   "title": "Orientation sensor not responding (S8V2)",
+   "appliesTo": "Trane / American Standard S8V2 two-stage variable speed furnaces (Link communicating or 24 V), 7-segment IFC.",
+   "meaning": "The internal orientation sensor (used to set the display direction and for remote diagnostics) is unresponsive. It does not affect furnace operation.",
+   "checks": [
+    "Turn power off for one minute and reapply; if the error does not clear the source says replace the IFC.",
+    "Verify the LED readout is correct; set it with the Menu/Option buttons under ORN or in the Link app set-up wizard."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "orientation",
+    "display",
+    "upside down"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e26",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E26",
+   "altCodes": [
+    "26"
+   ],
+   "title": "Return static pressure transducer fault (S8V2)",
+   "appliesTo": "Trane / American Standard S8V2 two-stage variable speed furnaces (Link communicating or 24 V), 7-segment IFC.",
+   "meaning": "The return static pressure transducer (BAYFURNPTKT accessory) is out of range, or it is enabled but its harness is not connected. It does not affect furnace operation.",
+   "checks": [
+    "If BAYFURNPTKT is not installed, disable the return static kit in the Link mobile app (disabled is the factory default).",
+    "If installed, verify the IFC supplies 5 VDC to it and its output voltage matches the measured pressure."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Return static pressure transducer",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "static pressure",
+    "transducer",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e27",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E27",
+   "altCodes": [
+    "27"
+   ],
+   "title": "Return air thermistor fault (S8V2)",
+   "appliesTo": "Trane / American Standard S8V2 two-stage variable speed furnaces (Link communicating or 24 V), 7-segment IFC.",
+   "meaning": "The return air temperature sensor (part of the blower harness) is open or shorted, or enabled but not plugged in. It does not affect operation and can be cleared by disabling Return Temperature in the app or with the Menu/Option buttons (24 VAC mode).",
+   "checks": [
+    "Measure DC voltage between GY/63 and GY/64 at IFC connector E21 (RET_T) and compare with the thermistor table (example: 25,452 ohms / 1.64 VDC at 40 F).",
+    "Unplug E21 and check about 3.2 VDC between the pins; replace the IFC if under 3 VDC.",
+    "Power off, remove the 12-pin blower harness and measure resistance between GY/56 and GY/57; if open or shorted, replace the blower wiring harness."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Blower wiring harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "thermistor",
+    "return air",
+    "sensor",
+    "temperature"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e28",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E28",
+   "altCodes": [
+    "28"
+   ],
+   "title": "Supply air thermistor fault (S8V2)",
+   "appliesTo": "Trane / American Standard S8V2 two-stage variable speed furnaces (Link communicating or 24 V), 7-segment IFC.",
+   "meaning": "The supply air temperature sensor is open or shorted, or enabled but not plugged in. It does not affect operation and can be cleared by disabling Supply Temperature in the app or with the Menu/Option buttons (24 VAC mode).",
+   "checks": [
+    "Measure DC voltage between the pins of IFC connector E22 (SUP_T) and compare with the thermistor table.",
+    "Unplug E22 and check about 3.2 VDC between the pins; replace the IFC if under 3 VDC.",
+    "Power off, remove the supply temperature sensor and measure its resistance; if open or shorted, replace the sensor."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Supply air temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "thermistor",
+    "supply air",
+    "sensor",
+    "temperature"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX003A-EN, S8V2 Link/24 V two-stage variable speed furnaces (Oct 2025)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX003A-EN_10312025.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e2-4",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E2.4",
+   "altCodes": [
+    "2.4"
+   ],
+   "title": "High limit output relay not closing (S9V2)",
+   "appliesTo": "Trane / American Standard S9V2-VS two-stage condensing variable speed furnaces (S9V2...VSBB), 7-segment IFC with personality module (PM).",
+   "meaning": "The high limit output (HLO) relay is not closed when it should be: 24 VAC was not sensed on HLO 10 times.",
+   "checks": [
+    "Read stored codes: press Menu until L6F (last 6 faults) shows, then press Option."
+   ],
+   "steps": [
+    "Replace the IFC."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "relay",
+    "hlo",
+    "board",
+    "limit"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX001D-EN, S9V2-VS two-stage condensing variable speed furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX001D-EN_11212026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e7-2-s9v2",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E7.2",
+   "altCodes": [
+    "E72",
+    "7.2"
+   ],
+   "title": "Redundant HLO relay closed (S9V2)",
+   "appliesTo": "Trane / American Standard S9V2-VS two-stage condensing variable speed furnaces (S9V2...VSBB), 7-segment IFC with personality module (PM).",
+   "meaning": "Internal control board error: the redundant HLO relay is closed when it should not be.",
+   "checks": [
+    "Read stored codes: press Menu until L6F (last 6 faults) shows, then press Option."
+   ],
+   "steps": [
+    "Replace the IFC."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "relay",
+    "hlo",
+    "board"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX001D-EN, S9V2-VS two-stage condensing variable speed furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX001D-EN_11212026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e10",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E10",
+   "altCodes": [
+    "10"
+   ],
+   "title": "Inducer / blower micro communication error (S9V2)",
+   "appliesTo": "Trane / American Standard S9V2-VS two-stage condensing variable speed furnaces (S9V2...VSBB), 7-segment IFC with personality module (PM).",
+   "meaning": "Internal control board error: communication failed between the inducer and blower motor microprocessors.",
+   "checks": [
+    "Read stored codes: press Menu until L6F (last 6 faults) shows, then press Option."
+   ],
+   "steps": [
+    "Replace the IFC."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "communication",
+    "inducer",
+    "blower",
+    "board"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX001D-EN, S9V2-VS two-stage condensing variable speed furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX001D-EN_11212026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e11-s9v2",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E11",
+   "altCodes": [
+    "11"
+   ],
+   "title": "Gas valve relay fault or 2nd-stage valve voltage (S9V2)",
+   "appliesTo": "Trane / American Standard S9V2-VS two-stage condensing variable speed furnaces (S9V2...VSBB), 7-segment IFC with personality module (PM).",
+   "meaning": "The IFC detected failed internal gas valve relays, or it senses 24 VAC at the 2nd-stage gas valve when it should not.",
+   "checks": [
+    "Remove any heating call and measure from the brown lead at the gas valve to chassis ground: 24 VAC there means correct the wiring; no voltage means replace the IFC."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death.",
+    "Turn off electrical power before connecting a manometer or opening the gas train; gas pressure work is for qualified technicians."
+   ],
+   "keywords": [
+    "gas valve",
+    "relay",
+    "second stage",
+    "wiring"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX001D-EN, S9V2-VS two-stage condensing variable speed furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX001D-EN_11212026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e13-s9v2",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E13",
+   "altCodes": [
+    "13"
+   ],
+   "title": "Blower motor HP / OEM ID mismatch (S9V2)",
+   "appliesTo": "Trane / American Standard S9V2-VS two-stage condensing variable speed furnaces (S9V2...VSBB), 7-segment IFC with personality module (PM).",
+   "meaning": "The blower motor HP or OEM ID does not match the value programmed on the personality module (PM).",
+   "checks": [
+    "Power off. Check that the model and serial number on the PM match the furnace nameplate; if not, replace the PM with the correct model/serial.",
+    "Remove the blower vestibule panel and check the blower motor HP matches the product specification; if not, replace the motor with the correct HP."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Personality module",
+     "number": null
+    },
+    {
+     "name": "Blower motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "blower",
+    "motor",
+    "mismatch",
+    "personality module"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX001D-EN, S9V2-VS two-stage condensing variable speed furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX001D-EN_11212026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e14-s9v2",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E14",
+   "altCodes": [
+    "14"
+   ],
+   "title": "Personality module missing (S9V2)",
+   "appliesTo": "Trane / American Standard S9V2-VS two-stage condensing variable speed furnaces (S9V2...VSBB), 7-segment IFC with personality module (PM).",
+   "meaning": "The personality module (PM) is missing and the on-board information cannot be read.",
+   "checks": [
+    "Power off and check the PM is installed and fully seated; install or reseat it.",
+    "Other causes the source lists: PM not programmed, faulty IFC."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Personality module",
+     "number": null
+    },
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "personality module",
+    "pm",
+    "missing"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX001D-EN, S9V2-VS two-stage condensing variable speed furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX001D-EN_11212026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e15",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E15",
+   "altCodes": [
+    "15"
+   ],
+   "title": "Personality module / IFC data corrupted (S9V2)",
+   "appliesTo": "Trane / American Standard S9V2-VS two-stage condensing variable speed furnaces (S9V2...VSBB), 7-segment IFC with personality module (PM).",
+   "meaning": "The information in the personality module (PM) and IFC is corrupted.",
+   "checks": [
+    "Power off. Possible causes the source lists: corrupted PM, faulty IFC."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Personality module",
+     "number": null
+    },
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "personality module",
+    "corrupt",
+    "pm"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX001D-EN, S9V2-VS two-stage condensing variable speed furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX001D-EN_11212026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e17-s9v2",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E17",
+   "altCodes": [
+    "17"
+   ],
+   "title": "No return signal from blower motor (S9V2)",
+   "appliesTo": "Trane / American Standard S9V2-VS two-stage condensing variable speed furnaces (S9V2...VSBB), 7-segment IFC with personality module (PM).",
+   "meaning": "The IFC does not get a return signal from the blower motor.",
+   "checks": [
+    "Power off and check these are installed and fully seated: the 4-pin motor communication connector on the IFC, the 12-pin connector at the blower vestibule panel, and the 4-pin connector at the blower.",
+    "Verify continuity of all motor wiring; replace the motor if required."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Blower motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death."
+   ],
+   "keywords": [
+    "blower",
+    "communication",
+    "motor",
+    "connector"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX001D-EN, S9V2-VS two-stage condensing variable speed furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX001D-EN_11212026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-furnace-e18-s9v2",
+   "brands": [
+    "trane",
+    "american_standard"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E18",
+   "altCodes": [
+    "18"
+   ],
+   "title": "IFC does not see its own send message (S9V2)",
+   "appliesTo": "Trane / American Standard S9V2-VS two-stage condensing variable speed furnaces (S9V2...VSBB), 7-segment IFC with personality module (PM).",
+   "meaning": "The IFC does not see its own outgoing message on the blower motor communication line.",
+   "checks": [
+    "With power on, remove the 4-pin motor connector from the IFC: if the code changes to E17, verify the harness and wiring and continue motor troubleshooting; if not, replace the IFC.",
+    "Check about 12 VDC between terminals 1 (12 V) and 3 (GND) at the IFC, and 120 VAC at the motor line-voltage connector (5-pin terminals 4 and 5); correct or replace wiring if missing.",
+    "Remove the serial motor harness at the IFC and apply 24 VAC to wires 3 and 4: if the motor runs, replace the IFC; if not, replace the motor."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    },
+    {
+     "name": "Blower motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Only qualified technicians should troubleshoot or repair this furnace; mistakes can cause injury, property damage or death.",
+    "Electrical shock hazard: 120 VAC is present at the motor connector."
+   ],
+   "keywords": [
+    "blower",
+    "communication",
+    "motor",
+    "board"
+   ],
+   "sources": [
+    {
+     "title": "Trane/American Standard IOM FNR-SVX001D-EN, S9V2-VS two-stage condensing variable speed furnaces (Nov 2026)",
+     "url": "https://elibrary.tranetechnologies.com/public/residential-hvac/Literature/Installation%20Operation%20and%20Maintenance/FNR-SVX001D-EN_11212026.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "trane-ac-as-not-turning-on",
+   "brands": [
+    "american_standard"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "AC not turning on",
+   "appliesTo": "American Standard central air conditioners (general homeowner guidance, not model-specific)",
+   "meaning": "The air conditioner will not start. Possible causes the source names include thermostat problems, a very dirty filter, a clogged AC drain line or a motor failure (the last two likely need a professional).",
+   "checks": [
+    "Check the thermostat and replace dead thermostat batteries.",
+    "Check the air filter; a very dirty filter can make the AC freeze up from lack of airflow - replace it.",
+    "If neither helps, contact your local HVAC dealer."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't turn on",
+    "not starting",
+    "thermostat",
+    "batteries",
+    "filter",
+    "frozen"
+   ],
+   "sources": [
+    {
+     "title": "American Standard HVAC troubleshooting: air conditioner",
+     "url": "https://www.americanstandardair.com/resources/hvac-troubleshooting/air-conditioner/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "trane-ac-as-not-cold",
+   "brands": [
+    "american_standard"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "AC not blowing cold air",
+   "appliesTo": "American Standard central air conditioners (general homeowner guidance, not model-specific)",
+   "meaning": "The system runs but the air is not cold. Possible causes the source names: a broken compressor or a refrigerant leak.",
+   "checks": [
+    "Confirm the thermostat is set correctly; lower it and wait an hour to see if it changes.",
+    "Without touching the outdoor unit, hold a hand over the top to feel for warm air coming out; no warm air (or a house that stays hot) can point to a compressor problem.",
+    "Have an HVAC professional inspect the compressor."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Refrigerant is dangerous and must only be handled by an HVAC professional."
+   ],
+   "keywords": [
+    "not cooling",
+    "warm air",
+    "compressor",
+    "refrigerant",
+    "leak"
+   ],
+   "sources": [
+    {
+     "title": "American Standard HVAC troubleshooting: air conditioner",
+     "url": "https://www.americanstandardair.com/resources/hvac-troubleshooting/air-conditioner/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "trane-ac-as-runs-constantly",
+   "brands": [
+    "american_standard"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "AC runs all the time / won't shut off",
+   "appliesTo": "American Standard central air conditioners (general homeowner guidance, not model-specific)",
+   "meaning": "The AC keeps running. Causes the source names: a faulty thermostat, a wrongly sized system, or long spells of unusually high temperatures.",
+   "checks": [
+    "Troubleshoot the thermostat: change the batteries and adjust the temperature.",
+    "A system that is too small runs constantly and never reaches the set point (one too large cycles on and off often); contact an HVAC professional for a load calculation."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "runs constantly",
+    "won't turn off",
+    "always on",
+    "sizing",
+    "thermostat"
+   ],
+   "sources": [
+    {
+     "title": "American Standard HVAC troubleshooting: air conditioner",
+     "url": "https://www.americanstandardair.com/resources/hvac-troubleshooting/air-conditioner/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "trane-heat-pump-as-not-heating",
+   "brands": [
+    "american_standard"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Heat pump not heating",
+   "appliesTo": "American Standard heat pumps (general homeowner guidance, not model-specific)",
+   "meaning": "The heat pump does not heat. Causes the source names: the thermostat, the home's control system or the fuse box.",
+   "checks": [
+    "Reset the thermostat, then set it a few degrees higher or lower than before to see if the temperature changes.",
+    "If you know how to do it safely, reset the fuse box / breaker.",
+    "If neither works, contact a local HVAC professional."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Only reset the fuse box if you know how to do it safely; otherwise call a professional."
+   ],
+   "keywords": [
+    "not heating",
+    "cold",
+    "thermostat",
+    "breaker",
+    "fuse"
+   ],
+   "sources": [
+    {
+     "title": "American Standard HVAC troubleshooting: heat pump",
+     "url": "https://www.americanstandardair.com/resources/hvac-troubleshooting/heat-pump/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "trane-heat-pump-as-frozen",
+   "brands": [
+    "american_standard"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Heat pump iced up / frozen",
+   "appliesTo": "American Standard heat pumps (general homeowner guidance, not model-specific)",
+   "meaning": "Some ice on the outdoor unit is normal in cold weather because the outdoor coil runs 10-20 degrees colder than the outside air; a built-in defrost cycle removes it. Ice that persists or grows can mean faulty defrost controls, low refrigerant, a faulty sensor or other problems.",
+   "checks": [
+    "Watch how the unit behaves in cold weather and learn what normal frost looks like.",
+    "Call an HVAC professional if ice build-up looks unusual or does not melt after a few hours."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Refrigerant is dangerous and must only be handled by an HVAC professional."
+   ],
+   "keywords": [
+    "ice",
+    "frozen",
+    "frost",
+    "defrost",
+    "iced up"
+   ],
+   "sources": [
+    {
+     "title": "American Standard HVAC troubleshooting: heat pump",
+     "url": "https://www.americanstandardair.com/resources/hvac-troubleshooting/heat-pump/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "trane-heat-pump-as-noise-smell",
+   "brands": [
+    "american_standard"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Heat pump strange noises or smells",
+   "appliesTo": "American Standard heat pumps (general homeowner guidance, not model-specific)",
+   "meaning": "Screeching, banging, gurgling or odd smells can come from electrical problems or part or system failure and may be dangerous.",
+   "checks": [
+    "Turn the heat pump off completely and contact an HVAC professional right away."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electrical problems should be left to professionals."
+   ],
+   "keywords": [
+    "noise",
+    "smell",
+    "screeching",
+    "banging",
+    "gurgling",
+    "burning smell"
+   ],
+   "sources": [
+    {
+     "title": "American Standard HVAC troubleshooting: heat pump",
+     "url": "https://www.americanstandardair.com/resources/hvac-troubleshooting/heat-pump/"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

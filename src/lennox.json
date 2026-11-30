@@ -1,0 +1,5281 @@
+{
+ "group": "lennox",
+ "brands": [
+  {
+   "id": "lennox",
+   "name": "Lennox",
+   "family": "lennox",
+   "aliases": [
+    "Lennox Industries",
+    "Lennox International"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "lennox.com",
+    "lennoxpros.com"
+   ],
+   "manualsUrl": "https://www.lennox.com/residential/owners/assistance/product-literature/index",
+   "manualsUrlTemplate": null,
+   "partsUrl": "https://www.lennox.com/residential/owners/parts-and-filters/parts/",
+   "partsUrlTemplate": null,
+   "serialDecode": {
+    "rules": [
+     {
+      "label": "Lennox PPYYM serial (plant, year, month letter, unit number)",
+      "match": "^[0-9]{4}[A-Z][0-9]{5,6}$",
+      "month": {
+       "start": 4,
+       "length": 1,
+       "kind": "map",
+       "map": {
+        "A": 1,
+        "B": 2,
+        "C": 3
+       }
+      },
+      "year": {
+       "start": 2,
+       "length": 2,
+       "kind": "twoDigit"
+      },
+      "week": null,
+      "note": "Format PP YY M NNNNN(N): 2-digit plant code, 2-digit year (e.g. 21 = 2021), month letter, then a 5 or 6 digit unit number. The official table only lists A = January, B = February, C = March; other month letters are not listed there, so the month is left unknown for them. Plant codes in the source: 15/17/18/19 Saltillo, Mexico; 20 Gainesville FL; 56 Stuttgart AR; 57/58/59 Marshalltown IA.",
+      "sources": [
+       {
+        "title": "Lennox Engineering Handbook - Model Number Identification (R-454B/R-32), serial number section",
+        "url": "https://www.lennox.com/dA/d1bf319d00/ehb_model_id_r-454b-r32_2503.pdf"
+       },
+       {
+        "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+        "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+       }
+      ],
+      "verified": "2026-11-29"
+     }
+    ]
+   }
+  }
+ ],
+ "entries": [
+  {
+   "id": "lennox-furnace-e110",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E110",
+   "altCodes": [
+    "E 110",
+    "110",
+    "alert 110"
+   ],
+   "title": "Low line voltage",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "Line (AC) voltage to the furnace is lower than its nameplate rating; can appear during a brownout.",
+   "checks": [
+    "Check the power line voltage and correct it."
+   ],
+   "steps": [
+    "Code clears about 5 seconds after voltage recovers."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "voltage",
+    "low",
+    "power",
+    "brownout"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e111",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E111",
+   "altCodes": [
+    "E 111",
+    "111",
+    "alert 111"
+   ],
+   "title": "Line voltage polarity reversed",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The control sees the line (hot) and neutral wires reversed.",
+   "checks": [
+    "Turn off power and correct the line voltage wiring polarity."
+   ],
+   "steps": [
+    "System resumes normal operation 5 seconds after the fault is corrected."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "polarity",
+    "reversed",
+    "wiring",
+    "neutral"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e112",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E112",
+   "altCodes": [
+    "E 112",
+    "112",
+    "alert 112"
+   ],
+   "title": "Ground not detected",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The control cannot find an earth ground; the system shuts down.",
+   "checks": [
+    "Provide a proper earth ground to the furnace."
+   ],
+   "steps": [
+    "System resumes normal operation 5 seconds after the fault is corrected."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "ground",
+    "earth",
+    "shutdown"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e113",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E113",
+   "altCodes": [
+    "E 113",
+    "113",
+    "alert 113"
+   ],
+   "title": "High line voltage",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "Line voltage is higher than the nameplate rating.",
+   "checks": [
+    "Measure supply voltage and bring it within the proper range."
+   ],
+   "steps": [
+    "System resumes normal operation 5 seconds after the fault is corrected."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "voltage",
+    "high",
+    "power"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e115",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E115",
+   "altCodes": [
+    "E 115",
+    "115",
+    "alert 115"
+   ],
+   "title": "Low 24-volt control power",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "24 VAC control voltage is below the 18-30 V range. The control restarts when the voltage recovers.",
+   "checks": [
+    "Check and correct the 24 VAC voltage.",
+    "Look for extra power-robbing devices connected to the system.",
+    "A larger VA transformer may be needed."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "24v",
+    "transformer",
+    "low",
+    "voltage",
+    "control"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e117",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E117",
+   "altCodes": [
+    "E 117",
+    "117"
+   ],
+   "title": "Poor ground detected (warning)",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK)",
+   "meaning": "Warning only: the control detects a poor earth ground.",
+   "checks": [
+    "Check for a proper earth ground to the system and correct it."
+   ],
+   "steps": [
+    "Warning clears 30 seconds after the fault is corrected."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "ground",
+    "warning"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e125",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E125",
+   "altCodes": [
+    "E 125",
+    "125"
+   ],
+   "title": "Control failed self-check",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK)",
+   "meaning": "Internal control error or failed hardware (includes flame-sense circuit faults and pin shorts). The control restarts if the error recovers.",
+   "checks": [
+    "Cycle power to the control."
+   ],
+   "steps": [
+    "Replace the integrated control if the problem persists and prevents service.",
+    "Critical alert; clears 300 seconds after the fault recovers."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "control",
+    "board",
+    "internal",
+    "hardware"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e150",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace",
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E150",
+   "altCodes": [
+    "E 150",
+    "150"
+   ],
+   "title": "Refrigerant leak detected",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (ML180UHVK, EL196UHEK)",
+   "meaning": "The refrigerant leak sensor (A2L systems) reports a leak, which may be at or in the indoor coil. The leak must be repaired and the refrigerant charge verified. The code cannot be cleared while the sensor still reports a leak.",
+   "checks": [
+    "Have the indoor coil and refrigerant system checked for a leak and the charge verified."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks.",
+    "Disabling the refrigerant detection function on an A2L system is prohibited by safety codes (EL195UHNEK user's manual)."
+   ],
+   "keywords": [
+    "refrigerant",
+    "leak",
+    "a2l",
+    "r-454b",
+    "sensor",
+    "rds"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox EL195UHNEK gas furnace user's information manual 508576-02 (07/2026)",
+     "url": "https://www.lennox.com/dA/287e8d5781/508576-02.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e151",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E151",
+   "altCodes": [
+    "E 151",
+    "151"
+   ],
+   "title": "Refrigerant leak sensor #1 fault",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (ML180UHVK, EL196UHEK)",
+   "meaning": "Refrigerant detection sensor #1 reports a problem that keeps it from working; the sensor may need replacement.",
+   "checks": [],
+   "steps": [
+    "The sensor may need to be replaced; the code clears when the sensor stops reporting a fault."
+   ],
+   "parts": [
+    {
+     "name": "Refrigerant detection sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "refrigerant",
+    "sensor",
+    "leak",
+    "a2l",
+    "fault"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e154",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E154",
+   "altCodes": [
+    "E 154",
+    "154"
+   ],
+   "title": "Refrigerant leak sensor #1 communication lost",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (ML180UHVK, EL196UHEK)",
+   "meaning": "The control lost communication with refrigerant sensor #1, or the Low GWP DIP switch setting is invalid.",
+   "checks": [
+    "Check the sensor #1 wiring harness and connector for damage or poor connection.",
+    "Check the sensor for damage or an obstruction at the harness plug.",
+    "Check the Low GWP DIP switch settings per the installation instructions."
+   ],
+   "steps": [
+    "Code clears when communication returns (blower stays on at least 5 minutes).",
+    "Press the Low GWP test button on the control to retest."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "refrigerant",
+    "sensor",
+    "communication",
+    "harness",
+    "dip",
+    "a2l"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e163",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E163",
+   "altCodes": [
+    "E 163",
+    "163"
+   ],
+   "title": "Furnace control board failure",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (ML180UHVK, EL196UHEK)",
+   "meaning": "A problem with the furnace control board prevents normal operation.",
+   "checks": [],
+   "steps": [
+    "The indoor unit control board may need to be replaced; the code clears when the control operates normally."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "control",
+    "board",
+    "failure"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e200",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E200",
+   "altCodes": [
+    "E 200",
+    "200",
+    "alert 200"
+   ],
+   "title": "Rollout switch open (hard lockout)",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "Hard lockout: the flame rollout circuit is open or was opened.",
+   "checks": [
+    "Find and correct the cause of the rollout trip.",
+    "Alert guide: check for blocked or obstructed vent pipes (intake and exhaust) and for an unstable flame."
+   ],
+   "steps": [
+    "Reset the rollout switch or replace it if faulty.",
+    "Test furnace operation.",
+    "Clears after the fault is corrected (rollout switch closed)."
+   ],
+   "parts": [
+    {
+     "name": "Flame rollout switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance.",
+    "If the furnace overheats or the gas supply will not shut off, close the manual gas valve to the furnace before shutting off the electrical supply."
+   ],
+   "keywords": [
+    "rollout",
+    "flame",
+    "lockout",
+    "vent",
+    "blocked"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e105",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace",
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "E105",
+   "altCodes": [
+    "E 105",
+    "105",
+    "alert 105"
+   ],
+   "title": "Communication problem",
+   "appliesTo": "Lennox communicating systems (S30/S40 thermostat with communicating indoor and outdoor units); shown as E105 on the SL280UHV furnace display and as alert 105 on the thermostat",
+   "meaning": "The communicating devices cannot talk reliably (many message errors). In most cases this is electrical noise or a wiring problem on the communication bus.",
+   "checks": [
+    "Check for loose terminals and for miswired or poorly spliced connections between thermostat, indoor and outdoor unit.",
+    "Make sure low-voltage/communication wiring is separated from high-voltage wiring.",
+    "Check grounding of line voltage, low voltage wiring, transformer and equipment.",
+    "Measure induced AC voltage on each wire to C at the board; over 1.2 VAC must be fixed.",
+    "Disconnect other components and reconnect one at a time, re-commissioning each time, to find the bad device or wire."
+   ],
+   "steps": [
+    "If the code persists, run new wiring: separate 18/2 cables for power (R/C) and data (i+/i-), or shielded cable for the data pair (shield to indoor unit common only).",
+    "Code clears automatically when communication is restored."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "communication",
+    "bus",
+    "wiring",
+    "noise",
+    "thermostat",
+    "s30",
+    "s40"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e201",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E201",
+   "altCodes": [
+    "E 201",
+    "201",
+    "alert 201"
+   ],
+   "title": "Indoor blower motor communication failure",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The control lost communication with the indoor blower motor (also after a power outage or brownout). The problem may be on the control side or the motor side.",
+   "checks": [
+    "Check that the motor has power.",
+    "Check for loose wiring between control and motor."
+   ],
+   "steps": [
+    "Clears after communication with the motor is restored."
+   ],
+   "parts": [
+    {
+     "name": "Indoor blower motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "blower",
+    "motor",
+    "communication",
+    "fan"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e202",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E202",
+   "altCodes": [
+    "E 202",
+    "202",
+    "alert 202"
+   ],
+   "title": "Blower motor and unit size mismatch",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The unit size (capacity) code programmed in the control does not match the blower motor.",
+   "checks": [
+    "Check the unit size code against the configuration guide or installation instructions."
+   ],
+   "steps": [
+    "Reprogram the correct unit size code; for communicating systems remove the thermostat from the system while applying power and reprogramming.",
+    "Clears after the correct match is detected following a reset."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "unit size",
+    "capacity",
+    "code",
+    "mismatch",
+    "configuration"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e203",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E203",
+   "altCodes": [
+    "E 203",
+    "203",
+    "alert 203"
+   ],
+   "title": "Unit size code not programmed",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "No valid unit size (capacity) code is set in the control. On power-up, three horizontal bars followed by a continuous E203 mean the control does not recognize the unit size code; field replacement controls may need to be set by hand.",
+   "checks": [
+    "Verify the unit size code for the furnace model in the installation instructions."
+   ],
+   "steps": [
+    "Hold the push button next to the display until a solid 'P' appears, release, then select the code for the furnace model (Program Unit Capacity/Size mode).",
+    "Clears after a valid unit code is read following a reset."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "unit size",
+    "capacity",
+    "code",
+    "program",
+    "replacement control"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e204",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E204",
+   "altCodes": [
+    "E 204",
+    "204",
+    "alert 204"
+   ],
+   "title": "Gas valve problem / mis-wired",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The control detects a gas valve problem (gas valve mis-wired).",
+   "checks": [
+    "Check gas valve operation and wiring.",
+    "Alert guide: check for voltage to the gas valve."
+   ],
+   "steps": [
+    "Clears when repaired."
+   ],
+   "parts": [
+    {
+     "name": "Gas valve",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "gas valve",
+    "wiring",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e205",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E205",
+   "altCodes": [
+    "E 205",
+    "205",
+    "alert 205"
+   ],
+   "title": "Gas valve relay contact shorted",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The gas valve control relay contact on the furnace control is closed (shorted).",
+   "checks": [
+    "Check the wiring on the control and the gas valve."
+   ],
+   "steps": [
+    "If the wiring is correct, replace the furnace control."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "gas valve",
+    "relay",
+    "control",
+    "shorted"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e206",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E206",
+   "altCodes": [
+    "E 206",
+    "206",
+    "alert 206"
+   ],
+   "title": "Gas valve second-stage relay failure",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The second-stage gas valve relay failed; the furnace runs on first stage for the rest of the heating demand.",
+   "checks": [
+    "Check whether the furnace can operate on second stage."
+   ],
+   "steps": [
+    "If second stage cannot operate, replace the furnace control."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "second stage",
+    "relay",
+    "gas valve",
+    "low heat"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e207",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E207",
+   "altCodes": [
+    "E 207",
+    "207",
+    "alert 207"
+   ],
+   "title": "Hot surface igniter open",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The control senses the hot surface igniter circuit is open.",
+   "checks": [
+    "Measure the resistance of the hot surface igniter."
+   ],
+   "steps": [
+    "Replace the igniter if it is open or outside the range given in the installation instructions."
+   ],
+   "parts": [
+    {
+     "name": "Hot surface igniter",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "igniter",
+    "ignitor",
+    "hsi",
+    "open",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e223",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E223",
+   "altCodes": [
+    "E 223",
+    "223",
+    "alert 223"
+   ],
+   "title": "Pressure switch failed open",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The (low) pressure switch did not close on a heat call.",
+   "checks": [
+    "Check the pressure (inches w.c.) at which the pressure switch closes on a heat call.",
+    "Measure the operating pressure (inches w.c.).",
+    "Inspect the vent pipes and the combustion air inducer for correct operation and restrictions.",
+    "Condensing furnaces (alert guide): check for a blocked cold end header box, condensate drain or drain strainers, cracked hoses, and that the unit is level."
+   ],
+   "steps": [
+    "Resumes normal operation after the fault is cleared."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "pressure switch",
+    "inducer",
+    "vent",
+    "condensate",
+    "drain",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e224",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E224",
+   "altCodes": [
+    "E 224",
+    "224",
+    "alert 224"
+   ],
+   "title": "Pressure switch stuck closed",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The (low) pressure switch is closed when it should be open (SL280UHV: stuck closed on a heat call for longer than 150 seconds).",
+   "checks": [
+    "Check whether the pressure switch is stuck closed on a heat call.",
+    "Measure the operating pressure (inches w.c.).",
+    "Inspect the vent and combustion air inducer for correct operation and restrictions.",
+    "Alert guide: check for moisture in the pressure switch."
+   ],
+   "steps": [
+    "Resumes normal operation after the fault is cleared.",
+    "Alert guide note: on older communicating thermostats this can appear briefly when a new heat call starts within 30 seconds of the last one (inducer post-purge) and clears by itself."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "pressure switch",
+    "stuck",
+    "closed",
+    "inducer"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e227",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E227",
+   "altCodes": [
+    "E 227",
+    "227",
+    "alert 227"
+   ],
+   "title": "Pressure switch opened during ignition or run",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The (low) pressure switch opened during trial for ignition or while running.",
+   "checks": [
+    "Check the pressure (inches w.c.) at which the pressure switch closes on a heat call.",
+    "Measure the operating pressure (inches w.c.).",
+    "Inspect the vent pipes and the combustion air inducer for correct operation and restrictions.",
+    "Condensing furnaces (alert guide): check for a blocked cold end header box, condensate drain or drain strainers, cracked hoses, and that the unit is level."
+   ],
+   "steps": [
+    "Resumes normal operation after the fault is cleared."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "pressure switch",
+    "inducer",
+    "vent",
+    "condensate",
+    "shuts off"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e240",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E240",
+   "altCodes": [
+    "E 240",
+    "240",
+    "alert 240"
+   ],
+   "title": "Low flame current (run mode)",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "Flame signal is low, or flame was lost while running.",
+   "checks": [
+    "Check flame sensor micro-amps using the control diagnostics (flame signal 'F' mode) or a meter.",
+    "Clean or replace the flame sensor.",
+    "Measure neutral-to-ground voltage to confirm a good unit ground.",
+    "Alert guide also lists: clean the burner face, confirm the vent termination is not recirculating, check for a loose wire at the gas valve."
+   ],
+   "steps": [
+    "Clears after the current heat call completes with a proper micro-amp reading."
+   ],
+   "parts": [
+    {
+     "name": "Flame sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "flame sensor",
+    "flame",
+    "micro amps",
+    "short cycle",
+    "shuts off"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e241",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E241",
+   "altCodes": [
+    "E 241",
+    "241",
+    "alert 241"
+   ],
+   "title": "Flame sensed out of sequence (flame present)",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The control senses flame when there is no call for gas heat.",
+   "checks": [
+    "Shut off the gas.",
+    "Check for a leaking gas valve.",
+    "Alert guide: check for voltage to the gas valve."
+   ],
+   "steps": [
+    "Replace the gas valve if needed. Clears when the fault is corrected."
+   ],
+   "parts": [
+    {
+     "name": "Gas valve",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "If the furnace overheats or the gas supply will not shut off, close the manual gas valve to the furnace before shutting off the electrical supply.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "flame",
+    "gas valve",
+    "leak",
+    "out of sequence"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e250",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E250",
+   "altCodes": [
+    "E 250",
+    "250",
+    "alert 250"
+   ],
+   "title": "Limit switch circuit open",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The (primary) limit switch opened. If it does not close within 3 minutes the furnace goes into a 1-hour soft lockout (Watchguard).",
+   "checks": [
+    "Check the furnace firing rate (and for high gas pressure).",
+    "Check for low airflow: dirty filter, blocked or restricted ducts, blockage in the heater.",
+    "Check for zone dampers that are not working."
+   ],
+   "steps": [
+    "Resumes normal operation after the fault is cleared.",
+    "On Lennox Smart Zoning systems a limit trip puts zoning into non-zone mode; zoning may need to be re-activated."
+   ],
+   "parts": [
+    {
+     "name": "Primary limit switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "limit",
+    "overheat",
+    "filter",
+    "airflow",
+    "watchguard"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e270",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E270",
+   "altCodes": [
+    "E 270",
+    "270",
+    "alert 270"
+   ],
+   "title": "Soft lockout: failed to ignite",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "1-hour soft lockout (Watchguard): exceeded the maximum ignition retries with no flame current sensed (five tries in one heat demand per the alert guide).",
+   "checks": [
+    "Check for proper gas flow.",
+    "Make sure the igniter is lighting the burner.",
+    "Check flame sensor current.",
+    "Alert guide: check for dirty filters and a blocked cold end header box, condensate drain or cracked hoses."
+   ],
+   "steps": [
+    "Clears when a heat call finishes successfully (or on successful ignition)."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "no ignition",
+    "lockout",
+    "watchguard",
+    "igniter",
+    "gas",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e271",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E271",
+   "altCodes": [
+    "E 271",
+    "271",
+    "alert 271"
+   ],
+   "title": "Soft lockout: pressure switch open on retries",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "1-hour soft lockout: exceeded maximum retries; the last retry failed because the pressure switch opened.",
+   "checks": [
+    "Check the pressure (inches w.c.) at which the pressure switch closes on a heat call.",
+    "Measure the operating pressure (inches w.c.).",
+    "Inspect the vent pipes and the combustion air inducer for correct operation and restrictions.",
+    "Condensing furnaces (alert guide): check for a blocked cold end header box, condensate drain or drain strainers, cracked hoses, and that the unit is level."
+   ],
+   "steps": [
+    "Clears when a heat call finishes successfully."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "pressure switch",
+    "lockout",
+    "watchguard",
+    "inducer",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e272",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E272",
+   "altCodes": [
+    "E 272",
+    "272",
+    "alert 272"
+   ],
+   "title": "Soft lockout: pressure switch open in run mode",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "1-hour soft lockout: exceeded maximum recycles; the last recycle was caused by the pressure switch opening while running.",
+   "checks": [
+    "Check whether the pressure switch is sticking during a heat call.",
+    "Check the pressure (inches w.c.) at which the pressure switch closes on a heat call.",
+    "Measure the operating pressure (inches w.c.).",
+    "Inspect the vent pipes and the combustion air inducer for correct operation and restrictions.",
+    "Condensing furnaces (alert guide): check for a blocked cold end header box, condensate drain or drain strainers, cracked hoses, and that the unit is level."
+   ],
+   "steps": [
+    "Clears when a heat call finishes successfully."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "pressure switch",
+    "lockout",
+    "watchguard",
+    "inducer",
+    "shuts off"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e273",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E273",
+   "altCodes": [
+    "E 273",
+    "273",
+    "alert 273"
+   ],
+   "title": "Soft lockout: flame failure in run mode",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "1-hour soft lockout: exceeded maximum recycles; the last one was caused by losing flame during the heat cycle.",
+   "checks": [
+    "Check flame sensor micro-amps using the control diagnostics (flame signal 'F' mode) or a meter.",
+    "Clean or replace the flame sensor.",
+    "Measure neutral-to-ground voltage to confirm a good unit ground.",
+    "Alert guide also lists: clean the burner face, confirm the vent termination is not recirculating, check for a loose wire at the gas valve."
+   ],
+   "steps": [
+    "Clears when a heat call finishes successfully."
+   ],
+   "parts": [
+    {
+     "name": "Flame sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "flame",
+    "flame sensor",
+    "lockout",
+    "watchguard",
+    "shuts off"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e274",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E274",
+   "altCodes": [
+    "E 274",
+    "274",
+    "alert 274"
+   ],
+   "title": "Soft lockout: limit open",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "1-hour soft lockout: the limit circuit kept opening, or stayed open longer than 3 minutes.",
+   "checks": [
+    "Check firing rate and airflow (dirty filter, duct blockage).",
+    "Check for blockage.",
+    "Alert guide: check for high gas pressure and non-working zone dampers."
+   ],
+   "steps": [
+    "Clears when a heat call finishes successfully."
+   ],
+   "parts": [
+    {
+     "name": "Primary limit switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "limit",
+    "lockout",
+    "overheat",
+    "filter",
+    "airflow",
+    "watchguard"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e275",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E275",
+   "altCodes": [
+    "E 275",
+    "275",
+    "alert 275"
+   ],
+   "title": "Soft lockout: flame out of sequence (flame gone)",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "1-hour soft lockout: flame was sensed out of sequence and the flame signal is now gone.",
+   "checks": [
+    "Shut off the gas.",
+    "Check for a leaking gas valve."
+   ],
+   "steps": [
+    "Clears when flame has been proven stable."
+   ],
+   "parts": [
+    {
+     "name": "Gas valve",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "If the furnace overheats or the gas supply will not shut off, close the manual gas valve to the furnace before shutting off the electrical supply.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "flame",
+    "gas valve",
+    "lockout",
+    "out of sequence"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e290",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E290",
+   "altCodes": [
+    "E 290",
+    "290",
+    "alert 290"
+   ],
+   "title": "Igniter circuit fault",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK, EL196UHEK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "Failed igniter or igniter triggering circuit; 1-hour soft lockout.",
+   "checks": [
+    "Measure the resistance of the hot surface igniter."
+   ],
+   "steps": [
+    "Replace the igniter if open or out of specification. Clears when flame has been proven stable."
+   ],
+   "parts": [
+    {
+     "name": "Hot surface igniter",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "igniter",
+    "ignitor",
+    "hsi",
+    "no heat",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e292",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E292",
+   "altCodes": [
+    "E 292",
+    "292",
+    "alert 292"
+   ],
+   "title": "Indoor blower motor will not start",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV, ML180UHVK); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The indoor blower motor cannot start (seized bearing, stuck wheel or obstruction); 1-hour soft lockout.",
+   "checks": [
+    "Check the blower wheel for obstructions and the motor for seized bearings."
+   ],
+   "steps": [
+    "Replace the motor, motor module or wheel if the assembly does not run or meet performance standards.",
+    "Clears after the blower starts successfully."
+   ],
+   "parts": [
+    {
+     "name": "Indoor blower motor",
+     "number": null
+    },
+    {
+     "name": "Blower wheel",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "blower",
+    "fan",
+    "motor",
+    "won't start",
+    "no air"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e295",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E295",
+   "altCodes": [
+    "E 295",
+    "295",
+    "alert 295"
+   ],
+   "title": "Indoor blower motor over temperature",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "The indoor blower motor overheated and tripped its internal protector.",
+   "checks": [
+    "Check motor bearings and amp draw.",
+    "Alert guide: check for high duct static pressure."
+   ],
+   "steps": [
+    "Replace the blower motor if necessary. Clears after the blower demand is satisfied."
+   ],
+   "parts": [
+    {
+     "name": "Indoor blower motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "blower",
+    "motor",
+    "overheat",
+    "hot",
+    "static"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e312",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E312",
+   "altCodes": [
+    "E 312",
+    "312",
+    "alert 312"
+   ],
+   "title": "Restricted airflow (blower cutback)",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (SL280UHV); the same number appears as an alert code on Lennox S30/S40 communicating thermostats (communicating systems)",
+   "meaning": "Warning: the variable-speed blower is running at reduced cfm because static pressure is above its limit (0 to 0.8 in. w.c. total external static).",
+   "checks": [
+    "Check the air filter and duct system.",
+    "Take a duct static pressure reading."
+   ],
+   "steps": [
+    "Replace the filter if needed, or repair/add duct work.",
+    "Clears after the current demand is satisfied."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "airflow",
+    "static",
+    "filter",
+    "duct",
+    "cutback",
+    "weak airflow"
+   ],
+   "sources": [
+    {
+     "title": "Lennox SL280UHV gas furnace installation instructions 508245-01 (04/2024)",
+     "url": "https://www.lennox.com/dA/0891b8032a/508245-01b.pdf"
+    },
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-e390",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E390",
+   "altCodes": [
+    "E 390",
+    "390"
+   ],
+   "title": "Low GWP relay stuck",
+   "appliesTo": "Lennox gas furnaces with 7-segment diagnostic display (ML180UHVK, EL196UHEK)",
+   "meaning": "The Low GWP (refrigerant leak mitigation) relay on the furnace control is not working right.",
+   "checks": [],
+   "steps": [
+    "The indoor unit control board may need replacement; the code clears when the relay works normally."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "low gwp",
+    "relay",
+    "a2l",
+    "control"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHVK gas furnace installation instructions 508547-01 (12/2025)",
+     "url": "https://www.lennox.com/dA/cdffa6e639/508547-01.pdf"
+    },
+    {
+     "title": "Lennox EL196UHEK gas furnace installation instructions 508573-01 (05/2026)",
+     "url": "https://www.lennox.com/dA/ff2fb60043/508573-01.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uhe-1",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "1",
+   "altCodes": [
+    "1 flash",
+    "1 blinks",
+    "red led 1"
+   ],
+   "title": "Reversed line voltage polarity",
+   "appliesTo": "ML180UHE gas furnaces with integrated control 103217-03 or 107163-01 (single red LED). Error codes are rapid flashes (X flashes, LED off 3 seconds, repeat); a slow 1 s on/1 s off heartbeat is normal idle/fan/cool.",
+   "meaning": "Line voltage polarity is reversed (control 107163-01: or 120 V phasing problem).",
+   "checks": [
+    "Check the 120 V supply wiring polarity at the furnace."
+   ],
+   "steps": [
+    "Code history: press and release the button on the control to show the last 10 stored codes (most recent first); hold the button more than 5 seconds to clear them."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "polarity",
+    "reversed",
+    "wiring"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHE gas furnace installation instructions 507103-04 (04/2024)",
+     "url": "https://www.lennox.com/dA/9b51323cc2/507103-04a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uhe-2",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "2",
+   "altCodes": [
+    "2 flashes",
+    "2 blinks",
+    "red led 2"
+   ],
+   "title": "Improper earth ground",
+   "appliesTo": "ML180UHE gas furnaces with integrated control 103217-03 or 107163-01 (single red LED). Error codes are rapid flashes (X flashes, LED off 3 seconds, repeat); a slow 1 s on/1 s off heartbeat is normal idle/fan/cool.",
+   "meaning": "The control detects an improper earth ground.",
+   "checks": [
+    "Check the furnace earth ground connection."
+   ],
+   "steps": [
+    "Code history: press and release the button on the control to show the last 10 stored codes (most recent first); hold the button more than 5 seconds to clear them."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "ground",
+    "earth"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHE gas furnace installation instructions 507103-04 (04/2024)",
+     "url": "https://www.lennox.com/dA/9b51323cc2/507103-04a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uhe-3",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "3",
+   "altCodes": [
+    "3 flashes",
+    "3 blinks",
+    "red led 3"
+   ],
+   "title": "Burner failed to light or lost flame",
+   "appliesTo": "ML180UHE gas furnaces with integrated control 103217-03 or 107163-01 (single red LED). Error codes are rapid flashes (X flashes, LED off 3 seconds, repeat); a slow 1 s on/1 s off heartbeat is normal idle/fan/cool.",
+   "meaning": "Burner failed to light, or flame was lost during the heat demand.",
+   "checks": [],
+   "steps": [
+    "Code history: press and release the button on the control to show the last 10 stored codes (most recent first); hold the button more than 5 seconds to clear them."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "ignition",
+    "flame",
+    "no heat",
+    "burner"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHE gas furnace installation instructions 507103-04 (04/2024)",
+     "url": "https://www.lennox.com/dA/9b51323cc2/507103-04a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uhe-4",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "4",
+   "altCodes": [
+    "4 flashes",
+    "4 blinks",
+    "red led 4"
+   ],
+   "title": "Low flame signal",
+   "appliesTo": "ML180UHE gas furnaces with integrated control 103217-03 or 107163-01 (single red LED). Error codes are rapid flashes (X flashes, LED off 3 seconds, repeat); a slow 1 s on/1 s off heartbeat is normal idle/fan/cool.",
+   "meaning": "Flame signal is low.",
+   "checks": [
+    "Check the flame sensor."
+   ],
+   "steps": [
+    "Code history: press and release the button on the control to show the last 10 stored codes (most recent first); hold the button more than 5 seconds to clear them."
+   ],
+   "parts": [
+    {
+     "name": "Flame sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "flame sensor",
+    "flame",
+    "low"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHE gas furnace installation instructions 507103-04 (04/2024)",
+     "url": "https://www.lennox.com/dA/9b51323cc2/507103-04a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uhe-5",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "5",
+   "altCodes": [
+    "5 flashes",
+    "5 blinks",
+    "red led 5"
+   ],
+   "title": "Watchguard: ignition retries exceeded",
+   "appliesTo": "ML180UHE gas furnaces with integrated control 103217-03 or 107163-01 (single red LED). Error codes are rapid flashes (X flashes, LED off 3 seconds, repeat); a slow 1 s on/1 s off heartbeat is normal idle/fan/cool.",
+   "meaning": "Watchguard lockout: burner failed to light and the maximum number of retries/recycles was exceeded (1-hour lockout on control 107163-01).",
+   "checks": [],
+   "steps": [
+    "Code history: press and release the button on the control to show the last 10 stored codes (most recent first); hold the button more than 5 seconds to clear them."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "lockout",
+    "watchguard",
+    "ignition",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHE gas furnace installation instructions 507103-04 (04/2024)",
+     "url": "https://www.lennox.com/dA/9b51323cc2/507103-04a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uhe-7",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "7",
+   "altCodes": [
+    "7 flashes",
+    "7 blinks",
+    "red led 7"
+   ],
+   "title": "Limit switch open",
+   "appliesTo": "ML180UHE gas furnaces with integrated control 103217-03 or 107163-01 (single red LED). Error codes are rapid flashes (X flashes, LED off 3 seconds, repeat); a slow 1 s on/1 s off heartbeat is normal idle/fan/cool.",
+   "meaning": "Primary or secondary limit switch is open, or Watchguard mode because a limit stayed open longer than 3 minutes.",
+   "checks": [],
+   "steps": [
+    "Code history: press and release the button on the control to show the last 10 stored codes (most recent first); hold the button more than 5 seconds to clear them."
+   ],
+   "parts": [
+    {
+     "name": "Primary limit switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "limit",
+    "overheat",
+    "filter",
+    "airflow"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHE gas furnace installation instructions 507103-04 (04/2024)",
+     "url": "https://www.lennox.com/dA/9b51323cc2/507103-04a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uhe-8",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "8",
+   "altCodes": [
+    "8 flashes",
+    "8 blinks",
+    "red led 8"
+   ],
+   "title": "Rollout switch open",
+   "appliesTo": "ML180UHE gas furnaces with integrated control 103217-03 or 107163-01 (single red LED). Error codes are rapid flashes (X flashes, LED off 3 seconds, repeat); a slow 1 s on/1 s off heartbeat is normal idle/fan/cool.",
+   "meaning": "The flame rollout switch is open.",
+   "checks": [],
+   "steps": [
+    "Code history: press and release the button on the control to show the last 10 stored codes (most recent first); hold the button more than 5 seconds to clear them."
+   ],
+   "parts": [
+    {
+     "name": "Flame rollout switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "rollout",
+    "flame"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHE gas furnace installation instructions 507103-04 (04/2024)",
+     "url": "https://www.lennox.com/dA/9b51323cc2/507103-04a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uhe-9",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "9",
+   "altCodes": [
+    "9 flashes",
+    "9 blinks",
+    "red led 9"
+   ],
+   "title": "Pressure switch did not close / opened",
+   "appliesTo": "ML180UHE gas furnaces with integrated control 103217-03 or 107163-01 (single red LED). Error codes are rapid flashes (X flashes, LED off 3 seconds, repeat); a slow 1 s on/1 s off heartbeat is normal idle/fan/cool.",
+   "meaning": "Pressure switch failed to close, or opened during the heat demand with the inducer on.",
+   "checks": [],
+   "steps": [
+    "Code history: press and release the button on the control to show the last 10 stored codes (most recent first); hold the button more than 5 seconds to clear them."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "pressure switch",
+    "inducer",
+    "vent"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHE gas furnace installation instructions 507103-04 (04/2024)",
+     "url": "https://www.lennox.com/dA/9b51323cc2/507103-04a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uhe-10",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "10",
+   "altCodes": [
+    "10 flashes",
+    "10 blinks",
+    "red led 10"
+   ],
+   "title": "Watchguard: pressure switch opened 5 times",
+   "appliesTo": "ML180UHE gas furnaces with integrated control 103217-03 or 107163-01 (single red LED). Error codes are rapid flashes (X flashes, LED off 3 seconds, repeat); a slow 1 s on/1 s off heartbeat is normal idle/fan/cool.",
+   "meaning": "Watchguard: the pressure switch opened 5 times during one heat demand.",
+   "checks": [],
+   "steps": [
+    "Code history: press and release the button on the control to show the last 10 stored codes (most recent first); hold the button more than 5 seconds to clear them."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "pressure switch",
+    "lockout",
+    "watchguard"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHE gas furnace installation instructions 507103-04 (04/2024)",
+     "url": "https://www.lennox.com/dA/9b51323cc2/507103-04a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uhe-11",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "11",
+   "altCodes": [
+    "11 flashes",
+    "11 blinks",
+    "red led 11"
+   ],
+   "title": "Pressure switch stuck closed",
+   "appliesTo": "ML180UHE gas furnaces with integrated control 103217-03 or 107163-01 (single red LED). Error codes are rapid flashes (X flashes, LED off 3 seconds, repeat); a slow 1 s on/1 s off heartbeat is normal idle/fan/cool.",
+   "meaning": "Pressure switch was closed before the combustion air inducer was turned on.",
+   "checks": [],
+   "steps": [
+    "Code history: press and release the button on the control to show the last 10 stored codes (most recent first); hold the button more than 5 seconds to clear them."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "pressure switch",
+    "stuck",
+    "closed",
+    "inducer"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHE gas furnace installation instructions 507103-04 (04/2024)",
+     "url": "https://www.lennox.com/dA/9b51323cc2/507103-04a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uhe-12",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "12",
+   "altCodes": [
+    "12 flashes",
+    "12 blinks",
+    "red led 12"
+   ],
+   "title": "Flame sensed without gas valve on",
+   "appliesTo": "ML180UHE gas furnaces with integrated control 103217-03 or 107163-01 (single red LED). Error codes are rapid flashes (X flashes, LED off 3 seconds, repeat); a slow 1 s on/1 s off heartbeat is normal idle/fan/cool.",
+   "meaning": "Flame is sensed while the gas valve is not energized.",
+   "checks": [],
+   "steps": [
+    "Code history: press and release the button on the control to show the last 10 stored codes (most recent first); hold the button more than 5 seconds to clear them."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "flame",
+    "gas valve",
+    "out of sequence"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHE gas furnace installation instructions 507103-04 (04/2024)",
+     "url": "https://www.lennox.com/dA/9b51323cc2/507103-04a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uhe-13",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "13",
+   "altCodes": [
+    "13 flashes",
+    "13 blinks",
+    "red led 13"
+   ],
+   "title": "Low line voltage",
+   "appliesTo": "ML180UHE gas furnaces with integrated control 103217-03 or 107163-01 (single red LED). Error codes are rapid flashes (X flashes, LED off 3 seconds, repeat); a slow 1 s on/1 s off heartbeat is normal idle/fan/cool.",
+   "meaning": "Line voltage to the furnace is low.",
+   "checks": [
+    "Check the line voltage supply."
+   ],
+   "steps": [
+    "Code history: press and release the button on the control to show the last 10 stored codes (most recent first); hold the button more than 5 seconds to clear them."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "voltage",
+    "low",
+    "power"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UHE gas furnace installation instructions 507103-04 (04/2024)",
+     "url": "https://www.lennox.com/dA/9b51323cc2/507103-04a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uh-1",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "1",
+   "altCodes": [
+    "1 flash",
+    "1 blinks"
+   ],
+   "title": "Flame present with gas valve off",
+   "appliesTo": "ML180UH gas furnaces (installation instructions 507323-01, 2018) with the single-LED integrated control (automatic hot surface ignition). Not the same table as ML180UHE boards.",
+   "meaning": "Flame is present while the gas valve is de-energized.",
+   "checks": [],
+   "steps": [
+    "Code history: the control stores the last 5 codes. Press the push button for less than 5 seconds and release to flash them (most recent first, 2-second pause between codes); hold more than 5 seconds to clear the history."
+   ],
+   "parts": [
+    {
+     "name": "Gas valve",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "flame",
+    "gas valve",
+    "out of sequence"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UH gas furnace installation instructions 507323-01 (07/2018)",
+     "url": "https://www.lennox.com/dA/ecebc37664/507323e.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uh-2",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "2",
+   "altCodes": [
+    "2 flashes",
+    "2 blinks"
+   ],
+   "title": "Pressure switch closed with inducer off",
+   "appliesTo": "ML180UH gas furnaces (installation instructions 507323-01, 2018) with the single-LED integrated control (automatic hot surface ignition). Not the same table as ML180UHE boards.",
+   "meaning": "The pressure switch is closed while the combustion air inducer is off.",
+   "checks": [],
+   "steps": [
+    "Code history: the control stores the last 5 codes. Press the push button for less than 5 seconds and release to flash them (most recent first, 2-second pause between codes); hold more than 5 seconds to clear the history."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "pressure switch",
+    "stuck",
+    "closed",
+    "inducer"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UH gas furnace installation instructions 507323-01 (07/2018)",
+     "url": "https://www.lennox.com/dA/ecebc37664/507323e.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uh-3",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "3",
+   "altCodes": [
+    "3 flashes",
+    "3 blinks"
+   ],
+   "title": "Pressure switch open with inducer on",
+   "appliesTo": "ML180UH gas furnaces (installation instructions 507323-01, 2018) with the single-LED integrated control (automatic hot surface ignition). Not the same table as ML180UHE boards.",
+   "meaning": "The pressure switch is open while the combustion air inducer is running.",
+   "checks": [],
+   "steps": [
+    "Code history: the control stores the last 5 codes. Press the push button for less than 5 seconds and release to flash them (most recent first, 2-second pause between codes); hold more than 5 seconds to clear the history."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "pressure switch",
+    "open",
+    "inducer",
+    "vent"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UH gas furnace installation instructions 507323-01 (07/2018)",
+     "url": "https://www.lennox.com/dA/ecebc37664/507323e.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uh-4",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "4",
+   "altCodes": [
+    "4 flashes",
+    "4 blinks"
+   ],
+   "title": "Primary limit open",
+   "appliesTo": "ML180UH gas furnaces (installation instructions 507323-01, 2018) with the single-LED integrated control (automatic hot surface ignition). Not the same table as ML180UHE boards.",
+   "meaning": "The primary limit switch is open.",
+   "checks": [],
+   "steps": [
+    "Code history: the control stores the last 5 codes. Press the push button for less than 5 seconds and release to flash them (most recent first, 2-second pause between codes); hold more than 5 seconds to clear the history."
+   ],
+   "parts": [
+    {
+     "name": "Primary limit switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "limit",
+    "overheat",
+    "filter",
+    "airflow"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UH gas furnace installation instructions 507323-01 (07/2018)",
+     "url": "https://www.lennox.com/dA/ecebc37664/507323e.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uh-5",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "5",
+   "altCodes": [
+    "5 flashes",
+    "5 blinks"
+   ],
+   "title": "Rollout switch open",
+   "appliesTo": "ML180UH gas furnaces (installation instructions 507323-01, 2018) with the single-LED integrated control (automatic hot surface ignition). Not the same table as ML180UHE boards.",
+   "meaning": "The flame rollout switch is open.",
+   "checks": [],
+   "steps": [
+    "Code history: the control stores the last 5 codes. Press the push button for less than 5 seconds and release to flash them (most recent first, 2-second pause between codes); hold more than 5 seconds to clear the history."
+   ],
+   "parts": [
+    {
+     "name": "Flame rollout switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "rollout",
+    "flame"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UH gas furnace installation instructions 507323-01 (07/2018)",
+     "url": "https://www.lennox.com/dA/ecebc37664/507323e.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uh-6",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "6",
+   "altCodes": [
+    "6 flashes",
+    "6 blinks"
+   ],
+   "title": "Pressure switch cycle lockout",
+   "appliesTo": "ML180UH gas furnaces (installation instructions 507323-01, 2018) with the single-LED integrated control (automatic hot surface ignition). Not the same table as ML180UHE boards.",
+   "meaning": "Lockout because the pressure switch cycled too many times.",
+   "checks": [],
+   "steps": [
+    "Code history: the control stores the last 5 codes. Press the push button for less than 5 seconds and release to flash them (most recent first, 2-second pause between codes); hold more than 5 seconds to clear the history."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "pressure switch",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UH gas furnace installation instructions 507323-01 (07/2018)",
+     "url": "https://www.lennox.com/dA/ecebc37664/507323e.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uh-7",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "7",
+   "altCodes": [
+    "7 flashes",
+    "7 blinks"
+   ],
+   "title": "Lockout: burners failed to light",
+   "appliesTo": "ML180UH gas furnaces (installation instructions 507323-01, 2018) with the single-LED integrated control (automatic hot surface ignition). Not the same table as ML180UHE boards.",
+   "meaning": "Lockout because the burners failed to light.",
+   "checks": [],
+   "steps": [
+    "Code history: the control stores the last 5 codes. Press the push button for less than 5 seconds and release to flash them (most recent first, 2-second pause between codes); hold more than 5 seconds to clear the history."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "lockout",
+    "ignition",
+    "no heat",
+    "burner"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UH gas furnace installation instructions 507323-01 (07/2018)",
+     "url": "https://www.lennox.com/dA/ecebc37664/507323e.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uh-8",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "8",
+   "altCodes": [
+    "8 flashes",
+    "8 blinks"
+   ],
+   "title": "Lockout: flame lost too many times",
+   "appliesTo": "ML180UH gas furnaces (installation instructions 507323-01, 2018) with the single-LED integrated control (automatic hot surface ignition). Not the same table as ML180UHE boards.",
+   "meaning": "Lockout because the burners lost flame too many times.",
+   "checks": [],
+   "steps": [
+    "Code history: the control stores the last 5 codes. Press the push button for less than 5 seconds and release to flash them (most recent first, 2-second pause between codes); hold more than 5 seconds to clear the history."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "lockout",
+    "flame",
+    "flame sensor",
+    "shuts off"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UH gas furnace installation instructions 507323-01 (07/2018)",
+     "url": "https://www.lennox.com/dA/ecebc37664/507323e.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-ml180uh-9",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "9",
+   "altCodes": [
+    "9 flashes",
+    "9 blinks"
+   ],
+   "title": "Line voltage polarity incorrect",
+   "appliesTo": "ML180UH gas furnaces (installation instructions 507323-01, 2018) with the single-LED integrated control (automatic hot surface ignition). Not the same table as ML180UHE boards.",
+   "meaning": "Line voltage polarity is reversed.",
+   "checks": [],
+   "steps": [
+    "Code history: the control stores the last 5 codes. Press the push button for less than 5 seconds and release to flash them (most recent first, 2-second pause between codes); hold more than 5 seconds to clear the history."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "polarity",
+    "reversed",
+    "wiring"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML180UH gas furnace installation instructions 507323-01 (07/2018)",
+     "url": "https://www.lennox.com/dA/ecebc37664/507323e.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-wont-run",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Furnace won't run / no heat",
+   "appliesTo": "EL195UHNEK series gas furnaces (user's information manual 508576-02); homeowner guidance",
+   "meaning": "The furnace has safety devices that stop operation when tripped. Before calling for service, the manual lists simple checks.",
+   "checks": [
+    "Electrical disconnect switches are ON.",
+    "Room thermostat is set correctly.",
+    "No blown fuses or tripped circuit breakers (replace/reset).",
+    "Gas valve switch is ON.",
+    "Air filter is not plugged (a plugged filter limits airflow).",
+    "Gas is turned on at the meter.",
+    "Manual main gas shut-off valve is open.",
+    "After heavy snow, ice or freezing fog, check the plastic intake and exhaust pipes for snow or ice blockage."
+   ],
+   "steps": [
+    "If it still will not run, turn off the gas to the unit (thermostat to lowest setting, power off, gas valve switch OFF) and call a licensed service technician."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance.",
+    "If the furnace overheats or the gas supply will not shut off, close the manual gas valve to the furnace before shutting off the electrical supply."
+   ],
+   "keywords": [
+    "no heat",
+    "won't start",
+    "not working",
+    "cold",
+    "furnace off"
+   ],
+   "sources": [
+    {
+     "title": "Lennox EL195UHNEK gas furnace user's information manual 508576-02 (07/2026)",
+     "url": "https://www.lennox.com/dA/287e8d5781/508576-02.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-gas-smell",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Smell of gas",
+   "appliesTo": "EL195UHNEK series gas furnaces (user's information manual 508576-02); homeowner guidance",
+   "meaning": "Possible gas leak at or near the furnace. LP/propane settles near the floor and its odor can fade.",
+   "checks": [
+    "Smell near the floor too; LP gas is heavier than air."
+   ],
+   "steps": [
+    "Do not light any appliance or touch electrical switches; do not use a phone in the building.",
+    "Leave the building right away.",
+    "Call the gas supplier from a neighbor's phone and follow their instructions; call the fire department if the supplier can't be reached."
+   ],
+   "parts": [],
+   "safety": [
+    "If you smell gas: do not light any appliance, do not touch electrical switches or use a phone in the building, leave the building and call the gas supplier from a neighbor's phone (fire department if the supplier can't be reached).",
+    "Do not try to bleed LP/propane gas lines yourself; call the gas provider."
+   ],
+   "keywords": [
+    "gas smell",
+    "smell gas",
+    "leak",
+    "odor",
+    "propane",
+    "rotten egg"
+   ],
+   "sources": [
+    {
+     "title": "Lennox EL195UHNEK gas furnace user's information manual 508576-02 (07/2026)",
+     "url": "https://www.lennox.com/dA/287e8d5781/508576-02.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-noise",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "New or unusual noises",
+   "appliesTo": "EL195UHNEK series gas furnaces (user's information manual 508576-02); homeowner guidance",
+   "meaning": "Repeated new or unfamiliar sounds can mean a problem; for example, poorly performing burners can make unusual noise.",
+   "checks": [],
+   "steps": [
+    "Shut the unit down and contact a Lennox dealer for inspection by a licensed service technician."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "noise",
+    "loud",
+    "rumble",
+    "banging",
+    "sound"
+   ],
+   "sources": [
+    {
+     "title": "Lennox EL195UHNEK gas furnace user's information manual 508576-02 (07/2026)",
+     "url": "https://www.lennox.com/dA/287e8d5781/508576-02.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-odor-signs",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Unusual odors or visible signs of trouble",
+   "appliesTo": "EL195UHNEK series gas furnaces (user's information manual 508576-02); homeowner guidance",
+   "meaning": "Odd smells, unusual condensation on windows, burnt-looking parts, or unusual dirt or rust on the vent pipe or in the unit can mean the furnace is operating improperly.",
+   "checks": [
+    "Look for burnt components, rust or dirt on the vent pipe or in the unit, and heavy condensation on windows."
+   ],
+   "steps": [
+    "Shut the unit down and contact a Lennox dealer for inspection by a licensed service technician."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance."
+   ],
+   "keywords": [
+    "odor",
+    "smell",
+    "burning",
+    "rust",
+    "condensation",
+    "soot"
+   ],
+   "sources": [
+    {
+     "title": "Lennox EL195UHNEK gas furnace user's information manual 508576-02 (07/2026)",
+     "url": "https://www.lennox.com/dA/287e8d5781/508576-02.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-co-symptoms",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Headache, nausea or dizziness at home (possible carbon monoxide)",
+   "appliesTo": "EL195UHNEK series gas furnaces (user's information manual 508576-02); homeowner guidance",
+   "meaning": "Headache, nausea, fatigue or dizziness that improves when away from home can be carbon monoxide exposure, often mistaken for flu.",
+   "checks": [
+    "Check that the vent and air intake terminals are not blocked.",
+    "Make sure the blower access panel is in place when the furnace runs."
+   ],
+   "steps": [
+    "Shut the furnace down and contact a Lennox dealer for inspection by a licensed service technician.",
+    "Lennox recommends a carbon monoxide detector in the home."
+   ],
+   "parts": [],
+   "safety": [
+    "Gas, venting and electrical work on the furnace must be done by a licensed professional HVAC technician (or equivalent), a service agency or the gas supplier.",
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance.",
+    "Carbon monoxide is invisible, odorless and toxic and can injure or kill occupants and pets."
+   ],
+   "keywords": [
+    "carbon monoxide",
+    "co",
+    "headache",
+    "nausea",
+    "dizzy",
+    "sick"
+   ],
+   "sources": [
+    {
+     "title": "Lennox EL195UHNEK gas furnace user's information manual 508576-02 (07/2026)",
+     "url": "https://www.lennox.com/dA/287e8d5781/508576-02.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-furnace-blower-runs-constantly",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Blower runs nonstop at cooling speed with no cooling call",
+   "appliesTo": "EL195UHNEK series gas furnaces (user's information manual 508576-02); homeowner guidance",
+   "meaning": "On furnaces with refrigerant leak detection, the indoor blower running continuously at cooling speed when the thermostat is not calling for cooling may mean a refrigerant leak.",
+   "checks": [
+    "Confirm the thermostat is not calling for cooling."
+   ],
+   "steps": [
+    "Shut the unit down and contact a Lennox dealer for inspection by a licensed service technician."
+   ],
+   "parts": [],
+   "safety": [
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "blower",
+    "fan",
+    "runs constantly",
+    "won't stop",
+    "refrigerant leak",
+    "a2l"
+   ],
+   "sources": [
+    {
+     "title": "Lennox EL195UHNEK gas furnace user's information manual 508576-02 (07/2026)",
+     "url": "https://www.lennox.com/dA/287e8d5781/508576-02.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-400",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "400",
+   "altCodes": [
+    "E400",
+    "E 400",
+    "alert 400"
+   ],
+   "title": "Compressor internal overload tripped",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "Thermostat is calling (Y1) but the compressor is not running because its internal overload has tripped.",
+   "checks": [
+    "Check power to the outdoor unit."
+   ],
+   "steps": [
+    "Clears after current is sensed in both the RUN and START sensors for at least 2 seconds, or after a power reset."
+   ],
+   "parts": [
+    {
+     "name": "Compressor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "compressor",
+    "overload",
+    "not running",
+    "no cooling",
+    "lsom"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-401",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "401",
+   "altCodes": [
+    "E401",
+    "E 401",
+    "alert 401"
+   ],
+   "title": "Compressor long run cycle",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "The compressor ran more than 18 hours straight on one cooling demand, or system refrigerant pressure is low. Does not lock out the system. On heat pumps below 65 F outdoor this code is ignored. Also tracks low pressure switch trips.",
+   "checks": [
+    "Check for low refrigerant pressure (licensed technician)."
+   ],
+   "steps": [
+    "Clears after 30 normal run cycles or a power reset."
+   ],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "long run",
+    "runs constantly",
+    "not cooling",
+    "low charge",
+    "refrigerant"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-402",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "402",
+   "altCodes": [
+    "E402",
+    "E 402",
+    "alert 402"
+   ],
+   "title": "System pressure trip",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "Discharge or suction pressure is out of limits, or the compressor overloaded.",
+   "checks": [
+    "Check discharge and suction pressures."
+   ],
+   "steps": [
+    "Clears after four normal compressor run cycles."
+   ],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "pressure",
+    "trip",
+    "high pressure",
+    "low pressure"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-403",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "403",
+   "altCodes": [
+    "E403",
+    "E 403",
+    "alert 403"
+   ],
+   "title": "Compressor short-cycling",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "The compressor ran less than three minutes to satisfy a thermostat demand.",
+   "checks": [],
+   "steps": [
+    "Clears after four consecutive normal compressor run cycles."
+   ],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "short cycle",
+    "cycling",
+    "on off",
+    "compressor"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-404",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "404",
+   "altCodes": [
+    "E404",
+    "E 404",
+    "alert 404"
+   ],
+   "title": "Compressor rotor locked",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "The compressor rotor is locked: possible shorted run capacitor, seized bearings or excess liquid refrigerant.",
+   "checks": [
+    "Check the run capacitor.",
+    "Check for excess liquid refrigerant in the compressor."
+   ],
+   "steps": [
+    "A hard start kit may be needed.",
+    "Clears after four normal run cycles or a power reset."
+   ],
+   "parts": [
+    {
+     "name": "Run capacitor",
+     "number": null
+    },
+    {
+     "name": "Hard start kit",
+     "number": null
+    },
+    {
+     "name": "Compressor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "locked rotor",
+    "compressor",
+    "capacitor",
+    "hums"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-405",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "405",
+   "altCodes": [
+    "E405",
+    "E 405",
+    "alert 405"
+   ],
+   "title": "Compressor open circuit",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "The compressor circuit is open, for example from a power disconnect or an open fuse.",
+   "checks": [
+    "Check the disconnect and fuses to the outdoor unit."
+   ],
+   "steps": [
+    "Clears after one normal compressor run cycle."
+   ],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "compressor",
+    "open",
+    "fuse",
+    "no power"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-408",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "408",
+   "altCodes": [
+    "E408",
+    "E 408",
+    "alert 408"
+   ],
+   "title": "Contactor welded",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "The compressor keeps running continuously (contactor stuck closed).",
+   "checks": [
+    "Check whether the contactor contacts are stuck (welded) closed."
+   ],
+   "steps": [
+    "Clears after one normal run cycle or a power reset."
+   ],
+   "parts": [
+    {
+     "name": "Contactor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "contactor",
+    "welded",
+    "won't shut off",
+    "runs constantly"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-409",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "409",
+   "altCodes": [
+    "E409",
+    "E 409",
+    "alert 409"
+   ],
+   "title": "Outdoor control low 24 VAC",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "Secondary (24 VAC) voltage at the outdoor control is below 18 VAC. After 10 minutes the thermostat turns the unit off.",
+   "checks": [
+    "Check indoor unit line voltage and transformer output voltage."
+   ],
+   "steps": [
+    "Clears when voltage is above 20 VAC for 2 seconds, or after a power reset."
+   ],
+   "parts": [
+    {
+     "name": "Transformer",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "24v",
+    "low voltage",
+    "transformer"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    },
+    {
+     "title": "Lennox SL22KLV outdoor unit service literature 100131 (06/2025)",
+     "url": "https://www.lennox.com/dA/541bc6e8e0/100131.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-410",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "410",
+   "altCodes": [
+    "E410",
+    "E 410",
+    "alert 410"
+   ],
+   "title": "Low pressure switch open",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "System low-side pressure is below the limit; the low pressure switch opened (on SL22KLV the suction pressure transducer emulates the switch).",
+   "checks": [
+    "Check operating pressures.",
+    "SL22KLV literature: confirm correct refrigerant charge; check TXV, indoor blower motor, dirty filters, clogged refrigerant filter and a clean evaporator coil."
+   ],
+   "steps": [
+    "Clears when pressure returns to normal."
+   ],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "low pressure",
+    "refrigerant",
+    "filter",
+    "frozen coil",
+    "no cooling"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    },
+    {
+     "title": "Lennox SL22KLV outdoor unit service literature 100131 (06/2025)",
+     "url": "https://www.lennox.com/dA/541bc6e8e0/100131.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-411",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "411",
+   "altCodes": [
+    "E411",
+    "E 411",
+    "alert 411"
+   ],
+   "title": "Low pressure switch lockout (5 strikes)",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "The low pressure switch opened five times in one demand; the thermostat shuts down the outdoor unit.",
+   "checks": [
+    "Check refrigerant charge using approach and subcooling methods."
+   ],
+   "steps": [
+    "Reset by putting the outdoor control in test mode or by cycling low-voltage power."
+   ],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "low pressure",
+    "lockout",
+    "refrigerant",
+    "charge"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    },
+    {
+     "title": "Lennox SL22KLV outdoor unit service literature 100131 (06/2025)",
+     "url": "https://www.lennox.com/dA/541bc6e8e0/100131.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-412",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "412",
+   "altCodes": [
+    "E412",
+    "E 412",
+    "alert 412"
+   ],
+   "title": "High pressure switch open",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "System pressure is above the upper limit; the high pressure switch opened and the system shut down.",
+   "checks": [
+    "Confirm the system refrigerant charge.",
+    "Check the condenser fan motor, expansion valve (if used), indoor blower motor, for a stuck reversing valve or clogged refrigerant filter.",
+    "Make sure the outdoor unit coil is clean."
+   ],
+   "steps": [
+    "Clears when the high pressure switch closes, or after a power reset."
+   ],
+   "parts": [
+    {
+     "name": "Condenser fan motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "high pressure",
+    "fan",
+    "dirty coil",
+    "overcharge"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    },
+    {
+     "title": "Lennox SL22KLV outdoor unit service literature 100131 (06/2025)",
+     "url": "https://www.lennox.com/dA/541bc6e8e0/100131.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-413",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "413",
+   "altCodes": [
+    "E413",
+    "E 413",
+    "alert 413"
+   ],
+   "title": "High pressure switch lockout (5 strikes)",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "The high pressure switch opened five times in one cooling demand; the thermostat shuts down the outdoor unit.",
+   "checks": [
+    "Check charge using superheat and subcooling.",
+    "Check outdoor fan operation.",
+    "Check for dirt or debris blocking airflow to the outdoor unit."
+   ],
+   "steps": [
+    "Reset by putting the outdoor control in test mode or by cycling low-voltage power."
+   ],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "high pressure",
+    "lockout",
+    "fan",
+    "dirty coil"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    },
+    {
+     "title": "Lennox SL22KLV outdoor unit service literature 100131 (06/2025)",
+     "url": "https://www.lennox.com/dA/541bc6e8e0/100131.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-414",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "414",
+   "altCodes": [
+    "E414",
+    "E 414",
+    "alert 414"
+   ],
+   "title": "High discharge line temperature",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "Discharge line temperature is above 279 F.",
+   "checks": [
+    "Make sure the coil is clean and airflow into and out of the outdoor unit is not blocked.",
+    "Check operating pressures against the charging charts in the installation instructions."
+   ],
+   "steps": [
+    "Clears when discharge temperature drops below 225 F."
+   ],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "discharge",
+    "temperature",
+    "hot",
+    "dirty coil"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-415",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "415",
+   "altCodes": [
+    "E415",
+    "E 415",
+    "alert 415"
+   ],
+   "title": "High discharge temperature lockout",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "Discharge line temperature went above 279 F five times in one demand; the outdoor unit locks out.",
+   "checks": [
+    "Make sure the coil is clean and airflow is not blocked.",
+    "Check charge using superheat and subcooling."
+   ],
+   "steps": [
+    "After fixing the cause, reset by test mode or by cycling low-voltage power."
+   ],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "discharge",
+    "temperature",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-416",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "416",
+   "altCodes": [
+    "E416",
+    "E 416",
+    "alert 416"
+   ],
+   "title": "Outdoor coil sensor fault",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "The outdoor coil sensor is open, shorted or out of range. The control will not run demand or time/temperature defrost, but the system still heats and cools. Escalates to critical after 10 minutes.",
+   "checks": [
+    "Make sure the sensor harness is plugged in correctly.",
+    "Measure sensor resistance to find open, short or out-of-calibration readings."
+   ],
+   "steps": [
+    "Replace the sensor if out of specification; reset power to clear a critical code."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor coil temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "coil sensor",
+    "defrost",
+    "ice",
+    "frozen",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    },
+    {
+     "title": "Lennox SL22KLV outdoor unit service literature 100131 (06/2025)",
+     "url": "https://www.lennox.com/dA/541bc6e8e0/100131.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-422",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "422",
+   "altCodes": [
+    "E422",
+    "E 422",
+    "alert 422"
+   ],
+   "title": "Compressor top cap switch open",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "The compressor top cap (thermal) switch opened because the compressor is too hot.",
+   "checks": [
+    "Check condenser fan motor, TXV and indoor blower motor.",
+    "Check for a stuck reversing valve or clogged refrigerant filter.",
+    "Check superheat and subcooling.",
+    "XC25/XP25: make sure neither top cap switch wire is loose from the TP terminals on the outdoor control."
+   ],
+   "steps": [
+    "Clears when the problem is corrected."
+   ],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "top cap",
+    "compressor",
+    "hot",
+    "thermal",
+    "overheat"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    },
+    {
+     "title": "Lennox SL22KLV outdoor unit service literature 100131 (06/2025)",
+     "url": "https://www.lennox.com/dA/541bc6e8e0/100131.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-427",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "427",
+   "altCodes": [
+    "E427",
+    "E 427",
+    "alert 427",
+    "inverter code 21"
+   ],
+   "title": "Inverter DC peak current fault",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV); variable-capacity (inverter) units - inverter board LEDs flash code 21 (red 2 flashes, green 1 flash)",
+   "meaning": "The inverter saw peak current of 55 A or more; compressor and fan stop and an anti-short-cycle delay starts. Ten times in an hour locks out the system. On XP20/XP25 heat pumps it can happen entering or leaving defrost.",
+   "checks": [
+    "Refer to the unit service literature for inverter checks.",
+    "XP20/XP25 built before serial 5817F with frequent 427: compare the inverter part number to the latest in the repair parts list."
+   ],
+   "steps": [
+    "Clear by disconnecting and reconnecting power to the outdoor unit."
+   ],
+   "parts": [
+    {
+     "name": "Inverter",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks.",
+    "Wait five minutes after removing power for the inverter capacitors to discharge before touching the inverter."
+   ],
+   "keywords": [
+    "inverter",
+    "current",
+    "dc peak",
+    "variable speed",
+    "defrost"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    },
+    {
+     "title": "Lennox SL22KLV outdoor unit service literature 100131 (06/2025)",
+     "url": "https://www.lennox.com/dA/541bc6e8e0/100131.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-429",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "429",
+   "altCodes": [
+    "E429",
+    "E 429",
+    "alert 429",
+    "inverter code 23"
+   ],
+   "title": "Inverter DC link low voltage",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV); variable-capacity (inverter) units - inverter board LEDs flash code 23 (red 2 flashes, green 3 flashes)",
+   "meaning": "On a call for the compressor, inverter DC link voltage did not rise above 180 VDC (2-3 ton) or 250 VDC (4-5 ton) within 30 seconds. The unit stops; 10 times in 60 minutes locks it out.",
+   "checks": [
+    "Check U, V, W wire connections at the inverter harness and compressor.",
+    "Check compressor winding resistance and compressor-to-ground.",
+    "Check input power (single phase 208/230 VAC +/-10%).",
+    "Check DC link and MICOM sensing voltage; check filter board and reactor before replacing the inverter."
+   ],
+   "steps": [
+    "Clears automatically when the condition is gone."
+   ],
+   "parts": [
+    {
+     "name": "Inverter",
+     "number": null
+    },
+    {
+     "name": "Compressor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks.",
+    "Wait five minutes after removing power for the inverter capacitors to discharge before touching the inverter."
+   ],
+   "keywords": [
+    "inverter",
+    "dc link",
+    "low voltage",
+    "variable speed"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    },
+    {
+     "title": "Lennox SL22KLV outdoor unit service literature 100131 (06/2025)",
+     "url": "https://www.lennox.com/dA/541bc6e8e0/100131.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-433",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "433",
+   "altCodes": [
+    "E433",
+    "E 433",
+    "alert 433",
+    "inverter code 29"
+   ],
+   "title": "Inverter compressor over-current",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV); variable-capacity (inverter) units - inverter board LEDs flash code 29 (red 2 flashes, green 9 flashes)",
+   "meaning": "Compressor phase current is too high (peak over 28 A). The inverter first shows code 14 and slows down; if current stays high the unit stops, and 5 times in 60 minutes locks it out.",
+   "checks": [
+    "Check the outdoor control software version in the thermostat outdoor diagnostics; version 1.27 or later adds start-up delays for this code.",
+    "Refer to the unit service literature for inverter checks."
+   ],
+   "steps": [
+    "Update outdoor control software over the Internet (auto update), or replace the outdoor control with catalog number 17D27 or newer if not connected.",
+    "Clear by disconnecting power to both indoor and outdoor units, then reconnecting."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks.",
+    "Wait five minutes after removing power for the inverter capacitors to discharge before touching the inverter."
+   ],
+   "keywords": [
+    "inverter",
+    "over current",
+    "compressor",
+    "variable speed"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    },
+    {
+     "title": "Lennox SL22KLV outdoor unit service literature 100131 (06/2025)",
+     "url": "https://www.lennox.com/dA/541bc6e8e0/100131.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-434",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "434",
+   "altCodes": [
+    "E434",
+    "E 434",
+    "alert 434",
+    "inverter code 53"
+   ],
+   "title": "Inverter communication error",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV); variable-capacity (inverter) units - inverter board LEDs flash code 53 (red 5 flashes, green 3 flashes)",
+   "meaning": "The outdoor control lost communication with the inverter; compressor demand and the indoor blower stop. Can happen when outdoor power is off while the indoor unit still supplies 24 VAC (or the reverse).",
+   "checks": [
+    "Check for loose or disconnected connections.",
+    "Check for loss of main power to the inverter."
+   ],
+   "steps": [
+    "The control retries three times by cycling the contactor before locking out.",
+    "Reset: cycle outdoor unit power off and on, then cycle indoor power (24 VAC to the outdoor control) off and on."
+   ],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks.",
+    "Wait five minutes after removing power for the inverter capacitors to discharge before touching the inverter."
+   ],
+   "keywords": [
+    "inverter",
+    "communication",
+    "blower stopped",
+    "variable speed"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    },
+    {
+     "title": "Lennox SL22KLV outdoor unit service literature 100131 (06/2025)",
+     "url": "https://www.lennox.com/dA/541bc6e8e0/100131.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-442",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "442",
+   "altCodes": [
+    "E442",
+    "E 442",
+    "alert 442"
+   ],
+   "title": "Top cap switch lockout",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "The compressor top cap (thermal protection) switch opened five times within one hour; the outdoor unit is locked out.",
+   "checks": [],
+   "steps": [
+    "Clear by disconnecting power to the outdoor unit and restarting."
+   ],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "top cap",
+    "lockout",
+    "compressor",
+    "overheat"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-444",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "444",
+   "altCodes": [
+    "E444",
+    "E 444",
+    "alert 444"
+   ],
+   "title": "Reversing valve relay or solenoid fault",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "Failure of the reversing valve (O) relay or solenoid.",
+   "checks": [
+    "Call for heat pump heating and check for 24 VAC output from O."
+   ],
+   "steps": [
+    "Replace the outdoor unit control board."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor control board",
+     "number": null
+    },
+    {
+     "name": "Reversing valve solenoid",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "reversing valve",
+    "o relay",
+    "no heat",
+    "heat pump"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-hp-446",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "446",
+   "altCodes": [
+    "E446",
+    "E 446",
+    "alert 446"
+   ],
+   "title": "Low suction pressure",
+   "appliesTo": "Lennox communicating outdoor units (air conditioners and heat pumps) used with S30/S40 communicating thermostats: alert code on the thermostat, shown with an E in front on the outdoor control 7-segment display (e.g. SL22KLV)",
+   "meaning": "Suction pressure is below 40 psig while running. Starts as service-soon and stops the system after five strikes in one thermostat demand.",
+   "checks": [],
+   "steps": [
+    "Lennox recommends replacing the low pressure switch."
+   ],
+   "parts": [
+    {
+     "name": "Low pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "low pressure",
+    "suction",
+    "refrigerant",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Lennox Residential Communicating Systems Alert Code Guide (V2) 100017 (3/2023)",
+     "url": "https://www.lennox.com/dA/d89d9db1dd/100017c.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-a108-off-off",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Green OFF, Red OFF",
+   "altCodes": [
+    "both leds off",
+    "ds1 off ds2 off"
+   ],
+   "title": "No power to defrost control",
+   "appliesTo": "ML14KP1 (R-454B) heat pumps with demand defrost control A108 - two LEDs: DS2 green and DS1 red (service literature 100108). Each fault adds a strike; 5 strikes on the same code = lockout.",
+   "meaning": "Both LEDs off: no 24 V at control terminals R and C, or the demand defrost control has failed.",
+   "checks": [
+    "Check control transformer power (24 V) at R and C."
+   ],
+   "steps": [
+    "If 24 V is present and the LEDs stay off, the demand defrost control itself is the listed cause."
+   ],
+   "parts": [
+    {
+     "name": "Demand defrost control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "no power",
+    "defrost board",
+    "leds off"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML14KP1 (R-454B) heat pump service literature 100108 (03/2026)",
+     "url": "https://www.lennox.com/dA/6439f628e4/100108.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-a108-alt-slow",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Alternating slow flash",
+   "altCodes": [
+    "alternating slow flash"
+   ],
+   "title": "5-minute anti-short-cycle delay",
+   "appliesTo": "ML14KP1 (R-454B) heat pumps with demand defrost control A108 - two LEDs: DS2 green and DS1 red (service literature 100108). Each fault adds a strike; 5 strikes on the same code = lockout.",
+   "meaning": "Status only: the 5-minute anti-short-cycle delay after power-up, a safety trip, or the end of a thermostat demand.",
+   "checks": [],
+   "steps": [
+    "No action needed; jumper the TEST pins to override the delay."
+   ],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "delay",
+    "short cycle",
+    "waiting",
+    "won't start"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML14KP1 (R-454B) heat pump service literature 100108 (03/2026)",
+     "url": "https://www.lennox.com/dA/6439f628e4/100108.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-a108-sim-fast",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Simultaneous fast flash",
+   "altCodes": [
+    "both fast flash",
+    "simultaneous fast flash"
+   ],
+   "title": "Ambient sensor problem",
+   "appliesTo": "ML14KP1 (R-454B) heat pumps with demand defrost control A108 - two LEDs: DS2 green and DS1 red (service literature 100108). Each fault adds a strike; 5 strikes on the same code = lockout.",
+   "meaning": "The ambient sensor reads open, shorted or out of range. The control falls back to time/temperature defrost; the system still heats and cools.",
+   "checks": [
+    "Look for an ambient sensor reading open, shorted or out of temperature range (the cause listed)."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Ambient temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "ambient sensor",
+    "sensor",
+    "defrost"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML14KP1 (R-454B) heat pump service literature 100108 (03/2026)",
+     "url": "https://www.lennox.com/dA/6439f628e4/100108.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-a108-alt-fast",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Alternating fast flash",
+   "altCodes": [
+    "alternating fast flash"
+   ],
+   "title": "Coil sensor problem",
+   "appliesTo": "ML14KP1 (R-454B) heat pumps with demand defrost control A108 - two LEDs: DS2 green and DS1 red (service literature 100108). Each fault adds a strike; 5 strikes on the same code = lockout.",
+   "meaning": "The coil sensor reads open, shorted or out of range. The control will not run demand or time/temperature defrost; the system still heats and cools.",
+   "checks": [
+    "Look for a coil sensor reading open, shorted or out of temperature range (the cause listed)."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Coil temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "coil sensor",
+    "defrost",
+    "ice",
+    "frozen"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML14KP1 (R-454B) heat pump service literature 100108 (03/2026)",
+     "url": "https://www.lennox.com/dA/6439f628e4/100108.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-a108-on-on",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Green ON, Red ON",
+   "altCodes": [
+    "both leds on",
+    "solid"
+   ],
+   "title": "Defrost control failure",
+   "appliesTo": "ML14KP1 (R-454B) heat pumps with demand defrost control A108 - two LEDs: DS2 green and DS1 red (service literature 100108). Each fault adds a strike; 5 strikes on the same code = lockout.",
+   "meaning": "Both LEDs on steady: internal component failure in the demand defrost control.",
+   "checks": [],
+   "steps": [
+    "Cycle 24 VAC power to the control.",
+    "If the code does not clear, replace the demand defrost control."
+   ],
+   "parts": [
+    {
+     "name": "Demand defrost control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "defrost board",
+    "control",
+    "failure"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML14KP1 (R-454B) heat pump service literature 100108 (03/2026)",
+     "url": "https://www.lennox.com/dA/6439f628e4/100108.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-a108-lp-fault",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Green OFF, Red slow flash",
+   "altCodes": [
+    "red slow flash",
+    "ds1 slow flash"
+   ],
+   "title": "Low pressure fault",
+   "appliesTo": "ML14KP1 (R-454B) heat pumps with demand defrost control A108 - two LEDs: DS2 green and DS1 red (service literature 100108). Each fault adds a strike; 5 strikes on the same code = lockout.",
+   "meaning": "Low pressure switch fault (one strike).",
+   "checks": [
+    "Restricted airflow over the indoor or outdoor coil: remove blockages from coils and fans; check indoor and outdoor fan motor current draw.",
+    "Improper refrigerant charge: check charge using the subcooling method.",
+    "Wrong or malfunctioning metering device: compare operating pressures to the subcooling tables (instructions or unit access panel).",
+    "Sensor/switch location or connection: make sure all pressure switches and sensors are securely connected."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "low pressure",
+    "refrigerant",
+    "airflow"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML14KP1 (R-454B) heat pump service literature 100108 (03/2026)",
+     "url": "https://www.lennox.com/dA/6439f628e4/100108.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-a108-lp-lockout",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Green OFF, Red ON",
+   "altCodes": [
+    "red on",
+    "ds1 on"
+   ],
+   "title": "Low pressure lockout",
+   "appliesTo": "ML14KP1 (R-454B) heat pumps with demand defrost control A108 - two LEDs: DS2 green and DS1 red (service literature 100108). Each fault adds a strike; 5 strikes on the same code = lockout.",
+   "meaning": "Low pressure lockout after 5 low-pressure strikes.",
+   "checks": [
+    "Restricted airflow over the indoor or outdoor coil: remove blockages from coils and fans; check indoor and outdoor fan motor current draw.",
+    "Improper refrigerant charge: check charge using the subcooling method.",
+    "Wrong or malfunctioning metering device: compare operating pressures to the subcooling tables (instructions or unit access panel).",
+    "Sensor/switch location or connection: make sure all pressure switches and sensors are securely connected."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "low pressure",
+    "lockout",
+    "refrigerant"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML14KP1 (R-454B) heat pump service literature 100108 (03/2026)",
+     "url": "https://www.lennox.com/dA/6439f628e4/100108.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-a108-hp-fault",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Green slow flash, Red OFF",
+   "altCodes": [
+    "green slow flash",
+    "ds2 slow flash"
+   ],
+   "title": "High pressure fault",
+   "appliesTo": "ML14KP1 (R-454B) heat pumps with demand defrost control A108 - two LEDs: DS2 green and DS1 red (service literature 100108). Each fault adds a strike; 5 strikes on the same code = lockout.",
+   "meaning": "High pressure switch fault (one strike).",
+   "checks": [
+    "Restricted airflow over the indoor or outdoor coil: remove blockages from coils and fans; check indoor and outdoor fan motor current draw.",
+    "Improper refrigerant charge: check charge using the subcooling method.",
+    "Wrong or malfunctioning metering device: compare operating pressures to the subcooling tables (instructions or unit access panel).",
+    "Sensor/switch location or connection: make sure all pressure switches and sensors are securely connected."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "high pressure",
+    "airflow",
+    "fan",
+    "dirty coil"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML14KP1 (R-454B) heat pump service literature 100108 (03/2026)",
+     "url": "https://www.lennox.com/dA/6439f628e4/100108.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-a108-hp-lockout",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "Green ON, Red OFF",
+   "altCodes": [
+    "green on",
+    "ds2 on"
+   ],
+   "title": "High pressure lockout",
+   "appliesTo": "ML14KP1 (R-454B) heat pumps with demand defrost control A108 - two LEDs: DS2 green and DS1 red (service literature 100108). Each fault adds a strike; 5 strikes on the same code = lockout.",
+   "meaning": "High pressure lockout after 5 high-pressure strikes.",
+   "checks": [
+    "Restricted airflow over the indoor or outdoor coil: remove blockages from coils and fans; check indoor and outdoor fan motor current draw.",
+    "Improper refrigerant charge: check charge using the subcooling method.",
+    "Wrong or malfunctioning metering device: compare operating pressures to the subcooling tables (instructions or unit access panel).",
+    "Sensor/switch location or connection: make sure all pressure switches and sensors are securely connected."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels.",
+    "Refrigerant charge checks, leak repair and brazing must be done by a licensed HVAC technician. On R-454B units never use open flames or other ignition sources to look for leaks."
+   ],
+   "keywords": [
+    "high pressure",
+    "lockout",
+    "fan",
+    "dirty coil"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML14KP1 (R-454B) heat pump service literature 100108 (03/2026)",
+     "url": "https://www.lennox.com/dA/6439f628e4/100108.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-wont-run",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Air conditioner won't run",
+   "appliesTo": "ML14XC1 split-system air conditioners (installation instructions 508174-01, homeowner section)",
+   "meaning": "The system fails to operate. The manual lists checks to do before calling for service.",
+   "checks": [
+    "Room thermostat settings are correct.",
+    "All electrical disconnect switches are ON.",
+    "No blown fuses or tripped circuit breakers.",
+    "Unit access panels are in place.",
+    "Air filter is clean."
+   ],
+   "steps": [
+    "If service is still needed, write down the unit model number before calling."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance.",
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels."
+   ],
+   "keywords": [
+    "not working",
+    "won't start",
+    "no cooling",
+    "dead",
+    "off"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML14XC1 air conditioner installation instructions 508174-01",
+     "url": "https://www.lennox.com/dA/b7d5211980/508174-01a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-poor-cooling",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Weak or poor cooling",
+   "appliesTo": "ML14XC1 split-system air conditioners (installation instructions 508174-01, homeowner section)",
+   "meaning": "Clogged filters and blocked airflow keep the unit from running at its best.",
+   "checks": [
+    "Check the indoor filter monthly; clean or replace it with the same type and size.",
+    "Clear grass clippings, leaves or papers from around the outdoor unit and trim shrubs away."
+   ],
+   "steps": [
+    "Have the system inspected and serviced before each cooling season by a licensed HVAC technician."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance.",
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels."
+   ],
+   "keywords": [
+    "not cooling",
+    "weak",
+    "warm air",
+    "poor cooling",
+    "filter",
+    "airflow"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML14XC1 air conditioner installation instructions 508174-01",
+     "url": "https://www.lennox.com/dA/b7d5211980/508174-01a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-water-leak",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Water leak / condensate not draining",
+   "appliesTo": "ML14XC1 split-system air conditioners (installation instructions 508174-01, homeowner section)",
+   "meaning": "The indoor coil drain pan collects condensate removed from the air; a blocked drain line can cause problems.",
+   "checks": [
+    "Check the indoor unit drain line (and auxiliary drain, if installed) for obstructions monthly during the cooling season.",
+    "Ask the dealer to show where the drain line is and how to check it."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance.",
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels."
+   ],
+   "keywords": [
+    "water",
+    "leak",
+    "drain",
+    "condensate",
+    "overflow",
+    "puddle"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML14XC1 air conditioner installation instructions 508174-01",
+     "url": "https://www.lennox.com/dA/b7d5211980/508174-01a.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-outdoor-blocked",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Outdoor unit blocked or dirty",
+   "appliesTo": "ML14XC1 air conditioners and EL19KPV heat pumps (installation instructions 508174-01 and 508605-01, homeowner sections)",
+   "meaning": "Debris, plants or snow around the outdoor unit restrict airflow.",
+   "checks": [
+    "Check around the outdoor unit monthly and remove grass, leaves or papers.",
+    "Trim shrubs away and check for debris that collects around the unit.",
+    "In winter keep snow below the louvered panels."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance.",
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels."
+   ],
+   "keywords": [
+    "outdoor unit",
+    "debris",
+    "leaves",
+    "snow",
+    "blocked",
+    "airflow"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML14XC1 air conditioner installation instructions 508174-01",
+     "url": "https://www.lennox.com/dA/b7d5211980/508174-01a.pdf"
+    },
+    {
+     "title": "Lennox EL19KPV heat pump installation instructions 508605-01",
+     "url": "https://www.lennox.com/dA/51fbc950b6/508605-01b.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-ac-corrosion",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "air_conditioner",
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Outdoor unit corrosion",
+   "appliesTo": "ML14XC1 air conditioners and EL19KPV heat pumps (installation instructions 508174-01 and 508605-01)",
+   "meaning": "Long exposure to treated water (sprinklers, soaker hoses, waste water) corrodes steel and aluminum parts; salt air near the ocean is also corrosive.",
+   "checks": [
+    "Make sure sprinklers and soaker hoses do not wet the outdoor unit."
+   ],
+   "steps": [
+    "In coastal areas clean the coil with potable water several times a year.",
+    "Aluminum coils: use only water at moderate pressure (under 50 psi) or a coil cleaner with pH 5 to 9, and rinse well."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance.",
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels."
+   ],
+   "keywords": [
+    "corrosion",
+    "rust",
+    "sprinkler",
+    "salt",
+    "coil"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML14XC1 air conditioner installation instructions 508174-01",
+     "url": "https://www.lennox.com/dA/b7d5211980/508174-01a.pdf"
+    },
+    {
+     "title": "Lennox EL19KPV heat pump installation instructions 508605-01",
+     "url": "https://www.lennox.com/dA/51fbc950b6/508605-01b.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-wont-run",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Heat pump won't run",
+   "appliesTo": "EL19KPV and ML15KSPV heat pumps (installation instructions 508605-01 and 508844-01, homeowner sections)",
+   "meaning": "The system fails to operate. The manuals list checks before requesting service.",
+   "checks": [
+    "Room thermostat settings are correct.",
+    "All electrical disconnect switches are ON.",
+    "No blown fuses or tripped circuit breakers.",
+    "Unit access panels are in place.",
+    "Air filter is clean.",
+    "Thermostat is set below room temperature (cooling) or above it (heating) and the mode is COOL, HEAT or AUTO.",
+    "Outdoor coil is not clogged with grass, leaves, dirt or lint, and nothing blocks the outdoor fan."
+   ],
+   "steps": [
+    "If it still does not run, contact your servicing dealer with the model and serial numbers."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance.",
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels."
+   ],
+   "keywords": [
+    "not working",
+    "won't start",
+    "no heat",
+    "no cooling",
+    "dead"
+   ],
+   "sources": [
+    {
+     "title": "Lennox EL19KPV heat pump installation instructions 508605-01",
+     "url": "https://www.lennox.com/dA/51fbc950b6/508605-01b.pdf"
+    },
+    {
+     "title": "Lennox ML15KSPV heat pump installation instructions 508844-01 (09/2026)",
+     "url": "https://www.lennox.com/dA/eb5bdb59f2/508844-01.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-frost",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Frost or ice on outdoor coil in winter",
+   "appliesTo": "EL19KPV and ML15KSPV heat pumps (installation instructions 508605-01 and 508844-01, homeowner sections)",
+   "meaning": "Normal: frost forms on the outdoor coil during heating when it is below about 45 F (7 C). The control runs a 5 to 15 minute defrost cycle at preset intervals to clear it.",
+   "checks": [
+    "Watch for the defrost cycle to clear the frost."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance.",
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels."
+   ],
+   "keywords": [
+    "frost",
+    "ice",
+    "frozen",
+    "outdoor coil",
+    "winter",
+    "defrost"
+   ],
+   "sources": [
+    {
+     "title": "Lennox EL19KPV heat pump installation instructions 508605-01",
+     "url": "https://www.lennox.com/dA/51fbc950b6/508605-01b.pdf"
+    },
+    {
+     "title": "Lennox ML15KSPV heat pump installation instructions 508844-01 (09/2026)",
+     "url": "https://www.lennox.com/dA/eb5bdb59f2/508844-01.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-steam",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Steam from outdoor unit",
+   "appliesTo": "EL19KPV and ML15KSPV heat pumps (installation instructions 508605-01 and 508844-01, homeowner sections)",
+   "meaning": "Normal during defrost: steam may rise from the outdoor unit. The thermostat may turn on auxiliary heat during defrost; normal operation returns after defrost.",
+   "checks": [],
+   "steps": [
+    "No action needed if it happens during defrost."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance.",
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels."
+   ],
+   "keywords": [
+    "steam",
+    "smoke",
+    "vapor",
+    "defrost"
+   ],
+   "sources": [
+    {
+     "title": "Lennox EL19KPV heat pump installation instructions 508605-01",
+     "url": "https://www.lennox.com/dA/51fbc950b6/508605-01b.pdf"
+    },
+    {
+     "title": "Lennox ML15KSPV heat pump installation instructions 508844-01 (09/2026)",
+     "url": "https://www.lennox.com/dA/eb5bdb59f2/508844-01.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-air-not-hot",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Air from vents not as hot as a furnace",
+   "appliesTo": "EL19KPV and ML15KSPV heat pumps (installation instructions 508605-01 and 508844-01, homeowner sections)",
+   "meaning": "Normal: heat pumps heat by moving large amounts of warm air, unlike gas, oil or electric furnaces that deliver smaller amounts of much hotter air.",
+   "checks": [
+    "Return and supply air registers should be open and unblocked.",
+    "A clean air filter must always be installed."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance.",
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels."
+   ],
+   "keywords": [
+    "cool air",
+    "lukewarm",
+    "not hot",
+    "heating",
+    "warm air"
+   ],
+   "sources": [
+    {
+     "title": "Lennox EL19KPV heat pump installation instructions 508605-01",
+     "url": "https://www.lennox.com/dA/51fbc950b6/508605-01b.pdf"
+    },
+    {
+     "title": "Lennox ML15KSPV heat pump installation instructions 508844-01 (09/2026)",
+     "url": "https://www.lennox.com/dA/eb5bdb59f2/508844-01.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-power-outage",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Restarting after a long power outage",
+   "appliesTo": "ML15KSPV heat pumps (installation instructions 508844-01, homeowner information)",
+   "meaning": "If it is below 50 F (10 C) outside and outdoor unit power was off for one hour or more, refrigerant pressures and temperatures need time to settle.",
+   "checks": [],
+   "steps": [
+    "Set the thermostat to Emergency Heat for at least 6 hours (auxiliary heat only; heat pump locked out).",
+    "After the 6-hour warm-up, switch back to Heat."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance.",
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels."
+   ],
+   "keywords": [
+    "power outage",
+    "power failure",
+    "restart",
+    "emergency heat"
+   ],
+   "sources": [
+    {
+     "title": "Lennox ML15KSPV heat pump installation instructions 508844-01 (09/2026)",
+     "url": "https://www.lennox.com/dA/eb5bdb59f2/508844-01.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lennox-heat-pump-maintenance",
+   "brands": [
+    "lennox"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Reduced heating or cooling performance",
+   "appliesTo": "EL19KPV heat pumps (installation instructions 508605-01, homeowner section)",
+   "meaning": "Clogged filters and blocked airflow keep the system from running efficiently.",
+   "checks": [
+    "Check the indoor filter monthly and replace with the same type and size if needed.",
+    "Check the indoor drain line for obstructions monthly.",
+    "Keep the area around the outdoor unit clear and snow below the louvered panels."
+   ],
+   "steps": [
+    "Have the system inspected before each heating and cooling season by a licensed HVAC technician."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn electrical power to the unit OFF at the disconnect switch before any service or maintenance.",
+    "Electric shock hazard: line voltage can be present at outdoor unit components even when the unit is not running (single-pole contactors) and the unit may have more than one power supply. Disconnect all power before opening access panels."
+   ],
+   "keywords": [
+    "poor heating",
+    "poor cooling",
+    "weak",
+    "filter",
+    "airflow"
+   ],
+   "sources": [
+    {
+     "title": "Lennox EL19KPV heat pump installation instructions 508605-01",
+     "url": "https://www.lennox.com/dA/51fbc950b6/508605-01b.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  }
+ ]
+}

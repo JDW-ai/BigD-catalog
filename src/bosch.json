@@ -1,0 +1,5456 @@
+{
+ "group": "bosch",
+ "brands": [
+  {
+   "id": "bosch",
+   "name": "Bosch",
+   "family": "bosch",
+   "aliases": [
+    "Bosch Home Appliances",
+    "BSH",
+    "BSH Home Appliances",
+    "Bosch Benchmark"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "bosch-home.com",
+    "www.bosch-home.com",
+    "media3.bosch-home.com",
+    "media3.bsh-group.com",
+    "bosch-home.fr",
+    "www.bosch-home.fr"
+   ],
+   "manualsUrl": "https://www.bosch-home.com/us/owner-support/owner-manuals",
+   "manualsUrlTemplate": null,
+   "partsUrl": "https://www.bosch-home.com/us/owner-support/shop/spare-parts",
+   "partsUrlTemplate": null,
+   "serialDecode": {
+    "rules": [
+     {
+      "label": "Bosch FD number (production date), 4-digit form",
+      "match": "^FD[789][0-9](0[1-9]|1[0-2])[0-9]*$",
+      "month": {
+       "start": 4,
+       "length": 2,
+       "kind": "number"
+      },
+      "year": {
+       "start": 2,
+       "length": 2,
+       "kind": "map",
+       "map": {
+        "70": [
+         1990
+        ],
+        "71": [
+         1991
+        ],
+        "72": [
+         1992
+        ],
+        "73": [
+         1993
+        ],
+        "74": [
+         1994
+        ],
+        "75": [
+         1995
+        ],
+        "76": [
+         1996
+        ],
+        "77": [
+         1997
+        ],
+        "78": [
+         1998
+        ],
+        "79": [
+         1999
+        ],
+        "80": [
+         2000
+        ],
+        "81": [
+         2001
+        ],
+        "82": [
+         2002
+        ],
+        "83": [
+         2003
+        ],
+        "84": [
+         2004
+        ],
+        "85": [
+         2005
+        ],
+        "86": [
+         2006
+        ],
+        "87": [
+         2007
+        ],
+        "88": [
+         2008
+        ],
+        "89": [
+         2009
+        ],
+        "90": [
+         2010
+        ],
+        "91": [
+         2011
+        ],
+        "92": [
+         2012
+        ],
+        "93": [
+         2013
+        ],
+        "94": [
+         2014
+        ],
+        "95": [
+         2015
+        ],
+        "96": [
+         2016
+        ],
+        "97": [
+         2017
+        ],
+        "98": [
+         2018
+        ],
+        "99": [
+         2019
+        ]
+       }
+      },
+      "week": null,
+      "note": "Decodes the FD number on the rating plate (type FD then its digits, e.g. FD9405 = May 2014), not a serial number. Rule from Bosch: add 1920 to the first two digits for the year; the next two digits are the month. Only covers FD numbers whose first two digits are 70-99; newer FD numbers are not covered by this rule.",
+      "sources": [
+       {
+        "title": "Bosch France - Localiser la plaque signaletique (FD number explained)",
+        "url": "https://www.bosch-home.fr/france/localiser-plaque-signaletique"
+       }
+      ],
+      "verified": "2026-11-29"
+     }
+    ]
+   }
+  },
+  {
+   "id": "thermador",
+   "name": "Thermador",
+   "family": "bosch",
+   "aliases": [
+    "Thermador Professional",
+    "Thermador Masterpiece",
+    "BSH"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "thermador.com",
+    "www.thermador.com",
+    "media3.bsh-group.com"
+   ],
+   "manualsUrl": "https://www.thermador.com/us/support/owner-manuals",
+   "manualsUrlTemplate": null,
+   "partsUrl": "https://www.thermador.com/us/support/spareparts",
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "bosch-dishwasher-e01",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E01",
+   "altCodes": [
+    "E0100"
+   ],
+   "title": "Heat pump motor circuit fault",
+   "appliesTo": null,
+   "meaning": "The main control board has found a fault in the heat pump (circulation) motor circuit. Bosch lists E0100 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then turn it back on.",
+    "If the code comes back, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Main control board",
+     "number": null
+    },
+    {
+     "name": "Heat pump",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "heat",
+    "pump",
+    "motor",
+    "circuit",
+    "control",
+    "board"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e02",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E02",
+   "altCodes": [
+    "E03",
+    "E0103",
+    "E0107",
+    "Flashing Sanitized Lights"
+   ],
+   "title": "Main control board relay fault",
+   "appliesTo": null,
+   "meaning": "A relay on the main control board has a fault. Bosch lists E02, E03, E0103, E0107 and flashing Sanitized lights with this same meaning.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then turn it back on.",
+    "If the code comes back, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Main control board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "relay",
+    "control",
+    "board",
+    "sanitized",
+    "lights",
+    "flashing"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e04",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E04",
+   "altCodes": [
+    "E0105"
+   ],
+   "title": "Heater electronics fault (self-test)",
+   "appliesTo": null,
+   "meaning": "The dishwasher's self-test found faulty heater electronics. Bosch lists E0105 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Call Bosch Customer Support at 1-800-944-2904; this needs a technician."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "heater",
+    "heating",
+    "electronics",
+    "self-test"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e05",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E05",
+   "altCodes": [
+    "E0106"
+   ],
+   "title": "Wash arm diverter circuit fault",
+   "appliesTo": null,
+   "meaning": "There is a fault in the wash arm diverter circuit on the main control board. Bosch lists E0106 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then turn it back on.",
+    "If the code comes back, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Wash arm diverter",
+     "number": null
+    },
+    {
+     "name": "Main control board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "diverter",
+    "wash",
+    "arm",
+    "spray"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e06",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E06",
+   "altCodes": [
+    "E8000",
+    "Flashing Clean Lights"
+   ],
+   "title": "Door sensor circuit fault",
+   "appliesTo": null,
+   "meaning": "There is a fault in the door sensor circuit. Bosch lists E06, E8000 and flashing Clean lights with this same meaning.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then turn it back on.",
+    "If the code comes back, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "sensor",
+    "switch",
+    "clean",
+    "lights",
+    "flashing"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e07",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E07",
+   "altCodes": [
+    "E2130"
+   ],
+   "title": "Crystal Dry (zeolite) fan motor defective",
+   "appliesTo": "Models with CrystalDry (zeolite drying)",
+   "meaning": "The Zeolite (CrystalDry) fan motor is defective. Bosch lists E2130 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then turn it back on.",
+    "If the code comes back, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Zeolite (CrystalDry) fan motor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "zeolite",
+    "crystal",
+    "dry",
+    "crystaldry",
+    "fan",
+    "drying"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e09",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E09",
+   "altCodes": [
+    "E20",
+    "E2030",
+    "E6001",
+    "Flashing Active and Sanitized Lights",
+    "Flashing Clean and Sanitized Lights"
+   ],
+   "title": "Heat pump internal heater fault",
+   "appliesTo": null,
+   "meaning": "There is a fault with the heater inside the heat pump. Bosch lists E09, E20, E2030, E6001 and the flashing Active+Sanitized or Clean+Sanitized lights with this same meaning.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then turn it back on.",
+    "If the code comes back, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Heat pump (with internal heater)",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "heater",
+    "heat",
+    "pump",
+    "not",
+    "heating",
+    "lights",
+    "flashing"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e10",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E10",
+   "altCodes": [
+    "E2120"
+   ],
+   "title": "Crystal Dry (zeolite) chamber heater fault",
+   "appliesTo": "Models with CrystalDry (zeolite drying)",
+   "meaning": "There is a fault with the Zeolite (CrystalDry) chamber heater. Bosch lists E2120 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then turn it back on.",
+    "If the code comes back, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Zeolite (CrystalDry) chamber heater",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "zeolite",
+    "crystal",
+    "dry",
+    "crystaldry",
+    "heater",
+    "drying"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e12",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E12",
+   "altCodes": [
+    "E2060"
+   ],
+   "title": "Limescale build-up in heat pump",
+   "appliesTo": null,
+   "meaning": "Limescale has built up in the heat pump; the dishwasher needs descaling. Bosch lists E2060 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Descale the dishwasher with a dishwasher descaler (Bosch sells one).",
+    "To prevent it coming back, use softening salt if the dishwasher has a water softener, and descale regularly in hard-water areas.",
+    "If you need more help, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "limescale",
+    "scale",
+    "descale",
+    "hard",
+    "water",
+    "salt"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    },
+    {
+     "title": "Bosch E12 dishwasher error code self-help",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwashers-error-e12"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e14",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E14",
+   "altCodes": [
+    "E3000"
+   ],
+   "title": "Flow meter / water fill problem",
+   "appliesTo": null,
+   "meaning": "The flow meter has failed or there is a problem with water flowing into the dishwasher (filling system). Bosch lists E3000 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Call Bosch Customer Support at 1-800-944-2904; this needs a technician."
+   ],
+   "parts": [
+    {
+     "name": "Flow meter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "flow",
+    "meter",
+    "fill",
+    "water",
+    "inlet"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e15",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E15",
+   "altCodes": [
+    "E3100",
+    "Flashing Active Lights"
+   ],
+   "title": "Water in base - leak protection on",
+   "appliesTo": null,
+   "meaning": "The safety switch has found water in the base of the dishwasher and the leak protection system has switched on. Bosch lists E3100 and flashing Active lights with this same meaning.",
+   "checks": [],
+   "steps": [
+    "Turn off the water supply to the dishwasher.",
+    "Call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water",
+    "base",
+    "aquastop",
+    "flood",
+    "active",
+    "lights"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    },
+    {
+     "title": "Bosch E15 dishwasher error code self-help",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-error-e15"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e16",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E16",
+   "altCodes": [
+    "E17",
+    "E3300",
+    "E3400"
+   ],
+   "title": "Water inflow / fill problem",
+   "appliesTo": null,
+   "meaning": "There is a problem with water flowing into the dishwasher or the filling system; water may not be able to get in. Bosch lists E16, E17, E3300 and E3400 with this same meaning.",
+   "checks": [
+    "Check the inlet (supply) hose is not kinked or damaged."
+   ],
+   "steps": [
+    "If the code stays, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "water",
+    "inlet",
+    "hose",
+    "supply",
+    "not",
+    "filling"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    },
+    {
+     "title": "Bosch E16/E17 dishwasher error code self-help",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-error-e16-e17"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e18",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E18",
+   "altCodes": [
+    "E200"
+   ],
+   "title": "Water level too low",
+   "appliesTo": null,
+   "meaning": "There is a water flow problem: the water level is too low or water is not being pumped correctly. (The Bosch page lists the 4-digit form as E200.)",
+   "checks": [
+    "Check the inlet hose is not kinked or damaged.",
+    "Make sure the water supply is turned on; flow should be about 10 liters per minute."
+   ],
+   "steps": [
+    "If the code stays, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "water",
+    "level",
+    "low",
+    "fill",
+    "supply",
+    "pressure",
+    "flow"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    },
+    {
+     "title": "Bosch E18 dishwasher error code self-help",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-error-e18"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e19",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E19",
+   "altCodes": [
+    "E6900"
+   ],
+   "title": "Detergent dispenser solenoid circuit fault",
+   "appliesTo": null,
+   "meaning": "There is a fault in the detergent dispenser solenoid circuit. Bosch lists E6900 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then turn it back on.",
+    "If the code comes back, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Detergent dispenser",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "detergent",
+    "dispenser",
+    "solenoid",
+    "soap"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e21",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E21",
+   "altCodes": [
+    "E6002"
+   ],
+   "title": "Heat pump blocked",
+   "appliesTo": null,
+   "meaning": "The heat pump (circulation pump) is blocked. Bosch lists E6002 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then turn it back on.",
+    "If the code comes back, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Heat pump",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "heat",
+    "pump",
+    "blocked",
+    "stuck"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e22",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E22",
+   "altCodes": [
+    "E-22"
+   ],
+   "title": "Filter blocked / drain problem",
+   "appliesTo": null,
+   "meaning": "Usually a blocked filter, but Bosch also lists a blocked or loose drain pump cover, a kinked drain hose, or a clogged air gap or drain hose as causes.",
+   "checks": [],
+   "steps": [
+    "Filter: take out the filter and wash it under running water with mild soap and a soft brush, then reinstall it.",
+    "Drain pump: take off the drain pump cover, remove standing water and loose debris, then refit the cover until it clicks shut.",
+    "Drain hose: make sure the hose is not kinked or sharply bent.",
+    "Air gap / drain hose: turn the dishwasher off, check the air gap, disconnect the drain hose into a bucket, clear any debris, reconnect it.",
+    "Turn the dishwasher on and run a rinse cycle to test.",
+    "If the code remains, reset the dishwasher (hold Start or Reset about 4 seconds; it pumps out and cancels the cycle).",
+    "If it still shows, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Filter",
+     "number": null
+    },
+    {
+     "name": "Drain pump",
+     "number": null
+    },
+    {
+     "name": "Drain hose",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "filter",
+    "clogged",
+    "drain",
+    "pump",
+    "hose",
+    "air",
+    "gap",
+    "standing",
+    "water"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    },
+    {
+     "title": "Bosch E22 dishwasher error code self-help",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-error-e22"
+    },
+    {
+     "title": "Bosch: How to reset the dishwasher",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/how-to-reset-the-dishwasher-or-stop-a-wash-cycle"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e9240",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E9240",
+   "altCodes": [
+    "E92-40"
+   ],
+   "title": "Filter blocked / drain problem",
+   "appliesTo": null,
+   "meaning": "A blocked filter or a drain problem: Bosch lists a blocked filter, blocked or loose drain pump cover, kinked drain hose, or clogged air gap or drain hose.",
+   "checks": [],
+   "steps": [
+    "Filter: take out the filter and wash it under running water with mild soap and a soft brush, then reinstall it.",
+    "Drain pump: take off the drain pump cover, remove standing water and loose debris, then refit the cover until it clicks shut.",
+    "Drain hose: make sure the hose is not kinked or sharply bent.",
+    "Air gap / drain hose: turn the dishwasher off, check the air gap, disconnect the drain hose into a bucket, clear any debris, reconnect it.",
+    "Turn the dishwasher on and run a rinse cycle to test.",
+    "If it still shows, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Filter",
+     "number": null
+    },
+    {
+     "name": "Drain pump",
+     "number": null
+    },
+    {
+     "name": "Drain hose",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "filter",
+    "clogged",
+    "drain",
+    "pump",
+    "hose",
+    "air",
+    "gap"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e23",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E23",
+   "altCodes": [
+    "E6101"
+   ],
+   "title": "Drain pump blocked or faulty",
+   "appliesTo": null,
+   "meaning": "There is a drain pump problem: the pump is blocked, clogged or faulty. Bosch lists E6101 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Call Bosch Customer Support at 1-800-944-2904; this needs a technician."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "pump",
+    "blocked",
+    "faulty",
+    "not",
+    "draining"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    },
+    {
+     "title": "Bosch E23 dishwasher error code self-help",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-error-e23"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e24",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E24",
+   "altCodes": [
+    "E-24"
+   ],
+   "title": "Not draining - drain pump, hose or air gap",
+   "appliesTo": null,
+   "meaning": "The dishwasher is not draining properly. Bosch lists a blocked filter or drain hose, a loose or blocked drain pump cover, a kinked drain hose, a clogged air gap, or a new garbage disposal with its knockout plug still in place.",
+   "checks": [
+    "Check the siphon (drain) connection is sealed.",
+    "If the drain hose goes to a garbage disposal, make sure the disposal's knockout plug was removed."
+   ],
+   "steps": [
+    "Drain pump: take off the drain pump cover, remove standing water and loose debris, then refit the cover until it clicks shut.",
+    "Drain hose: make sure the hose is not kinked or sharply bent.",
+    "Air gap / drain hose: turn the dishwasher off, check the air gap, disconnect the drain hose into a bucket, clear any debris, reconnect it.",
+    "Turn the dishwasher on and run a rinse cycle to test.",
+    "If the code remains, reset the dishwasher (hold Start or Reset about 4 seconds; it pumps out and cancels the cycle).",
+    "If it still shows, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    },
+    {
+     "name": "Drain hose",
+     "number": null
+    },
+    {
+     "name": "Filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "not",
+    "draining",
+    "standing",
+    "water",
+    "pump",
+    "hose",
+    "disposal",
+    "knockout",
+    "plug",
+    "air",
+    "gap"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    },
+    {
+     "title": "Bosch Dishwasher Error Code E24 (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/dishwashers/error-codes/e24"
+    },
+    {
+     "title": "Bosch: How to reset the dishwasher",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/how-to-reset-the-dishwasher-or-stop-a-wash-cycle"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e25",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E25",
+   "altCodes": [
+    "E-25",
+    "E6102",
+    "E61-02",
+    "E6103",
+    "E61-03",
+    "4 LEDs Flashing",
+    "Flashing Active and Clean Lights"
+   ],
+   "title": "Drain pump blocked / drain problem",
+   "appliesTo": null,
+   "meaning": "A drain problem: the drain pump is blocked or its cover is loose, the drain hose is kinked, or the air gap or drain hose is clogged. Bosch lists E25, E6102, E6103, 4 LEDs flashing (no beeping) and flashing Active+Clean lights with these same steps.",
+   "checks": [],
+   "steps": [
+    "Drain pump: take off the drain pump cover, remove standing water and loose debris, then refit the cover until it clicks shut.",
+    "Drain hose: make sure the hose is not kinked or sharply bent.",
+    "Air gap / drain hose: turn the dishwasher off, check the air gap, disconnect the drain hose into a bucket, clear any debris, reconnect it.",
+    "Turn the dishwasher on and run a rinse cycle to test.",
+    "If it still shows, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    },
+    {
+     "name": "Drain hose",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "pump",
+    "blocked",
+    "hose",
+    "air",
+    "gap",
+    "leds",
+    "flashing",
+    "lights"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e27",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E27",
+   "altCodes": [
+    "E9001"
+   ],
+   "title": "House supply voltage too low",
+   "appliesTo": null,
+   "meaning": "The power supply from the house to the dishwasher is too low. Bosch lists E9001 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then back on.",
+    "If it happens again, have an electrician check the incoming voltage to the dishwasher."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "voltage",
+    "low",
+    "power",
+    "supply",
+    "electrical"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e0110",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E0110",
+   "altCodes": [],
+   "title": "Electronics miscommunication",
+   "appliesTo": null,
+   "meaning": "A failure is causing the electronic modules to miscommunicate.",
+   "checks": [],
+   "steps": [
+    "Call Bosch Customer Support at 1-800-944-2904; this needs a technician."
+   ],
+   "parts": [
+    {
+     "name": "Electronic control modules",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "communication",
+    "electronics",
+    "control"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-e6160",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E6160",
+   "altCodes": [],
+   "title": "PowerControl spray arm position not found",
+   "appliesTo": "Models with PowerControl lower spray arm",
+   "meaning": "The PowerControl (controlled lower spray arm) cannot find its reference position.",
+   "checks": [],
+   "steps": [
+    "Call Bosch Customer Support at 1-800-944-2904; this needs a technician."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "powercontrol",
+    "spray",
+    "arm",
+    "lower",
+    "position"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-4-leds-beeping",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "4 LEDs Flashing with Beeping",
+   "altCodes": [
+    "4 LEDs flashing and beeping"
+   ],
+   "title": "Technical fault (lights flashing and beeping)",
+   "appliesTo": null,
+   "meaning": "Four LEDs flashing together with beeping means a technical fault.",
+   "checks": [],
+   "steps": [
+    "Press On/Off.",
+    "Unplug the dishwasher or switch off the breaker and wait at least 2 minutes.",
+    "Plug it back in or switch the breaker on, then switch the dishwasher on.",
+    "If it happens again: press On/Off, turn off the water tap, unplug the dishwasher, and call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leds",
+    "lights",
+    "flashing",
+    "beeping",
+    "technical",
+    "fault"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/dishwashers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-not-draining",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Not draining / standing water",
+   "appliesTo": null,
+   "meaning": "Standing water in the bottom means the dishwasher is not pumping out. Bosch says the most common cause is food debris clogging the filter or the drain pump.",
+   "checks": [],
+   "steps": [
+    "Remove the filter (see owner's manual), clear debris and wash it with soap and a soft brush under running water.",
+    "Before refitting the filter, remove the pump cover, sponge out standing water and debris from the pump (careful, debris may be sharp).",
+    "Refit the pump cover and filter.",
+    "If it still won't drain, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [
+    "Debris in the pump area may be sharp."
+   ],
+   "keywords": [
+    "drain",
+    "draining",
+    "standing",
+    "water",
+    "clogged",
+    "filter",
+    "pump",
+    "won't"
+   ],
+   "sources": [
+    {
+     "title": "Bosch dishwasher is not draining (self-help)",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-not-drain"
+    },
+    {
+     "title": "Bosch Dishwasher Troubleshooting & Repair Guide",
+     "url": "https://www.bosch-home.com/us/owner-support/dishwashers/troubleshooting"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-not-filling",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Not filling with water",
+   "appliesTo": null,
+   "meaning": "Bosch lists possible causes as a water supply problem, a faulty water inlet valve, a malfunctioning float, or a door switch that isn't working.",
+   "checks": [
+    "Check the water supply is turned on and the inlet hose is not kinked or damaged."
+   ],
+   "steps": [
+    "Call Bosch Customer Support at 1-800-944-2904 for help if it isn't taking in enough water to run a cycle."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "filling",
+    "no",
+    "water",
+    "inlet",
+    "valve",
+    "float",
+    "door",
+    "switch"
+   ],
+   "sources": [
+    {
+     "title": "Bosch dishwasher is not getting water (self-help)",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-not-drawing-water"
+    },
+    {
+     "title": "Bosch Dishwasher Troubleshooting & Repair Guide",
+     "url": "https://www.bosch-home.com/us/owner-support/dishwashers/troubleshooting"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-not-starting",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Won't start / no power",
+   "appliesTo": null,
+   "meaning": "If it has power but won't start, the door, child lock or latch are the usual causes. If it has no power, check the supply.",
+   "checks": [
+    "Door fully closed and latched.",
+    "Child lock not on (see owner's manual).",
+    "Door latch not faulty.",
+    "Power cord firmly connected at the dishwasher and outlet.",
+    "Outlet works (test with another device).",
+    "No tripped breaker or blown fuse."
+   ],
+   "steps": [
+    "Disconnect power for at least 5 seconds, reconnect, and try the cycle again.",
+    "If it still won't start, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "start",
+    "won't",
+    "not",
+    "starting",
+    "power",
+    "dead",
+    "latch",
+    "child",
+    "lock"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Troubleshooting & Repair Guide",
+     "url": "https://www.bosch-home.com/us/owner-support/dishwashers/troubleshooting"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-stops-mid-cycle",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Stops mid-cycle",
+   "appliesTo": null,
+   "meaning": "The dishwasher stopping part-way usually comes from the door, power or water supply, the latch, a clogged vent, or loading.",
+   "checks": [
+    "Door closes and latches fully with nothing in the way; nothing (such as a hose holder) is pressing the rear panel.",
+    "Dishwasher is plugged in, breaker not tripped, water valve fully open.",
+    "Door latch not worn or damaged; dishwasher is level (an unlevel unit can affect the latch).",
+    "Vent is not clogged (steam pressure can pop the door).",
+    "No dishes pushing against the door."
+   ],
+   "steps": [
+    "If it keeps stopping, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "stops",
+    "mid",
+    "cycle",
+    "stopping",
+    "door",
+    "latch",
+    "vent",
+    "pauses"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Dishwasher Troubleshooting & Repair Guide",
+     "url": "https://www.bosch-home.com/us/owner-support/dishwashers/troubleshooting"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-not-cleaning",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishes not getting clean",
+   "appliesTo": null,
+   "meaning": "Poor cleaning usually comes from a dirty filter, blocked spray arms, poor loading, or missing rinse aid.",
+   "checks": [],
+   "steps": [
+    "Clean the filter (bottom of the tub) with soap and a soft brush under running water.",
+    "Load with space between items; make sure tall items don't block the spray arms.",
+    "Scrape food off, but don't pre-rinse; detergent needs some soil to work.",
+    "Add rinse aid.",
+    "Rinse the spray arms and clear any blocked holes with a toothpick.",
+    "If it still doesn't clean well, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not",
+    "cleaning",
+    "dirty",
+    "dishes",
+    "spray",
+    "arm",
+    "filter",
+    "residue",
+    "spots"
+   ],
+   "sources": [
+    {
+     "title": "Bosch dishwasher not cleaning dishes (self-help)",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwasher-not-cleaning-dishes"
+    },
+    {
+     "title": "Bosch Dishwasher Troubleshooting & Repair Guide",
+     "url": "https://www.bosch-home.com/us/owner-support/dishwashers/troubleshooting"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-dishes-wet",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishes still wet / not drying",
+   "appliesTo": null,
+   "meaning": "Wet dishes after the cycle are usually from loading too tightly or no rinse aid.",
+   "checks": [],
+   "steps": [
+    "Leave space between dishes and cutlery so water can run off.",
+    "Add rinse aid.",
+    "Use the Sanitize or Extra Dry option if your model has it.",
+    "If dishes are still wet, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "wet",
+    "dry",
+    "drying",
+    "not",
+    "dishes",
+    "rinse",
+    "aid"
+   ],
+   "sources": [
+    {
+     "title": "Bosch dishwasher dishes still wet (self-help)",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dishwashers-with-dishes-wet"
+    },
+    {
+     "title": "Bosch Dishwasher Troubleshooting & Repair Guide",
+     "url": "https://www.bosch-home.com/us/owner-support/dishwashers/troubleshooting"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dryer-not-starting",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer won't turn on",
+   "appliesTo": null,
+   "meaning": "The dryer does not start.",
+   "checks": [
+    "Power cord plugged in correctly.",
+    "Door fully closed.",
+    "A program is selected.",
+    "No blown fuse or tripped breaker."
+   ],
+   "steps": [
+    "If none of these fixes it, call Bosch Customer Support at 1-800-944-2904; a technician must find the cause."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "start",
+    "won't",
+    "not",
+    "turning",
+    "on",
+    "power",
+    "dead"
+   ],
+   "sources": [
+    {
+     "title": "Bosch dryer is not turning on (self-help)",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dryers-repair-dryer-not-switching-on"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dryer-drum-not-spinning",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Drum not turning",
+   "appliesTo": null,
+   "meaning": "The dryer drum does not spin.",
+   "checks": [
+    "Dryer is plugged in.",
+    "Door is properly closed."
+   ],
+   "steps": [
+    "If it still doesn't spin, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drum",
+    "not",
+    "spinning",
+    "turning",
+    "tumbling"
+   ],
+   "sources": [
+    {
+     "title": "Bosch dryer drum is not spinning (self-help)",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dryers-repair-dryer-drum-not-spinning"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dryer-not-heating",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Not heating",
+   "appliesTo": null,
+   "meaning": "Bosch lists possible causes as a heating element that needs replacing, a faulty thermal fuse, or a defective timer motor; Bosch says a Bosch expert needs to find the cause.",
+   "checks": [],
+   "steps": [
+    "Call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Heating element",
+     "number": null
+    },
+    {
+     "name": "Thermal fuse",
+     "number": null
+    },
+    {
+     "name": "Timer motor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "not",
+    "heating",
+    "cold",
+    "warm",
+    "heat",
+    "element",
+    "thermal",
+    "fuse"
+   ],
+   "sources": [
+    {
+     "title": "Bosch dryer is not getting warm (self-help)",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dryers-repair-dryer-not-getting-warm"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dryer-noisy",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Loud noise",
+   "appliesTo": null,
+   "meaning": "Loud noise is often a coin or other object from a pocket rattling in the drum.",
+   "checks": [],
+   "steps": [
+    "Check the drum for loose objects and remove them.",
+    "If the noise continues, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "noise",
+    "noisy",
+    "loud",
+    "rattle",
+    "banging"
+   ],
+   "sources": [
+    {
+     "title": "Bosch dryer is making noises (self-help)",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dryers-repair-dryer-making-loud-noises"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dryer-smells",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Drum smells bad",
+   "appliesTo": null,
+   "meaning": "A bad smell from the drum is a cleaning issue.",
+   "checks": [],
+   "steps": [
+    "Wipe the inside of the drum with a damp cloth.",
+    "Clean the lint filter: remove the lint, rinse it under running water and let it dry fully.",
+    "Clean the condenser (condenser models): with the dryer cool, open the maintenance flap at the bottom (towel underneath), unlock and remove the cap, pull out the condenser, rinse cap and condenser under running water, let them dry, refit and lock.",
+    "Wipe the moisture sensor (by the lint filter) with a damp cloth and a little vinegar."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "smell",
+    "odor",
+    "stinks",
+    "musty",
+    "lint",
+    "condenser"
+   ],
+   "sources": [
+    {
+     "title": "Bosch dryer drum smells bad (self-help)",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dryers-smell-dryer-dryer-smells-bad"
+    },
+    {
+     "title": "Bosch: how to clean your dryer's condenser",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-dryers-cleaning-cleaning-condenser"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dryer-still-damp",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Laundry still damp / drying takes too long",
+   "appliesTo": "Bosch heat pump dryer WTW87NH1UC (per its Use and Care manual); similar models may differ",
+   "meaning": "From the troubleshooting table of the Bosch WTW87NH1UC heat pump dryer manual: damp laundry or long drying can come from the program or dryness level, dirty moisture sensors or lint filters, a very wet load, poor air supply, or room temperature outside 59-86 F (15-30 C).",
+   "checks": [
+    "Warm laundry can feel damper than it is - take it out right after the program ends.",
+    "Program suits the load (or add a time program); adjust the dryness level with Level Adjust.",
+    "Moisture sensors clean (limescale or detergent residue).",
+    "Lint filters clean.",
+    "Load was spun at a high enough speed in the washer.",
+    "Cool room air can circulate and the front air inlet is not blocked; room is 59-86 F (15-30 C)."
+   ],
+   "steps": [
+    "Clean the moisture sensors and lint filters, fix the air supply, then rerun with a suitable program.",
+    "If it continues, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "damp",
+    "wet",
+    "not",
+    "drying",
+    "long",
+    "time",
+    "sensor",
+    "lint"
+   ],
+   "sources": [
+    {
+     "title": "Bosch WTW87NH1UC dryer Use and Care Manual (9001538672)",
+     "url": "https://media3.bsh-group.com/Documents/9001538672_A.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-refrigerator-e02",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "E02",
+   "altCodes": [],
+   "title": "Icemaker fault or ice/water control communication",
+   "appliesTo": null,
+   "meaning": "The icemaker is faulty, or the ice and water system controls have a communication problem.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then back on.",
+    "If it comes back, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Icemaker",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "ice",
+    "icemaker",
+    "water",
+    "dispenser",
+    "communication"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Refrigeration Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/refrigeration"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-refrigerator-e03",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "E03",
+   "altCodes": [],
+   "title": "Dispenser user interface fault",
+   "appliesTo": null,
+   "meaning": "There is a fault with the dispenser user interface (control panel).",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then back on.",
+    "If it comes back, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dispenser",
+    "display",
+    "panel",
+    "interface",
+    "buttons"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Refrigeration Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/refrigeration"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-refrigerator-e-or-d",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "E",
+   "altCodes": [
+    "D"
+   ],
+   "title": "E or D shown on display",
+   "appliesTo": null,
+   "meaning": "An error message starting with E or D is shown; Bosch says to power-cycle the appliance to see if it clears.",
+   "checks": [],
+   "steps": [
+    "Switch off the appliance.",
+    "Unplug it or switch off its breaker.",
+    "Reconnect after 5 minutes.",
+    "If the message is still shown, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "display",
+    "fault",
+    "code"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Refrigeration Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/refrigeration"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-e005",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "e005",
+   "altCodes": [
+    "E005"
+   ],
+   "title": "UI / power board communication failure",
+   "appliesTo": "Bosch freestanding ranges (electric and gas)",
+   "meaning": "Communication has failed between the user interface and the power board.",
+   "checks": [],
+   "steps": [
+    "Turn the range off at the breaker and wait five minutes.",
+    "Turn the breaker back on.",
+    "If it continues, call Bosch Customer Support at 1-800-944-2904 or book a service visit."
+   ],
+   "parts": [
+    {
+     "name": "User interface board",
+     "number": null
+    },
+    {
+     "name": "Power board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "communication",
+    "control",
+    "board",
+    "display"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Freestanding Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/freestanding-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-e011",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "e011",
+   "altCodes": [
+    "E011"
+   ],
+   "title": "Oven control touch sensor failure",
+   "appliesTo": "Bosch freestanding ranges (electric and gas)",
+   "meaning": "A touch sensor on the oven control panel has failed.",
+   "checks": [],
+   "steps": [
+    "Clean the control panel and wipe it dry.",
+    "Turn the range off at the breaker and wait five minutes.",
+    "Turn the breaker back on.",
+    "If it continues, call Bosch Customer Support at 1-800-944-2904 or book a service visit."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "touch",
+    "sensor",
+    "control",
+    "panel",
+    "buttons",
+    "keys"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Freestanding Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/freestanding-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-e100",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E100",
+   "altCodes": [],
+   "title": "Electronics fault",
+   "appliesTo": "Bosch freestanding ranges (electric and gas)",
+   "meaning": "An electronics fault has occurred.",
+   "checks": [],
+   "steps": [
+    "Turn the range off at the breaker and wait five minutes.",
+    "Turn the breaker back on.",
+    "If it continues, call Bosch Customer Support at 1-800-944-2904 or book a service visit."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "electronics",
+    "fault",
+    "control"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Freestanding Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/freestanding-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-e101",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "e101",
+   "altCodes": [
+    "E101"
+   ],
+   "title": "Temperature sensor malfunction",
+   "appliesTo": "Bosch freestanding ranges (electric and gas)",
+   "meaning": "The temperature sensor is malfunctioning.",
+   "checks": [
+    "Check the power cord connection: the cord wire colors should match the wire colors on the range."
+   ],
+   "steps": [
+    "Turn the range off at the breaker and wait five minutes.",
+    "Turn the breaker back on.",
+    "If it continues, call Bosch Customer Support at 1-800-944-2904 or book a service visit."
+   ],
+   "parts": [
+    {
+     "name": "Oven temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "temperature",
+    "sensor",
+    "probe",
+    "oven",
+    "heat"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Freestanding Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/freestanding-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-e126",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "e126",
+   "altCodes": [
+    "E126"
+   ],
+   "title": "Door lock malfunction (self clean)",
+   "appliesTo": "Bosch freestanding ranges (electric and gas)",
+   "meaning": "The oven door lock is malfunctioning.",
+   "checks": [],
+   "steps": [
+    "Cancel Self Clean.",
+    "Wait until the door unlocks, then start Self Clean again.",
+    "If it continues, call Bosch Customer Support at 1-800-944-2904 or book a service visit."
+   ],
+   "parts": [
+    {
+     "name": "Door lock",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "door",
+    "lock",
+    "self",
+    "clean",
+    "locked"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Freestanding Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/freestanding-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-e302-lower",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "e302",
+   "altCodes": [],
+   "title": "Power board overheated (lowercase e302)",
+   "appliesTo": "Bosch freestanding ranges (electric and gas)",
+   "meaning": "Lowercase e302: the power board has overheated. (Uppercase E302 means something different on these ranges.)",
+   "checks": [],
+   "steps": [
+    "Call Bosch Customer Support at 1-800-944-2904 or book a service visit."
+   ],
+   "parts": [
+    {
+     "name": "Power board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "overheated",
+    "power",
+    "board",
+    "hot"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Freestanding Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/freestanding-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-e302-upper",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E302",
+   "altCodes": [],
+   "title": "Control panel overheated (uppercase E302)",
+   "appliesTo": "Bosch freestanding ranges (electric and gas)",
+   "meaning": "Uppercase E302: the control panel has overheated. (Lowercase e302 means the power board overheated.)",
+   "checks": [
+    "Check the room temperature.",
+    "Check where the pots are; pot position can heat the control panel."
+   ],
+   "steps": [
+    "Let the range cool down.",
+    "Turn the range off at the breaker and wait five minutes.",
+    "Turn the breaker back on.",
+    "If it continues, call Bosch Customer Support at 1-800-944-2904 or book a service visit."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overheated",
+    "control",
+    "panel",
+    "hot"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Freestanding Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/freestanding-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-e310",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "e310",
+   "altCodes": [
+    "E310"
+   ],
+   "title": "Power supply failure",
+   "appliesTo": "Bosch freestanding ranges (electric and gas)",
+   "meaning": "There is a power supply failure.",
+   "checks": [
+    "Measure the house wiring to make sure the voltage is correct."
+   ],
+   "steps": [
+    "Turn the range off at the breaker and wait five minutes.",
+    "Turn the breaker back on.",
+    "If it continues, call Bosch Customer Support at 1-800-944-2904 or book a service visit."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "power",
+    "supply",
+    "voltage",
+    "electrical"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Freestanding Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/freestanding-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-err-top",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "ERR/toP",
+   "altCodes": [
+    "ERR",
+    "toP",
+    "ERR toP"
+   ],
+   "title": "Cooktop turned on during Self Clean",
+   "appliesTo": "Bosch freestanding ranges (electric and gas)",
+   "meaning": "A cooktop zone was turned on while Self Clean was running.",
+   "checks": [],
+   "steps": [
+    "Turn off any active cooking zone.",
+    "Start Self Clean again."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "self",
+    "clean",
+    "cooktop",
+    "burner",
+    "err",
+    "top"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Freestanding Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/freestanding-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-de",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "dE",
+   "altCodes": [],
+   "title": "Demo mode on - zones don't heat",
+   "appliesTo": "Bosch electric and induction cooktops; induction slide-in ranges",
+   "meaning": "Demo mode is on, so the cooking zones do not heat up.",
+   "checks": [],
+   "steps": [
+    "Switch off the breaker or fuse for 30 seconds.",
+    "Within 3 minutes after power returns, touch any control."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "demo",
+    "mode",
+    "not",
+    "heating",
+    "zones",
+    "showroom"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Cooktop & Rangetop Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/cooktops-and-rangetops"
+    },
+    {
+     "title": "Bosch Slide-in Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/slide-in-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-cooktop-d-or-e",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E",
+   "altCodes": [
+    "D"
+   ],
+   "title": "D or E on electric cooktop - operating fault",
+   "appliesTo": "Bosch electric cooktops",
+   "meaning": "An operating fault on an electric cooktop (display shows D or E).",
+   "checks": [],
+   "steps": [
+    "Switch the cooktop off and on again; a one-time fault will clear.",
+    "If it shows again, call Bosch Customer Support at 1-800-944-2904 and give the exact code."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fault",
+    "error",
+    "cooktop",
+    "display"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Cooktop & Rangetop Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/cooktops-and-rangetops"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-f2",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F2",
+   "altCodes": [
+    "E7015",
+    "E8207",
+    "E8208"
+   ],
+   "title": "Electronics overheated - zone switched off",
+   "appliesTo": "Bosch electric and induction cooktops; induction slide-in ranges",
+   "meaning": "The electronics have overheated and the affected cooking zone has switched off. On induction models Bosch lists E7015, E8207 and E8208 (and F4) with this same meaning.",
+   "checks": [],
+   "steps": [
+    "Wait until the electronics have cooled down enough.",
+    "Touch any control on the cooktop.",
+    "When the message clears and the electronics have cooled, you can keep cooking."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overheated",
+    "electronics",
+    "hot",
+    "zone",
+    "off"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Cooktop & Rangetop Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/cooktops-and-rangetops"
+    },
+    {
+     "title": "Bosch Slide-in Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/slide-in-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-f4",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F4",
+   "altCodes": [],
+   "title": "Electronics overheated",
+   "appliesTo": "Bosch electric and induction cooktops; induction slide-in ranges",
+   "meaning": "The electronics have overheated. On electric cooktops all cooking zones switch off; on induction cooktops and induction slide-ins Bosch lists F4 as switching off the affected zone.",
+   "checks": [],
+   "steps": [
+    "Wait until the electronics have cooled down enough.",
+    "Touch any control on the cooktop.",
+    "When the message clears and the electronics have cooled, you can keep cooking."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overheated",
+    "electronics",
+    "hot",
+    "zones",
+    "off"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Cooktop & Rangetop Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/cooktops-and-rangetops"
+    },
+    {
+     "title": "Bosch Slide-in Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/slide-in-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-f5",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F5",
+   "altCodes": [],
+   "title": "Hot cookware near the controls",
+   "appliesTo": "Bosch electric and induction cooktops; induction slide-in ranges",
+   "meaning": "Hot cookware is near the control panel. If the power level flashes with a tone, the electronics are at risk of overheating; if F5 shows with a tone only, the zone has switched off to protect the electronics.",
+   "checks": [],
+   "steps": [
+    "Move the cookware off the control panel.",
+    "If the zone switched off: wait a few seconds, touch any control, and continue once the message clears."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "hot",
+    "pan",
+    "cookware",
+    "control",
+    "panel",
+    "overheat"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Cooktop & Rangetop Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/cooktops-and-rangetops"
+    },
+    {
+     "title": "Bosch Slide-in Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/slide-in-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-f8",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F8",
+   "altCodes": [
+    "F8 + H",
+    "F8 h"
+   ],
+   "title": "Automatic time limit reached",
+   "appliesTo": "Bosch electric and induction cooktops; induction slide-in ranges",
+   "meaning": "A cooking zone ran a long time without anyone touching the controls, so the automatic time limit switched it off (may show with H/h).",
+   "checks": [],
+   "steps": [
+    "Touch any control.",
+    "Set the cooking zone again and continue cooking.",
+    "If it keeps happening, call Bosch at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "time",
+    "limit",
+    "shut",
+    "off",
+    "zone",
+    "not",
+    "heating"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Cooktop & Rangetop Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/cooktops-and-rangetops"
+    },
+    {
+     "title": "Bosch Slide-in Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/slide-in-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-u400",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "U400",
+   "altCodes": [
+    "E9000",
+    "E9010"
+   ],
+   "title": "Supply voltage incorrect",
+   "appliesTo": "Bosch electric and induction cooktops; induction slide-in ranges",
+   "meaning": "The supply voltage is outside the normal operating range. Bosch lists E9000 and E9010 with the same meaning on induction models.",
+   "checks": [],
+   "steps": [
+    "Contact your electric utility, or call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "voltage",
+    "power",
+    "supply",
+    "electrical"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Cooktop & Rangetop Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/cooktops-and-rangetops"
+    },
+    {
+     "title": "Bosch Slide-in Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/slide-in-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-e9011",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E9011",
+   "altCodes": [],
+   "title": "Not connected properly (or wrong voltage)",
+   "appliesTo": "Bosch induction cooktops and induction slide-in ranges",
+   "meaning": "The appliance is not connected properly. On induction cooktops Bosch also lists an incorrect supply voltage for this code.",
+   "checks": [],
+   "steps": [
+    "Disconnect the appliance from power.",
+    "Make sure it is wired as shown in the circuit diagram.",
+    "If the voltage is suspect, contact your electric utility or call Bosch at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "wiring",
+    "connection",
+    "voltage",
+    "installation"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Cooktop & Rangetop Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/cooktops-and-rangetops"
+    },
+    {
+     "title": "Bosch Slide-in Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/slide-in-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-e7010",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E7010",
+   "altCodes": [],
+   "title": "Can't connect to home network or hood",
+   "appliesTo": "Bosch induction cooktops",
+   "meaning": "The cooktop cannot connect to the home network or to the hood.",
+   "checks": [],
+   "steps": [
+    "Switch the cooktop off and on again; a one-time fault will clear.",
+    "If it shows again, call Bosch at 1-800-944-2904 and give the exact code."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "wifi",
+    "network",
+    "hood",
+    "connect",
+    "home",
+    "connect"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Cooktop & Rangetop Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/cooktops-and-rangetops"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-f1",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F1",
+   "altCodes": [
+    "F6"
+   ],
+   "title": "Cooking zone overheated",
+   "appliesTo": "Bosch induction cooktops and induction slide-in ranges",
+   "meaning": "The cooking zone has overheated and switched off to protect the work surface.",
+   "checks": [],
+   "steps": [
+    "Wait until the electronics have cooled down enough.",
+    "Switch the zone back on and continue cooking."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overheated",
+    "zone",
+    "hot",
+    "off"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Cooktop & Rangetop Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/cooktops-and-rangetops"
+    },
+    {
+     "title": "Bosch Slide-in Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/slide-in-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-all-indicators-flashing",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "All indicators flashing",
+   "altCodes": [],
+   "title": "Control panel wet or covered",
+   "appliesTo": "Bosch electric and induction cooktops",
+   "meaning": "All indicators flash because the control panel is wet or something is lying on it.",
+   "checks": [],
+   "steps": [
+    "Dry the control panel or remove the object.",
+    "If it continues, call Bosch at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "flashing",
+    "indicators",
+    "lights",
+    "wet",
+    "panel",
+    "covered"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Cooktop & Rangetop Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/cooktops-and-rangetops"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-gas-e-or-f",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E",
+   "altCodes": [
+    "F"
+   ],
+   "title": "E or F on gas cooktop/rangetop - electronics fault",
+   "appliesTo": "Bosch gas cooktops and rangetops",
+   "meaning": "An electronics fault on a gas cooktop or rangetop (display shows E or F).",
+   "checks": [],
+   "steps": [
+    "Disconnect the appliance from power.",
+    "Wait a few seconds and reconnect.",
+    "If the message stays, call Bosch at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fault",
+    "electronics",
+    "gas",
+    "cooktop",
+    "rangetop"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Cooktop & Rangetop Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/cooktops-and-rangetops"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-gas-f2-f4-f5",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F2",
+   "altCodes": [
+    "F4",
+    "F5"
+   ],
+   "title": "Gas cooktop electronics overheated - no auto ignition",
+   "appliesTo": "Bosch gas cooktops and rangetops",
+   "meaning": "On gas cooktops and rangetops, F2, F4 or F5 with the automatic ignition not working means the electronics have overheated.",
+   "checks": [],
+   "steps": [
+    "Turn all burners off, or use the lowest setting, until the electronics have cooled down."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "ignition",
+    "igniter",
+    "spark",
+    "overheated",
+    "gas",
+    "burner"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Cooktop & Rangetop Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/cooktops-and-rangetops"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-e-number-beeps",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E + number (beeping)",
+   "altCodes": [
+    "E and a number"
+   ],
+   "title": "Oven fault code with beeping",
+   "appliesTo": "Bosch ovens and slide-in ranges (electric, induction, dual-fuel)",
+   "meaning": "An electronics fault: E and a number show on the display and the control beeps.",
+   "checks": [],
+   "steps": [
+    "Press any button to stop the beeping.",
+    "Reset the oven if needed.",
+    "If the code keeps showing, turn the oven off and call Bosch at 1-800-944-2904 or book a service visit."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "fault",
+    "beeping",
+    "oven",
+    "code"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Oven & Microwave Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/ovens-microwaves"
+    },
+    {
+     "title": "Bosch Slide-in Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/slide-in-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-dual-fuel-f-number",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F + number",
+   "altCodes": [
+    "F and a number"
+   ],
+   "title": "Dual-fuel slide-in electronics fault",
+   "appliesTo": "Bosch dual-fuel slide-in ranges",
+   "meaning": "An electronics fault: F and a number show on the display.",
+   "checks": [],
+   "steps": [
+    "Disconnect the range from power.",
+    "Wait a few seconds and reconnect.",
+    "If the message stays, call Bosch at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fault",
+    "electronics",
+    "dual",
+    "fuel",
+    "code"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Slide-in Range Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/slide-in-ranges"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-e11",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range",
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "E11",
+   "altCodes": [],
+   "title": "Touch keys not working (condensation)",
+   "appliesTo": "Bosch ovens and microwaves",
+   "meaning": "The touch keys are not working properly, possibly from condensation on the keypad.",
+   "checks": [],
+   "steps": [
+    "Clean the control panel with a dry cloth.",
+    "Switch off the fuse/breaker, then switch it back on after 10 seconds."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "touch",
+    "keys",
+    "buttons",
+    "condensation",
+    "keypad"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Oven & Microwave Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/ovens-microwaves"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-e-number-oven-microwave",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "range",
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "E + number",
+   "altCodes": [
+    "E and a number"
+   ],
+   "title": "Oven/microwave malfunction code",
+   "appliesTo": "Bosch ovens and microwaves",
+   "meaning": "A malfunction has occurred and E with a number is shown.",
+   "checks": [],
+   "steps": [
+    "Write down the code shown.",
+    "Switch off the fuse/breaker for the appliance.",
+    "Call Bosch Customer Support at 1-800-944-2904 or book a service visit."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "fault",
+    "malfunction",
+    "microwave",
+    "oven"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Oven & Microwave Error Codes",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/ovens-microwaves"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-cl",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "CL",
+   "altCodes": [],
+   "title": "Child lock on",
+   "appliesTo": null,
+   "meaning": "The child lock is activated.",
+   "checks": [],
+   "steps": [
+    "Turn the child lock off as described in the owner's manual for your washer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "child",
+    "lock",
+    "locked",
+    "buttons"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e00-18",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E:00 -18",
+   "altCodes": [
+    "E:00/-18",
+    "E:00 <-> -18"
+   ],
+   "title": "Drain pump blocked",
+   "appliesTo": null,
+   "meaning": "The pump is blocked (obstructed).",
+   "checks": [],
+   "steps": [
+    "Clean the washer drain hose and/or the drain pipe.",
+    "If needed, clean the pump to clear the blockage (see owner's manual)."
+   ],
+   "parts": [],
+   "safety": [
+    "The water may be very hot - risk of scalding."
+   ],
+   "keywords": [
+    "drain",
+    "pump",
+    "blocked",
+    "water",
+    "not",
+    "draining"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e00-23",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E:00 -23",
+   "altCodes": [
+    "E:00/-23",
+    "E:00 <-> -23"
+   ],
+   "title": "Water in base / leaking",
+   "appliesTo": null,
+   "meaning": "There is water in the base of the washer and/or it is leaking.",
+   "checks": [],
+   "steps": [
+    "Turn off the water tap.",
+    "Call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water",
+    "base",
+    "aquastop"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e10",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E:10",
+   "altCodes": [
+    "E:10 -00",
+    "E:10 -10",
+    "E:10 -20",
+    "E:10/-00",
+    "E:10/-10",
+    "E:10/-20"
+   ],
+   "title": "i-Dos (intelligent dosing) pump blocked",
+   "appliesTo": "Models with intelligent dosing (i-Dos)",
+   "meaning": "The pump for the intelligent dosing system is blocked.",
+   "checks": [],
+   "steps": [
+    "Put the washer in standby and clean the dosing pump unit (see owner's manual).",
+    "Switch the washer back on.",
+    "If the code shows again or the program won't start, call Bosch Customer Support at 1-800-944-2904.",
+    "Until fixed, you can switch off intelligent dosing manually (see owner's manual)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "idos",
+    "dosing",
+    "detergent",
+    "pump",
+    "blocked"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e16",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E16",
+   "altCodes": [
+    "F16",
+    "E34",
+    "F34"
+   ],
+   "title": "Door open / not locked",
+   "appliesTo": null,
+   "meaning": "The door is open or not locked properly. Bosch lists E16, E34, F16 and F34 for this.",
+   "checks": [
+    "A full load can stop the door closing properly.",
+    "Check nothing is caught between the door and the housing."
+   ],
+   "steps": [
+    "Close the door firmly until it clicks.",
+    "Restart the program.",
+    "If the code stays after closing the door, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "lock",
+    "open",
+    "latch",
+    "closed"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    },
+    {
+     "title": "Bosch washer error E16 / F16 self-help",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e16-or-f16-washing-machine"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e17",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E17",
+   "altCodes": [
+    "F17",
+    "F29"
+   ],
+   "title": "Water supply time exceeded - filters or low pressure",
+   "appliesTo": null,
+   "meaning": "Water is not coming in fast enough (water supply time exceeded): the filters in the water connection or AquaStop hose are blocked, or water pressure is too low.",
+   "checks": [],
+   "steps": [
+    "Turn the tap off and take the supply hose off the tap.",
+    "Clean the filters with a small brush. On models without AquaStop, also remove the hose at the back of the washer, pull out the filter with pliers and clean it.",
+    "Reconnect the hose and check for leaks.",
+    "Turn the tap fully on: about 2.5 gal (10 liters) per minute should flow from a fully open tap. If pressure is too low, call a plumber.",
+    "If it continues, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [
+    "The AquaStop safety device contains an electric valve - do not put it in water."
+   ],
+   "keywords": [
+    "water",
+    "fill",
+    "filling",
+    "supply",
+    "inlet",
+    "filter",
+    "pressure",
+    "aquastop"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    },
+    {
+     "title": "Bosch washer error E17 / F17 self-help",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e17-or-f17-washing-machine"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e18",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E18",
+   "altCodes": [
+    "F18"
+   ],
+   "title": "Drain hose blocked or kinked",
+   "appliesTo": null,
+   "meaning": "The drain hose is blocked or kinked, or the pump needs cleaning.",
+   "checks": [],
+   "steps": [
+    "Drain hose: Set the program to Off and unplug the washer. Check the drain hose is installed without kinks. Loosen the hose clip at the siphon, carefully remove the drain hose and let residual water out. Clean the drain hose and the siphon spigot. Hold the hose in a bucket and run the DRAIN program, then reconnect it to the siphon and check for leaks.",
+    "Pump: Set the program to Off and unplug the washer. Open and remove the service flap; drain the water through the drain hose (emergency drain) by slowly removing the pump cover. Clean the inside, the pump cover thread and the pump housing; the pump impeller must turn freely. Refit the pump cover and screw it on firmly. Pour about 1 quart (1 liter) of water into the detergent dispenser, check for leaks, then run the DRAIN program."
+   ],
+   "parts": [
+    {
+     "name": "Drain hose",
+     "number": null
+    },
+    {
+     "name": "Drain pump",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The water may be very hot - risk of scalding."
+   ],
+   "keywords": [
+    "drain",
+    "hose",
+    "kinked",
+    "blocked",
+    "pump",
+    "water",
+    "not",
+    "draining"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e19",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E19",
+   "altCodes": [
+    "F19"
+   ],
+   "title": "Heating time exceeded",
+   "appliesTo": null,
+   "meaning": "The heating time has been exceeded (the water did not heat up in time).",
+   "checks": [],
+   "steps": [
+    "Call Bosch Customer Support at 1-800-944-2904 for a proper diagnosis."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "heating",
+    "heater",
+    "hot",
+    "warm",
+    "not",
+    "heating"
+   ],
+   "sources": [
+    {
+     "title": "Bosch washer error E19 / F19 self-help",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e19-or-f19-washing-machine"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e20",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E20",
+   "altCodes": [
+    "F20"
+   ],
+   "title": "Unexpected heating",
+   "appliesTo": null,
+   "meaning": "The washer has detected heating that was not expected.",
+   "checks": [],
+   "steps": [
+    "Reset the washer: switch it off briefly, then back on.",
+    "If the code comes back, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "heating",
+    "overheating",
+    "hot",
+    "heater"
+   ],
+   "sources": [
+    {
+     "title": "Bosch washer error E20 / F20 self-help",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e20-or-f20-washing-machine"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e23",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E23",
+   "altCodes": [
+    "F23"
+   ],
+   "title": "AquaStop activated - possible leak",
+   "appliesTo": null,
+   "meaning": "The AquaStop leak protection has been activated; there may be a water leak.",
+   "checks": [],
+   "steps": [
+    "Turn off the water tap right away.",
+    "Call Bosch Customer Support at 1-800-944-2904 as soon as possible."
+   ],
+   "parts": [],
+   "safety": [
+    "Do not use the washer until it has been fixed."
+   ],
+   "keywords": [
+    "aquastop",
+    "leak",
+    "leaking",
+    "water",
+    "flood"
+   ],
+   "sources": [
+    {
+     "title": "Bosch washer error E23 / F23 self-help",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e23-or-f23-washing-machine"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e25",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E25",
+   "altCodes": [
+    "F25"
+   ],
+   "title": "Turbidity sensor problem",
+   "appliesTo": null,
+   "meaning": "There is a problem with the turbidity (water clarity) sensor.",
+   "checks": [],
+   "steps": [
+    "Call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "turbidity",
+    "sensor",
+    "aquasensor"
+   ],
+   "sources": [
+    {
+     "title": "Bosch washer error E25 / F25 self-help",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e25-or-f25-washing-machine"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e26",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E26",
+   "altCodes": [
+    "F26"
+   ],
+   "title": "Pressure sensor problem",
+   "appliesTo": null,
+   "meaning": "There is a problem with the analog pressure sensor, which tells the control board how much water is in the washer.",
+   "checks": [],
+   "steps": [
+    "Call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [
+    "Do not use the washer until it has been fixed."
+   ],
+   "keywords": [
+    "pressure",
+    "sensor",
+    "level",
+    "water"
+   ],
+   "sources": [
+    {
+     "title": "Bosch washer error E26 / F26 self-help",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/support-selfhelp-washing-error-e26-or-f26-washing-machine"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e30-10",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E:30 -10",
+   "altCodes": [
+    "E:30/-10",
+    "Faucet icon"
+   ],
+   "title": "Water inlet problem",
+   "appliesTo": null,
+   "meaning": "Water is not coming in properly. Bosch lists low water pressure, blocked inlet filters, the tap turned off, a kinked or jammed inlet hose, or a faulty water level measuring system.",
+   "checks": [
+    "Tap is turned on.",
+    "Inlet hose is not kinked or jammed.",
+    "Inlet filters are clean.",
+    "Water pressure is adequate (call a plumber if too low)."
+   ],
+   "steps": [
+    "If those are fine (level measuring system may be faulty): wait about 5 minutes for draining to finish, switch the washer off, then back on.",
+    "If the code shows again, call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "water",
+    "inlet",
+    "fill",
+    "tap",
+    "faucet",
+    "pressure",
+    "hose",
+    "filter"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e30-20",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E:30 -20",
+   "altCodes": [
+    "E:30/-20"
+   ],
+   "title": "Too much detergent, extra water, or inlet valve fault",
+   "appliesTo": null,
+   "meaning": "Bosch lists too much detergent, water added during the cycle, or a faulty solenoid (inlet) valve.",
+   "checks": [],
+   "steps": [
+    "If too much detergent: mix 1 tablespoon of fabric softener with about 2 cups (0.5 l) of water, pour it into compartment II (not for outdoor wear, sportswear or down items), and use less detergent next time.",
+    "Do not add extra water while the washer is running.",
+    "If neither applies (possible faulty solenoid valve), call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet solenoid valve",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "detergent",
+    "suds",
+    "foam",
+    "solenoid",
+    "valve",
+    "water"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e30-80",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E:30 -80",
+   "altCodes": [
+    "E:30/-80",
+    "E:36 -10",
+    "E:36/-10"
+   ],
+   "title": "Drain problem (hose, pump or detergent)",
+   "appliesTo": null,
+   "meaning": "A draining problem. Bosch lists a blocked or kinked drain pipe or outlet hose, a hose mounted too high, an unsuitable hose extension, a blocked drain pump, a loose pump cap, or too much detergent. Bosch lists E:36 -10 with the same causes.",
+   "checks": [],
+   "steps": [
+    "Clean the drain pipe and the water outlet (drain) hose and make sure neither is kinked.",
+    "Make sure the outlet hose is installed no higher than 39 in. (1 m) and remove any unsuitable hose extension.",
+    "Clean the drain pump (see owner's manual).",
+    "Make sure the pump cap is screwed in all the way; its handle must be vertical.",
+    "If too much detergent was used: mix 1 tablespoon of fabric softener with about 2 cups (0.5 l) of water, pour it into compartment II (not for outdoor wear, sportswear or down items), and use less detergent next time."
+   ],
+   "parts": [],
+   "safety": [
+    "The water may be very hot - risk of scalding."
+   ],
+   "keywords": [
+    "drain",
+    "hose",
+    "pump",
+    "blocked",
+    "kinked",
+    "detergent",
+    "not",
+    "draining"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e32",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E32",
+   "altCodes": [
+    "F32"
+   ],
+   "title": "Unbalanced load",
+   "appliesTo": null,
+   "meaning": "An imbalance was detected. If it is too large the spin won't run or will slow down, and the washer makes several spin attempts to redistribute the load, which makes the cycle longer.",
+   "checks": [],
+   "steps": [
+    "Wash large and small items together.",
+    "Close zippers and buttons on pillow and duvet covers."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "unbalanced",
+    "imbalance",
+    "spin",
+    "load",
+    "wet",
+    "clothes"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e33",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E33",
+   "altCodes": [
+    "F33"
+   ],
+   "title": "Too much foam (detergent)",
+   "appliesTo": null,
+   "meaning": "Detergent foam was detected, from too much or old detergent; foam may come out of the detergent drawer, especially with lightly soiled loads.",
+   "checks": [],
+   "steps": [
+    "Use less detergent, especially for lightly soiled laundry; follow the detergent package amounts."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "foam",
+    "suds",
+    "detergent",
+    "soap",
+    "overdose"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e36-25",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E:36 -25",
+   "altCodes": [
+    "E:36 -26",
+    "E:36/-25",
+    "E:36/-26"
+   ],
+   "title": "Drain pump blocked",
+   "appliesTo": null,
+   "meaning": "The drain pump is blocked.",
+   "checks": [],
+   "steps": [
+    "Clean the drain pump (see owner's manual)."
+   ],
+   "parts": [],
+   "safety": [
+    "The water may be very hot - risk of scalding."
+   ],
+   "keywords": [
+    "drain",
+    "pump",
+    "blocked"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e38-25",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E:38 -25",
+   "altCodes": [
+    "E:38 -26",
+    "E:38/-25",
+    "E:38/-26"
+   ],
+   "title": "Drain pump blocked (clean drum first)",
+   "appliesTo": null,
+   "meaning": "The drain pump is blocked.",
+   "checks": [],
+   "steps": [
+    "Clean the drum.",
+    "If the code appears again, clean the drain pump (see owner's manual)."
+   ],
+   "parts": [],
+   "safety": [
+    "The water may be very hot - risk of scalding."
+   ],
+   "keywords": [
+    "drain",
+    "pump",
+    "blocked",
+    "drum",
+    "clean"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e60-2b",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E:60 -2B",
+   "altCodes": [
+    "E:60/-2B",
+    "H:32",
+    "H32"
+   ],
+   "title": "Laundry unevenly distributed",
+   "appliesTo": null,
+   "meaning": "The load is unevenly spread, which tripped the unbalance detection and stopped the spin. Bosch lists H:32 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Redistribute the laundry in the drum.",
+    "Mix large and small items where possible; mixed sizes spread out better when spinning."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "unbalanced",
+    "uneven",
+    "spin",
+    "load",
+    "imbalance"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e80",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E80",
+   "altCodes": [],
+   "title": "Drive circuit fault",
+   "appliesTo": null,
+   "meaning": "There is a fault in the drive (motor) circuit; only an authorized technician can fix it.",
+   "checks": [],
+   "steps": [
+    "Call Bosch Customer Support at 1-800-944-2904."
+   ],
+   "parts": [
+    {
+     "name": "Drive motor / motor control",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "drive",
+    "drum",
+    "not",
+    "spinning",
+    "turning"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-e92-01",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E:92 -01",
+   "altCodes": [
+    "E:92/-01"
+   ],
+   "title": "Low water pressure / inlet filters blocked",
+   "appliesTo": null,
+   "meaning": "Water pressure is low or the filters in the water inlet are blocked.",
+   "checks": [],
+   "steps": [
+    "Clean the inlet filters if they are blocked.",
+    "Nothing can be done at the washer if the house pressure itself is too low."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "water",
+    "pressure",
+    "low",
+    "inlet",
+    "filter",
+    "fill"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-h9e",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "H9E",
+   "altCodes": [
+    "H9E with tap icon"
+   ],
+   "title": "Hot water supply problem",
+   "appliesTo": null,
+   "meaning": "A hot water supply problem: the hot tap is off, the hot hose is kinked or pinched, hot water pressure is too low, or the strainer in the supply hose is clogged.",
+   "checks": [
+    "Hot water hose correctly connected and hot tap turned on.",
+    "Hot supply hose not kinked or pinched (replace it if damaged).",
+    "Hot water pressure is adequate.",
+    "Strainer in the supply hose is clean."
+   ],
+   "steps": [
+    "Fix whichever of the checks failed, then restart."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "hot",
+    "water",
+    "tap",
+    "faucet",
+    "supply",
+    "pressure",
+    "strainer"
+   ],
+   "sources": [
+    {
+     "title": "Bosch Washer Error Codes (bosch-home.com/us)",
+     "url": "https://www.bosch-home.com/us/owner-support/error-codes/washers"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-not-draining",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Won't drain / water left in drum",
+   "appliesTo": null,
+   "meaning": "Clothes sitting in water at the end of the cycle usually means a kinked or blocked drain hose or a blocked pump.",
+   "checks": [],
+   "steps": [
+    "Drain hose: Set the program to Off and unplug the washer. Check the drain hose is installed without kinks. Loosen the hose clip at the siphon, carefully remove the drain hose and let residual water out. Clean the drain hose and the siphon spigot. Hold the hose in a bucket and run the DRAIN program, then reconnect it to the siphon and check for leaks.",
+    "Pump: Set the program to Off and unplug the washer. Open and remove the service flap; drain the water through the drain hose (emergency drain) by slowly removing the pump cover. Clean the inside, the pump cover thread and the pump housing; the pump impeller must turn freely. Refit the pump cover and screw it on firmly. Pour about 1 quart (1 liter) of water into the detergent dispenser, check for leaks, then run the DRAIN program.",
+    "If it still won't drain, call Bosch at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [
+    "The water may be very hot - risk of scalding."
+   ],
+   "keywords": [
+    "drain",
+    "draining",
+    "water",
+    "standing",
+    "won't",
+    "pump",
+    "hose"
+   ],
+   "sources": [
+    {
+     "title": "Why won't my Bosch washing machine drain?",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/washing-machine-does-not-drain-water"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-not-filling",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Not filling with water",
+   "appliesTo": null,
+   "meaning": "Usually blocked filters in the water connection or AquaStop hose, or water pressure that is too low.",
+   "checks": [],
+   "steps": [
+    "Turn the tap off and take the supply hose off the tap.",
+    "Clean the filters with a small brush. On models without AquaStop, also remove the hose at the back of the washer, pull out the filter with pliers and clean it.",
+    "Reconnect the hose and check for leaks.",
+    "Turn the tap fully on: about 2.5 gal (10 liters) per minute should flow from a fully open tap. If pressure is too low, call a plumber."
+   ],
+   "parts": [],
+   "safety": [
+    "The AquaStop safety device contains an electric valve - do not put it in water.",
+    "Put a bucket under the tap before testing flow."
+   ],
+   "keywords": [
+    "fill",
+    "filling",
+    "water",
+    "no",
+    "inlet",
+    "pressure",
+    "filter"
+   ],
+   "sources": [
+    {
+     "title": "Why is my Bosch washing machine not filling up with water?",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/water-is-not-running"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-leaking",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Leaking",
+   "appliesTo": null,
+   "meaning": "Where the water collects points to the cause. Bosch lists the door seal and the detergent drawer (too much or old detergent causing foam).",
+   "checks": [],
+   "steps": [
+    "Door seal: clean the seal and the door so the contact area is free of lint and detergent residue.",
+    "Detergent drawer: use less detergent, especially for lightly soiled loads.",
+    "If it still leaks, call Bosch at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water",
+    "floor",
+    "seal",
+    "door",
+    "detergent",
+    "drawer"
+   ],
+   "sources": [
+    {
+     "title": "Why is my Bosch washing machine leaking?",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/washing-machine-leaking"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-washer-clothes-wet",
+   "brands": [
+    "bosch"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Clothes soaking wet after spin",
+   "appliesTo": null,
+   "meaning": "Most often a drain hose problem; also a blocked pump or an unbalanced load that stops or slows the spin.",
+   "checks": [],
+   "steps": [
+    "Drain hose: Set the program to Off and unplug the washer. Check the drain hose is installed without kinks. Loosen the hose clip at the siphon, carefully remove the drain hose and let residual water out. Clean the drain hose and the siphon spigot. Hold the hose in a bucket and run the DRAIN program, then reconnect it to the siphon and check for leaks.",
+    "Pump: Set the program to Off and unplug the washer. Open and remove the service flap; drain the water through the drain hose (emergency drain) by slowly removing the pump cover. Clean the inside, the pump cover thread and the pump housing; the pump impeller must turn freely. Refit the pump cover and screw it on firmly. Pour about 1 quart (1 liter) of water into the detergent dispenser, check for leaks, then run the DRAIN program.",
+    "Load: wash large and small items together and close zippers and buttons on pillow and duvet covers.",
+    "If it continues, call Bosch at 1-800-944-2904."
+   ],
+   "parts": [],
+   "safety": [
+    "The water may be very hot - risk of scalding."
+   ],
+   "keywords": [
+    "wet",
+    "clothes",
+    "soaking",
+    "spin",
+    "not",
+    "spinning",
+    "drain"
+   ],
+   "sources": [
+    {
+     "title": "Why are my clothes soaking wet after washing? (Bosch)",
+     "url": "https://www.bosch-home.com/us/owner-support/get-support/clothes-wet-after-washing"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-thermador-e-number-beeps",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E + number (beeping)",
+   "altCodes": [
+    "E and a number"
+   ],
+   "title": "Oven fault code with beeping",
+   "appliesTo": "Thermador ovens, ranges and steam ovens",
+   "meaning": "A fault/error code: E and a number show on the display and the control beeps.",
+   "checks": [],
+   "steps": [
+    "Press the TIMERS key or any other key to stop the beeping.",
+    "Reset the oven if needed.",
+    "If the code keeps showing, turn off the oven and call Thermador Customer Support at 1-800-735-4328 or book a service visit."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "fault",
+    "beeping",
+    "oven",
+    "code"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Ovens - Error Codes",
+     "url": "https://www.thermador.com/us/support/ovens/error-codes"
+    },
+    {
+     "title": "Thermador Ranges - Error Codes",
+     "url": "https://www.thermador.com/us/support/ranges/error-codes"
+    },
+    {
+     "title": "Thermador Steam Ovens - Error Codes",
+     "url": "https://www.thermador.com/us/support/steam-ovens/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-thermador-de",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "dE",
+   "altCodes": [],
+   "title": "Demo mode on - zones don't heat",
+   "appliesTo": "Thermador electric and induction cooktops; ranges with induction tops",
+   "meaning": "Demo mode is on, so the cooking zones do not heat up.",
+   "checks": [],
+   "steps": [
+    "Switch off the breaker or fuse for 30 seconds.",
+    "Within 3 minutes after power returns, touch any control."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "demo",
+    "mode",
+    "not",
+    "heating",
+    "zones"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Electric Cooktops - Error Codes",
+     "url": "https://www.thermador.com/us/support/electric-cooktops/error-codes"
+    },
+    {
+     "title": "Thermador Induction Cooktops - Error Codes",
+     "url": "https://www.thermador.com/us/support/induction-cooktops/error-codes"
+    },
+    {
+     "title": "Thermador Ranges - Error Codes",
+     "url": "https://www.thermador.com/us/support/ranges/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-thermador-f2",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F2",
+   "altCodes": [
+    "E7015",
+    "E8207",
+    "E8208"
+   ],
+   "title": "Electronics overheated - zone switched off",
+   "appliesTo": "Thermador electric and induction cooktops; ranges with induction tops",
+   "meaning": "The electronics have overheated and the affected cooking zone has switched off. Thermador lists E7015, E8207 and E8208 with this meaning on induction cooktops.",
+   "checks": [],
+   "steps": [
+    "Wait until the electronics have cooled down enough.",
+    "Touch any control on the appliance.",
+    "When the message clears and the electronics have cooled, you can keep cooking."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overheated",
+    "electronics",
+    "hot",
+    "zone",
+    "off"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Electric Cooktops - Error Codes",
+     "url": "https://www.thermador.com/us/support/electric-cooktops/error-codes"
+    },
+    {
+     "title": "Thermador Induction Cooktops - Error Codes",
+     "url": "https://www.thermador.com/us/support/induction-cooktops/error-codes"
+    },
+    {
+     "title": "Thermador Ranges - Error Codes",
+     "url": "https://www.thermador.com/us/support/ranges/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-thermador-u400",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "U400",
+   "altCodes": [
+    "E9000",
+    "E9010"
+   ],
+   "title": "Supply voltage incorrect",
+   "appliesTo": "Thermador induction cooktops; ranges with induction tops",
+   "meaning": "The supply voltage is outside the normal operating range. Thermador lists E9000 and E9010 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Contact your electric utility, or call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "voltage",
+    "power",
+    "supply",
+    "electrical"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Induction Cooktops - Error Codes",
+     "url": "https://www.thermador.com/us/support/induction-cooktops/error-codes"
+    },
+    {
+     "title": "Thermador Ranges - Error Codes",
+     "url": "https://www.thermador.com/us/support/ranges/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-range-thermador-e8204",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E8204",
+   "altCodes": [],
+   "title": "Wireless cooking sensor battery low",
+   "appliesTo": "Thermador induction cooktops with wireless cooking sensor",
+   "meaning": "The battery in the wireless cooking sensor is almost empty.",
+   "checks": [],
+   "steps": [
+    "Replace the sensor's 3V CR2032 battery (see owner's manual)."
+   ],
+   "parts": [
+    {
+     "name": "CR2032 3V battery",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "sensor",
+    "battery",
+    "wireless",
+    "probe"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Induction Cooktops - Error Codes",
+     "url": "https://www.thermador.com/us/support/induction-cooktops/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-microwave-thermador-e-number",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "E + number",
+   "altCodes": [
+    "E and a number"
+   ],
+   "title": "Malfunction code with phone number",
+   "appliesTo": "Thermador microwaves and speed ovens",
+   "meaning": "A malfunction has occurred; E and a number show with a phone number.",
+   "checks": [],
+   "steps": [
+    "Write down the code shown.",
+    "Switch off the fuse/breaker for the appliance.",
+    "Call Thermador Customer Support at 1-800-735-4328 with the code."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "fault",
+    "malfunction",
+    "microwave",
+    "speed",
+    "oven"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Microwaves & Speed Ovens - Error Codes",
+     "url": "https://www.thermador.com/us/support/microwaves-and-speed-ovens/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-microwave-thermador-e11",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "E11",
+   "altCodes": [],
+   "title": "Touch buttons not working (condensation)",
+   "appliesTo": "Thermador microwaves and speed ovens",
+   "meaning": "The touch buttons are not working properly, possibly from condensation on the keypad (shown with a phone number).",
+   "checks": [],
+   "steps": [
+    "Clean the control panel with a dry cloth.",
+    "Switch off the fuse/breaker, then switch it back on after 10 seconds."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "touch",
+    "buttons",
+    "keys",
+    "condensation",
+    "keypad"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Microwaves & Speed Ovens - Error Codes",
+     "url": "https://www.thermador.com/us/support/microwaves-and-speed-ovens/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e04",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E04",
+   "altCodes": [
+    "E0105"
+   ],
+   "title": "Heater electronics fault (self-test)",
+   "appliesTo": null,
+   "meaning": "The self-test found faulty heater electronics. Thermador lists E0105 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "heater",
+    "heating",
+    "electronics",
+    "self-test"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e12",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E12",
+   "altCodes": [
+    "E2060"
+   ],
+   "title": "Limescale build-up in heat pump",
+   "appliesTo": null,
+   "meaning": "Limescale has built up in the heat pump; the dishwasher needs descaling. Thermador lists E2060 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Use a dishwasher descaler to remove hard-water deposits and limescale.",
+    "To prevent it, use softener salt if the dishwasher has a water softener (see owner's manual)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "limescale",
+    "scale",
+    "descale",
+    "hard",
+    "water",
+    "salt"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e14",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E14",
+   "altCodes": [
+    "E3000"
+   ],
+   "title": "Flow meter / water fill problem",
+   "appliesTo": null,
+   "meaning": "The flow meter has failed or there is a problem with water flowing into the dishwasher (filling system). Thermador lists E3000 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [
+    {
+     "name": "Flow meter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "flow",
+    "meter",
+    "fill",
+    "water",
+    "inlet"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e15",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E15",
+   "altCodes": [
+    "E3100"
+   ],
+   "title": "Water in base - leak protection on",
+   "appliesTo": null,
+   "meaning": "The safety switch has found water in the base of the dishwasher and leak protection has switched on. Thermador lists E3100 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Turn off the water supply to the dishwasher.",
+    "Call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water",
+    "base",
+    "flood"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e16",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E16",
+   "altCodes": [
+    "E17",
+    "E3300",
+    "E3400"
+   ],
+   "title": "Water inflow / fill problem",
+   "appliesTo": null,
+   "meaning": "There is a problem with water flowing into the dishwasher or the filling system; water may not get in. Thermador lists E16, E17, E3300 and E3400 with this meaning.",
+   "checks": [
+    "Check the inlet hose is not kinked or damaged."
+   ],
+   "steps": [
+    "If the code stays, call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "water",
+    "inlet",
+    "hose",
+    "supply"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e18",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E18",
+   "altCodes": [
+    "E3200"
+   ],
+   "title": "Water level too low",
+   "appliesTo": null,
+   "meaning": "The water level is too low or water is not being pumped correctly. Thermador lists E3200 with the same meaning.",
+   "checks": [
+    "Check the inlet hose is not kinked or damaged.",
+    "Make sure the water supply is on; flow should be about 10 liters per minute."
+   ],
+   "steps": [
+    "If the code stays, call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "water",
+    "level",
+    "low",
+    "fill",
+    "flow"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e22",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E22",
+   "altCodes": [
+    "E-22",
+    "E9240",
+    "E92-40"
+   ],
+   "title": "Filter blocked / drain problem",
+   "appliesTo": null,
+   "meaning": "Usually a blocked filter; Thermador also lists a blocked or loose drain pump cover, a kinked drain hose, or a clogged air gap or drain hose. Thermador lists E9240 with the same steps.",
+   "checks": [],
+   "steps": [
+    "Filter: take out the filter and wash it under running water with mild soap and a soft brush, then reinstall it.",
+    "Drain pump: take off the drain pump cover, remove standing water and loose debris, then refit the cover until it clicks shut.",
+    "Drain hose: make sure the hose is not kinked or sharply bent.",
+    "Air gap / drain hose: turn the dishwasher off, check the air gap, disconnect the drain hose into a bucket, clear any debris, reconnect it.",
+    "Turn the dishwasher on and run a rinse cycle to test.",
+    "If it still shows, call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [
+    {
+     "name": "Filter",
+     "number": null
+    },
+    {
+     "name": "Drain pump",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "filter",
+    "clogged",
+    "drain",
+    "pump",
+    "hose",
+    "air",
+    "gap"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e23",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E23",
+   "altCodes": [
+    "E6101"
+   ],
+   "title": "Drain pump blocked or faulty",
+   "appliesTo": null,
+   "meaning": "The drain pump is blocked, clogged or faulty. Thermador lists E6101 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "pump",
+    "blocked",
+    "faulty"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e24",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E24",
+   "altCodes": [
+    "E-24",
+    "E25",
+    "E-25",
+    "E6102",
+    "E61-02",
+    "E6103",
+    "E61-03"
+   ],
+   "title": "Not draining - drain pump, hose or air gap",
+   "appliesTo": null,
+   "meaning": "A drain problem: the drain pump is blocked or its cover is loose, the drain hose is kinked, or the air gap or drain hose is clogged. Thermador lists E24, E25, E6102 and E6103 with these same steps.",
+   "checks": [],
+   "steps": [
+    "Drain pump: take off the drain pump cover, remove standing water and loose debris, then refit the cover until it clicks shut.",
+    "Drain hose: make sure the hose is not kinked or sharply bent.",
+    "Air gap / drain hose: turn the dishwasher off, check the air gap, disconnect the drain hose into a bucket, clear any debris, reconnect it.",
+    "Turn the dishwasher on and run a rinse cycle to test.",
+    "If it still shows, call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    },
+    {
+     "name": "Drain hose",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "not",
+    "draining",
+    "standing",
+    "water",
+    "pump",
+    "hose",
+    "air",
+    "gap"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e27",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E27",
+   "altCodes": [],
+   "title": "Supply voltage too low",
+   "appliesTo": null,
+   "meaning": "The supply voltage is too low. Thermador says this is not a fault in the dishwasher.",
+   "checks": [],
+   "steps": [
+    "Have a professional electrician check the home's voltage and electrical system."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "voltage",
+    "low",
+    "power",
+    "electrical"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e9001",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E9001",
+   "altCodes": [],
+   "title": "House power supply too low",
+   "appliesTo": null,
+   "meaning": "The house power supply to the dishwasher is too low.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then back on.",
+    "If it happens again, have an electrician check the incoming voltage."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "voltage",
+    "low",
+    "power",
+    "supply"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e0100",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E0100",
+   "altCodes": [],
+   "title": "Heat pump motor circuit fault",
+   "appliesTo": null,
+   "meaning": "The main control board found a fault in the heat pump motor circuit.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then back on.",
+    "If it is not resolved, call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [
+    {
+     "name": "Main control board",
+     "number": null
+    },
+    {
+     "name": "Heat pump",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "heat",
+    "pump",
+    "motor",
+    "circuit"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e0103",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E0103",
+   "altCodes": [
+    "E0107"
+   ],
+   "title": "Main control board relay fault",
+   "appliesTo": null,
+   "meaning": "A relay on the main control board has a fault. Thermador lists E0107 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then back on.",
+    "If it is not resolved, call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [
+    {
+     "name": "Main control board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "relay",
+    "control",
+    "board"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e0106",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E0106",
+   "altCodes": [],
+   "title": "Wash arm diverter circuit fault",
+   "appliesTo": null,
+   "meaning": "There is a fault in the wash arm diverter circuit on the main control board.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then back on.",
+    "If it is not resolved, call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [
+    {
+     "name": "Wash arm diverter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "diverter",
+    "wash",
+    "arm",
+    "spray"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e0110",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E0110",
+   "altCodes": [],
+   "title": "Electronics miscommunication",
+   "appliesTo": null,
+   "meaning": "A failure is causing the electronics to miscommunicate.",
+   "checks": [],
+   "steps": [
+    "Call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "communication",
+    "electronics",
+    "control"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e2030",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E2030",
+   "altCodes": [
+    "E6001"
+   ],
+   "title": "Heat pump internal heater fault",
+   "appliesTo": null,
+   "meaning": "There is a fault with the heater inside the heat pump. Thermador lists E6001 with the same meaning.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then back on.",
+    "If it is not resolved, call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [
+    {
+     "name": "Heat pump (with internal heater)",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "heater",
+    "heat",
+    "pump",
+    "not",
+    "heating"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e2120",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E2120",
+   "altCodes": [],
+   "title": "Crystal Dry (zeolite) chamber heater fault",
+   "appliesTo": "Models with CrystalDry (zeolite drying)",
+   "meaning": "There is a fault with the Zeolite (CrystalDry) chamber heater.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then back on.",
+    "If it is not resolved, call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "zeolite",
+    "crystal",
+    "dry",
+    "heater",
+    "drying"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e2130",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E2130",
+   "altCodes": [],
+   "title": "Crystal Dry (zeolite) fan motor defective",
+   "appliesTo": "Models with CrystalDry (zeolite drying)",
+   "meaning": "The Zeolite (CrystalDry) fan motor is defective.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then back on.",
+    "If it is not resolved, call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "zeolite",
+    "crystal",
+    "dry",
+    "fan",
+    "drying"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e6002",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E6002",
+   "altCodes": [],
+   "title": "Heat pump blocked",
+   "appliesTo": null,
+   "meaning": "The heat pump is blocked.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then back on.",
+    "If it is not resolved, call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [
+    {
+     "name": "Heat pump",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "heat",
+    "pump",
+    "blocked"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e6160",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E6160",
+   "altCodes": [],
+   "title": "Zone Control lower spray arm position not found",
+   "appliesTo": "Models with Zone Control lower spray arm",
+   "meaning": "The Zone Control lower spray arm cannot find its reference position.",
+   "checks": [],
+   "steps": [
+    "Call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "zone",
+    "control",
+    "spray",
+    "arm",
+    "lower",
+    "position"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e6900",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E6900",
+   "altCodes": [],
+   "title": "Detergent dispenser solenoid circuit fault",
+   "appliesTo": null,
+   "meaning": "There is a fault in the detergent dispenser solenoid circuit.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then back on.",
+    "If it is not resolved, call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [
+    {
+     "name": "Detergent dispenser",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "detergent",
+    "dispenser",
+    "solenoid",
+    "soap"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-e8000",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E8000",
+   "altCodes": [],
+   "title": "Door sensor circuit fault",
+   "appliesTo": null,
+   "meaning": "There is a fault in the door sensor circuit.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the breaker for 30 seconds, then back on.",
+    "If it is not resolved, call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "sensor",
+    "switch"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-up",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "UP",
+   "altCodes": [],
+   "title": "Software updated (not a fault)",
+   "appliesTo": null,
+   "meaning": "UP is not an error; it means the dishwasher's software has been updated.",
+   "checks": [],
+   "steps": [
+    "Press any program button to clear the message."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "up",
+    "update",
+    "software"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Error Codes (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/error-codes"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-not-draining",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Won't drain",
+   "appliesTo": null,
+   "meaning": "Thermador lists blocked drain lines, a drain pump blocked by debris, or a dirty filter.",
+   "checks": [
+    "Drain lines, garbage disposal and air gap are not blocked (then select CANCEL / DRAIN).",
+    "Drain hose has a high loop 20-50 in. above the floor; total drain hose length (including to the air gap) no more than 150 in. with an extension."
+   ],
+   "steps": [
+    "Ladle out the water, then clear the drain pump as shown in the owner's manual.",
+    "Remove the filter, rinse it and its parts under lukewarm water, scrub gently, and reinstall.",
+    "Scrape large debris off dishes before loading in future."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "draining",
+    "standing",
+    "water",
+    "won't",
+    "clogged"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Troubleshooting (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/troubleshooting"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-not-filling",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Not filling with water",
+   "appliesTo": null,
+   "meaning": "Thermador lists an unfinished previous cycle, a blocked water supply, or an active delay start.",
+   "checks": [
+    "Previous cycle finished (if not, reset the dishwasher per the owner's manual).",
+    "Supply valve (usually under the sink) is open and the household supply is on.",
+    "Delay start is not active (cancel it or wait)."
+   ],
+   "steps": [
+    "To check the supply line for kinks or clogs: shut off the supply, disconnect the hose, and flush about two gallons of water through the line."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "filling",
+    "no",
+    "water",
+    "supply",
+    "valve",
+    "delay"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Troubleshooting (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/troubleshooting"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "bosch-dishwasher-thermador-display-not-lit",
+   "brands": [
+    "thermador"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Display does not light up",
+   "appliesTo": null,
+   "meaning": "Often normal depending on where the controls are, or the power switch is off.",
+   "checks": [
+    "Power switch is on.",
+    "Controls on top of the door: display only lights with the door open.",
+    "Some models with controls on the front: display only lights with the door closed."
+   ],
+   "steps": [
+    "If none of these apply, call Thermador Customer Support at 1-800-735-4328."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "display",
+    "dark",
+    "no",
+    "lights",
+    "power",
+    "blank"
+   ],
+   "sources": [
+    {
+     "title": "Thermador Dishwashers - Troubleshooting (thermador.com/us)",
+     "url": "https://www.thermador.com/us/support/dishwashers/troubleshooting"
+    }
+   ],
+   "verified": "2026-11-29"
+  }
+ ]
+}

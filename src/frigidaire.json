@@ -1,0 +1,5451 @@
+{
+ "group": "frigidaire",
+ "brands": [
+  {
+   "id": "frigidaire",
+   "name": "Frigidaire",
+   "family": "frigidaire",
+   "aliases": [
+    "Frigidaire Gallery",
+    "Frigidaire Professional"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "frigidaire.com",
+    "owner.frigidaire.com",
+    "frigidaireapplianceparts.com"
+   ],
+   "manualsUrl": "https://www.frigidaire.com/en/product-support",
+   "manualsUrlTemplate": null,
+   "partsUrl": "https://www.frigidaireapplianceparts.com/",
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  },
+  {
+   "id": "electrolux",
+   "name": "Electrolux",
+   "family": "frigidaire",
+   "aliases": [
+    "Electrolux Appliances",
+    "Electrolux ICON"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "electrolux.com",
+    "owner.electrolux.com",
+    "electroluxappliances.com",
+    "frigidaireapplianceparts.com"
+   ],
+   "manualsUrl": null,
+   "manualsUrlTemplate": null,
+   "partsUrl": "https://www.frigidaireapplianceparts.com/",
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "frigidaire-washer-e1",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E1",
+   "altCodes": [],
+   "title": "Long fill / water not entering",
+   "appliesTo": "Frigidaire top-load washers",
+   "meaning": "Water is not getting into the washer, or it is filling too slowly.",
+   "checks": [
+    "Make sure the lid is closed.",
+    "Open the hot and cold faucets all the way.",
+    "Confirm house water pressure is high enough.",
+    "Straighten any kinked inlet hoses.",
+    "Check for water leaking from the tub."
+   ],
+   "steps": [
+    "Disconnect the inlet hoses and clean the hose filter screens if they are clogged.",
+    "If none of these fix it, schedule a service visit."
+   ],
+   "parts": [
+    {
+     "name": "Inlet hose filter screens",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "water",
+    "slow fill",
+    "no water",
+    "inlet",
+    "hose",
+    "pressure"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Top Loading Washer - Error Code E1 long fill time",
+     "url": "https://owner.frigidaire.com/support-articles/article/1829698-top-loading-washer-displaying-error-code-e1-long-fill-time"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-washer-e2",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E2",
+   "altCodes": [],
+   "title": "Slow drain / not draining",
+   "appliesTo": "Frigidaire top-load washers",
+   "meaning": "Water is taking too long to drain or is not draining properly.",
+   "checks": [
+    "Check the house fuse or circuit breaker.",
+    "Check the height of the drain standpipe.",
+    "Look for a kinked or clogged drain hose."
+   ],
+   "steps": [
+    "Close the lid and press Start/Pause; the washer will not spin with the lid open.",
+    "Straighten a kinked drain hose.",
+    "Clear a clogged drain hose.",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [
+    {
+     "name": "Drain hose",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "draining",
+    "water left",
+    "standpipe",
+    "hose",
+    "slow drain"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Top loading washer Error Code E2 water takes too long to drain",
+     "url": "https://owner.frigidaire.com/support-articles/article/1829699-laundry-top-loading-washer-displaying-error-code-e2-water-takes-too-long-to-drain-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-washer-e3",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E3",
+   "altCodes": [],
+   "title": "Lid open or lid lock failed",
+   "appliesTo": "Frigidaire top-load washers",
+   "meaning": "The lid is open, or the lid lock did not lock.",
+   "checks": [
+    "Make sure the lid is fully closed.",
+    "Make sure the washer is level."
+   ],
+   "steps": [
+    "If the lid still will not lock after starting, the lid lock or the control board may have failed; schedule service.",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [
+    {
+     "name": "Lid lock",
+     "number": null
+    },
+    {
+     "name": "Control board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "lid",
+    "lock",
+    "lid lock",
+    "door",
+    "open",
+    "won't lock"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Top loading washer Error Code E3 lid open or lid lock failed",
+     "url": "https://owner.frigidaire.com/support-articles/article/1829706-laundry-top-loading-washer-displaying-error-code-e3-washer-lid-open-or-lid-lock-failed-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-washer-e4",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E4",
+   "altCodes": [],
+   "title": "Out of balance during spin",
+   "appliesTo": "Frigidaire top-load washers",
+   "meaning": "The load is out of balance during spin.",
+   "checks": [
+    "Make sure the washer sits firmly on the floor; adjust the leveling legs.",
+    "Make sure the foam shipping support was removed at install (see installation instructions).",
+    "Check whether clothes are piled up on one side of the basket."
+   ],
+   "steps": [
+    "Let the washer try to rebalance on its own; it tries up to three times.",
+    "If it still stops, spread the clothes out evenly.",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "balance",
+    "unbalanced",
+    "spin",
+    "shaking",
+    "vibration",
+    "level",
+    "shipping"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Top loading washer Error Code E4 washer is out of balance",
+     "url": "https://owner.frigidaire.com/support-articles/article/1830117-laundry-top-loading-washer-displaying-error-code-e4-washer-is-out-of-balance-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-washer-e5",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E5",
+   "altCodes": [],
+   "title": "Washer not level",
+   "appliesTo": "Frigidaire top-load washers",
+   "meaning": "The washer is not level.",
+   "checks": [
+    "Check that the washer is level and not leaning back."
+   ],
+   "steps": [
+    "Adjust the leveling legs until the washer is level (see the use and care manual)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "level",
+    "leveling",
+    "legs",
+    "leaning",
+    "tilt"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Top loading washer Error Code E5 washer is not level",
+     "url": "https://owner.frigidaire.com/support-articles/article/1830380-laundry-top-loading-washer-displaying-error-code-e5-washer-is-not-level-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-washer-cl",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "CL",
+   "altCodes": [],
+   "title": "Lid open over 20 seconds with Control Lock on",
+   "appliesTo": "Frigidaire top-load washers",
+   "meaning": "The lid has been open for more than 20 seconds while Control Lock is turned on.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off.",
+    "Turn off the Control Lock feature (see the user manual for how).",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "control lock",
+    "lock",
+    "lid",
+    "child lock",
+    "locked"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Top loading washer Error Code CL lid opened more than 20 seconds with control lock activated",
+     "url": "https://owner.frigidaire.com/support-articles/article/1831069-laundry-top-loading-washer-displaying-error-code-cl-lid-opened-more-than-20-seconds-with-control-lock-activated-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-washer-f2",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "F2",
+   "altCodes": [],
+   "title": "Too many suds",
+   "appliesTo": "Washers (Frigidaire lists this under front-loading washers)",
+   "meaning": "Too much detergent, or the wrong kind, was used. Suds may leak out or overflow.",
+   "checks": [
+    "Make sure high-efficiency (HE) detergent is being used.",
+    "Make sure too much detergent is not being used."
+   ],
+   "steps": [
+    "Run an empty Quick Wash cycle to clean out the washer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "suds",
+    "soap",
+    "foam",
+    "detergent",
+    "overflow",
+    "he"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Washer Displaying Error Code F2 too many suds or suds overflowing",
+     "url": "https://owner.frigidaire.com/support-articles/article/1825280-laundry-front-loading-washer-displaying-error-code-f2-too-many-suds-or-suds-overflowing-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-washer-not-draining",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer not draining or draining slowly",
+   "appliesTo": "Top-load washers",
+   "meaning": "Water stays in the tub or drains slowly. Usually a drain hose, standpipe or detergent problem.",
+   "checks": [
+    "Look for a kinked drain hose and straighten it.",
+    "Make sure the house drain is not clogged.",
+    "The standpipe must be no more than 96 inches high and at least 1-1/4 inches across.",
+    "If the drain hose is taped into the standpipe, the seal must not be airtight; the standpipe needs air to drain.",
+    "Make sure the drain hose is not jammed too tightly into the standpipe.",
+    "Check whether too much detergent is being used; do not fill dispenser cups past the max line.",
+    "Check whether the standpipe is too far from the washer.",
+    "Check the drain hose and drain pipe for clogs."
+   ],
+   "steps": [
+    "Remove some tape from a sealed standpipe to make an air path.",
+    "Move the washer closer to the standpipe if possible.",
+    "If the pump seems clogged, contact service.",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [
+    {
+     "name": "Drain hose",
+     "number": null
+    },
+    {
+     "name": "Drain pump",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "not draining",
+    "slow drain",
+    "water left",
+    "standpipe",
+    "won't drain"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Laundry top loading washer is not draining",
+     "url": "https://owner.frigidaire.com/support-articles/article/1834688-laundry-top-loading-washer-is-not-draining-"
+    },
+    {
+     "title": "Frigidaire support: What should I do if my washer is draining slowly?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853030-what-should-i-do-if-my-washer-is-draining-slowly-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-washer-not-filling",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer not filling or low water level",
+   "appliesTo": "Top-load washers",
+   "meaning": "Water comes in slowly or not at all. High-efficiency top-load washers normally use less water and sense the load first, so a low level and a short wait before filling can be normal.",
+   "checks": [
+    "Make sure both faucets are fully open.",
+    "Check the fill hoses for kinks.",
+    "Check that water pressure is high enough and that water is not being used elsewhere (shower, dishwasher) while filling.",
+    "Make sure the lid is fully closed.",
+    "Check that the drain standpipe is at least 36 inches high to prevent siphoning."
+   ],
+   "steps": [
+    "Turn off the faucets, remove the hoses at the water valve and clean the valve filter screens, then reconnect and turn the water on.",
+    "For loads that need more water, use Max Fill if the model has it (adds water and cycle time)."
+   ],
+   "parts": [
+    {
+     "name": "Water valve filter screens",
+     "number": null
+    },
+    {
+     "name": "Fill hoses",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "not filling",
+    "no water",
+    "low water",
+    "slow fill",
+    "water level"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What should I do if my Frigidaire Top Load washer is not filling with water properly?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853028-what-should-i-do-if-my-frigidaire-top-load-washer-is-not-filling-with-water-properly-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-washer-wont-start",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer will not start",
+   "appliesTo": "Washers",
+   "meaning": "The washer does not start a cycle.",
+   "checks": [
+    "Make sure the washer is level.",
+    "Make sure Start was pressed after choosing settings; it shuts off after 10 minutes without Start.",
+    "Check that Delay Start is not on.",
+    "A pause between wash and spin (longer during Soak) is normal.",
+    "Make sure the lid is fully closed.",
+    "Make sure the plug is firmly in the outlet; do not use an extension cord.",
+    "Make sure the water valves are on and house water pressure is high enough.",
+    "Check for a blown fuse or tripped breaker."
+   ],
+   "steps": [
+    "Reset the breaker or replace the fuse (do not use a larger fuse).",
+    "If the circuit is overloaded, have an electrician fix it."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't start",
+    "not starting",
+    "dead",
+    "no power",
+    "start",
+    "delay"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What should I do if my washer does not start?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853029-what-should-i-do-if-my-washer-does-not-start-"
+    },
+    {
+     "title": "Electrolux support: What should I do if my washer does not start?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853029-what-should-i-do-if-my-washer-does-not-start-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-washer-not-spinning",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Tub not spinning",
+   "appliesTo": "Top-load washers",
+   "meaning": "The tub will not spin. An out-of-balance load is a common cause.",
+   "checks": [
+    "Make sure the load is not too large.",
+    "Make sure all shipping materials are removed (foam under the unit, shipping bolts).",
+    "Make sure the washer is level.",
+    "Make sure the hoses are not reversed."
+   ],
+   "steps": [
+    "Turn the power off and wait for the lid to unlock.",
+    "Rearrange the clothes; add a few similar items to a small load.",
+    "Restart the washer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "spin",
+    "not spinning",
+    "won't spin",
+    "stuck",
+    "tub",
+    "balance"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Laundry top loading washer tub not spinning",
+     "url": "https://owner.frigidaire.com/support-articles/article/1832094-laundry-top-loading-washer-tub-not-spinning-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-washer-leaking",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer leaking water",
+   "appliesTo": "Washers",
+   "meaning": "Water on the floor. Find where it comes from: inlet hoses, drain hose, or lid/underneath. Too many suds can also look like a leak.",
+   "checks": [
+    "Inlet hoses: look for kinks, holes, loose or cross-threaded connections, and damaged or missing O-ring/rubber washers.",
+    "Inlet connectors on the washer: look for cracks (usually from over-tightening).",
+    "Drain hose: make sure it is tied to the standpipe and not out of it.",
+    "House drain: pour a gallon of water down it; if it backs up, the drain is clogged (call a plumber).",
+    "Lid or underneath: make sure shipping materials/bolts are removed and the washer is level.",
+    "Suds: use HE detergent and less of it, especially with soft water."
+   ],
+   "steps": [
+    "Turn off the water and wipe up.",
+    "Replace a damaged O-ring or rubber washer, reconnect, hand-tighten, then add 1/2 turn with a wrench.",
+    "If an inlet connector is cracked, or the drain hose is damaged, schedule service.",
+    "Hook the drain hose end into the standpipe and tie it with a cable tie."
+   ],
+   "parts": [
+    {
+     "name": "Inlet hose O-ring / rubber washer",
+     "number": null
+    },
+    {
+     "name": "Fill hoses",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water on floor",
+    "hose",
+    "puddle"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Laundry top load washer is leaking water",
+     "url": "https://owner.frigidaire.com/support-articles/article/1831569-laundry-top-load-washer-is-leaking-water-"
+    },
+    {
+     "title": "Frigidaire support: What should I do if my washer is leaking?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853025-what-should-i-do-if-my-washer-is-leaking-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-dryer-no-heat",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer runs but does not heat",
+   "appliesTo": "Dryers (electric and gas)",
+   "meaning": "The drum turns but there is no heat.",
+   "checks": [
+    "Electric dryers use two house fuses/breakers; if one is off, the drum can turn without heat.",
+    "Make sure Air Fluff (no heat) is not selected.",
+    "Electric: have an electrician confirm 240 V at the outlet.",
+    "Gas: make sure the gas supply valve is open and the LP tank is not empty; call the gas company if natural gas service was interrupted.",
+    "Gas: keep space around the dryer for burner air; do not pile laundry or rugs against it."
+   ],
+   "steps": [
+    "Reset the breaker or replace the house fuse.",
+    "Refill or replace an empty LP tank."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no heat",
+    "not heating",
+    "cold",
+    "heat",
+    "breaker",
+    "gas"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: My dryer is running but does not seem to be heating",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853007-my-dryer-is-running-but-does-not-seem-to-be-heating-what-should-i-do-"
+    },
+    {
+     "title": "Electrolux support: My dryer is running but does not seem to be heating",
+     "url": "https://owner.electrolux.com/support-articles/article/1853007-my-dryer-is-running-but-does-not-seem-to-be-heating-what-should-i-do-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dryer-long-dry",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer takes too long or does not dry",
+   "appliesTo": "Dryers",
+   "meaning": "Clothes take too long to dry or are still damp.",
+   "checks": [
+    "Clean the lint screen every load; wash it in warm soapy water now and then. Never run without it.",
+    "Make sure Air Fluff is not selected.",
+    "Do not overload or underload the drum; sort by fabric weight.",
+    "High room humidity lengthens drying time.",
+    "Wipe the moisture sensor bars with rubbing alcohol (softener sheets leave residue).",
+    "Make sure there is enough ventilation if the dryer is in a closet or under a counter.",
+    "Check that the exhaust duct is not clogged and the outside vent hood damper opens; no screen over the hood; hood at least 12 inches above ground.",
+    "Make sure the dryer is on a 240 V circuit; 208 V makes drying slower.",
+    "Heat pump dryers (example ELFE433CAW) normally take a bit longer."
+   ],
+   "steps": [
+    "Select More Dry for loads that need more time.",
+    "Have the exhaust duct cleaned by an authorized servicer if the problem continues."
+   ],
+   "parts": [
+    {
+     "name": "Lint screen",
+     "number": null
+    },
+    {
+     "name": "Exhaust duct",
+     "number": null
+    },
+    {
+     "name": "Vent hood",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Never run a gas dryer without an exhaust duct vented outdoors (carbon monoxide risk)."
+   ],
+   "keywords": [
+    "long dry",
+    "not drying",
+    "damp",
+    "wet",
+    "lint",
+    "vent",
+    "duct",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: My dryer takes a long time to dry a load of clothes",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853008-my-dryer-takes-a-long-time-to-dry-a-load-of-clothes-can-i-do-anything-about-this-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-dryer-wont-start",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer will not start",
+   "appliesTo": "Dryers",
+   "meaning": "The dryer does not start.",
+   "checks": [
+    "Hold the Start button (push or turn) for about two seconds.",
+    "Turn the cycle knob a little further into the cycle.",
+    "Make sure the door is fully closed.",
+    "Make sure the plug is firmly in the outlet; no extension cord.",
+    "Check for a blown fuse or tripped breaker."
+   ],
+   "steps": [
+    "Reset the breaker or replace the fuse (do not use a larger fuse).",
+    "Have an electrician fix an overloaded circuit."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't start",
+    "not starting",
+    "dead",
+    "start",
+    "door",
+    "no power"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What should I do if my dryer does not start?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853009-what-should-i-do-if-my-dryer-does-not-start-"
+    },
+    {
+     "title": "Electrolux support: What should I do if my dryer does not start?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853009-what-should-i-do-if-my-dryer-does-not-start-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dryer-stops",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer stops running",
+   "appliesTo": "Dryers",
+   "meaning": "The dryer shuts off. Possible causes are an overheated motor or a tripped thermal limiter.",
+   "checks": [
+    "Check for overloading; a normal washer load fills the drum 1/3 to 1/2."
+   ],
+   "steps": [
+    "Let the motor cool for 30 minutes and reduce the load.",
+    "If that does not help, contact an authorized servicer.",
+    "On electric dryers, if the thermal limiter switch has tripped, a servicer must replace it."
+   ],
+   "parts": [
+    {
+     "name": "Thermal limiter switch",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "stops",
+    "shuts off",
+    "quits",
+    "overheat",
+    "motor",
+    "thermal"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What should I do if my dryer stops operating?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853011-what-should-i-do-if-my-dryer-stops-operating-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-dryer-over-drying",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Clothes over-dried",
+   "appliesTo": "Dryers",
+   "meaning": "Clothes come out too dry because the cycle or heat setting is not right for the load.",
+   "checks": [],
+   "steps": [
+    "Pick the right cycle and temperature for the fabric.",
+    "Use Auto Dry instead of Timed Dry.",
+    "Follow the fabric care labels."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "over dry",
+    "too dry",
+    "shrink",
+    "hot",
+    "auto dry"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: My clothes seem to be over-dried",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853006-my-clothes-seem-to-be-over-dried-how-can-i-prevent-this-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-dryer-noise",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer noises (rattle, clank, squeak, walking)",
+   "appliesTo": "Dryers",
+   "meaning": "A chime at the end of the cycle or during Wrinkle Release is normal. Rattles and clanks usually come from loose objects; squeaks from a loose pedestal.",
+   "checks": [
+    "Check pockets for coins and other loose objects.",
+    "Check for buckles or fasteners on clothes.",
+    "Run an empty cycle to see if the noise comes from the dryer or the clothes.",
+    "If on a pedestal, check whether it has come loose (clanking or squeaking).",
+    "For vibrating or walking: make sure shipping bolts were removed on a new install and the dryer is level."
+   ],
+   "steps": [
+    "Fasten buckles or turn clothes inside out.",
+    "Level the dryer (see the use and care manual)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "noise",
+    "rattle",
+    "clank",
+    "squeak",
+    "vibrate",
+    "walking",
+    "chime"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Laundry Dryer Noises",
+     "url": "https://owner.frigidaire.com/support-articles/article/1841859-laundry-dryer-noises"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-dishwasher-delay",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "1-24",
+   "altCodes": [
+    "01-24",
+    "0-24"
+   ],
+   "title": "Delay Start countdown (hours)",
+   "appliesTo": "Dishwashers with a display",
+   "meaning": "Not a fault. Delay Start is on; the cycle starts when the count reaches 0. The last hour counts down in minutes.",
+   "checks": [],
+   "steps": [
+    "Press Cancel once to cancel the delay and start the selected cycle now.",
+    "Press Cancel a second time to cancel the cycle; the dishwasher drains.",
+    "Press Cancel a third time to stop the drain and shut off."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "delay",
+    "countdown",
+    "hours",
+    "timer",
+    "won't start"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwasher Error Code 01-24 delayed option has been activated",
+     "url": "https://owner.frigidaire.com/support-articles/article/1830334-dishwasher-error-code-01-24-delayed-option-has-been-activated"
+    },
+    {
+     "title": "Frigidaire support: Dishwasher Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    },
+    {
+     "title": "Frigidaire support: What do I do if my dishwasher is showing a message code?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1852991-what-do-i-do-if-my-dishwasher-is-showing-a-message-code-"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Error Code 01-24 delayed option has been activated",
+     "url": "https://owner.electrolux.com/support-articles/article/1830334-dishwasher-error-code-01-24-delayed-option-has-been-activated"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-loc",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "LOC",
+   "altCodes": [
+    "L0C"
+   ],
+   "title": "Door locked",
+   "appliesTo": "Dishwashers with a display",
+   "meaning": "Not a fault. The display shows LOC when the door is locked.",
+   "checks": [
+    "Shown for information only."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lock",
+    "locked",
+    "door",
+    "loc"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwasher Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    },
+    {
+     "title": "Frigidaire support: What do I do if my dishwasher is showing a message code?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1852991-what-do-i-do-if-my-dishwasher-is-showing-a-message-code-"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-cl",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "CL",
+   "altCodes": [
+    "Cd",
+    "Close the door"
+   ],
+   "title": "Door open / not latched",
+   "appliesTo": "Dishwashers with a display",
+   "meaning": "The door has not closed and latched. The code also shows as a reminder to close the door to start a cycle.",
+   "checks": [
+    "Make sure the door is completely closed and latched; the code goes away when it is."
+   ],
+   "steps": [
+    "If the door will not close, call for service to check and repair it."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "open",
+    "latch",
+    "close",
+    "cl",
+    "cd"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwasher Error Code CL or Cd door is open",
+     "url": "https://owner.frigidaire.com/support-articles/article/1830354-dishwasher-error-code-cl-or-cd-door-is-open"
+    },
+    {
+     "title": "Frigidaire support: Dishwasher Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    },
+    {
+     "title": "Frigidaire support: What do I do if my dishwasher is showing a message code?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1852991-what-do-i-do-if-my-dishwasher-is-showing-a-message-code-"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Error Code CL or Cd door is open",
+     "url": "https://owner.electrolux.com/support-articles/article/1830354-dishwasher-error-code-cl-or-cd-door-is-open"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-hd",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "Hd",
+   "altCodes": [
+    "HO",
+    "H0"
+   ],
+   "title": "Heat delay / heater on",
+   "appliesTo": "Dishwashers with a display",
+   "meaning": "Not a fault. The dishwasher is pausing to heat the water to the best temperature. Colder water means a longer wait, about 1 to 2 minutes per degree of rise.",
+   "checks": [
+    "Run the kitchen tap until hot before starting to shorten the wait."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "heat",
+    "delay",
+    "heater",
+    "hd",
+    "ho",
+    "waiting",
+    "long cycle"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwasher Error Code Hd or HO heat delay or heater on mode activated",
+     "url": "https://owner.frigidaire.com/support-articles/article/1830362-dishwasher-error-code-hd-or-ho-heat-delay-or-heater-on-mode-activated"
+    },
+    {
+     "title": "Frigidaire support: Dishwasher Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Error Code Hd or HO heat delay or heater on mode activated",
+     "url": "https://owner.electrolux.com/support-articles/article/1830362-dishwasher-error-code-hd-or-ho-heat-delay-or-heater-on-mode-activated"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-i20",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "i20",
+   "altCodes": [
+    "I20",
+    "120"
+   ],
+   "title": "Did not drain",
+   "appliesTo": "Dishwashers with a display",
+   "meaning": "The dishwasher did not drain completely.",
+   "checks": [
+    "If connected to a disposer, make sure the knockout plug was removed.",
+    "Make sure the drain hose is not blocked, pinched or restricted.",
+    "Make sure the drain hose reaches at least 32 inches above the floor.",
+    "Make sure the glass trap, filter and sump are clear of food soil."
+   ],
+   "steps": [
+    "Reset by pressing (holding) Cancel, or turning the breaker off, or unplugging the dishwasher for 3 minutes."
+   ],
+   "parts": [
+    {
+     "name": "Drain hose",
+     "number": null
+    },
+    {
+     "name": "Glass trap / filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "not draining",
+    "water left",
+    "hose",
+    "disposer",
+    "knockout",
+    "filter"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwasher Error Code i20 unit did not drain properly",
+     "url": "https://owner.frigidaire.com/support-articles/article/1830367-dishwasher-error-code-i20-unit-did-not-drain-properly"
+    },
+    {
+     "title": "Frigidaire support: Dishwasher Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Error Code i20 unit did not drain properly",
+     "url": "https://owner.electrolux.com/support-articles/article/1830367-dishwasher-error-code-i20-unit-did-not-drain-properly"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-i40",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "i40",
+   "altCodes": [
+    "I40",
+    "140"
+   ],
+   "title": "Clogged filter or sump",
+   "appliesTo": "Dishwashers with a display",
+   "meaning": "Food soil has built up in the sump or filter.",
+   "checks": [],
+   "steps": [
+    "Clean the glass trap and filter.",
+    "Run the dishwasher again.",
+    "If the code keeps coming back, contact the brand's support."
+   ],
+   "parts": [
+    {
+     "name": "Glass trap / filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "filter",
+    "sump",
+    "clog",
+    "clogged",
+    "glass trap",
+    "dirty"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwasher Error Code i40 clogged filter or sump",
+     "url": "https://owner.frigidaire.com/support-articles/article/1831281-dishwasher-error-code-i40-clogged-filter-or-sump"
+    },
+    {
+     "title": "Frigidaire support: Dishwasher Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Error Code i40 clogged filter or sump",
+     "url": "https://owner.electrolux.com/support-articles/article/1831281-dishwasher-error-code-i40-clogged-filter-or-sump"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-pf",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "PF",
+   "altCodes": [],
+   "title": "Power failure",
+   "appliesTo": "Dishwashers with a display",
+   "meaning": "The dishwasher lost power.",
+   "checks": [],
+   "steps": [
+    "Press Start/Cancel to clear the code, then start a new cycle."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "power",
+    "outage",
+    "power failure",
+    "pf"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwasher Error Code PF loss of power",
+     "url": "https://owner.frigidaire.com/support-articles/article/1831282-dishwasher-error-code-pf-loss-of-power"
+    },
+    {
+     "title": "Frigidaire support: Dishwasher Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Error Code PF loss of power",
+     "url": "https://owner.electrolux.com/support-articles/article/1831282-dishwasher-error-code-pf-loss-of-power"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-press-start",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "PRESS START",
+   "altCodes": [
+    "PR ES ST AR T"
+   ],
+   "title": "Press Start (not an error)",
+   "appliesTo": "Dishwashers with a display",
+   "meaning": "Not an error. The words scroll across the display to tell you to close the door within 5 seconds of pressing Start.",
+   "checks": [],
+   "steps": [
+    "Press Start, then close the door within 5 seconds."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "press start",
+    "start",
+    "scrolling",
+    "door"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwasher Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1829620-dishwasher-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-rinse-aid-level",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "L0-L6",
+   "altCodes": [
+    "L0",
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+   ],
+   "title": "Rinse aid dose setting",
+   "appliesTo": "Some Frigidaire dishwasher models",
+   "meaning": "Not an error. On some models L0 to L6 shows the rinse aid dose level.",
+   "checks": [
+    "Shown for information only."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "rinse aid",
+    "level",
+    "dosage",
+    "l0",
+    "l6"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What do I do if my dishwasher is showing a message code?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1852991-what-do-i-do-if-my-dishwasher-is-showing-a-message-code-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-dishwasher-flash-power",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "Hi-Temp Wash + Heat Dry lights flashing",
+   "altCodes": [
+    "flashing hi-temp wash and heat dry"
+   ],
+   "title": "Power failure (flashing lights)",
+   "appliesTo": "Dishwashers with indicator lights",
+   "meaning": "On models with indicator lights, the Hi-Temp Wash and Heat Dry lights flash after a power failure.",
+   "checks": [],
+   "steps": [
+    "Press Start/Cancel to stop the flashing."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "flashing",
+    "lights",
+    "power",
+    "hi-temp",
+    "heat dry",
+    "blinking"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwashers - Flashing Lights",
+     "url": "https://owner.frigidaire.com/support-articles/article/1829621-dishwashers-flashing-lights"
+    },
+    {
+     "title": "Electrolux support: Dishwashers - Flashing Lights",
+     "url": "https://owner.electrolux.com/support-articles/article/1829621-dishwashers-flashing-lights"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-flash-door",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "Cycles + Option + Washing lights flashing",
+   "altCodes": [
+    "flashing cycles option washing"
+   ],
+   "title": "Door not closed (flashing lights)",
+   "appliesTo": "Dishwashers with indicator lights",
+   "meaning": "The Cycles, Option and Washing lights flash when Start/Cancel is pressed with the door not closed.",
+   "checks": [],
+   "steps": [
+    "Close the door; the flashing stops and the cycle should start."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "flashing",
+    "lights",
+    "door",
+    "blinking",
+    "washing"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwashers - Flashing Lights",
+     "url": "https://owner.frigidaire.com/support-articles/article/1829621-dishwashers-flashing-lights"
+    },
+    {
+     "title": "Electrolux support: Dishwashers - Flashing Lights",
+     "url": "https://owner.electrolux.com/support-articles/article/1829621-dishwashers-flashing-lights"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-flash-keypad",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "Status lights flashing after drain",
+   "altCodes": [],
+   "title": "Shorted keypad (flashing lights)",
+   "appliesTo": "Dishwashers with indicator lights",
+   "meaning": "A shorted keypad makes the dishwasher drain and flash the status lights.",
+   "checks": [],
+   "steps": [
+    "Turn the power off for 5 minutes; this may clear it.",
+    "If it comes back, schedule service for possible keypad replacement."
+   ],
+   "parts": [
+    {
+     "name": "Keypad / touchpad",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "flashing",
+    "keypad",
+    "shorted",
+    "status lights",
+    "blinking",
+    "touchpad"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwashers - Flashing Lights",
+     "url": "https://owner.frigidaire.com/support-articles/article/1829621-dishwashers-flashing-lights"
+    },
+    {
+     "title": "Electrolux support: Dishwashers - Flashing Lights",
+     "url": "https://owner.electrolux.com/support-articles/article/1829621-dishwashers-flashing-lights"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-not-draining",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher not draining / water left in tub",
+   "appliesTo": "Dishwashers",
+   "meaning": "Water stays in the bottom after a cycle. Often a drain hose, filter or disposer plug problem. Some models flash lights when it does not drain.",
+   "checks": [
+    "New install: check the drain hose has a high loop and no kinks.",
+    "Check whether the drain hose was bumped or kinked.",
+    "Check and rinse the glass trap and filter with warm water.",
+    "If connected to a disposer, make sure the knockout plug was removed."
+   ],
+   "steps": [
+    "Straighten and re-route the drain hose, then start a new cycle.",
+    "If it stopped mid-cycle, hold Cancel for 5 to 10 seconds to clear it, then start a new cycle to drain.",
+    "If it still will not drain, contact the brand's support support."
+   ],
+   "parts": [
+    {
+     "name": "Drain hose",
+     "number": null
+    },
+    {
+     "name": "Glass trap / filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "not draining",
+    "water left",
+    "standing water",
+    "hose",
+    "disposer"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwasher Not Draining",
+     "url": "https://owner.frigidaire.com/support-articles/article/dishwashers-not-draining"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Not Draining",
+     "url": "https://owner.electrolux.com/support-articles/article/dishwashers-not-draining"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-runs-long",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher runs too long or is slow to start",
+   "appliesTo": "Dishwashers",
+   "meaning": "Long run times are often normal for the cycle chosen. Typical times: Quick/30-minute 30-60 min, Normal 150-180, Heavy 180-240, ECO about 240, Air Dry about 120. High Heat, Sanitize or Scour add about 60 min.",
+   "checks": [
+    "Check which cycle and options are set.",
+    "Check whether Delay Start is on (1-12 hours).",
+    "Slow-to-heat house water can delay the start."
+   ],
+   "steps": [
+    "Cancel the delay by pressing Delay until it cycles back to 0 hours (varies by model).",
+    "Run the kitchen tap until hot before starting."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "long",
+    "runs too long",
+    "slow",
+    "takes forever",
+    "delay",
+    "cycle time"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwasher Runs Too Long",
+     "url": "https://owner.frigidaire.com/support-articles/article/dishwasher-runs-too-long"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Runs Too Long",
+     "url": "https://owner.electrolux.com/support-articles/article/dishwasher-runs-too-long"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f1",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F1",
+   "altCodes": [],
+   "title": "Shorted keypad",
+   "appliesTo": "Electric ranges",
+   "meaning": "The control has detected a shorted key pad.",
+   "checks": [],
+   "steps": [
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on).",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "keypad",
+    "shorted",
+    "touchpad",
+    "buttons",
+    "f1"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Ranges Error Code F1 - Shorted Key Pad",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846381-ranges-error-code-f1-shorted-key-pad"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code F1 - Shorted Key Pad",
+     "url": "https://owner.electrolux.com/support-articles/article/1846381-ranges-error-code-f1-shorted-key-pad"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f12",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F12",
+   "altCodes": [],
+   "title": "Micro identification error",
+   "appliesTo": "Electric ranges and cooktops",
+   "meaning": "The control reports a micro (control chip) identification error.",
+   "checks": [],
+   "steps": [
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on).",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "control",
+    "board",
+    "micro",
+    "f12"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Range Error Code F12 - Micro Identification",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846383-range-error-code-f12-micro-identification"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Range Error Code F12 - Micro Identification",
+     "url": "https://owner.electrolux.com/support-articles/article/1846383-range-error-code-f12-micro-identification"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f13",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F13",
+   "altCodes": [],
+   "title": "EEPROM failure",
+   "appliesTo": "Electric ranges and cooktops",
+   "meaning": "The control reports an EEPROM (control memory) failure.",
+   "checks": [],
+   "steps": [
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on).",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "control",
+    "board",
+    "memory",
+    "eeprom",
+    "f13"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Range Error Code F13 - EEPROM Failure",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846384-range-error-code-f13-eeprom-failure"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Range Error Code F13 - EEPROM Failure",
+     "url": "https://owner.electrolux.com/support-articles/article/1846384-range-error-code-f13-eeprom-failure"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f30",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F30",
+   "altCodes": [],
+   "title": "Open probe",
+   "appliesTo": "Electric ranges and cooktops",
+   "meaning": "The oven temperature probe/sensor circuit reads open.",
+   "checks": [],
+   "steps": [
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on).",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "probe",
+    "sensor",
+    "open",
+    "temperature",
+    "f30"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Range Error Code F30 - Open Probe",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846385-range-error-code-f30-open-probe"
+    },
+    {
+     "title": "Frigidaire support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Range Error Code F30 - Open Probe",
+     "url": "https://owner.electrolux.com/support-articles/article/1846385-range-error-code-f30-open-probe"
+    },
+    {
+     "title": "Electrolux support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f31",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F31",
+   "altCodes": [],
+   "title": "Shorted probe",
+   "appliesTo": "Electric ranges and cooktops",
+   "meaning": "The oven temperature probe/sensor circuit reads shorted.",
+   "checks": [],
+   "steps": [
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on).",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "probe",
+    "sensor",
+    "shorted",
+    "temperature",
+    "f31"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Range Error Code F31 - Shorted Probe",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846386-range-error-code-f31-shorted-probe"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Range Error Code F31 - Shorted Probe",
+     "url": "https://owner.electrolux.com/support-articles/article/1846386-range-error-code-f31-shorted-probe"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f3",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F3",
+   "altCodes": [],
+   "title": "Communication error",
+   "appliesTo": "Electric ranges and cooktops",
+   "meaning": "The control boards are not communicating (the brands' support site groups F3, F20 and F26 as communication errors).",
+   "checks": [],
+   "steps": [
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on).",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "communication",
+    "control",
+    "board",
+    "f3",
+    "f20",
+    "f26"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Range Error Code F3 / F20 - Communication Error",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846389-range-error-code-f3-f20-communication-error"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Range Error Code F3 / F20 - Communication Error",
+     "url": "https://owner.electrolux.com/support-articles/article/1846389-range-error-code-f3-f20-communication-error"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f20",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F20",
+   "altCodes": [],
+   "title": "Communication error",
+   "appliesTo": "Electric ranges and cooktops",
+   "meaning": "The control boards are not communicating (the brands' support site groups F3, F20 and F26 as communication errors).",
+   "checks": [],
+   "steps": [
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on).",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "communication",
+    "control",
+    "board",
+    "f3",
+    "f20",
+    "f26"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Range Error Code F3 / F20 - Communication Error",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846389-range-error-code-f3-f20-communication-error"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Range Error Code F3 / F20 - Communication Error",
+     "url": "https://owner.electrolux.com/support-articles/article/1846389-range-error-code-f3-f20-communication-error"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f26",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F26",
+   "altCodes": [],
+   "title": "Communication error",
+   "appliesTo": "Electric ranges",
+   "meaning": "The brands' range code guide lists F26 with F3 and F20 as a communication error.",
+   "checks": [],
+   "steps": [
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on).",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "communication",
+    "control",
+    "board",
+    "f26"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f40",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F40",
+   "altCodes": [],
+   "title": "Cooktop lockout",
+   "appliesTo": "Electric ranges and cooktops",
+   "meaning": "The control reports a cooktop lock-out condition (F40/F41).",
+   "checks": [],
+   "steps": [
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on).",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "cooktop",
+    "lockout",
+    "lock",
+    "burners",
+    "f40"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Range Error Code F40 / F41 - Cooktop Lock Out",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846387-range-error-code-f40-f41-cooktop-lock-out"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Range Error Code F40 / F41 - Cooktop Lock Out",
+     "url": "https://owner.electrolux.com/support-articles/article/1846387-range-error-code-f40-f41-cooktop-lock-out"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f41",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F41",
+   "altCodes": [],
+   "title": "Cooktop lockout",
+   "appliesTo": "Electric ranges and cooktops",
+   "meaning": "The control reports a cooktop lock-out condition (F40/F41).",
+   "checks": [],
+   "steps": [
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on).",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "cooktop",
+    "lockout",
+    "lock",
+    "burners",
+    "f41"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Range Error Code F40 / F41 - Cooktop Lock Out",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846387-range-error-code-f40-f41-cooktop-lock-out"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Range Error Code F40 / F41 - Cooktop Lock Out",
+     "url": "https://owner.electrolux.com/support-articles/article/1846387-range-error-code-f40-f41-cooktop-lock-out"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f90",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F90",
+   "altCodes": [],
+   "title": "Door lock problem",
+   "appliesTo": "Electric ranges, cooktops and ovens",
+   "meaning": "The oven door lock has a problem (the brands' support site groups F90 to F94 as door lock issues).",
+   "checks": [],
+   "steps": [
+    "On models with an UNLOCK key, press UNLOCK and follow the screen; it shows a code to unlock the door and controls.",
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on). This clears most false codes.",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door lock",
+    "lock",
+    "self clean",
+    "door",
+    "latch",
+    "f90"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Range Error Code F90 / F91 / F92 / F93 / F94 - Door Lock Issue",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846388-range-error-code-f90-f91-f92-f93-f94-door-lock-issue"
+    },
+    {
+     "title": "Frigidaire support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Range Error Code F90 / F91 / F92 / F93 / F94 - Door Lock Issue",
+     "url": "https://owner.electrolux.com/support-articles/article/1846388-range-error-code-f90-f91-f92-f93-f94-door-lock-issue"
+    },
+    {
+     "title": "Electrolux support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f91",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F91",
+   "altCodes": [],
+   "title": "Door lock problem",
+   "appliesTo": "Electric ranges, cooktops and ovens",
+   "meaning": "The oven door lock has a problem (the brands' support site groups F90 to F94 as door lock issues).",
+   "checks": [],
+   "steps": [
+    "On models with an UNLOCK key, press UNLOCK and follow the screen; it shows a code to unlock the door and controls.",
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on). This clears most false codes.",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door lock",
+    "lock",
+    "self clean",
+    "door",
+    "latch",
+    "f91"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Range Error Code F90 / F91 / F92 / F93 / F94 - Door Lock Issue",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846388-range-error-code-f90-f91-f92-f93-f94-door-lock-issue"
+    },
+    {
+     "title": "Frigidaire support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Range Error Code F90 / F91 / F92 / F93 / F94 - Door Lock Issue",
+     "url": "https://owner.electrolux.com/support-articles/article/1846388-range-error-code-f90-f91-f92-f93-f94-door-lock-issue"
+    },
+    {
+     "title": "Electrolux support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f92",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F92",
+   "altCodes": [],
+   "title": "Door lock problem",
+   "appliesTo": "Electric ranges, cooktops and ovens",
+   "meaning": "The oven door lock has a problem (the brands' support site groups F90 to F94 as door lock issues).",
+   "checks": [],
+   "steps": [
+    "On models with an UNLOCK key, press UNLOCK and follow the screen; it shows a code to unlock the door and controls.",
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on). This clears most false codes.",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door lock",
+    "lock",
+    "self clean",
+    "door",
+    "latch",
+    "f92"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Range Error Code F90 / F91 / F92 / F93 / F94 - Door Lock Issue",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846388-range-error-code-f90-f91-f92-f93-f94-door-lock-issue"
+    },
+    {
+     "title": "Frigidaire support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Range Error Code F90 / F91 / F92 / F93 / F94 - Door Lock Issue",
+     "url": "https://owner.electrolux.com/support-articles/article/1846388-range-error-code-f90-f91-f92-f93-f94-door-lock-issue"
+    },
+    {
+     "title": "Electrolux support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f93",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F93",
+   "altCodes": [],
+   "title": "Door lock problem",
+   "appliesTo": "Electric ranges, cooktops and ovens",
+   "meaning": "The oven door lock has a problem (the brands' support site groups F90 to F94 as door lock issues).",
+   "checks": [],
+   "steps": [
+    "On models with an UNLOCK key, press UNLOCK and follow the screen; it shows a code to unlock the door and controls.",
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on). This clears most false codes.",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door lock",
+    "lock",
+    "self clean",
+    "door",
+    "latch",
+    "f93"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Range Error Code F90 / F91 / F92 / F93 / F94 - Door Lock Issue",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846388-range-error-code-f90-f91-f92-f93-f94-door-lock-issue"
+    },
+    {
+     "title": "Frigidaire support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Range Error Code F90 / F91 / F92 / F93 / F94 - Door Lock Issue",
+     "url": "https://owner.electrolux.com/support-articles/article/1846388-range-error-code-f90-f91-f92-f93-f94-door-lock-issue"
+    },
+    {
+     "title": "Electrolux support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f94",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F94",
+   "altCodes": [],
+   "title": "Door lock problem",
+   "appliesTo": "Electric ranges, cooktops and ovens",
+   "meaning": "The oven door lock has a problem (the brands' support site groups F90 to F94 as door lock issues).",
+   "checks": [],
+   "steps": [
+    "On models with an UNLOCK key, press UNLOCK and follow the screen; it shows a code to unlock the door and controls.",
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on). This clears most false codes.",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door lock",
+    "lock",
+    "self clean",
+    "door",
+    "latch",
+    "f94"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Range Error Code F90 / F91 / F92 / F93 / F94 - Door Lock Issue",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846388-range-error-code-f90-f91-f92-f93-f94-door-lock-issue"
+    },
+    {
+     "title": "Frigidaire support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Range Error Code F90 / F91 / F92 / F93 / F94 - Door Lock Issue",
+     "url": "https://owner.electrolux.com/support-articles/article/1846388-range-error-code-f90-f91-f92-f93-f94-door-lock-issue"
+    },
+    {
+     "title": "Electrolux support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f10",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F10",
+   "altCodes": [],
+   "title": "Oven too hot (thermal runaway)",
+   "appliesTo": "Standard range ovens and wall ovens",
+   "meaning": "The oven is sensing higher-than-normal temperatures. This is a built-in safety alert.",
+   "checks": [],
+   "steps": [
+    "Turn the oven off and let it cool before using it again.",
+    "Reset the range by cutting power for up to 30 seconds (unplug it, or turn the breaker off and back on).",
+    "If it keeps happening, contact the brand's support."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "too hot",
+    "overheat",
+    "thermal runaway",
+    "temperature",
+    "f10"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code F10 - Thermal Runaway",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846382-ranges-error-code-f10-thermal-runaway"
+    },
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Electrolux support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code F10 - Thermal Runaway",
+     "url": "https://owner.electrolux.com/support-articles/article/1846382-ranges-error-code-f10-thermal-runaway"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-f10-pizza",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F10",
+   "altCodes": [],
+   "title": "Thermal runaway - Pizza Shield position",
+   "appliesTo": "Stone-Baked Pizza ovens",
+   "meaning": "On Stone-Baked Pizza ovens, F10 can come from the Pizza Shield being on the wrong rack position.",
+   "checks": [
+    "Make sure the oven rack and Pizza Shield are in rack position 7 (some models differ; see the Use and Care Guide)."
+   ],
+   "steps": [
+    "After fixing the shield position, reset the oven (unplug 30 seconds or flip the breaker) and start the Stone-Baked Pizza preheat again."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "pizza",
+    "pizza shield",
+    "rack",
+    "f10",
+    "thermal"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Electrolux support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-dash",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "-",
+   "altCodes": [
+    "--",
+    "dash"
+   ],
+   "title": "Cooktop locked (dash in display)",
+   "appliesTo": "Electric ranges",
+   "meaning": "A dash in the display means the cooktop is locked.",
+   "checks": [],
+   "steps": [
+    "Press and hold OFF for 6 seconds to cancel the lock; the control unlocks and returns to normal."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dash",
+    "locked",
+    "lock",
+    "cooktop",
+    "display"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Ranges Error Code Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846380-ranges-error-code-guide"
+    },
+    {
+     "title": "Frigidaire support: What does it mean if my display shows a dash?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1852982-what-does-it-mean-if-my-display-shows-a-dash-"
+    },
+    {
+     "title": "Electrolux support: Ranges Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1846380-ranges-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-demo",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "DEMO MODE",
+   "altCodes": [
+    "DEMO"
+   ],
+   "title": "Oven in demo mode",
+   "appliesTo": "Ovens with a settings menu",
+   "meaning": "The oven is in store demo mode and will not heat normally.",
+   "checks": [],
+   "steps": [
+    "Turn the oven off at the breaker.",
+    "Wait 45 seconds.",
+    "Turn the breaker back on.",
+    "Go to the settings menu, scroll to Demo Mode and turn it off."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "demo",
+    "demo mode",
+    "won't heat",
+    "showroom"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.frigidaire.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    },
+    {
+     "title": "Electrolux support: Oven Error Codes and Alarms Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/oven-error-codes-and-alarms-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-sb",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Sb",
+   "altCodes": [
+    "SB",
+    "SB SB",
+    "Sb Sb"
+   ],
+   "title": "Sabbath mode",
+   "appliesTo": "Refrigerators with electronic controls",
+   "meaning": "Not a fault. The refrigerator is in Sabbath mode: lights, dispenser and controls do not work, but the High Temp alarm stays active. It stays in Sabbath mode after a power failure.",
+   "checks": [],
+   "steps": [
+    "Press and hold the minus (-) and Temp F-C keys together for 5 seconds to turn Sabbath mode off (varies by model; see the owner's manual)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "sabbath",
+    "sb",
+    "lights off",
+    "dispenser not working",
+    "controls dead"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Refrigerators Error Code SB SB Sabbath Mode",
+     "url": "https://owner.frigidaire.com/support-articles/article/refrigerators-error-code-sb-sb-sabbath-mode"
+    },
+    {
+     "title": "Frigidaire support: Refrigerators Error Codes and Alarms",
+     "url": "https://owner.frigidaire.com/support-articles/article/1847088-refrigerators-error-codes-and-alarms"
+    },
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my French door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853035-what-do-the-alarms-or-error-messages-mean-on-my-french-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: Refrigerators Error Code SB SB Sabbath Mode",
+     "url": "https://owner.electrolux.com/support-articles/article/refrigerators-error-code-sb-sb-sabbath-mode"
+    },
+    {
+     "title": "Electrolux support: Refrigerators Error Codes and Alarms",
+     "url": "https://owner.electrolux.com/support-articles/article/1847088-refrigerators-error-codes-and-alarms"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my French door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853035-what-do-the-alarms-or-error-messages-mean-on-my-french-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-77",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "77 77",
+   "altCodes": [
+    "77"
+   ],
+   "title": "Demo mode",
+   "appliesTo": "Refrigerators with electronic controls",
+   "meaning": "The refrigerator is in store demo mode; the display works but cooling parts do not run.",
+   "checks": [],
+   "steps": [
+    "Unplug the refrigerator for 5 minutes, then plug it back in to turn off demo mode."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "demo",
+    "77",
+    "not cooling",
+    "showroom"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Refrigerators Error Codes and Alarms",
+     "url": "https://owner.frigidaire.com/support-articles/article/1847088-refrigerators-error-codes-and-alarms"
+    },
+    {
+     "title": "Electrolux support: Refrigerators Error Codes and Alarms",
+     "url": "https://owner.electrolux.com/support-articles/article/1847088-refrigerators-error-codes-and-alarms"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-disp",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "DI SP",
+   "altCodes": [
+    "DISP",
+    "Di SP"
+   ],
+   "title": "Ice jam in chute",
+   "appliesTo": "Refrigerators with ice dispensers",
+   "meaning": "Ice is stuck in the chute too long (alarm sounds). Ice may have melted and refrozen around the auger, or cubes are jammed between the ice maker and the back of the bin.",
+   "checks": [
+    "Look in the ice chute and dispenser for jammed cubes."
+   ],
+   "steps": [
+    "Remove the jammed cubes.",
+    "Take out the ice bin, thaw and empty it, clean and dry it, and put it back correctly.",
+    "Clear the code: press Clear Alerts (or Alarm Reset) if the model has it, or unplug for 30 seconds, or flip the breaker (resets everything on that circuit)."
+   ],
+   "parts": [
+    {
+     "name": "Ice bin / auger",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "ice",
+    "jam",
+    "chute",
+    "auger",
+    "dispenser",
+    "disp"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Refrigerators DI SP or DISP Error Code Ice Jam",
+     "url": "https://owner.frigidaire.com/support-articles/article/refrigerators-di-sp-or-disp-error-code-ice-jam"
+    },
+    {
+     "title": "Frigidaire support: Refrigerators Error Codes and Alarms",
+     "url": "https://owner.frigidaire.com/support-articles/article/1847088-refrigerators-error-codes-and-alarms"
+    },
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: Refrigerators DI SP or DISP Error Code Ice Jam",
+     "url": "https://owner.electrolux.com/support-articles/article/refrigerators-di-sp-or-disp-error-code-ice-jam"
+    },
+    {
+     "title": "Electrolux support: Refrigerators Error Codes and Alarms",
+     "url": "https://owner.electrolux.com/support-articles/article/1847088-refrigerators-error-codes-and-alarms"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-pf",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "PF",
+   "altCodes": [
+    "Power Failure"
+   ],
+   "title": "Power failure",
+   "appliesTo": "Refrigerators with electronic controls",
+   "meaning": "Power went out or surged. A long outage can also set the High Temp alarm.",
+   "checks": [],
+   "steps": [
+    "After power returns, press Alarm Reset (or Clear Alerts) to acknowledge; the refrigerator resumes normal running.",
+    "If High Temp also shows, let it cool back to safe temperature."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "power",
+    "outage",
+    "pf",
+    "power failure",
+    "surge"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Refrigerators PF or Power Failure Light Error Code",
+     "url": "https://owner.frigidaire.com/support-articles/article/refrigerators-pf-or-power-failure-light-error-code-power-outage"
+    },
+    {
+     "title": "Frigidaire support: Refrigerators Error Codes and Alarms",
+     "url": "https://owner.frigidaire.com/support-articles/article/1847088-refrigerators-error-codes-and-alarms"
+    },
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: Refrigerators PF or Power Failure Light Error Code",
+     "url": "https://owner.electrolux.com/support-articles/article/refrigerators-pf-or-power-failure-light-error-code-power-outage"
+    },
+    {
+     "title": "Electrolux support: Refrigerators Error Codes and Alarms",
+     "url": "https://owner.electrolux.com/support-articles/article/1847088-refrigerators-error-codes-and-alarms"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-hi",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "HI",
+   "altCodes": [
+    "H",
+    "High Temp"
+   ],
+   "title": "High temperature alarm",
+   "appliesTo": "Refrigerators with electronic controls",
+   "meaning": "The fresh food or freezer section has been too warm (freezer 26 F or warmer, or refrigerator 55 F or warmer) for a while, usually from a door left open. The alarm repeats every 60 seconds; the highest temperature shows when first acknowledged.",
+   "checks": [
+    "Make sure doors are fully closed and sealing.",
+    "Check the temperature settings; recommended 37 F refrigerator and 0 F freezer.",
+    "Check the door gaskets for a good seal."
+   ],
+   "steps": [
+    "Press Clear Alerts (or Alarm Reset) to acknowledge; the light stays until temperature returns to normal.",
+    "Clear the code: press Clear Alerts (or Alarm Reset) if the model has it, or unplug for 30 seconds, or flip the breaker (resets everything on that circuit).",
+    "If the unit was installed or moved in the last 30 days, contact the installer; otherwise schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "high temp",
+    "warm",
+    "hi",
+    "alarm",
+    "beeping",
+    "not cooling",
+    "door open"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Refrigerator Error Code H or HI High Temperature",
+     "url": "https://owner.frigidaire.com/support-articles/article/1917064-refrigerator-error-code-h-or-hi-high-temperature"
+    },
+    {
+     "title": "Frigidaire support: Refrigerators Error Codes and Alarms",
+     "url": "https://owner.frigidaire.com/support-articles/article/1847088-refrigerators-error-codes-and-alarms"
+    },
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: Refrigerator Error Code H or HI High Temperature",
+     "url": "https://owner.electrolux.com/support-articles/article/1917064-refrigerator-error-code-h-or-hi-high-temperature"
+    },
+    {
+     "title": "Electrolux support: Refrigerators Error Codes and Alarms",
+     "url": "https://owner.electrolux.com/support-articles/article/1847088-refrigerators-error-codes-and-alarms"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-door-ajar",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Door Ajar",
+   "altCodes": [],
+   "title": "Door left open",
+   "appliesTo": "Refrigerators with electronic controls",
+   "meaning": "A door has been open 5 minutes or more; an alarm sounds and Door Ajar lights.",
+   "checks": [],
+   "steps": [
+    "Close the door; the alarm should stop.",
+    "Press Set to reset any alarms if needed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "ajar",
+    "open",
+    "alarm",
+    "beeping"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Refrigerators Error Codes and Alarms",
+     "url": "https://owner.frigidaire.com/support-articles/article/1847088-refrigerators-error-codes-and-alarms"
+    },
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: Refrigerators Error Codes and Alarms",
+     "url": "https://owner.electrolux.com/support-articles/article/1847088-refrigerators-error-codes-and-alarms"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-er-ce",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Er CE",
+   "altCodes": [
+    "ErCE",
+    "ER CE"
+   ],
+   "title": "Service error Er CE",
+   "appliesTo": "4-door refrigerators (codes vary by model; check the owner's manual)",
+   "meaning": "The brand's support site lists this as an error code that may mean authorized service is needed. The source gives no further detail.",
+   "checks": [],
+   "steps": [
+    "Try a reset (unplug 30 seconds or flip the breaker).",
+    "If it returns, contact the brand or an authorized servicer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "service",
+    "erce"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-er-t1",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Er T1",
+   "altCodes": [
+    "ErT1",
+    "ER T1"
+   ],
+   "title": "Service error Er T1",
+   "appliesTo": "4-door refrigerators (codes vary by model; check the owner's manual)",
+   "meaning": "The brand's support site lists this as an error code that may mean authorized service is needed. The source gives no further detail.",
+   "checks": [],
+   "steps": [
+    "Try a reset (unplug 30 seconds or flip the breaker).",
+    "If it returns, contact the brand or an authorized servicer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "service",
+    "ert1"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-er-t2",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Er T2",
+   "altCodes": [
+    "ErT2",
+    "ER T2"
+   ],
+   "title": "Service error Er T2",
+   "appliesTo": "4-door refrigerators (codes vary by model; check the owner's manual)",
+   "meaning": "The brand's support site lists this as an error code that may mean authorized service is needed. The source gives no further detail.",
+   "checks": [],
+   "steps": [
+    "Try a reset (unplug 30 seconds or flip the breaker).",
+    "If it returns, contact the brand or an authorized servicer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "service",
+    "ert2"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-er-t3",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Er T3",
+   "altCodes": [
+    "ErT3",
+    "ER T3"
+   ],
+   "title": "Service error Er T3",
+   "appliesTo": "4-door refrigerators (codes vary by model; check the owner's manual)",
+   "meaning": "The brand's support site lists this as an error code that may mean authorized service is needed. The source gives no further detail.",
+   "checks": [],
+   "steps": [
+    "Try a reset (unplug 30 seconds or flip the breaker).",
+    "If it returns, contact the brand or an authorized servicer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "service",
+    "ert3"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-er-t4",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Er T4",
+   "altCodes": [
+    "ErT4",
+    "ER T4"
+   ],
+   "title": "Service error Er T4",
+   "appliesTo": "4-door refrigerators (codes vary by model; check the owner's manual)",
+   "meaning": "The brand's support site lists this as an error code that may mean authorized service is needed. The source gives no further detail.",
+   "checks": [],
+   "steps": [
+    "Try a reset (unplug 30 seconds or flip the breaker).",
+    "If it returns, contact the brand or an authorized servicer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "service",
+    "ert4"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-er-t5",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Er T5",
+   "altCodes": [
+    "ErT5",
+    "ER T5"
+   ],
+   "title": "Service error Er T5",
+   "appliesTo": "4-door refrigerators (codes vary by model; check the owner's manual)",
+   "meaning": "The brand's support site lists this as an error code that may mean authorized service is needed. The source gives no further detail.",
+   "checks": [],
+   "steps": [
+    "Try a reset (unplug 30 seconds or flip the breaker).",
+    "If it returns, contact the brand or an authorized servicer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "service",
+    "ert5"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-er-t6",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Er T6",
+   "altCodes": [
+    "ErT6",
+    "ER T6"
+   ],
+   "title": "Service error Er T6",
+   "appliesTo": "4-door refrigerators (codes vary by model; check the owner's manual)",
+   "meaning": "The brand's support site lists this as an error code that may mean authorized service is needed. The source gives no further detail.",
+   "checks": [],
+   "steps": [
+    "Try a reset (unplug 30 seconds or flip the breaker).",
+    "If it returns, contact the brand or an authorized servicer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "service",
+    "ert6"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my four door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853034-what-do-the-alarms-or-error-messages-mean-on-my-four-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-sy-cf",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "SY CF",
+   "altCodes": [
+    "SYCF"
+   ],
+   "title": "Service error SY CF",
+   "appliesTo": "French door refrigerators (codes vary by model; check the owner's manual)",
+   "meaning": "The brand's support site lists this as an error code that may mean authorized service is needed. The source gives no further detail.",
+   "checks": [],
+   "steps": [
+    "Try a reset (unplug 30 seconds or flip the breaker).",
+    "If it returns, contact the brand or an authorized servicer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "service",
+    "sycf"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my French door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853035-what-do-the-alarms-or-error-messages-mean-on-my-french-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my French door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853035-what-do-the-alarms-or-error-messages-mean-on-my-french-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-sy-ce",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "SY CE",
+   "altCodes": [
+    "SYCE"
+   ],
+   "title": "Service error SY CE",
+   "appliesTo": "French door refrigerators (codes vary by model; check the owner's manual)",
+   "meaning": "The brand's support site lists this as an error code that may mean authorized service is needed. The source gives no further detail.",
+   "checks": [],
+   "steps": [
+    "Try a reset (unplug 30 seconds or flip the breaker).",
+    "If it returns, contact the brand or an authorized servicer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "service",
+    "syce"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my French door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853035-what-do-the-alarms-or-error-messages-mean-on-my-french-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my French door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853035-what-do-the-alarms-or-error-messages-mean-on-my-french-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-sy-ef",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "SY EF",
+   "altCodes": [
+    "SYEF"
+   ],
+   "title": "Service error SY EF",
+   "appliesTo": "French door refrigerators (codes vary by model; check the owner's manual)",
+   "meaning": "The brand's support site lists this as an error code that may mean authorized service is needed. The source gives no further detail.",
+   "checks": [],
+   "steps": [
+    "Try a reset (unplug 30 seconds or flip the breaker).",
+    "If it returns, contact the brand or an authorized servicer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "service",
+    "syef"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my French door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853035-what-do-the-alarms-or-error-messages-mean-on-my-french-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my French door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853035-what-do-the-alarms-or-error-messages-mean-on-my-french-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-op",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "OP",
+   "altCodes": [
+    "OP"
+   ],
+   "title": "Service error OP",
+   "appliesTo": "French door refrigerators (codes vary by model; check the owner's manual)",
+   "meaning": "The brand's support site lists this as an error code that may mean authorized service is needed. The source gives no further detail.",
+   "checks": [],
+   "steps": [
+    "Try a reset (unplug 30 seconds or flip the breaker).",
+    "If it returns, contact the brand or an authorized servicer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "service",
+    "op"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my French door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853035-what-do-the-alarms-or-error-messages-mean-on-my-french-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my French door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853035-what-do-the-alarms-or-error-messages-mean-on-my-french-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-sh",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "SH",
+   "altCodes": [
+    "SH"
+   ],
+   "title": "Service error SH",
+   "appliesTo": "French door refrigerators (codes vary by model; check the owner's manual)",
+   "meaning": "The brand's support site lists this as an error code that may mean authorized service is needed. The source gives no further detail.",
+   "checks": [],
+   "steps": [
+    "Try a reset (unplug 30 seconds or flip the breaker).",
+    "If it returns, contact the brand or an authorized servicer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "service",
+    "sh"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What do the alarms or error messages mean on my French door refrigerator?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853035-what-do-the-alarms-or-error-messages-mean-on-my-french-door-refrigerator-"
+    },
+    {
+     "title": "Electrolux support: What do the alarms or error messages mean on my French door refrigerator?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853035-what-do-the-alarms-or-error-messages-mean-on-my-french-door-refrigerator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-not-cooling",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Refrigerator not cooling / too warm",
+   "appliesTo": "Refrigerators",
+   "meaning": "The refrigerator is warmer than it should be.",
+   "checks": [
+    "New install: check it was installed per the guide and is on its own grounded 115-120 V outlet with a 15 or 20 A breaker or time-delay fuse.",
+    "Confirm power: control panel or interior lights on; reset a tripped GFI outlet.",
+    "Do not install where the room drops below 55 F.",
+    "Settings: 37 F refrigerator and 0 F freezer recommended (normal range 33-47 F and -6 to 6 F).",
+    "Clear anything blocking the vents.",
+    "Make sure nothing keeps the door from closing.",
+    "Dollar-bill test on the door seal: you should feel resistance when you pull it out."
+   ],
+   "steps": [
+    "After a power outage, reset the refrigerator's breaker.",
+    "Clean the door gasket with warm soapy water.",
+    "Allow 24 hours for temperatures to settle after any change."
+   ],
+   "parts": [
+    {
+     "name": "Door gasket",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "not cooling",
+    "warm",
+    "too warm",
+    "not cold",
+    "temperature",
+    "gasket",
+    "vents"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Refrigerators Not Cooling",
+     "url": "https://owner.frigidaire.com/support-articles/article/1898299-refrigerators-not-cooling"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-refrigerator-too-cold",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Refrigerator too cold / food freezing",
+   "appliesTo": "Refrigerators",
+   "meaning": "Food freezes in the fresh food section.",
+   "checks": [
+    "Check the settings: 37 F refrigerator, 0 F freezer recommended (normal range 33-47 F and -6 to 6 F).",
+    "Make sure food is not touching or blocking the vents."
+   ],
+   "steps": [
+    "Move items away from the vents so air can flow."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "too cold",
+    "freezing",
+    "frozen food",
+    "ice",
+    "vents",
+    "temperature"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Refrigerators Too Cold",
+     "url": "https://owner.frigidaire.com/support-articles/article/1847165-refrigerators-too-cold"
+    },
+    {
+     "title": "Electrolux support: Refrigerators Too Cold",
+     "url": "https://owner.electrolux.com/support-articles/article/1847165-refrigerators-too-cold"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-leaking",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Refrigerator leaking water",
+   "appliesTo": "Refrigerators",
+   "meaning": "Water outside, inside, or at the dispenser.",
+   "checks": [
+    "Outside: pull the unit out and wipe the water lines, connections and valve with a dry paper towel to find the wet spot.",
+    "A door left open can ice up the evaporator and then leak from the bottom.",
+    "Inside: make sure the water filter is installed correctly and not cracked.",
+    "Dispenser: look for ice or frost in the chute.",
+    "Drips at the dispenser tip can be air in the water line."
+   ],
+   "steps": [
+    "Push all water connections fully together.",
+    "Close the door; the unit should recover on its own.",
+    "Replace a cracked or leaking water filter.",
+    "Clear frost or ice from the chute."
+   ],
+   "parts": [
+    {
+     "name": "Water filter",
+     "number": null
+    },
+    {
+     "name": "Water line",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water on floor",
+    "puddle",
+    "filter",
+    "dispenser",
+    "drip"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Refrigerators Water Leaks",
+     "url": "https://owner.frigidaire.com/support-articles/article/1847166-refrigerators-water-leaks"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-refrigerator-no-ice",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "No ice or not enough ice",
+   "appliesTo": "Refrigerators with ice makers",
+   "meaning": "The ice maker is not making or dispensing ice.",
+   "checks": [
+    "A new or just-restarted unit needs 24 hours before making ice.",
+    "Make sure the display is not locked (hold Lock 3 seconds).",
+    "Make sure water dispenses; the ice maker needs water.",
+    "Make sure the water filter is installed firmly and not frozen or cracked; prime and purge after a new filter.",
+    "Make sure the doors are fully closed.",
+    "The dispenser shuts off after 3 minutes of continuous use; release the paddle to reset.",
+    "Check for ice melted and refrozen around the auger, or cubes jammed between the ice maker and bin."
+   ],
+   "steps": [
+    "Remove the ice bin, thaw and empty it, wipe it dry and replace it.",
+    "When putting the bin back, do not rotate the auger; if it turned, realign it in 45-degree turns until the bin fits."
+   ],
+   "parts": [
+    {
+     "name": "Water filter",
+     "number": null
+    },
+    {
+     "name": "Ice bin / auger",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "ice",
+    "no ice",
+    "ice maker",
+    "auger",
+    "jam",
+    "dispenser"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Refrigerators No Ice",
+     "url": "https://owner.frigidaire.com/support-articles/article/1898308-refrigerators-no-ice"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-refrigerator-no-water",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Water dispenser not working",
+   "appliesTo": "Refrigerators with water dispensers",
+   "meaning": "No water from the door dispenser.",
+   "checks": [
+    "Make sure the unit has power and the water supply line is installed and on.",
+    "Make sure the display is not locked (hold Lock 3 seconds).",
+    "Make sure the water filter is installed firmly and not frozen or cracked.",
+    "After a new filter, prime and purge the system."
+   ],
+   "steps": [
+    "After a power outage, reset the refrigerator's breaker and allow 24 hours to stabilize.",
+    "Replace the filter about every 6 months."
+   ],
+   "parts": [
+    {
+     "name": "Water filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "no water",
+    "water",
+    "dispenser",
+    "filter",
+    "locked"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Refrigerators No Water",
+     "url": "https://owner.frigidaire.com/support-articles/article/1900025-refrigerators-no-water"
+    },
+    {
+     "title": "Electrolux support: Refrigerators No Water",
+     "url": "https://owner.electrolux.com/support-articles/article/1900025-refrigerators-no-water"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-refrigerator-runs-too-much",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Refrigerator runs all the time",
+   "appliesTo": "Refrigerators",
+   "meaning": "Long run times are often normal. Newer compressors run longer, and variable-speed compressors are designed to run nearly all the time except during defrost.",
+   "checks": [
+    "After a power loss it takes 8-12 hours to cool and up to 24 hours to stabilize.",
+    "A hot room makes it work harder.",
+    "Doors or drawers left open let warm air in.",
+    "Settings set too cold make it run more; 37 F and 0 F are recommended."
+   ],
+   "steps": [
+    "Close doors fully and avoid long door openings.",
+    "Adjust temperature settings (see the use and care guide)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "runs constantly",
+    "always running",
+    "runs too much",
+    "compressor",
+    "noise",
+    "long run"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Refrigerator Runs Too Much",
+     "url": "https://owner.frigidaire.com/support-articles/article/refrigerator-runs-too-much"
+    },
+    {
+     "title": "Electrolux support: Refrigerator Runs Too Much",
+     "url": "https://owner.electrolux.com/support-articles/article/refrigerator-runs-too-much"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-freezer-not-cooling",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Freezer not freezing / too warm",
+   "appliesTo": "Freezers and refrigerator freezer sections",
+   "meaning": "The freezer is not cold enough.",
+   "checks": [
+    "New install: check it is on its own grounded 115-120 V outlet with a 15 or 20 A breaker or time-delay fuse.",
+    "Confirm power (lights on); reset a tripped GFI outlet.",
+    "Do not install where the room drops below 55 F.",
+    "Set the freezer to 0 F (normal range -6 to 6 F).",
+    "Make sure the door closes and seals (dollar-bill test).",
+    "Listen for compressor hum, fans and refrigerant gurgling; these mean it is trying to cool.",
+    "Heavy frost can stop the door closing or block airflow.",
+    "Too much food can block the vents."
+   ],
+   "steps": [
+    "Clean the gasket with warm soapy water.",
+    "Remove some items so air can flow.",
+    "Allow 24 hours to stabilize; if still not cold after 24 hours of running, schedule service."
+   ],
+   "parts": [
+    {
+     "name": "Door gasket",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "not freezing",
+    "warm",
+    "not cold",
+    "thawing",
+    "freezer",
+    "temperature"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Freezer Not Freezing or Not Cooling",
+     "url": "https://owner.frigidaire.com/support-articles/article/1907715-freezer-not-freezing-or-not-cooling"
+    },
+    {
+     "title": "Electrolux support: Freezer Not Freezing or Not Cooling",
+     "url": "https://owner.electrolux.com/support-articles/article/1907715-freezer-not-freezing-or-not-cooling"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-freezer-not-running",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Freezer not running",
+   "appliesTo": "Freezers",
+   "meaning": "The freezer is off or has no power.",
+   "checks": [
+    "Make sure the control knob is not turned to OFF.",
+    "Check for a blown fuse or tripped breaker.",
+    "Make sure the plug is firmly in the outlet; do not use an extension cord.",
+    "Check for a power outage."
+   ],
+   "steps": [
+    "Reset the breaker or replace the fuse with a 15 A time-delay fuse.",
+    "Call the electric company if the power is out."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not running",
+    "dead",
+    "no power",
+    "off",
+    "won't run"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What should I do if my freezer isn't running?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853003-what-should-i-do-if-my-freezer-isn-t-running-"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-freezer-runs-too-much",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Freezer runs too much",
+   "appliesTo": "Freezers",
+   "meaning": "Long run times can be normal in some conditions.",
+   "checks": [
+    "New units may run longer for the first 24 hours.",
+    "Unheated, uninsulated spaces make it run longer.",
+    "After a power loss it can take 8 hours to be ready for food and 24 hours to stabilize.",
+    "Warm food makes it run longer; add no more than 2-3 lb of unfrozen food at a time.",
+    "Make sure the door or lid is fully closed.",
+    "Check the gasket is clean and sealing (look and feel for gaps)."
+   ],
+   "steps": [
+    "Set the control warmer and allow several hours to settle; 0 F is recommended.",
+    "Adjust the door gasket if gaps are found."
+   ],
+   "parts": [
+    {
+     "name": "Door gasket",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "runs too much",
+    "always running",
+    "runs constantly",
+    "compressor",
+    "long run"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Freezer Runs Too Much",
+     "url": "https://owner.frigidaire.com/support-articles/article/freezer-runs-too-much"
+    },
+    {
+     "title": "Electrolux support: Freezer Runs Too Much",
+     "url": "https://owner.electrolux.com/support-articles/article/freezer-runs-too-much"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-freezer-too-cold",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Freezer too cold",
+   "appliesTo": "Freezers",
+   "meaning": "The freezer is colder than needed.",
+   "checks": [
+    "0 F (-18 C) or lower is recommended.",
+    "Make sure food is not touching the vents."
+   ],
+   "steps": [
+    "Turn the control knob to a lower number and allow 24 hours to settle.",
+    "Clear vents so air can flow."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "too cold",
+    "freezer",
+    "temperature",
+    "vents"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Freezer Too Cold",
+     "url": "https://owner.frigidaire.com/support-articles/article/freezer-too-cold"
+    },
+    {
+     "title": "Electrolux support: Freezer Too Cold",
+     "url": "https://owner.electrolux.com/support-articles/article/freezer-too-cold"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-freezer-frost",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Frost build-up",
+   "appliesTo": "Freezers and refrigerator freezer sections",
+   "meaning": "Frost forms when warm moist air gets into the cold section.",
+   "checks": [
+    "A warped gasket or door that does not seal.",
+    "Ice chute flap not closing (ice stuck in it).",
+    "Freezer set much colder than 0 F.",
+    "Food placed so it blocks airflow or sits in the direct cold air stream."
+   ],
+   "steps": [
+    "Make sure the door shuts fully with nothing in the way.",
+    "Check the door gasket seal.",
+    "Clear ice so the chute flap closes.",
+    "Move items so the vents are clear."
+   ],
+   "parts": [
+    {
+     "name": "Door gasket",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "frost",
+    "ice build up",
+    "frosty",
+    "gasket",
+    "chute"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Refrigerators Freezer Frost Build Up",
+     "url": "https://owner.frigidaire.com/support-articles/article/1918348-refrigerators-freezer-frost-build-up"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "frigidaire-freezer-alarm",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Freezer alarm or buzzer sounding",
+   "appliesTo": "Some freezer models",
+   "meaning": "On some freezer models an alarm sounds when the inside rises above 20 F.",
+   "checks": [
+    "Make sure the freezer is level.",
+    "Make sure the door closes freely and seals."
+   ],
+   "steps": [
+    "Turn the Temp-Alarm off until the temperature is back below 20 F.",
+    "Keep the door closed so the temperature can drop."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "alarm",
+    "buzzer",
+    "beeping",
+    "warm",
+    "temp alarm"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What does the alarm or buzzer sound mean?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853002-what-does-the-alarm-or-buzzer-sound-mean-"
+    },
+    {
+     "title": "Electrolux support: What does the alarm or buzzer sound mean?",
+     "url": "https://owner.electrolux.com/support-articles/article/1853002-what-does-the-alarm-or-buzzer-sound-mean-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-not-drying",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishes not drying",
+   "appliesTo": "Dishwashers",
+   "meaning": "Dishes come out wet. Plastic, wood and cupped items often hold some water; that is normal.",
+   "checks": [
+    "Quick Wash / 30-minute cycles and Air Dry may not dry fully.",
+    "Use Heat Dry (or Sahara Dry / PowerPlus Dry on models that have it) with rinse aid.",
+    "Check the rinse aid level; some models let you adjust the dose.",
+    "Water heater should be at least 120 F.",
+    "New install: check the drain hose high loop and that the disposer knockout plug was removed."
+   ],
+   "steps": [
+    "Load bowls and cupped items at an angle.",
+    "Refill rinse aid.",
+    "Run the kitchen hot water before starting."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not drying",
+    "wet dishes",
+    "drying",
+    "rinse aid",
+    "heat dry"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwasher Not Drying",
+     "url": "https://owner.frigidaire.com/support-articles/article/1819543-dishwasher-not-drying"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Not Drying",
+     "url": "https://owner.electrolux.com/support-articles/article/1819543-dishwasher-not-drying"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-not-cleaning",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishes not getting clean",
+   "appliesTo": "Dishwashers",
+   "meaning": "Dishes come out dirty.",
+   "checks": [
+    "Rinse cycle does not clean; Quick Wash and 30-minute cycles may not clean heavy soil.",
+    "Check how dishes were loaded.",
+    "Use powder, liquid or tablets and do not go past the max fill lines.",
+    "Detergent left in the dispenser means something blocked it.",
+    "Check the filter, glass trap and spray arms for trapped debris."
+   ],
+   "steps": [
+    "Clean the filter, glass trap and spray arms.",
+    "Run an empty cycle on the hottest setting."
+   ],
+   "parts": [
+    {
+     "name": "Filter / glass trap",
+     "number": null
+    },
+    {
+     "name": "Spray arms",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "not cleaning",
+    "dirty dishes",
+    "food left",
+    "spray arm",
+    "filter",
+    "residue"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwasher Not Cleaning",
+     "url": "https://owner.frigidaire.com/support-articles/article/1831286-dishwasher-not-cleaning"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Not Cleaning",
+     "url": "https://owner.electrolux.com/support-articles/article/1831286-dishwasher-not-cleaning"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-not-filling",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher not filling",
+   "appliesTo": "Dishwashers",
+   "meaning": "Little or no water comes in.",
+   "checks": [
+    "Make sure the water valve is open and water is running.",
+    "Make sure nothing blocks the water valve.",
+    "Make sure the water supply line is not pinched or restricted."
+   ],
+   "steps": [
+    "Reset: unplug (or turn off the breaker), wait 3 minutes, then restore power."
+   ],
+   "parts": [
+    {
+     "name": "Water supply line",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "not filling",
+    "no water",
+    "fill",
+    "water valve",
+    "supply line"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwasher Not Filling",
+     "url": "https://owner.frigidaire.com/support-articles/article/1835628-dishwasher-not-filling"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Not Filling",
+     "url": "https://owner.electrolux.com/support-articles/article/1835628-dishwasher-not-filling"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dishwasher-wont-start",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher will not start",
+   "appliesTo": "Dishwashers",
+   "meaning": "The dishwasher does not start or seems to have no power.",
+   "checks": [
+    "Make sure the display lights up and the cord is plugged in; check the breaker after an outage.",
+    "The door must be shut and latched.",
+    "Check whether Delay Start is on.",
+    "Look for flashing lights or error codes.",
+    "Make sure the water supply is turned on.",
+    "Check that the drain hose is installed right and not clogged."
+   ],
+   "steps": [
+    "Cancel Delay Start by holding Cancel until the unit resets."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't start",
+    "not starting",
+    "no power",
+    "dead",
+    "delay",
+    "door"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Dishwasher Not Starting",
+     "url": "https://owner.frigidaire.com/support-articles/article/1837717-dishwasher-not-starting"
+    },
+    {
+     "title": "Electrolux support: Dishwasher Not Starting",
+     "url": "https://owner.electrolux.com/support-articles/article/1837717-dishwasher-not-starting"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-surface-not-heating",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Surface burner/element not heating",
+   "appliesTo": "Electric ranges and cooktops (coil and glass top)",
+   "meaning": "An electric coil element or glass cooktop zone does not heat.",
+   "checks": [
+    "Coil element: press the safety switch in the center; it should spring back up.",
+    "Remove the coil and look for damage.",
+    "Swap the coil with another burner to tell a bad coil from a bad receptacle.",
+    "Glass cooktop: if no burners heat on a new install, there may be a voltage or wiring problem.",
+    "Use flat-bottom, medium to heavy cookware."
+   ],
+   "steps": [
+    "Glass cooktop: reset by unplugging for 30 seconds."
+   ],
+   "parts": [
+    {
+     "name": "Coil surface element",
+     "number": null
+    },
+    {
+     "name": "Element receptacle",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "burner",
+    "element",
+    "not heating",
+    "coil",
+    "cooktop",
+    "surface",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Ranges No Heating",
+     "url": "https://owner.frigidaire.com/support-articles/article/1819544-ranges-no-heating"
+    },
+    {
+     "title": "Electrolux support: Ranges No Heating",
+     "url": "https://owner.electrolux.com/support-articles/article/1819544-ranges-no-heating"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-oven-too-hot",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Oven runs too hot / poor baking",
+   "appliesTo": "Range ovens and wall ovens",
+   "meaning": "Baking results are off or the oven seems too hot.",
+   "checks": [
+    "Let the oven fully preheat (up to 20 minutes) with the door closed and nothing inside (except pizza stone/shield in Stone-Baked Pizza mode).",
+    "Turn sound on so you hear the preheat beep.",
+    "Check bakeware type (see the bakeware guide in the manual).",
+    "Use the rack position the recipe calls for."
+   ],
+   "steps": [
+    "If results are still off, calibrate the oven temperature (procedure varies; see the Use & Care Manual)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "too hot",
+    "burning",
+    "baking",
+    "temperature",
+    "calibrate",
+    "preheat"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Oven Is Too Hot",
+     "url": "https://owner.frigidaire.com/support-articles/article/1846593-oven-is-too-hot"
+    },
+    {
+     "title": "Electrolux support: Oven Is Too Hot",
+     "url": "https://owner.electrolux.com/support-articles/article/1846593-oven-is-too-hot"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-oven-not-hot",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Oven not hot enough",
+   "appliesTo": "Electric range ovens and electric wall ovens",
+   "meaning": "The oven struggles to preheat or hold temperature. Usual causes are low supply voltage or a bad door gasket.",
+   "checks": [
+    "An oven that is slow to preheat may not be getting full voltage; check the install or have an electrician check it.",
+    "Look for a torn, worn, loose or missing door gasket."
+   ],
+   "steps": [
+    "Replace a damaged gasket (do not rub or pull on it).",
+    "If those are fine, calibrate the oven temperature (see the Use and Care manual).",
+    "Otherwise schedule service."
+   ],
+   "parts": [
+    {
+     "name": "Oven door gasket",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "not hot",
+    "slow preheat",
+    "cold oven",
+    "temperature",
+    "gasket",
+    "voltage"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Oven Is Not Hot Enough",
+     "url": "https://owner.frigidaire.com/support-articles/article/1847086-oven-is-not-hot-enough"
+    },
+    {
+     "title": "Electrolux support: Oven Is Not Hot Enough",
+     "url": "https://owner.electrolux.com/support-articles/article/1847086-oven-is-not-hot-enough"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-range-burner-not-lighting",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Gas burner will not light",
+   "appliesTo": "Gas ranges and gas cooktops",
+   "meaning": "A gas surface burner does not light.",
+   "checks": [
+    "Make sure the knob is set to LITE.",
+    "Make sure burner caps are present, seated firmly and level on the burner heads.",
+    "Check the burner ports for food debris."
+   ],
+   "steps": [
+    "Clean the burner head and slots so gas can flow."
+   ],
+   "parts": [
+    {
+     "name": "Burner cap",
+     "number": null
+    },
+    {
+     "name": "Burner head",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "burner",
+    "won't light",
+    "not lighting",
+    "igniter",
+    "clicking",
+    "gas",
+    "cap"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Gas Range Cooktops Burners Are Not Lighting",
+     "url": "https://owner.frigidaire.com/support-articles/article/1847383-gas-range-cooktops-burners-are-not-lighting"
+    },
+    {
+     "title": "Electrolux support: Gas Range Cooktops Burners Are Not Lighting",
+     "url": "https://owner.electrolux.com/support-articles/article/1847383-gas-range-cooktops-burners-are-not-lighting"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-microwave-no-power",
+   "brands": [
+    "frigidaire",
+    "electrolux"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Microwave has no power",
+   "appliesTo": "Microwaves",
+   "meaning": "The display and interior light do not come on.",
+   "checks": [
+    "Check that the display and inside light come on.",
+    "After a surge or outage, check for a tripped breaker.",
+    "The microwave should be on its own non-GFI circuit with nothing else on it."
+   ],
+   "steps": [
+    "Reset the breaker to ON.",
+    "If it keeps tripping, have an electrician check it."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no power",
+    "dead",
+    "display off",
+    "breaker",
+    "gfi",
+    "won't turn on"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Microwaves No Power",
+     "url": "https://owner.frigidaire.com/support-articles/article/1841837-microwaves-no-power"
+    },
+    {
+     "title": "Electrolux support: Microwaves No Power",
+     "url": "https://owner.electrolux.com/support-articles/article/1841837-microwaves-no-power"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-washer-e11",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E11",
+   "altCodes": [
+    "11",
+    "E 11"
+   ],
+   "title": "Long fill time (front load)",
+   "appliesTo": "Electrolux front-load washers",
+   "meaning": "The washer is not filling with water during the wash part of the cycle. It may lock for up to 6 minutes.",
+   "checks": [
+    "Make sure hot and cold supply lines are not swapped (hot to hot inlet, cold to cold inlet).",
+    "Check water supply requirements (see the Use and Care Guide)."
+   ],
+   "steps": [
+    "Wait out the lock; unplugging restarts the 6-minute lock.",
+    "If the washer was recently installed or moved, have the installer check the installation."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "slow fill",
+    "hoses reversed",
+    "inlet"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Front loading washer Error Code E11 long fill time",
+     "url": "https://owner.electrolux.com/support-articles/article/1820068-laundry-front-loading-washer-displaying-error-code-e11-long-fill-time-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-washer-e21",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E21",
+   "altCodes": [
+    "21",
+    "E 21"
+   ],
+   "title": "Long pump-out time (front load)",
+   "appliesTo": "Electrolux front-load washers",
+   "meaning": "Water is not pumping out fast enough or takes too long to empty.",
+   "checks": [
+    "Check the drain hose for kinks or restrictions (most common cause).",
+    "Make sure hot and cold lines are not swapped.",
+    "Make sure the drain hose is installed correctly (see the use and care manual)."
+   ],
+   "steps": [
+    "Straighten or re-route the drain hose.",
+    "If the washer was recently installed or moved, have the installer check the installation."
+   ],
+   "parts": [
+    {
+     "name": "Drain hose",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "pump",
+    "not draining",
+    "slow drain",
+    "water left"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Front loading washer Error Code E21 long pump out time",
+     "url": "https://owner.electrolux.com/support-articles/article/1820072-laundry-front-loading-washer-displaying-error-code-e21-long-pump-out-time-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-washer-e35",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E35",
+   "altCodes": [
+    "35",
+    "E 35"
+   ],
+   "title": "Water overfill (pressure sensor)",
+   "appliesTo": "Electrolux front-load washers",
+   "meaning": "The pressure sensor reports too much water. Water may run continuously.",
+   "checks": [],
+   "steps": [
+    "Press Cancel to clear the code, then press Start to resume.",
+    "If it returns, unplug the washer, plug it back in, wait until the cycle ends or it beeps, then restart.",
+    "If the washer was recently installed or moved, have the installer check the installation."
+   ],
+   "parts": [
+    {
+     "name": "Pressure sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "overfill",
+    "too much water",
+    "water running",
+    "pressure sensor",
+    "flooding"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Front loading washer Error Code E35 pressure sensor indicates water overfill",
+     "url": "https://owner.electrolux.com/support-articles/article/1820074-laundry-front-loading-washer-displaying-error-code-e35-pressure-sensor-indicates-water-overfill-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-washer-e41",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E41",
+   "altCodes": [
+    "41",
+    "E 41"
+   ],
+   "title": "Door open (front load)",
+   "appliesTo": "Electrolux front-load washers",
+   "meaning": "The control board sees the door switch as open.",
+   "checks": [
+    "Make sure the door is fully closed.",
+    "Look for clothes or debris keeping it from closing.",
+    "Listen for a click when the door closes.",
+    "Make sure the latch and striker work."
+   ],
+   "steps": [
+    "Clear the obstruction and close the door firmly."
+   ],
+   "parts": [
+    {
+     "name": "Door latch / striker",
+     "number": null
+    },
+    {
+     "name": "Door switch",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "door",
+    "open",
+    "latch",
+    "won't start",
+    "door switch"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Front loading washer Error Code E41 door is open",
+     "url": "https://owner.electrolux.com/support-articles/article/1820509-laundry-front-loading-washer-displaying-error-code-e41-door-is-open-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-washer-e42",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E42",
+   "altCodes": [
+    "42",
+    "E 42"
+   ],
+   "title": "Door lock not recognized (front load)",
+   "appliesTo": "Electrolux front-load washers",
+   "meaning": "The door lock is not being detected.",
+   "checks": [
+    "Make sure the door is fully closed.",
+    "Look for clothes or debris in the way.",
+    "Listen for a click when the door closes.",
+    "Make sure the latch and striker work."
+   ],
+   "steps": [
+    "Clear the obstruction and close the door firmly; schedule service if the lock still is not detected."
+   ],
+   "parts": [
+    {
+     "name": "Door lock",
+     "number": null
+    },
+    {
+     "name": "Door latch / striker",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "door lock",
+    "lock",
+    "door",
+    "latch",
+    "locked"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Front loading washer Error Code E42 door lock device failure",
+     "url": "https://owner.electrolux.com/support-articles/article/1829258-laundry-front-loading-washer-displaying-error-code-e42-door-lock-device-failure-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-washer-ho-se",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "HO SE",
+   "altCodes": [
+    "HOSE",
+    "HO",
+    "SE"
+   ],
+   "title": "Hot and cold hoses reversed",
+   "appliesTo": "Electrolux front-load washers",
+   "meaning": "The washer detected the inlet hoses swapped (hot supply on cold inlet, cold on hot). The display shows HO, then SE, then 0 min, repeating every 60 seconds.",
+   "checks": [],
+   "steps": [
+    "Press Cancel.",
+    "Turn off both water supply valves.",
+    "Connect each supply hose to the correct inlet on the washer."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn the water off before moving the hoses."
+   ],
+   "keywords": [
+    "hose",
+    "reversed",
+    "hot",
+    "cold",
+    "inlet",
+    "swapped"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Front loading washer Error Code HO SE reversed hose detection",
+     "url": "https://owner.electrolux.com/support-articles/article/1829275-laundry-front-loading-washer-displaying-error-code-ho-se-reversed-hose-detection-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-washer-loc",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "LOC",
+   "altCodes": [
+    "L0C"
+   ],
+   "title": "Control lock on (front load)",
+   "appliesTo": "Electrolux front-load washers",
+   "meaning": "Not a fault. Control lock is on, so cycles will not run.",
+   "checks": [],
+   "steps": [
+    "Scroll to the Control Lock option and press Select to unlock."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lock",
+    "control lock",
+    "child lock",
+    "loc",
+    "won't start"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Front loading washer Error Code LOC control lock activator",
+     "url": "https://owner.electrolux.com/support-articles/article/1829278-laundry-front-loading-washer-displaying-error-code-loc-control-lock-activator-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-washer-su-ds",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "SU dS",
+   "altCodes": [
+    "SUDS",
+    "Sud",
+    "SU DS"
+   ],
+   "title": "Too many suds (front load)",
+   "appliesTo": "Electrolux front-load washers",
+   "meaning": "Over-sudsing detected. The washer adds rinses (about 5 minutes each) until the suds are gone.",
+   "checks": [
+    "Make sure HE detergent is used.",
+    "Make sure too much detergent is not used."
+   ],
+   "steps": [
+    "Press Cancel to clear the message.",
+    "Run an empty Quick Wash to clean the washer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "suds",
+    "soap",
+    "foam",
+    "detergent",
+    "extra rinse"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Front loading washer Error Code SU dS too many suds",
+     "url": "https://owner.electrolux.com/support-articles/article/1829292-laundry-front-loading-washer-displaying-error-code-su-ds-too-many-suds-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dryer-e42",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E42",
+   "altCodes": [
+    "E 42"
+   ],
+   "title": "Door open (dryer)",
+   "appliesTo": "Electrolux dryers",
+   "meaning": "The dryer door is open or not fully closed.",
+   "checks": [
+    "Make sure nothing blocks the door and it is fully closed."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "open",
+    "won't start",
+    "latch"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Laundry Dryer Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1820071-laundry-dryer-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dryer-h4",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "H4",
+   "altCodes": [],
+   "title": "Incorrect wiring",
+   "appliesTo": "Electrolux dryers",
+   "meaning": "The dryer reports incorrect wiring (listed as H4 / B4). The source calls this an installation problem.",
+   "checks": [],
+   "steps": [
+    "Contact the installer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "wiring",
+    "installation",
+    "power",
+    "h4"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Laundry Dryer Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1820071-laundry-dryer-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dryer-b4",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "B4",
+   "altCodes": [],
+   "title": "Incorrect wiring",
+   "appliesTo": "Electrolux dryers",
+   "meaning": "The dryer reports incorrect wiring (listed as H4 / B4). The source calls this an installation problem.",
+   "checks": [],
+   "steps": [
+    "Contact the installer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "wiring",
+    "installation",
+    "power",
+    "b4"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Laundry Dryer Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1820071-laundry-dryer-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dryer-ef1",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "EF1",
+   "altCodes": [
+    "EF 1"
+   ],
+   "title": "Vent blockage",
+   "appliesTo": "Electrolux dryers",
+   "meaning": "Airflow through the vent is blocked.",
+   "checks": [
+    "Check the lint filter for lint buildup.",
+    "Check the exhaust tube for bends, restrictions and blockages.",
+    "Check the outside vent exit."
+   ],
+   "steps": [
+    "Clean out lint and debris.",
+    "If it is an installation problem, contact the installer."
+   ],
+   "parts": [
+    {
+     "name": "Lint filter",
+     "number": null
+    },
+    {
+     "name": "Exhaust duct",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "vent",
+    "blocked",
+    "lint",
+    "airflow",
+    "duct",
+    "long dry"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Laundry Dryer Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1820071-laundry-dryer-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dryer-mute",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Mute",
+   "altCodes": [],
+   "title": "No sounds or chimes",
+   "appliesTo": "Electrolux dryers",
+   "meaning": "The dryer is in mute mode, so it makes no sounds or end-of-cycle chimes. Some models light a mute icon.",
+   "checks": [],
+   "steps": [
+    "Turn mute off on the control."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "mute",
+    "no sound",
+    "no chime",
+    "silent",
+    "beep"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Laundry Dryer Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1820071-laundry-dryer-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dryer-ad",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "AD",
+   "altCodes": [],
+   "title": "Auto Dry setting",
+   "appliesTo": "Electrolux dryers",
+   "meaning": "Not a fault. AD stands for the Auto Dry setting.",
+   "checks": [
+    "Shown for information only."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "auto dry",
+    "ad",
+    "setting"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Laundry Dryer Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1820071-laundry-dryer-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dryer-e4",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E4",
+   "altCodes": [
+    "E 4"
+   ],
+   "title": "Humidity sensor failed",
+   "appliesTo": "Electrolux dryers",
+   "meaning": "The humidity (moisture) sensor has failed. The dryer finishes the current cycle and manual cycles still work.",
+   "checks": [],
+   "steps": [
+    "Use manual (timed) cycles for now.",
+    "If the code keeps coming back, schedule service."
+   ],
+   "parts": [
+    {
+     "name": "Humidity / moisture sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "sensor",
+    "humidity",
+    "moisture",
+    "auto dry"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Laundry Dryer Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1820071-laundry-dryer-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dryer-h2",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "H2",
+   "altCodes": [],
+   "title": "Power supply problem",
+   "appliesTo": "Electrolux dryers",
+   "meaning": "The dryer reports a power supply problem (listed as H2 / B2).",
+   "checks": [],
+   "steps": [
+    "Contact the electric company."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "power",
+    "voltage",
+    "supply",
+    "h2"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Laundry Dryer Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1820071-laundry-dryer-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dryer-b2",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "B2",
+   "altCodes": [],
+   "title": "Power supply problem",
+   "appliesTo": "Electrolux dryers",
+   "meaning": "The dryer reports a power supply problem (listed as H2 / B2).",
+   "checks": [],
+   "steps": [
+    "Contact the electric company."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "power",
+    "voltage",
+    "supply",
+    "b2"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Laundry Dryer Error Code Guide",
+     "url": "https://owner.electrolux.com/support-articles/article/1820071-laundry-dryer-error-code-guide"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-washer-fl-leaking",
+   "brands": [
+    "electrolux"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Front-load washer leaking",
+   "appliesTo": "Electrolux front-load washers",
+   "meaning": "Water on the floor from a front-load washer. Find where it comes from: inlet hoses, drain hose, door, or dispenser.",
+   "checks": [
+    "Inlet hoses: kinks, holes, loose connections, damaged or missing O-rings, cracked inlet connectors.",
+    "Drain hose: tied to the drain pipe; house drain not clogged (pour a gallon down it).",
+    "Door: hair, lint or clothing on the rubber seal or glass.",
+    "Dispenser drawer: fully closed on its rails, compartments seated, no buildup; washer level; water pressure not too high."
+   ],
+   "steps": [
+    "Turn water off, replace bad O-rings, reconnect hand-tight plus 1/2 turn with a wrench.",
+    "Clean the door seal and glass; if it still leaks, schedule service.",
+    "Turn the faucets to about half open if pressure is high.",
+    "Schedule service for a cracked connector or damaged drain hose."
+   ],
+   "parts": [
+    {
+     "name": "Inlet hose O-ring",
+     "number": null
+    },
+    {
+     "name": "Door seal",
+     "number": null
+    },
+    {
+     "name": "Dispenser drawer",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water on floor",
+    "door seal",
+    "dispenser",
+    "hose"
+   ],
+   "sources": [
+    {
+     "title": "Electrolux support: Laundry front loading washer is leaking water",
+     "url": "https://owner.electrolux.com/support-articles/article/1831358-laundry-front-loading-washer-is-leaking-water-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-washer-lc-3-beeps",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "3 long beeps",
+   "altCodes": [
+    "three long beeps",
+    "3 beeps"
+   ],
+   "title": "Laundry center stopped with three long beeps",
+   "appliesTo": "Frigidaire laundry centers (stacked washer/dryer)",
+   "meaning": "The laundry center hit an error during the cycle.",
+   "checks": [
+    "Go through the installation checklist in the Installation Guide to confirm it was installed correctly."
+   ],
+   "steps": [
+    "If the installation is correct, contact Frigidaire support."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "beeps",
+    "three beeps",
+    "stopped",
+    "error",
+    "laundry center"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Why did my Laundry Center stop during a cycle and give three long beeps?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853019-why-did-my-laundry-center-stop-during-a-cycle-and-give-three-long-beeps-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-washer-lc-2-beeps",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "2 beeps",
+   "altCodes": [
+    "beeps twice",
+    "two beeps"
+   ],
+   "title": "Laundry center washer beeps twice and will not start",
+   "appliesTo": "Frigidaire laundry centers (stacked washer/dryer)",
+   "meaning": "The washer lid is not fully down. After Start, the washer normally beeps once and locks to begin sensing the load.",
+   "checks": [
+    "Make sure the washer lid is completely closed."
+   ],
+   "steps": [
+    "Close the lid fully and press Start again."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "beeps twice",
+    "won't start",
+    "lid",
+    "laundry center"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: What should I do if the washer on my Laundry Center beeps twice and won't start?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853015-what-should-i-do-if-the-washer-on-my-laundry-center-beeps-twice-and-won-t-start-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-washer-lc-balance-load",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Balance Load",
+   "altCodes": [],
+   "title": "Load out of balance (laundry center)",
+   "appliesTo": "Frigidaire laundry centers (stacked washer/dryer)",
+   "meaning": "The wash load is unbalanced in the tub.",
+   "checks": [],
+   "steps": [
+    "Pause the washer.",
+    "Spread the load out evenly, then continue."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "balance",
+    "unbalanced",
+    "load",
+    "shaking",
+    "laundry center"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Why does my Frigidaire Laundry Center beep or have blinking lights?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853012-why-does-my-frigidaire-laundry-center-beep-or-have-blinking-lights-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-washer-lc-close-lid",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Close Washer Lid",
+   "altCodes": [],
+   "title": "Washer lid open (laundry center)",
+   "appliesTo": "Frigidaire laundry centers (stacked washer/dryer)",
+   "meaning": "The washer lid is open.",
+   "checks": [],
+   "steps": [
+    "Close the washer lid before starting."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lid",
+    "open",
+    "close lid",
+    "laundry center"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Why does my Frigidaire Laundry Center beep or have blinking lights?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853012-why-does-my-frigidaire-laundry-center-beep-or-have-blinking-lights-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dryer-lc-close-door",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Close Dryer Door",
+   "altCodes": [],
+   "title": "Dryer door open (laundry center)",
+   "appliesTo": "Frigidaire laundry centers (stacked washer/dryer)",
+   "meaning": "The dryer door is open.",
+   "checks": [],
+   "steps": [
+    "Close the dryer door before starting."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "open",
+    "close door",
+    "laundry center"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Why does my Frigidaire Laundry Center beep or have blinking lights?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853012-why-does-my-frigidaire-laundry-center-beep-or-have-blinking-lights-"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "frigidaire-dryer-lc-clean-lint",
+   "brands": [
+    "frigidaire"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Clean Lint",
+   "altCodes": [],
+   "title": "Clean lint reminder (laundry center)",
+   "appliesTo": "Frigidaire laundry centers (stacked washer/dryer)",
+   "meaning": "A reminder that lights (and on some models blinks) after every drying cycle. It can keep blinking even after the filter is cleaned; that is normal.",
+   "checks": [],
+   "steps": [
+    "Clean the lint filter after every load."
+   ],
+   "parts": [
+    {
+     "name": "Lint filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "lint",
+    "clean lint",
+    "blinking",
+    "filter",
+    "laundry center"
+   ],
+   "sources": [
+    {
+     "title": "Frigidaire support: Why does my Frigidaire Laundry Center beep or have blinking lights?",
+     "url": "https://owner.frigidaire.com/support-articles/article/1853012-why-does-my-frigidaire-laundry-center-beep-or-have-blinking-lights-"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

@@ -1,0 +1,5747 @@
+{
+ "group": "lg",
+ "brands": [
+  {
+   "id": "lg",
+   "name": "LG",
+   "family": "lg",
+   "aliases": [
+    "LG Electronics",
+    "LG Signature"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "lg.com",
+    "www.lg.com"
+   ],
+   "manualsUrl": "https://www.lg.com/us/support/manuals-documents",
+   "manualsUrlTemplate": "https://www.lg.com/us/support/product/lg-{model}",
+   "partsUrl": "https://www.lg.com/us/support/parts-accessories",
+   "partsUrlTemplate": null,
+   "serialDecode": {
+    "rules": [
+     {
+      "label": "LG serial: year digit + 2-digit month",
+      "match": "^[0-9](0[1-9]|1[0-2])[A-Z0-9]{5,}$",
+      "month": {
+       "start": 1,
+       "length": 2,
+       "kind": "number"
+      },
+      "year": {
+       "start": 0,
+       "length": 1,
+       "kind": "oneDigit"
+      },
+      "week": null,
+      "note": "LG says its serial numbers start with 3 digits: the first is the year of manufacture (last digit only, so it repeats every 10 years) and the next two are the month. LG prints this in its product-code help article (in the vacuum section, worded as applying to LG products in general). Confirm the decade from the label or purchase date.",
+      "sources": [
+       {
+        "title": "LG - How to Find Your Models Product Code",
+        "url": "https://www.lg.com/us/support/help-library/how-to-find-your-models-product-code--20155332842712"
+       }
+      ],
+      "verified": "2026-11-29"
+     }
+    ]
+   }
+  }
+ ],
+ "entries": [
+  {
+   "id": "lg-washer-oe-front",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "OE",
+   "altCodes": [
+    "0E"
+   ],
+   "title": "Drain error",
+   "appliesTo": "Front-load washers, WashTower washer and washer/dryer combos",
+   "meaning": "The washer could not drain the water. Common causes are a kinked or clogged drain hose, a clogged drain pump filter, a frozen hose, or too many suds.",
+   "checks": [
+    "Drain hose behind the washer is not kinked, pinched or clogged.",
+    "Test the drain pump: power on, set spin speed to HIGH, press START/PAUSE for a Spin Only cycle and listen for a hum in the first 15 seconds. Hum = pump runs; no hum = pump not working, service needed.",
+    "Drain pump filter (bottom-left service panel) is not clogged.",
+    "If the drain is clear, excess suds may be the cause (pump sucks air)."
+   ],
+   "steps": [
+    "Turn the washer off and unplug it.",
+    "Open the service panel at the bottom front. Unclip the small drain hose, pull the cap and drain the leftover water into a shallow pan.",
+    "Twist the drain pump filter counter-clockwise to remove it; clean it with a soft brush and warm water (not in a dishwasher). Clean the opening.",
+    "Cap the drain hose, put it back, reinstall the filter clockwise until it stops, close the cover.",
+    "Run a Tub Clean cycle and use less detergent, then run a new cycle to see if the code clears.",
+    "If OE returns, or the pump makes no hum, request service."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump filter",
+     "number": null
+    },
+    {
+     "name": "Drain pump",
+     "number": null
+    },
+    {
+     "name": "Drain hose",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Use caution when draining: the water may be hot.",
+    "Use warm water only, never boiling water, when thawing (burn risk).",
+    "Unplug the washer before opening the drain filter."
+   ],
+   "keywords": [
+    "drain",
+    "water",
+    "standing",
+    "filter",
+    "pump",
+    "hose",
+    "suds"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - What is a Front Load Washing Machine OE Error Code?",
+     "url": "https://www.lg.com/us/support/help-library/oe-error-code-front-load-washer-CT00000305-1337714738535"
+    },
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-oe-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "OE",
+   "altCodes": [
+    "0E"
+   ],
+   "title": "Drain error",
+   "appliesTo": "Top-load washers",
+   "meaning": "The washer is draining slowly or not at all. LG says it shows if the washer cannot drain for 13 minutes. Causes include a pinched, clogged or frozen drain hose or a blocked house drain. On top-load models with LED lights instead of a digit display, LG's blink chart matches this code to these lights blinking: Cold.",
+   "checks": [
+    "Pull the washer out and check the drain hose is not bent, clogged, pinched against the wall, or frozen.",
+    "Lift the drain hose out of the drain and run Spin (or Spin Only). If water flows out of the hose, the house drain is blocked and needs cleaning."
+   ],
+   "steps": [
+    "Run SPIN ONLY: power on, press SPECIAL USE until SPIN ONLY lights, press START/PAUSE.",
+    "No SPIN ONLY on your model: start any cycle, let it run a few minutes, then pause it. After 8 minutes it times out, shows DR and drains.",
+    "If it drained, run a TUB CLEAN cycle, then an empty wash cycle.",
+    "Frozen hose: remove laundry, pour warm water (50-60 C / 122-140 F) into the tub, wait 1-2 hours, wrap the hose in a warm wet cloth, then run Spin.",
+    "If the error returns, request service."
+   ],
+   "parts": [
+    {
+     "name": "Drain hose",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Use warm water only, never boiling water, when thawing (burn risk)."
+   ],
+   "keywords": [
+    "drain",
+    "water",
+    "standing",
+    "hose",
+    "frozen",
+    "slow"
+   ],
+   "sources": [
+    {
+     "title": "LG Top Load Washer - Troubleshooting An OE Error Code",
+     "url": "https://www.lg.com/us/support/help-library/oe-error-code-top-load-washer-CT00000305-1425330996723"
+    },
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    },
+    {
+     "title": "LG Top Load Washer - LED Blinking Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/--20154392606264"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-oe-sidekick",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "OE",
+   "altCodes": [
+    "0E"
+   ],
+   "title": "Drain error",
+   "appliesTo": "SideKick pedestal washer (installs under an LG front-load washer)",
+   "meaning": "The SideKick pedestal washer cannot drain. Usually the drain hose is clogged, kinked or pinched, or the drain is too high.",
+   "checks": [
+    "Drain hose is not clogged, kinked or pinched.",
+    "The drain is no more than 53 inches above the floor; the pedestal cannot pump higher."
+   ],
+   "steps": [
+    "To drain: select RINSE+SPIN, then press EXTRA RINSE 5 times until the SPIN ONLY light comes on.",
+    "If that does not work: set out a shallow pan, pull the drain tube on the inner left side of the drawer, drain the water, then push the tube fully back on its plug so it does not leak."
+   ],
+   "parts": [
+    {
+     "name": "Drain hose",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "pedestal",
+    "sidekick",
+    "water"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ie",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "IE",
+   "altCodes": [
+    "1E",
+    "lE"
+   ],
+   "title": "Water inlet (fill) error",
+   "appliesTo": "All LG washers (front-load, top-load, WashTower, SideKick)",
+   "meaning": "The tub did not fill to the needed level in the set time. Usually the water is off, the tap is closed, a hose is kinked or frozen, an inlet filter is clogged, or the pressure is too low. If all of that is fine, the inlet valve may be faulty. On top-load models with LED lights instead of a digit display, LG's blink chart matches this code to these lights blinking: Warm.",
+   "checks": [
+    "Both taps are fully open and there is no water outage.",
+    "Inlet hoses are attached, not kinked, pinched or leaking; hot and cold hoses are on the right taps.",
+    "Inlet hose screens are not clogged with sediment.",
+    "Water pressure: LG lists 14.5-116 psi for top-load washers; for the SideKick it recommends 14.5-80 psi and a pressure-reducing valve above 116 psi.",
+    "In winter, taps or hoses are not frozen.",
+    "WashTower/front-load: the drain hose holder is in place and the hose end is not under water (siphoning drains the tub while it fills)."
+   ],
+   "steps": [
+    "Turn off the taps, unscrew the hoses at the washer, pull the inlet filters with needle-nose pliers, rinse/brush them clean, reinstall, reconnect and open the taps.",
+    "Frozen tap: wrap it in a hot towel for about 5 minutes. Thaw hoses in warm water (below 122 F).",
+    "If the code continues, the inlet valve may be faulty; request service."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet valve",
+     "number": null
+    },
+    {
+     "name": "Inlet hose filter screen",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "water",
+    "no water",
+    "inlet",
+    "pressure",
+    "hose",
+    "faucet"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Troubleshooting An IE Error Code",
+     "url": "https://www.lg.com/us/support/help-library/ie-error-code-front-load-washer-CT00000305-1400510401752"
+    },
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-fe-front",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "FE",
+   "altCodes": [],
+   "title": "Overfill error",
+   "appliesTo": "Front-load washers, WashTower washer and washer/dryer combos",
+   "meaning": "The washer is overfilling, usually from a faulty water inlet valve. On the WashTower, LG also lists too many suds, a clogged pressure-sensor hose, or a clogged drain filter.",
+   "checks": [
+    "Excess suds from too much or non-HE detergent.",
+    "Drain filter is not clogged."
+   ],
+   "steps": [
+    "Close both water taps.",
+    "Power on, press the spin speed button until No Spin is selected, press START/PAUSE to drain out trapped water.",
+    "Once drained, restart the cycle.",
+    "If FE keeps showing, request service."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet valve",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "overfill",
+    "too much water",
+    "fill",
+    "valve"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-fe-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "FE",
+   "altCodes": [],
+   "title": "Overfill error",
+   "appliesTo": "Top-load washers",
+   "meaning": "The water level got too high, possibly from a faulty inlet valve; the washer may even fill while it is off. On top-load models with LED lights instead of a digit display, LG's blink chart matches this code to these lights blinking: Cold and Rinse+Spin.",
+   "checks": [
+    "Check whether the tub keeps filling to overflow (water level sensor problem)."
+   ],
+   "steps": [
+    "Turn off the water to the washer.",
+    "Run a drain-only or spin-only cycle to remove excess water.",
+    "Unplug, plug back in and try again; if it happens again, keep it unplugged and request service."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet valve",
+     "number": null
+    },
+    {
+     "name": "Water level (pressure) sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "overfill",
+    "too much water",
+    "fills while off",
+    "valve"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    },
+    {
+     "title": "LG Top Load Washer - LED Blinking Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/--20154392606264"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-pe-front",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "PE",
+   "altCodes": [],
+   "title": "Water level sensor error",
+   "appliesTo": "Front-load washers, WashTower washer and washer/dryer combos",
+   "meaning": "The water level (pressure) sensor is not working properly. Moisture in a humid room can cause it on WashTower units.",
+   "checks": [],
+   "steps": [
+    "Unplug the washer (LG front-load page: 10 seconds; WashTower guide: 5 minutes), plug it back in and restart.",
+    "If PE comes back, request service."
+   ],
+   "parts": [
+    {
+     "name": "Water level (pressure) sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "water level",
+    "sensor",
+    "pressure"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-pe-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "PE",
+   "altCodes": [],
+   "title": "Water pressure sensor error",
+   "appliesTo": "Top-load washers",
+   "meaning": "The pressure sensor cannot detect the water level. A humid install room or over-sudsing can cause it. On top-load models with LED lights instead of a digit display, LG's blink chart matches this code to these lights blinking: Hot.",
+   "checks": [
+    "Washer is not in a humid room such as a bathroom.",
+    "Too much detergent or softener (over-sudsing)."
+   ],
+   "steps": [
+    "Unplug for 5 minutes, then reconnect and use the washer.",
+    "If over-sudsing, run Tub Clean with a washer cleaner.",
+    "If PE returns, request service (technician needed)."
+   ],
+   "parts": [
+    {
+     "name": "Water level (pressure) sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "water level",
+    "sensor",
+    "pressure",
+    "suds"
+   ],
+   "sources": [
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    },
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "LG Top Load Washer - LED Blinking Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/--20154392606264"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-sud",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "SUD",
+   "altCodes": [
+    "sUd",
+    "Sud"
+   ],
+   "title": "Too many suds",
+   "appliesTo": "All LG washers",
+   "meaning": "The washer detected too many suds and added a suds-reducing routine, adding about 2 hours. If suds are found during spin it stops to prevent leaks.",
+   "checks": [
+    "Detergent amount and type (use HE detergent, no more than recommended)."
+   ],
+   "steps": [
+    "Let the suds-reducing routine finish.",
+    "Use less detergent next time until sudsing stops."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "suds",
+    "foam",
+    "detergent",
+    "bubbles"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ff",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "FF",
+   "altCodes": [],
+   "title": "Freeze error",
+   "appliesTo": "All LG washers",
+   "meaning": "The washer is frozen: the drain hose, drain pump or inlet hoses froze in cold weather. OE or FF point to a frozen drain; IE points to frozen inlet hoses or taps. LG's WashTower guide lists u51 together with FF.",
+   "checks": [
+    "Check the inlet and drain hoses and the drain filter area for ice."
+   ],
+   "steps": [
+    "Remove laundry and scoop out any water.",
+    "Pour warm water (50-60 C / 122-140 F) into the tub, close the door and wait 1-2 hours.",
+    "Wrap the drain hose (and supply hoses) in a warm wet cloth.",
+    "Run Spin (or Spin Only) to drain; if nothing drains, wait longer and try again.",
+    "Test with a Rinse + Spin cycle. If it still fails after thawing, request service.",
+    "To prevent it: if unused in winter, drain all water and keep the drain hose pointing down with no dips."
+   ],
+   "parts": [],
+   "safety": [
+    "Use warm water only, never boiling water, when thawing (burn risk)."
+   ],
+   "keywords": [
+    "frozen",
+    "freeze",
+    "ice",
+    "winter",
+    "cold"
+   ],
+   "sources": [
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    },
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-e3-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E3",
+   "altCodes": [],
+   "title": "Drain motor error",
+   "appliesTo": "Top-load washers",
+   "meaning": "There is a problem with the drain motor working. Frozen water inside the washer can also cause it.",
+   "checks": [],
+   "steps": [
+    "Unplug, plug back in and try again.",
+    "If it could be frozen, thaw the tub and drain hose with warm water (50-60 C) for 1-2 hours, then run Spin.",
+    "If E3 keeps returning and freezing is not the cause, request service."
+   ],
+   "parts": [
+    {
+     "name": "Drain motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Use warm water only, never boiling water, when thawing (burn risk)."
+   ],
+   "keywords": [
+    "drain",
+    "motor",
+    "frozen"
+   ],
+   "sources": [
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ue-front",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "UE",
+   "altCodes": [
+    "uE",
+    "Ub",
+    "UB"
+   ],
+   "title": "Unbalanced load",
+   "appliesTo": "Front-load washers, WashTower washer and washer/dryer combos",
+   "meaning": "The load is unbalanced and the drum cannot spin properly. Common with very small loads, mixed heavy and light items, or single large items (sheets, comforters). UE at the end of the cycle means the clothes are still too wet.",
+   "checks": [
+    "Load is not too small; add 1-2 similar items if it is.",
+    "Washer is level and the legs are firm on the floor."
+   ],
+   "steps": [
+    "Pause, rearrange the items evenly in the drum, close the door and press START/PAUSE.",
+    "Wash bulky items alone on the Bedding/Duvet cycle.",
+    "If the washer rocks, adjust the leg on the low side with a wrench.",
+    "If it keeps happening, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "unbalanced",
+    "balance",
+    "spin",
+    "shaking",
+    "vibration",
+    "wet clothes"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ue-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "UE",
+   "altCodes": [
+    "uE",
+    "Ub",
+    "UB"
+   ],
+   "title": "Unbalanced load",
+   "appliesTo": "Top-load washers",
+   "meaning": "Small uE shows while the washer tries to rebalance by itself (adds water, redistributes, up to three tries); no action needed. Capital UE with the cycle paused means it could not balance and you must rearrange the load. On top-load models with LED lights instead of a digit display, LG's blink chart matches this code to these lights blinking: Extra Rinse.",
+   "checks": [
+    "Washer is level on a firm floor.",
+    "Not washing a single bulky item or a lone laundry net."
+   ],
+   "steps": [
+    "Open the lid and spread the items evenly, then restart.",
+    "Wash blankets one at a time on the Bedding/Blanket cycle, pushed below the plastic ring.",
+    "Run a spin with an empty tub; if quiet, the washer is fine.",
+    "If it persists, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "unbalanced",
+    "balance",
+    "spin",
+    "shaking",
+    "vibration"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    },
+    {
+     "title": "LG Top Load Washer - LED Blinking Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/--20154392606264"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ue-sidekick",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "UE",
+   "altCodes": [
+    "uE",
+    "Ub",
+    "UB"
+   ],
+   "title": "Unbalanced load",
+   "appliesTo": "SideKick pedestal washer (installs under an LG front-load washer)",
+   "meaning": "The pedestal washer could not rebalance the load before spin. The load may be too small or mixed heavy and light items.",
+   "checks": [],
+   "steps": [
+    "Open the drawer and redistribute the items.",
+    "Add a few more items if the load is too small."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "unbalanced",
+    "pedestal",
+    "sidekick",
+    "spin"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-le-front",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "LE",
+   "altCodes": [],
+   "title": "Motor locked / overloaded",
+   "appliesTo": "Front-load washers, WashTower washer and washer/dryer combos",
+   "meaning": "The drum failed to turn because the motor is overloaded or locked, for example from an overloaded tub, running back-to-back without a break, or a coin or object stuck in the drum.",
+   "checks": [
+    "Load is not too large.",
+    "Look for coins or objects caught in the drum."
+   ],
+   "steps": [
+    "Let the washer rest 30 minutes to cool, then restart.",
+    "Or unplug for 5 minutes and try again.",
+    "Remove some items; use the Bedding/Duvet cycle for bulky loads.",
+    "Power off and remove trapped objects with pliers or tweezers.",
+    "If LE keeps appearing, or the drum makes noise and will not turn, unplug and request service."
+   ],
+   "parts": [
+    {
+     "name": "Drive motor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "locked",
+    "drum",
+    "won't spin",
+    "overload"
+   ],
+   "sources": [
+    {
+     "title": "Why is an LE error code displayed on my washing machine?",
+     "url": "https://www.lg.com/us/support/help-library/le-error-code-CT00000305-1337701712239"
+    },
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-le-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "LE",
+   "altCodes": [],
+   "title": "Motor stuck (rotation error)",
+   "appliesTo": "Top-load washers",
+   "meaning": "The motor is stuck. A coin or object trapped between the wash plate and drum can block the motor. On top-load models with LED lights instead of a digit display, LG's blink chart matches this code to these lights blinking: Cold and Deep Fill.",
+   "checks": [],
+   "steps": [
+    "Remove coins or objects trapped between the wash plate (pulsator) and drum with tweezers.",
+    "Reduce the load if overloaded.",
+    "If there is nothing trapped but noise continues and the drum still won't turn, request service."
+   ],
+   "parts": [
+    {
+     "name": "Drive motor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "drum",
+    "won't spin",
+    "coin"
+   ],
+   "sources": [
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    },
+    {
+     "title": "Why is an LE error code displayed on my washing machine?",
+     "url": "https://www.lg.com/us/support/help-library/le-error-code-CT00000305-1337701712239"
+    },
+    {
+     "title": "LG Top Load Washer - LED Blinking Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/--20154392606264"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-le1-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "LE1",
+   "altCodes": [],
+   "title": "Locked motor (rotation error)",
+   "appliesTo": "Top-load washers",
+   "meaning": "The motor is locked, often by an obstruction or too large a load. On top-load models with LED lights instead of a digit display, LG's blink chart matches this code to these lights blinking: Cold and Extra Rinse.",
+   "checks": [],
+   "steps": [
+    "Remove all items from the tub.",
+    "Check the bottom and the seam between the drum and pulsator for coins, zippers or clips; remove them with pliers.",
+    "If it persists, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "locked",
+    "drum",
+    "coin"
+   ],
+   "sources": [
+    {
+     "title": "LG Top Load Washer - LED Blinking Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/--20154392606264"
+    },
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ae-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "AE",
+   "altCodes": [],
+   "title": "Drum gear (rotation) error",
+   "appliesTo": "Top-load washers",
+   "meaning": "The gears that turn the drum cannot work properly. A coin or object trapped between the wash plate and drum can cause it.",
+   "checks": [],
+   "steps": [
+    "Remove trapped coins or objects between the wash plate and drum with tweezers.",
+    "If nothing is trapped and noise continues with poor drum rotation, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "gear",
+    "drum",
+    "rotation",
+    "noise"
+   ],
+   "sources": [
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ce-front",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "CE",
+   "altCodes": [],
+   "title": "Motor over-current",
+   "appliesTo": "Front-load washers, WashTower washer and washer/dryer combos",
+   "meaning": "Over-current in the motor circuit from a short, loose connection, ground fault or power surge. On the WashTower LG says the motor control part is damaged.",
+   "checks": [],
+   "steps": [
+    "Unplug the washer for 10 seconds, plug it back in and try a cycle.",
+    "If CE persists, close the water tap, unplug the washer and request service."
+   ],
+   "parts": [
+    {
+     "name": "Motor control board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "current",
+    "electrical",
+    "short"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ce-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "CE",
+   "altCodes": [],
+   "title": "Drum speed error",
+   "appliesTo": "Top-load washers",
+   "meaning": "The drum did not reach 20 RPM within 3 minutes or 6 tries.",
+   "checks": [],
+   "steps": [
+    "This needs a technician. Keep the washer unplugged until it is repaired."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "drum",
+    "speed",
+    "rpm"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-e6-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E6",
+   "altCodes": [],
+   "title": "Clutch error",
+   "appliesTo": "Top-load washers",
+   "meaning": "Clutch error. A coin or object stuck between the pulsator and tub can cause it. On top-load models with LED lights instead of a digit display, LG's blink chart matches this code to these lights blinking: Deep Fill.",
+   "checks": [
+    "Seam between the drum and pulsator for coins, zippers or paper clips."
+   ],
+   "steps": [
+    "Remove everything from the tub.",
+    "Check the bottom and the drum/pulsator seam; pull out any object with pliers.",
+    "If E6 persists, close the water tap, unplug and request service."
+   ],
+   "parts": [
+    {
+     "name": "Clutch",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "clutch",
+    "coin",
+    "pulsator",
+    "spin"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "LG Top Load Washer - LED Blinking Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/--20154392606264"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-d3-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "D3",
+   "altCodes": [],
+   "title": "Coupling error",
+   "appliesTo": "Top-load washers",
+   "meaning": "A coupling part is not working right.",
+   "checks": [],
+   "steps": [
+    "Request service."
+   ],
+   "parts": [
+    {
+     "name": "Coupling",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "coupling",
+    "drive"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-vs",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "vS",
+   "altCodes": [
+    "uS",
+    "u5",
+    "VS"
+   ],
+   "title": "Vibration sensor error",
+   "appliesTo": "Top-load washers and WashTower",
+   "meaning": "Possible contact problem or failure of the vibration sensor. On the display vS may look like u5 or uS.",
+   "checks": [],
+   "steps": [
+    "Press START/PAUSE to resume.",
+    "If it comes back, turn the washer off and restart it.",
+    "If that does not fix it, request service."
+   ],
+   "parts": [
+    {
+     "name": "Vibration sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "vibration",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-de-front",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dE",
+   "altCodes": [
+    "DE",
+    "de"
+   ],
+   "title": "Door cannot lock",
+   "appliesTo": "Front-load washers, WashTower washer and washer/dryer combos",
+   "meaning": "The washer could not lock its door: the door is not fully closed, is misaligned, or the latch is bad. On the WashTower, a missing door magnet or a bad door-lock sensor can also cause it.",
+   "checks": [
+    "Laundry caught between the door and gasket.",
+    "Door bent or latch damaged; gasket torn."
+   ],
+   "steps": [
+    "Power off and unplug (or trip the breaker).",
+    "With power off, hold START/PAUSE for 5 seconds.",
+    "Plug in, power on, press the door firmly shut, choose a cycle and press START/PAUSE.",
+    "Prevent it: don't pack the drum tight, don't lean on the open door, keep sleeves and corners inside.",
+    "If the latch is bent or the gasket is torn, request service."
+   ],
+   "parts": [
+    {
+     "name": "Door lock / latch",
+     "number": null
+    },
+    {
+     "name": "Door gasket",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "door",
+    "lock",
+    "latch",
+    "won't start"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "Front Load Washer - What are dE, dE1, and dE2 Error Codes?",
+     "url": "https://www.lg.com/us/support/help-library/de-error-code-front-load-washer-CT00000305-1400508168566"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-de1-front",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dE1",
+   "altCodes": [
+    "dEL",
+    "del",
+    "DE1"
+   ],
+   "title": "Door open / not locked",
+   "appliesTo": "Front-load washers, WashTower washer and washer/dryer combos",
+   "meaning": "The door is open or not closed properly, often from laundry caught between the door and gasket. It may show as dE1, del or dEL.",
+   "checks": [],
+   "steps": [
+    "Open and re-close the door firmly.",
+    "Reset: power off, unplug or flip the breaker, hold START/PAUSE 5 seconds, restore power and try again.",
+    "If dE1 continues, close the water tap, unplug and request service."
+   ],
+   "parts": [
+    {
+     "name": "Door lock / latch",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "door",
+    "open",
+    "lock"
+   ],
+   "sources": [
+    {
+     "title": "Front Load Washer - What are dE, dE1, and dE2 Error Codes?",
+     "url": "https://www.lg.com/us/support/help-library/de-error-code-front-load-washer-CT00000305-1400508168566"
+    },
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-de2-front",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dE2",
+   "altCodes": [
+    "DE2"
+   ],
+   "title": "Door closed but not locking",
+   "appliesTo": "Front-load washers, WashTower washer and washer/dryer combos",
+   "meaning": "The door is closed but will not lock: too much laundry, items caught at the gasket, or a bent or broken door latch.",
+   "checks": [
+    "Nothing is keeping the door from closing securely."
+   ],
+   "steps": [
+    "Open and re-close the door.",
+    "Reset: power off, unplug or flip the breaker, hold START/PAUSE 5 seconds, restore power and try again.",
+    "If dE2 continues, request service."
+   ],
+   "parts": [
+    {
+     "name": "Door lock / latch",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "door",
+    "lock",
+    "latch"
+   ],
+   "sources": [
+    {
+     "title": "Front Load Washer - What are dE, dE1, and dE2 Error Codes?",
+     "url": "https://www.lg.com/us/support/help-library/de-error-code-front-load-washer-CT00000305-1400508168566"
+    },
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-de4-washtower",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dE4",
+   "altCodes": [
+    "DE4"
+   ],
+   "title": "Door error",
+   "appliesTo": "LG WashTower",
+   "meaning": "Door error: LG lists dE4 with dE1 and dE2 on the WashTower. The door is not closed properly, laundry is caught, the gasket is damaged, or the door/lock is damaged.",
+   "checks": [
+    "Laundry fully inside the drum; nothing caught between door and gasket."
+   ],
+   "steps": [
+    "Pull the door open by the handle and close it firmly by pressing the center of the handle.",
+    "If the latch is bent or the gasket is torn or has come out, request service."
+   ],
+   "parts": [
+    {
+     "name": "Door lock / latch",
+     "number": null
+    },
+    {
+     "name": "Door gasket",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "door",
+    "lock",
+    "washtower"
+   ],
+   "sources": [
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-de-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dE",
+   "altCodes": [
+    "DE",
+    "de"
+   ],
+   "title": "Lid not closed/locked",
+   "appliesTo": "Top-load washers",
+   "meaning": "The lid is open or did not lock. The washer will not spin unless the lid is fully locked. On top-load models with LED lights instead of a digit display, LG's blink chart matches this code to these lights blinking: Door Lock and Control Lock.",
+   "checks": [
+    "Items or shipping material caught under the lid."
+   ],
+   "steps": [
+    "Close the lid fully and press START/PAUSE (press it again to start a cycle).",
+    "If it continues with no obstruction, request service."
+   ],
+   "parts": [
+    {
+     "name": "Lid lock",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "lid",
+    "door",
+    "lock",
+    "won't spin"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    },
+    {
+     "title": "LG Top Load Washer - LED Blinking Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/--20154392606264"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-dl-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dL",
+   "altCodes": [
+    "DL"
+   ],
+   "title": "Door/lid lock error",
+   "appliesTo": "Top-load washers",
+   "meaning": "The door-lock switch or mechanism is not working: an item caught in it, a bad switch, a damaged latch, or damage from a humid location. On top-load models with LED lights instead of a digit display, LG's blink chart matches this code to these lights blinking: Door Lock.",
+   "checks": [
+    "Objects caught in the lock (right side of the lid opening).",
+    "Washer is not installed in a humid room."
+   ],
+   "steps": [
+    "Remove any items, unplug for 10 seconds, plug back in and start again.",
+    "If the lock is damaged or dL continues, request service."
+   ],
+   "parts": [
+    {
+     "name": "Lid lock / door switch",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "lid",
+    "lock",
+    "switch",
+    "latch"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    },
+    {
+     "title": "LG Top Load Washer - LED Blinking Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/--20154392606264"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-de1-sidekick",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dE1",
+   "altCodes": [
+    "DE1"
+   ],
+   "title": "Drawer not closed",
+   "appliesTo": "SideKick pedestal washer (installs under an LG front-load washer)",
+   "meaning": "The SideKick drawer is not closed properly.",
+   "checks": [],
+   "steps": [
+    "Open and close the drawer again; the washer locks and starts.",
+    "If it persists, close the water tap, unplug and request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drawer",
+    "pedestal",
+    "sidekick"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-de2-sidekick",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dE2",
+   "altCodes": [
+    "DE2"
+   ],
+   "title": "Drawer closed but not locked",
+   "appliesTo": "SideKick pedestal washer (installs under an LG front-load washer)",
+   "meaning": "The drawer closed but did not lock; you may hear a noise just after starting.",
+   "checks": [],
+   "steps": [
+    "Turn the washer off, pull the drawer open, restart the cycle and close the drawer firmly.",
+    "If it persists, close the water tap, unplug and request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drawer",
+    "lock",
+    "pedestal",
+    "sidekick"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-de3-sidekick",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dE3",
+   "altCodes": [
+    "DE3"
+   ],
+   "title": "Lid not latched",
+   "appliesTo": "SideKick pedestal washer (installs under an LG front-load washer)",
+   "meaning": "The inner lid of the SideKick did not close properly.",
+   "checks": [
+    "Protective film on the lid was removed (it can roll up and block the lid).",
+    "Clothing or objects in the latch area."
+   ],
+   "steps": [
+    "Turn off, open the drawer, clear the latch area, close the lid firmly, shut the drawer and restart.",
+    "If it persists, close the water tap, unplug and request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lid",
+    "latch",
+    "pedestal",
+    "sidekick"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-e7-sidekick",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E7",
+   "altCodes": [],
+   "title": "Stacking switch / install error",
+   "appliesTo": "SideKick pedestal washer (installs under an LG front-load washer)",
+   "meaning": "The stacking switch is not working or the SideKick is not installed correctly under an LG front-load washer or dryer. It cannot run by itself.",
+   "checks": [
+    "Front-load unit is lined up correctly on the SideKick.",
+    "The rear-left foot is sitting on the stacking switch."
+   ],
+   "steps": [
+    "Re-seat the front-load unit on the pedestal so the stacking switch is pressed."
+   ],
+   "parts": [
+    {
+     "name": "Stacking switch",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "pedestal",
+    "sidekick",
+    "stacking",
+    "install"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-te-front",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "tE",
+   "altCodes": [
+    "TE"
+   ],
+   "title": "Heating / temperature sensor error",
+   "appliesTo": "Front-load washers, WashTower washer and washer/dryer combos",
+   "meaning": "Heating error, usually a faulty thermistor (water temperature sensor). Pouring very hot water into the drum can also trigger it.",
+   "checks": [],
+   "steps": [
+    "If hot water was poured in, unplug and let it cool, then plug back in.",
+    "Unplug 10 seconds, plug in, power on, select No Spin with the spin button to drain, then restart the cycle.",
+    "If tE persists, close the taps, unplug and request service."
+   ],
+   "parts": [
+    {
+     "name": "Thermistor (temperature sensor)",
+     "number": null
+    },
+    {
+     "name": "Heater",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "heat",
+    "temperature",
+    "thermistor",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-te-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "tE",
+   "altCodes": [
+    "TE"
+   ],
+   "title": "Temperature sensor error",
+   "appliesTo": "Top-load washers",
+   "meaning": "Problem with the temperature sensor in the tub: bad contact, sensor failure, a broken circuit or loose connector, or very hot water poured into the tub. On top-load models with LED lights instead of a digit display, LG's blink chart matches this code to these lights blinking: Warm and Rinse+Spin.",
+   "checks": [],
+   "steps": [
+    "If hot water was poured in, unplug and let the water cool before plugging back in.",
+    "Otherwise a technician must inspect it; keep it unplugged and request service."
+   ],
+   "parts": [
+    {
+     "name": "Thermistor (temperature sensor)",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "temperature",
+    "thermistor",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    },
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "LG Top Load Washer - LED Blinking Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/--20154392606264"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-pf",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "PF",
+   "altCodes": [],
+   "title": "Power failure",
+   "appliesTo": "All LG washers",
+   "meaning": "Power was cut during a cycle (outage or unplugged). LG's top-load list says the washer remembers where it was and this is not a fault.",
+   "checks": [],
+   "steps": [
+    "Press START/PAUSE to resume or restart the cycle.",
+    "If PF keeps showing: unplug or trip the breaker, hold START/PAUSE 5 seconds with power off, restore power and run a cycle.",
+    "If it persists, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "power",
+    "outage",
+    "restart"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ps-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "PS",
+   "altCodes": [],
+   "title": "Supply voltage problem",
+   "appliesTo": "Top-load washers",
+   "meaning": "The supply voltage is not correct. On top-load models with LED lights instead of a digit display, LG's blink chart matches this code to these lights blinking: Warm and Deep Fill.",
+   "checks": [
+    "Washer needs 120 VAC (+/- 5%) with correct polarity."
+   ],
+   "steps": [
+    "If it won't power up, check the outlet and power source.",
+    "If it persists, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "voltage",
+    "power",
+    "outlet"
+   ],
+   "sources": [
+    {
+     "title": "LG Top Load Washer - LED Blinking Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/--20154392606264"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ee-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "EE",
+   "altCodes": [],
+   "title": "Control board memory (EEPROM) error",
+   "appliesTo": "Top-load washers",
+   "meaning": "Problem with the main control board's EEPROM memory. On top-load models with LED lights instead of a digit display, LG's blink chart matches this code to these lights blinking: Warm and Extra Rinse.",
+   "checks": [],
+   "steps": [
+    "Unplug the washer for 10 minutes and try again.",
+    "If that does not work, the main control board may need replacing; request service."
+   ],
+   "parts": [
+    {
+     "name": "Main control board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "control board",
+    "eeprom",
+    "memory"
+   ],
+   "sources": [
+    {
+     "title": "LG Top Load Washer - LED Blinking Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/--20154392606264"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-dr-top",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "DR",
+   "altCodes": [
+    "dr"
+   ],
+   "title": "Auto drain (not an error)",
+   "appliesTo": "Top-load washers",
+   "meaning": "Not an error. The washer timed out and is draining itself: paused 8 minutes without resuming, or powered on 4 minutes without starting. On top-load models with LED lights instead of a digit display, LG's blink chart matches this code to these lights blinking: Rinse+Spin.",
+   "checks": [],
+   "steps": [
+    "No fix needed; restart the cycle when ready."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "idle",
+    "timeout"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "LG Top Load Washer - LED Blinking Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/--20154392606264"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-cl",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "CL",
+   "altCodes": [
+    "cL"
+   ],
+   "title": "Control (child) lock on",
+   "appliesTo": "All LG washers and dryers",
+   "meaning": "Not an error. Control/Child Lock is on, so the panel buttons (except power) don't work. Turning power off and on does not clear it.",
+   "checks": [],
+   "steps": [
+    "With power on, press and hold the Control Lock button (on some models two buttons above the lock mark, or PRE-WASH/TUB CLEAN/OPTION) for 3 seconds until it chimes.",
+    "If it will not toggle, contact LG."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "child lock",
+    "control lock",
+    "buttons",
+    "locked"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    },
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-tcl",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "tCL",
+   "altCodes": [
+    "tcL",
+    "TCL"
+   ],
+   "title": "Tub clean reminder",
+   "appliesTo": "All LG washers with Tub Clean",
+   "meaning": "Not an error. It is time to run the Tub Clean cycle. It may show for a few cycles.",
+   "checks": [],
+   "steps": [
+    "Empty the tub, add a washer cleaner (LG recommends oxygen-type; avoid chlorine or acidic cleaners).",
+    "Select Tub Clean and press START/PAUSE.",
+    "To skip, just pick another cycle or press any button.",
+    "Run Tub Clean monthly; if not run in over 6 months, run it 3 times in a row. If tCL keeps showing after Tub Clean, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "tub clean",
+    "reminder",
+    "odor",
+    "clean"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-cd-combo",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Cd",
+   "altCodes": [
+    "CD"
+   ],
+   "title": "Cool down (not an error)",
+   "appliesTo": "Washer/dryer combo units",
+   "meaning": "Not an error. The drying part is done and the unit tumbles the load without heat (about 25 seconds every 5 minutes) for up to 4 hours to prevent wrinkles.",
+   "checks": [],
+   "steps": [
+    "Remove the clothes or press any button / START/PAUSE to end it."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "cool down",
+    "dry",
+    "combo"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-dhe-combo",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "dHE",
+   "altCodes": [
+    "DHE"
+   ],
+   "title": "Temporary dry function error",
+   "appliesTo": "Washer/dryer combo units",
+   "meaning": "A temporary error in the drying function.",
+   "checks": [],
+   "steps": [
+    "Power down and unplug, wait 10 seconds, plug back in, power on and restart.",
+    "If dHE persists, close the water tap, unplug and request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dry",
+    "combo",
+    "heat"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    },
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-he-combo",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "HE",
+   "altCodes": [],
+   "title": "Heater error",
+   "appliesTo": "Washer/dryer combo units",
+   "meaning": "A temporary heater error.",
+   "checks": [],
+   "steps": [
+    "Power down and unplug, wait 10 seconds, plug back in, power on and restart.",
+    "If it persists, request service."
+   ],
+   "parts": [
+    {
+     "name": "Heater",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "heater",
+    "heat",
+    "combo"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-se-combo",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "SE",
+   "altCodes": [],
+   "title": "Sensor error",
+   "appliesTo": "Washer/dryer combo units",
+   "meaning": "A sensor error.",
+   "checks": [],
+   "steps": [
+    "Power down and unplug, wait 10 seconds, plug back in, power on and restart.",
+    "If it persists, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "sensor",
+    "combo"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-e21-combo",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E21",
+   "altCodes": [],
+   "title": "Drain pump error",
+   "appliesTo": "Washer/dryer combo units",
+   "meaning": "The tub is taking too long to drain, often from a blockage in the drain line.",
+   "checks": [
+    "Drain hose behind the unit is not kinked.",
+    "Hose is not blocked by debris."
+   ],
+   "steps": [
+    "Clean the drain pump filter and remove residue.",
+    "Check the water inlet valve."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump filter",
+     "number": null
+    },
+    {
+     "name": "Drain pump",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Use caution when draining: the water may be hot."
+   ],
+   "keywords": [
+    "drain",
+    "pump",
+    "combo"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ed1",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Ed1",
+   "altCodes": [
+    "ED1"
+   ],
+   "title": "ezDispense dispensing error",
+   "appliesTo": "Models with ezDispense automatic dispenser (WashTower and front-load)",
+   "meaning": "Automatic dispenser problem (LG groups Ed1-Ed4): detergent or softener hardened in the dispenser, a product that is too thick, or a faulty dispensing part.",
+   "checks": [],
+   "steps": [
+    "Remove and clean the dispenser drawer, clearing hardened residue.",
+    "Avoid very thick detergent or softener, or dilute it with water.",
+    "Clean the dispenser regularly. If it persists, a part may be faulty; request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dispenser",
+    "ezdispense",
+    "detergent",
+    "softener"
+   ],
+   "sources": [
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    },
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ed2",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Ed2",
+   "altCodes": [
+    "ED2"
+   ],
+   "title": "ezDispense dispensing error",
+   "appliesTo": "Models with ezDispense automatic dispenser (WashTower and front-load)",
+   "meaning": "Automatic dispenser problem (LG groups Ed1-Ed4): detergent or softener hardened in the dispenser, a product that is too thick, or a faulty dispensing part.",
+   "checks": [],
+   "steps": [
+    "Remove and clean the dispenser drawer, clearing hardened residue.",
+    "Avoid very thick detergent or softener, or dilute it with water.",
+    "Clean the dispenser regularly. If it persists, a part may be faulty; request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dispenser",
+    "ezdispense",
+    "detergent",
+    "softener"
+   ],
+   "sources": [
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    },
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ed3",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Ed3",
+   "altCodes": [
+    "ED3"
+   ],
+   "title": "ezDispense dispensing error",
+   "appliesTo": "Models with ezDispense automatic dispenser (WashTower and front-load)",
+   "meaning": "Automatic dispenser problem (LG groups Ed1-Ed4): detergent or softener hardened in the dispenser, a product that is too thick, or a faulty dispensing part.",
+   "checks": [],
+   "steps": [
+    "Remove and clean the dispenser drawer, clearing hardened residue.",
+    "Avoid very thick detergent or softener, or dilute it with water.",
+    "Clean the dispenser regularly. If it persists, a part may be faulty; request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dispenser",
+    "ezdispense",
+    "detergent",
+    "softener"
+   ],
+   "sources": [
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    },
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ed4",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Ed4",
+   "altCodes": [
+    "ED4"
+   ],
+   "title": "ezDispense dispensing error",
+   "appliesTo": "Models with ezDispense automatic dispenser (WashTower and front-load)",
+   "meaning": "Automatic dispenser problem (LG groups Ed1-Ed4): detergent or softener hardened in the dispenser, a product that is too thick, or a faulty dispensing part.",
+   "checks": [],
+   "steps": [
+    "Remove and clean the dispenser drawer, clearing hardened residue.",
+    "Avoid very thick detergent or softener, or dilute it with water.",
+    "Clean the dispenser regularly. If it persists, a part may be faulty; request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dispenser",
+    "ezdispense",
+    "detergent",
+    "softener"
+   ],
+   "sources": [
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    },
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-ed5",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Ed5",
+   "altCodes": [
+    "ED5"
+   ],
+   "title": "ezDispense communication error",
+   "appliesTo": "Models with ezDispense automatic dispenser",
+   "meaning": "Communication error between the automatic dispenser and its control part.",
+   "checks": [],
+   "steps": [
+    "Unplug and reconnect the power cord.",
+    "If Ed5 remains, request service (technician needed)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dispenser",
+    "ezdispense",
+    "communication"
+   ],
+   "sources": [
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-opn",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "OPn",
+   "altCodes": [
+    "OP",
+    "OPN"
+   ],
+   "title": "Dispenser open",
+   "appliesTo": "Models with ezDispense automatic dispenser",
+   "meaning": "The automatic dispenser drawer is not fully closed.",
+   "checks": [
+    "Obstructions in the dispenser compartment."
+   ],
+   "steps": [
+    "Push the dispenser fully closed.",
+    "If it shows while closed, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dispenser",
+    "drawer",
+    "open"
+   ],
+   "sources": [
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    },
+    {
+     "title": "LG Washer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-washer-error-codes--20150140270078"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-wont-drain",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer won't drain",
+   "appliesTo": "LG washers",
+   "meaning": "Water stays in the tub or drains slowly (often shown as OE). LG lists a kinked, clogged or frozen drain hose, a clogged drain pump filter (front-load), a blocked house drain, or too many suds.",
+   "checks": [
+    "Drain hose is not kinked, pinched behind the washer, clogged or frozen.",
+    "Lift the hose out of the house drain and run Spin: if water flows, the house drain is blocked.",
+    "Front-load: run Spin Only on HIGH and listen for the pump hum in the first 15 seconds.",
+    "Front-load: drain pump filter at the bottom-left service panel is clean."
+   ],
+   "steps": [
+    "Clean the drain pump filter (front-load) and run Tub Clean with less detergent.",
+    "Top-load without Spin Only: start a cycle, pause it, and it auto-drains (DR) after 8 minutes.",
+    "If the pump does not run or the problem returns, request service."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    },
+    {
+     "name": "Drain pump filter",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Use caution when draining: the water may be hot."
+   ],
+   "keywords": [
+    "won't drain",
+    "not draining",
+    "water",
+    "standing",
+    "drain"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - What is a Front Load Washing Machine OE Error Code?",
+     "url": "https://www.lg.com/us/support/help-library/oe-error-code-front-load-washer-CT00000305-1337714738535"
+    },
+    {
+     "title": "LG Top Load Washer - Troubleshooting An OE Error Code",
+     "url": "https://www.lg.com/us/support/help-library/oe-error-code-top-load-washer-CT00000305-1425330996723"
+    },
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-washer-wont-fill",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer won't fill / fills slowly",
+   "appliesTo": "LG washers",
+   "meaning": "The tub does not fill or fills too slowly (often shown as IE). Usually the taps are closed, hoses are kinked or frozen, inlet screens are clogged, or pressure is low; otherwise the inlet valve may be faulty.",
+   "checks": [
+    "Both taps fully open; no water outage.",
+    "Hoses connected to the correct taps, not kinked or frozen.",
+    "Inlet hose filter screens clean.",
+    "Drain hose end is not under water and the drain hose holder is in place (siphoning)."
+   ],
+   "steps": [
+    "Clean the inlet filters with pliers and a small brush.",
+    "Thaw frozen taps with a hot towel and hoses in warm water.",
+    "If it still won't fill, request service (inlet valve)."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet valve",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "won't fill",
+    "no water",
+    "slow fill",
+    "fill",
+    "inlet"
+   ],
+   "sources": [
+    {
+     "title": "LG Washer - Troubleshooting An IE Error Code",
+     "url": "https://www.lg.com/us/support/help-library/ie-error-code-front-load-washer-CT00000305-1400510401752"
+    },
+    {
+     "title": "[LG Top Load Washer] Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-top-load-washer-error-code-list--20154403824104"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-d80",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "d80",
+   "altCodes": [
+    "D80"
+   ],
+   "title": "Exhaust vent restricted (about 80%)",
+   "appliesTo": "LG vented dryers (Flow Sense)",
+   "meaning": "Airflow is restricted between the dryer and the outside exhaust; the number is the approximate blockage (80%). Two or four bars on the Flow Sense indicator also mean a badly restricted vent. Causes long dry times. On gas dryers, LG notes d80 can also mean the dryer is not getting enough gas.",
+   "checks": [
+    "Clean the lint filter every load; wash it with warm water and a soft brush and let it dry.",
+    "Exhaust hose behind the dryer is not crushed, dented, kinked, coiled like a spring, holed or loose.",
+    "Outside vent hood flaps open fully (run Air Dry and look) and are not jammed with lint; remove lint at the outlet.",
+    "Long duct runs or many elbows can cause hidden blockages; check that air blows outside while the dryer runs."
+   ],
+   "steps": [
+    "Reduce the load size so air can pass through.",
+    "If the duct inside the walls can't be reached, have a dryer vent cleaning company clean it (ask them for the duct length and number of 90-degree bends).",
+    "Flow Sense may need several cycles after the fix to clear."
+   ],
+   "parts": [
+    {
+     "name": "Exhaust duct",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "vent",
+    "exhaust",
+    "lint",
+    "flow sense",
+    "long dry",
+    "not drying",
+    "airflow"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-d90",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "d90",
+   "altCodes": [
+    "D90"
+   ],
+   "title": "Exhaust vent restricted (about 90%)",
+   "appliesTo": "LG vented dryers (Flow Sense)",
+   "meaning": "Airflow is restricted between the dryer and the outside exhaust; the number is the approximate blockage (90%). Two or four bars on the Flow Sense indicator also mean a badly restricted vent. Causes long dry times.",
+   "checks": [
+    "Clean the lint filter every load; wash it with warm water and a soft brush and let it dry.",
+    "Exhaust hose behind the dryer is not crushed, dented, kinked, coiled like a spring, holed or loose.",
+    "Outside vent hood flaps open fully (run Air Dry and look) and are not jammed with lint; remove lint at the outlet.",
+    "Long duct runs or many elbows can cause hidden blockages; check that air blows outside while the dryer runs."
+   ],
+   "steps": [
+    "Reduce the load size so air can pass through.",
+    "If the duct inside the walls can't be reached, have a dryer vent cleaning company clean it (ask them for the duct length and number of 90-degree bends).",
+    "Flow Sense may need several cycles after the fix to clear."
+   ],
+   "parts": [
+    {
+     "name": "Exhaust duct",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "vent",
+    "exhaust",
+    "lint",
+    "flow sense",
+    "long dry",
+    "not drying",
+    "airflow"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-d95",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "d95",
+   "altCodes": [
+    "D95"
+   ],
+   "title": "Exhaust vent restricted (about 95%)",
+   "appliesTo": "LG vented dryers (Flow Sense)",
+   "meaning": "Airflow is restricted between the dryer and the outside exhaust; the number is the approximate blockage (95%). Two or four bars on the Flow Sense indicator also mean a badly restricted vent. Causes long dry times.",
+   "checks": [
+    "Clean the lint filter every load; wash it with warm water and a soft brush and let it dry.",
+    "Exhaust hose behind the dryer is not crushed, dented, kinked, coiled like a spring, holed or loose.",
+    "Outside vent hood flaps open fully (run Air Dry and look) and are not jammed with lint; remove lint at the outlet.",
+    "Long duct runs or many elbows can cause hidden blockages; check that air blows outside while the dryer runs."
+   ],
+   "steps": [
+    "Reduce the load size so air can pass through.",
+    "If the duct inside the walls can't be reached, have a dryer vent cleaning company clean it (ask them for the duct length and number of 90-degree bends).",
+    "Flow Sense may need several cycles after the fix to clear."
+   ],
+   "parts": [
+    {
+     "name": "Exhaust duct",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "vent",
+    "exhaust",
+    "lint",
+    "flow sense",
+    "long dry",
+    "not drying",
+    "airflow"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-np",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "nP",
+   "altCodes": [
+    "NP"
+   ],
+   "title": "No current at heater",
+   "appliesTo": "LG electric dryers",
+   "meaning": "No current is reaching the heater, usually a problem with the home wiring. The dryer won't heat.",
+   "checks": [
+    "Power cord is firmly plugged into a grounded outlet matching the 240 V rating plate."
+   ],
+   "steps": [
+    "Turn the dryer breaker off at the main panel for at least 10 seconds, then back on.",
+    "Have a licensed electrician check the outlet voltage.",
+    "If the outlet is fine and it still won't heat, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no heat",
+    "power",
+    "breaker",
+    "outlet",
+    "240"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-ps",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "PS",
+   "altCodes": [],
+   "title": "Power cord voltage problem",
+   "appliesTo": "LG electric dryers",
+   "meaning": "Improper voltage at the power cord, which can be caused by the white and red wires being swapped on the dryer's terminal block.",
+   "checks": [
+    "Power cord installation at the terminal block (3-wire or 4-wire per the owner's manual).",
+    "Cord plugged into a grounded outlet matching the 240 V rating plate."
+   ],
+   "steps": [
+    "Turn the dryer breaker off at least 10 seconds, then back on.",
+    "If newly installed, have the installer check the cord and outlet.",
+    "If it still won't heat, request service."
+   ],
+   "parts": [
+    {
+     "name": "Power cord",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dryer and turn off its breaker before opening the terminal block cover."
+   ],
+   "keywords": [
+    "voltage",
+    "power cord",
+    "terminal block",
+    "no heat",
+    "wiring"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-de",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "dE",
+   "altCodes": [
+    "DE",
+    "de"
+   ],
+   "title": "Door not closed",
+   "appliesTo": "LG dryers",
+   "meaning": "The dryer door is not completely closed.",
+   "checks": [
+    "Lint filter is pushed all the way in.",
+    "No clothing caught in the door.",
+    "On a new unit, the door or frame is not bent (contact the dealer if damaged)."
+   ],
+   "steps": [
+    "Unplug the dryer or trip the breaker, wait 5 seconds, plug back in.",
+    "Close the door firmly, pick a cycle and press Start.",
+    "If dE returns, request service."
+   ],
+   "parts": [
+    {
+     "name": "Door switch",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "door",
+    "won't start",
+    "latch"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-e13",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E13",
+   "altCodes": [],
+   "title": "Drain hose problem",
+   "appliesTo": "LG hybrid condensing dryers only",
+   "meaning": "The drain hose is kinked, crushed or clogged, or the water in the sump is frozen.",
+   "checks": [
+    "Drain hose is not kinked, twisted or clogged at the end.",
+    "Only the standard LG drain hose is used; an extended hose adds resistance."
+   ],
+   "steps": [
+    "After fixing the hose, press START/PAUSE to restart.",
+    "If E13 comes back, request service."
+   ],
+   "parts": [
+    {
+     "name": "Drain hose",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "condensing",
+    "hose",
+    "frozen"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-f0",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "F0",
+   "altCodes": [
+    "FO",
+    "Insert Filter"
+   ],
+   "title": "Lint filter out",
+   "appliesTo": "LG dryers",
+   "meaning": "The lint filter is not inserted properly (F0 code or flashing INSERT FILTER). The dryer stops.",
+   "checks": [],
+   "steps": [
+    "Remove the lint filter and reinsert it fully into its housing.",
+    "If the message continues, request service."
+   ],
+   "parts": [
+    {
+     "name": "Lint filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "lint filter",
+    "filter",
+    "insert filter"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-hs",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "HS",
+   "altCodes": [],
+   "title": "Humidity (moisture) sensor error",
+   "appliesTo": "LG dryers",
+   "meaning": "Error with the humidity sensor. The dryer then runs about 2 1/2 hours, so it may seem not to be drying.",
+   "checks": [],
+   "steps": [
+    "Clean the sensor bars inside the drum below the lint filter with a damp cloth.",
+    "Let them dry fully before the next cycle.",
+    "If HS persists, request service."
+   ],
+   "parts": [
+    {
+     "name": "Moisture sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "sensor",
+    "humidity",
+    "not drying",
+    "long dry"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-pf",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "PF",
+   "altCodes": [],
+   "title": "Power failure",
+   "appliesTo": "LG dryers",
+   "meaning": "Usually appears after a power outage.",
+   "checks": [],
+   "steps": [
+    "Reset: unplug the dryer or trip its breaker, hold START/PAUSE for 5 seconds while it has no power, then restore power and run a cycle.",
+    "If PF persists, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "power",
+    "outage",
+    "reset"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-te1",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "tE1",
+   "altCodes": [
+    "TE1"
+   ],
+   "title": "Thermistor error",
+   "appliesTo": "LG dryers (incl. WashTower dryer)",
+   "meaning": "A problem was detected with the dryer's thermistor (temperature sensor).",
+   "checks": [],
+   "steps": [
+    "Reset: unplug the dryer or trip its breaker, hold START/PAUSE for 5 seconds while it has no power, then restore power and run a cycle.",
+    "WashTower: unplug for about a minute, then reconnect.",
+    "If tE1 returns, request service."
+   ],
+   "parts": [
+    {
+     "name": "Thermistor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "thermistor",
+    "temperature",
+    "sensor",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-te2",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "tE2",
+   "altCodes": [
+    "TE2"
+   ],
+   "title": "Thermistor error in cold conditions",
+   "appliesTo": "LG steam dryers (incl. WashTower dryer)",
+   "meaning": "Thermistor problem, normally in cold weather: during SteamFresh, Steam Sanitary or a steam option the duct cools too fast, often because cold outside air comes back in through an open vent.",
+   "checks": [
+    "Lint filter is clean.",
+    "Outside vent is clear of snow and ice and its flaps/louvers close properly."
+   ],
+   "steps": [
+    "Run the dryer empty on another cycle for a few minutes to warm it up.",
+    "Or select SteamFresh, press More Time until Big/Bulky shows, and press Start.",
+    "If tE2 returns after a reset, request service."
+   ],
+   "parts": [
+    {
+     "name": "Thermistor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "thermistor",
+    "cold",
+    "winter",
+    "steam"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-te3",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "tE3",
+   "altCodes": [
+    "TE3"
+   ],
+   "title": "Thermistor error",
+   "appliesTo": "LG dryers (incl. WashTower dryer)",
+   "meaning": "A problem was detected with the dryer's thermistor, the sensor that holds the drum temperature.",
+   "checks": [],
+   "steps": [
+    "Reset: unplug the dryer or trip its breaker, hold START/PAUSE for 5 seconds while it has no power, then restore power and run a cycle.",
+    "If tE3 appears again, request service."
+   ],
+   "parts": [
+    {
+     "name": "Thermistor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "thermistor",
+    "temperature",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-te4",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "tE4",
+   "altCodes": [
+    "TE4"
+   ],
+   "title": "Thermistor - temperature out of range",
+   "appliesTo": "LG dryers (incl. WashTower dryer)",
+   "meaning": "Thermistor problem causing the temperature in the unit to be out of range.",
+   "checks": [],
+   "steps": [
+    "Requires service. (WashTower guide: unplug about a minute and reconnect first.)"
+   ],
+   "parts": [
+    {
+     "name": "Thermistor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "thermistor",
+    "temperature",
+    "overheat"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-te5",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "tE5",
+   "altCodes": [
+    "TE5"
+   ],
+   "title": "Dryer temperature sensor error",
+   "appliesTo": "LG WashTower dryer (upper unit)",
+   "meaning": "Problem with a temperature sensor inside the dryer (LG groups tE1-tE6 on the WashTower).",
+   "checks": [],
+   "steps": [
+    "Unplug the power cord, wait about a minute, reconnect.",
+    "If it persists, request service."
+   ],
+   "parts": [
+    {
+     "name": "Temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "temperature",
+    "sensor",
+    "washtower"
+   ],
+   "sources": [
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-te6",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "tE6",
+   "altCodes": [
+    "TE6"
+   ],
+   "title": "Dryer temperature sensor error",
+   "appliesTo": "LG WashTower dryer (upper unit)",
+   "meaning": "Problem with a temperature sensor inside the dryer (LG groups tE1-tE6 on the WashTower).",
+   "checks": [],
+   "steps": [
+    "Unplug the power cord, wait about a minute, reconnect.",
+    "If it persists, request service."
+   ],
+   "parts": [
+    {
+     "name": "Temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "temperature",
+    "sensor",
+    "washtower"
+   ],
+   "sources": [
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-gas",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "gAS",
+   "altCodes": [
+    "GAS",
+    "9A5"
+   ],
+   "title": "No gas supply",
+   "appliesTo": "LG gas dryers",
+   "meaning": "The gas dryer is not getting gas. The display may look like 9A5, which spells GAS.",
+   "checks": [
+    "Gas supply valve is fully open.",
+    "Gas line is connected and not kinked or bent."
+   ],
+   "steps": [
+    "If newly installed, or the line looks damaged, contact the installer.",
+    "If the valve is open and the line is fine, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "gas",
+    "no heat",
+    "valve"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-add",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Add",
+   "altCodes": [
+    "Add Water",
+    "ADD"
+   ],
+   "title": "Add water (steam)",
+   "appliesTo": "LG steam dryers (incl. WashTower dryer)",
+   "meaning": "Water supply error for steam: the steam feeder is empty or not closed, or (WashTower) no water is reaching the steam generator, for example from a frozen inlet hose.",
+   "checks": [
+    "Steam feeder drawer is filled to MAX and fully closed (do not use distilled water).",
+    "WashTower: inlet hose or tap is not frozen."
+   ],
+   "steps": [
+    "If it appears mid-cycle: press PAUSE, fill the feeder with tap water to MAX, power off and on, select the steam cycle and press START/PAUSE.",
+    "If it persists, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "steam",
+    "water",
+    "feeder",
+    "add water"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    },
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-e05",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E05",
+   "altCodes": [
+    "E5"
+   ],
+   "title": "Steam water supply problem",
+   "appliesTo": "LG steam dryers",
+   "meaning": "There was a problem with the water supply for the steam cycle.",
+   "checks": [
+    "Tap is fully open and not frozen or clogged.",
+    "Inlet hose lets water flow normally."
+   ],
+   "steps": [
+    "Check and clean the inlet filter and remove residue.",
+    "Check the water inlet valve.",
+    "If E05 returns after a reset, request service."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet valve",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "steam",
+    "water",
+    "inlet"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-drn",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "drn",
+   "altCodes": [
+    "OE",
+    "DRN"
+   ],
+   "title": "Dryer drain error",
+   "appliesTo": "LG WashTower dryer (condensate drain)",
+   "meaning": "The dryer cannot drain its condensed water (LG shows drn / OE, or Empty water container): the drain hose is pressed, set too high, or frozen. A bad drain pump can also cause it.",
+   "checks": [
+    "Dryer drain hose (upper unit) is not clogged, twisted or kinked."
+   ],
+   "steps": [
+    "Straighten/unclog the hose; if it is hard to reach at the back, request service.",
+    "If frozen: power off, empty the drum, remove the lint filter, pour under 1 liter of hot water (about 50-60 C) into the filter opening, reinsert the filter, wait about 30 minutes, then press Start.",
+    "If it continues, power off and on and run 10 minutes; repeat 3-5 times. If still not fixed, request service (drain pump)."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Water that is too hot can damage the unit; pour slowly so it does not overflow.",
+    "Use a stable ladder or step to reach the upper unit."
+   ],
+   "keywords": [
+    "drain",
+    "condensate",
+    "frozen",
+    "washtower",
+    "empty water"
+   ],
+   "sources": [
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-le1",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "LE1",
+   "altCodes": [],
+   "title": "Drum motor error",
+   "appliesTo": "LG WashTower dryer (upper unit)",
+   "meaning": "The dryer drum is not turning because of a drum motor problem.",
+   "checks": [
+    "Load is not too heavy."
+   ],
+   "steps": [
+    "Remove some items and run again.",
+    "If it persists, request service."
+   ],
+   "parts": [
+    {
+     "name": "Drum motor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "drum",
+    "won't tumble"
+   ],
+   "sources": [
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-le2",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "LE2",
+   "altCodes": [],
+   "title": "Compressor error",
+   "appliesTo": "LG WashTower heat pump dryer",
+   "meaning": "Problem with the compressor, the part that makes heat for drying.",
+   "checks": [],
+   "steps": [
+    "Unplug, wait one minute, reconnect and run again.",
+    "If it persists, request service."
+   ],
+   "parts": [
+    {
+     "name": "Compressor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "compressor",
+    "heat pump",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-ae",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "AE",
+   "altCodes": [],
+   "title": "Compressor error",
+   "appliesTo": "LG WashTower heat pump dryer",
+   "meaning": "Problem with the compressor (LG groups AE with LE2 for the dryer).",
+   "checks": [],
+   "steps": [
+    "Unplug, wait one minute, reconnect and run again.",
+    "If it persists, request service."
+   ],
+   "parts": [
+    {
+     "name": "Compressor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "compressor",
+    "heat pump",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-if",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "IF",
+   "altCodes": [],
+   "title": "Lint filter not detected",
+   "appliesTo": "LG WashTower dryer (upper unit)",
+   "meaning": "The dryer cannot detect the lint filter.",
+   "checks": [
+    "Both parts of the lint filter (exterior and interior) are assembled and in place.",
+    "The magnet on the interior filter is in place."
+   ],
+   "steps": [
+    "Reassemble and reinsert the filter.",
+    "If the magnet is lost or its holder broken, get a new lint filter.",
+    "If IF persists with a good filter, request service."
+   ],
+   "parts": [
+    {
+     "name": "Lint filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "lint filter",
+    "filter",
+    "magnet"
+   ],
+   "sources": [
+    {
+     "title": "[LG WashTower] Error Code Resolution Guide",
+     "url": "https://www.lg.com/us/support/help-library/lg-washtower-error-code-resolution-guide--20154629492141"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dryer-not-drying",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer not drying / long dry times",
+   "appliesTo": "LG dryers",
+   "meaning": "Clothes stay damp or take too long. LG's most common causes are a restricted exhaust vent (d80/d90/d95, Flow Sense bars), dirty moisture sensors (HS), or a power/heat supply problem (nP, PS, gAS).",
+   "checks": [
+    "Lint filter is clean.",
+    "Exhaust duct is not crushed, kinked or clogged and air blows out the outside vent.",
+    "Moisture sensor bars below the lint filter are clean.",
+    "Electric: cord in a 240 V grounded outlet. Gas: gas valve open."
+   ],
+   "steps": [
+    "Clean the lint filter and sensors; reduce load size.",
+    "Have the vent professionally cleaned if blockage is inside the walls.",
+    "If still not heating, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not drying",
+    "damp",
+    "long dry",
+    "no heat",
+    "vent",
+    "lint"
+   ],
+   "sources": [
+    {
+     "title": "LG Dryer - Error Code List",
+     "url": "https://www.lg.com/us/support/help-library/lg-dryer-error-code-list--20152310891742"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-ff",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "FF",
+   "altCodes": [
+    "Er FF",
+    "E FF",
+    "F"
+   ],
+   "title": "Freezer fan error",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "The freezer fan motor is not running, usually because ice or frost around it stops the fan from turning. Often caused by an overfilled freezer or a door left ajar. The compressor then overworks and cooling drops.",
+   "checks": [
+    "Freezer is not overfilled and the door closes fully."
+   ],
+   "steps": [
+    "Move food to another fridge or a cooler and put dry towels on the floor.",
+    "Unplug and leave the freezer and fridge doors fully open at least 24 hours (about 1 day in summer, up to 3 in winter) until all ice melts. Don't use a hair dryer.",
+    "Wipe the inside dry, plug back in and allow 24-48 hours to reach normal temperature.",
+    "If the code remains after defrosting, request service."
+   ],
+   "parts": [
+    {
+     "name": "Freezer (evaporator) fan motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Do not use a hair dryer to melt ice (can warp plastic or start a fire).",
+    "Do not take the refrigerator apart or replace internal parts yourself (fire, shock or injury risk)."
+   ],
+   "keywords": [
+    "fan",
+    "freezer",
+    "frost",
+    "ice",
+    "not cold"
+   ],
+   "sources": [
+    {
+     "title": "If You See an Er FF, E FF, or F Error Code on Your LG Refrigerator",
+     "url": "https://www.lg.com/us/support/help-library/if-you-see-an-er-ff-e-ff-or-f-error-code-on-your-lg-refrigerator--20155452969338"
+    },
+    {
+     "title": "How to Fix ER FF and ER rF Error Codes on Your LG Refrigerator",
+     "url": "https://www.lg.com/us/support/help-library/how-to-fix-er-ff-and-er-rf-error-codes-on-your-lg-refrigerator-CT10000021-20155433198922"
+    },
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-rf",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "rF",
+   "altCodes": [
+    "Er rF",
+    "E rF",
+    "RF"
+   ],
+   "title": "Refrigerator fan error",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "The fan motor in the fresh-food compartment is not working, often blocked by ice or frost. Cooling in the fridge section drops.",
+   "checks": [],
+   "steps": [
+    "Move food to another fridge or a cooler and put dry towels on the floor.",
+    "Unplug and leave the freezer and fridge doors fully open at least 24 hours (about 1 day in summer, up to 3 in winter) until all ice melts. Don't use a hair dryer.",
+    "Wipe the inside dry, plug back in and allow 24-48 hours to reach normal temperature.",
+    "If the code remains after defrosting, request service."
+   ],
+   "parts": [
+    {
+     "name": "Refrigerator compartment fan motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Do not use a hair dryer to melt ice.",
+    "Do not take the refrigerator apart or replace internal parts yourself (fire, shock or injury risk)."
+   ],
+   "keywords": [
+    "fan",
+    "refrigerator",
+    "frost",
+    "not cold"
+   ],
+   "sources": [
+    {
+     "title": "How to Fix ER FF and ER rF Error Codes on Your LG Refrigerator",
+     "url": "https://www.lg.com/us/support/help-library/how-to-fix-er-ff-and-er-rf-error-codes-on-your-lg-refrigerator-CT10000021-20155433198922"
+    },
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-if",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "IF",
+   "altCodes": [
+    "Er IF",
+    "E IF"
+   ],
+   "title": "Ice maker fan error",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "The ice maker fan, which moves cold freezer air to the ice maker, is not working or is blocked. Ice making is affected.",
+   "checks": [],
+   "steps": [
+    "Reset: unplug the refrigerator, wait about 5 minutes, plug it back in and see if the code clears.",
+    "If the code stays, or comes back after a reset, stop using it as much as possible and request service."
+   ],
+   "parts": [
+    {
+     "name": "Ice maker fan motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Do not take the refrigerator apart or replace internal parts yourself (fire, shock or injury risk)."
+   ],
+   "keywords": [
+    "ice maker",
+    "fan",
+    "no ice"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    },
+    {
+     "title": "How to Troubleshoot the Error Codes on Your LG Refrigerator (CO, Od, Sd, CI, IF, CF, ... gF)",
+     "url": "https://www.lg.com/us/support/help-library/how-to-troubleshoot-the-error-codes-on-your-lg-refrigerator-co-od-sd-ci-if-cf-iu-dh-d1-d2-d-h1-h2-fs-rs-f1-f2-us-ls-e1-e2-r-ds-is-id-gs-and-gf--20155399831331"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-cf",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "CF",
+   "altCodes": [
+    "Er CF",
+    "E CF"
+   ],
+   "title": "Condenser fan error",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "No signal from the condenser (cooling) fan motor. The compressor overworks, the inside warms and performance drops.",
+   "checks": [],
+   "steps": [
+    "Reset: unplug the refrigerator, wait about 5 minutes, plug it back in and see if the code clears.",
+    "If the code stays, or comes back after a reset, stop using it as much as possible and request service."
+   ],
+   "parts": [
+    {
+     "name": "Condenser fan motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Do not take the refrigerator apart or replace internal parts yourself (fire, shock or injury risk)."
+   ],
+   "keywords": [
+    "condenser",
+    "fan",
+    "not cold",
+    "compressor"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    },
+    {
+     "title": "How to Troubleshoot the Error Codes on Your LG Refrigerator (CO, Od, Sd, CI, IF, CF, ... gF)",
+     "url": "https://www.lg.com/us/support/help-library/how-to-troubleshoot-the-error-codes-on-your-lg-refrigerator-co-od-sd-ci-if-cf-iu-dh-d1-d2-d-h1-h2-fs-rs-f1-f2-us-ls-e1-e2-r-ds-is-id-gs-and-gf--20155399831331"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-co",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "CO",
+   "altCodes": [
+    "Er CO",
+    "E CO",
+    "C0"
+   ],
+   "title": "Communication error",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "Communication error between the main control board and the display.",
+   "checks": [],
+   "steps": [
+    "Reset: unplug the refrigerator, wait about 5 minutes, plug it back in and see if the code clears.",
+    "If the code stays, or comes back after a reset, stop using it as much as possible and request service."
+   ],
+   "parts": [
+    {
+     "name": "Main control board",
+     "number": null
+    },
+    {
+     "name": "Display board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Do not take the refrigerator apart or replace internal parts yourself (fire, shock or injury risk)."
+   ],
+   "keywords": [
+    "communication",
+    "display",
+    "control board"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    },
+    {
+     "title": "How to Troubleshoot the Error Codes on Your LG Refrigerator (CO, Od, Sd, CI, IF, CF, ... gF)",
+     "url": "https://www.lg.com/us/support/help-library/how-to-troubleshoot-the-error-codes-on-your-lg-refrigerator-co-od-sd-ci-if-cf-iu-dh-d1-d2-d-h1-h2-fs-rs-f1-f2-us-ls-e1-e2-r-ds-is-id-gs-and-gf--20155399831331"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-dh",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "dH",
+   "altCodes": [
+    "Er dH",
+    "E dH",
+    "FdH",
+    "dHF"
+   ],
+   "title": "Defrost heater error",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "During defrost, the defrost sensor temperature did not rise more than 5 C (9 F) within 80 minutes. The defrost heater or thermal fuse may be broken, a heater relay may be faulty, or the drain may be clogged; ice can block the evaporator.",
+   "checks": [],
+   "steps": [
+    "Reset: unplug the refrigerator, wait about 5 minutes, plug it back in and see if the code clears.",
+    "Temporary fix: remove all food, put towels down, unplug and leave the doors open at least 12 hours to melt the ice. It may work again but the error can return.",
+    "If the code stays, or comes back after a reset, stop using it as much as possible and request service."
+   ],
+   "parts": [
+    {
+     "name": "Defrost heater",
+     "number": null
+    },
+    {
+     "name": "Thermal fuse",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Do not take the refrigerator apart or replace internal parts yourself (fire, shock or injury risk)."
+   ],
+   "keywords": [
+    "defrost",
+    "heater",
+    "ice",
+    "frost",
+    "not cold"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    },
+    {
+     "title": "How to Troubleshoot the Error Codes on Your LG Refrigerator (CO, Od, Sd, CI, IF, CF, ... gF)",
+     "url": "https://www.lg.com/us/support/help-library/how-to-troubleshoot-the-error-codes-on-your-lg-refrigerator-co-od-sd-ci-if-cf-iu-dh-d1-d2-d-h1-h2-fs-rs-f1-f2-us-ls-e1-e2-r-ds-is-id-gs-and-gf--20155399831331"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-ds",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "dS",
+   "altCodes": [
+    "Er dS",
+    "E dS"
+   ],
+   "title": "Defrost sensor error",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "Fault in the defrost temperature sensor (short or open connection). The evaporator may ice up.",
+   "checks": [
+    "Sensor connections (technician)."
+   ],
+   "steps": [
+    "Reset: unplug the refrigerator, wait about 5 minutes, plug it back in and see if the code clears.",
+    "If the code stays, or comes back after a reset, stop using it as much as possible and request service."
+   ],
+   "parts": [
+    {
+     "name": "Defrost sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Do not take the refrigerator apart or replace internal parts yourself (fire, shock or injury risk)."
+   ],
+   "keywords": [
+    "defrost",
+    "sensor",
+    "ice"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    },
+    {
+     "title": "How to Troubleshoot the Error Codes on Your LG Refrigerator (CO, Od, Sd, CI, IF, CF, ... gF)",
+     "url": "https://www.lg.com/us/support/help-library/how-to-troubleshoot-the-error-codes-on-your-lg-refrigerator-co-od-sd-ci-if-cf-iu-dh-d1-d2-d-h1-h2-fs-rs-f1-f2-us-ls-e1-e2-r-ds-is-id-gs-and-gf--20155399831331"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-fs",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "FS",
+   "altCodes": [
+    "Er FS",
+    "E FS"
+   ],
+   "title": "Freezer sensor error",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "Fault in the freezer temperature sensor (short or open connection), reducing performance.",
+   "checks": [
+    "Sensor connections (technician)."
+   ],
+   "steps": [
+    "Reset: unplug the refrigerator, wait about 5 minutes, plug it back in and see if the code clears.",
+    "If the code stays, or comes back after a reset, stop using it as much as possible and request service."
+   ],
+   "parts": [
+    {
+     "name": "Freezer temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Do not take the refrigerator apart or replace internal parts yourself (fire, shock or injury risk)."
+   ],
+   "keywords": [
+    "freezer",
+    "sensor",
+    "temperature"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    },
+    {
+     "title": "How to Troubleshoot the Error Codes on Your LG Refrigerator (CO, Od, Sd, CI, IF, CF, ... gF)",
+     "url": "https://www.lg.com/us/support/help-library/how-to-troubleshoot-the-error-codes-on-your-lg-refrigerator-co-od-sd-ci-if-cf-iu-dh-d1-d2-d-h1-h2-fs-rs-f1-f2-us-ls-e1-e2-r-ds-is-id-gs-and-gf--20155399831331"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-rs",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "rS",
+   "altCodes": [
+    "Er rS",
+    "E rS",
+    "RS"
+   ],
+   "title": "Refrigerator sensor error",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "Fault in the fresh-food temperature sensor (R1, upper). LG lists r2 for the lower sensor.",
+   "checks": [
+    "Sensor connections (technician)."
+   ],
+   "steps": [
+    "Reset: unplug the refrigerator, wait about 5 minutes, plug it back in and see if the code clears.",
+    "If the code stays, or comes back after a reset, stop using it as much as possible and request service."
+   ],
+   "parts": [
+    {
+     "name": "Refrigerator temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Do not take the refrigerator apart or replace internal parts yourself (fire, shock or injury risk)."
+   ],
+   "keywords": [
+    "sensor",
+    "temperature",
+    "refrigerator"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    },
+    {
+     "title": "How to Troubleshoot the Error Codes on Your LG Refrigerator (CO, Od, Sd, CI, IF, CF, ... gF)",
+     "url": "https://www.lg.com/us/support/help-library/how-to-troubleshoot-the-error-codes-on-your-lg-refrigerator-co-od-sd-ci-if-cf-iu-dh-d1-d2-d-h1-h2-fs-rs-f1-f2-us-ls-e1-e2-r-ds-is-id-gs-and-gf--20155399831331"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-is",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "IS",
+   "altCodes": [
+    "Er IS",
+    "E IS"
+   ],
+   "title": "Ice maker sensor error",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "Fault in the ice maker temperature sensor; the ice maker may stop sending ice to the bin.",
+   "checks": [],
+   "steps": [
+    "Reset: unplug the refrigerator, wait about 5 minutes, plug it back in and see if the code clears.",
+    "If the code stays, or comes back after a reset, stop using it as much as possible and request service."
+   ],
+   "parts": [
+    {
+     "name": "Ice maker sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Do not take the refrigerator apart or replace internal parts yourself (fire, shock or injury risk)."
+   ],
+   "keywords": [
+    "ice maker",
+    "sensor",
+    "no ice"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    },
+    {
+     "title": "How to Troubleshoot the Error Codes on Your LG Refrigerator (CO, Od, Sd, CI, IF, CF, ... gF)",
+     "url": "https://www.lg.com/us/support/help-library/how-to-troubleshoot-the-error-codes-on-your-lg-refrigerator-co-od-sd-ci-if-cf-iu-dh-d1-d2-d-h1-h2-fs-rs-f1-f2-us-ls-e1-e2-r-ds-is-id-gs-and-gf--20155399831331"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-gf",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "gF",
+   "altCodes": [
+    "Er gF",
+    "E gF",
+    "GF"
+   ],
+   "title": "Water flow sensor error",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "Water flow sensor problem. A closed water tap, kinked hose or wrong water pressure can cause it.",
+   "checks": [
+    "Water supply valve is fully open and water reaches the fridge.",
+    "Supply hose is not kinked.",
+    "Water pressure is in the range given in the owner's manual."
+   ],
+   "steps": [
+    "Unplug, wait 60 seconds, plug straight into a wall outlet (no power strip).",
+    "Wait up to 5 minutes for it to fully restart.",
+    "If the code stays, or comes back after a reset, stop using it as much as possible and request service."
+   ],
+   "parts": [
+    {
+     "name": "Flow sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Do not take the refrigerator apart or replace internal parts yourself (fire, shock or injury risk)."
+   ],
+   "keywords": [
+    "water",
+    "flow",
+    "dispenser",
+    "pressure"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    },
+    {
+     "title": "How to Troubleshoot the Error Codes on Your LG Refrigerator (CO, Od, Sd, CI, IF, CF, ... gF)",
+     "url": "https://www.lg.com/us/support/help-library/how-to-troubleshoot-the-error-codes-on-your-lg-refrigerator-co-od-sd-ci-if-cf-iu-dh-d1-d2-d-h1-h2-fs-rs-f1-f2-us-ls-e1-e2-r-ds-is-id-gs-and-gf--20155399831331"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-fu",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "FU",
+   "altCodes": [
+    "Er FU",
+    "E FU"
+   ],
+   "title": "Freezer cycle error",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "Freezer did not drop below 3.5 C (38 F) within 10 minutes of starting, or rose above it during use.",
+   "checks": [
+    "Compressor is running.",
+    "Freezer set to about -18 C (0 F).",
+    "Doors not opened too often or too long.",
+    "Food is not blocking the vents.",
+    "Door gaskets seal: close a sheet of paper in the door; it should resist being pulled out."
+   ],
+   "steps": [
+    "Unplug, wait 60 seconds, plug straight into a wall outlet (no power strip or multi-socket).",
+    "If the code stays, or comes back after a reset, stop using it as much as possible and request service."
+   ],
+   "parts": [],
+   "safety": [
+    "Do not take the refrigerator apart or replace internal parts yourself (fire, shock or injury risk)."
+   ],
+   "keywords": [
+    "freezer",
+    "not cold",
+    "warm",
+    "cycle"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-ch",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "CH",
+   "altCodes": [
+    "Er CH",
+    "E CH"
+   ],
+   "title": "Refrigerant leak (high side)",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "Refrigerant leak on the high-pressure side, possibly a faulty valve; shown when temperature and compressor sensor readings are abnormal.",
+   "checks": [],
+   "steps": [
+    "Request service (sealed-system repair)."
+   ],
+   "parts": [],
+   "safety": [
+    "Do not take the refrigerator apart or replace internal parts yourself (fire, shock or injury risk)."
+   ],
+   "keywords": [
+    "refrigerant",
+    "leak",
+    "not cold",
+    "sealed system"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-cl",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "CL",
+   "altCodes": [
+    "Er CL",
+    "E CL"
+   ],
+   "title": "Refrigerant leak (low side)",
+   "appliesTo": "LG refrigerators with digital display (not the lock icon)",
+   "meaning": "On refrigerators, LG lists CL as a refrigerant leak on the low side, possibly a faulty valve; shown when temperature and compressor sensor readings are abnormal.",
+   "checks": [],
+   "steps": [
+    "Request service (sealed-system repair)."
+   ],
+   "parts": [],
+   "safety": [
+    "Do not take the refrigerator apart or replace internal parts yourself (fire, shock or injury risk)."
+   ],
+   "keywords": [
+    "refrigerant",
+    "leak",
+    "not cold",
+    "sealed system"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-lo",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Lo",
+   "altCodes": [
+    "LO"
+   ],
+   "title": "Room too cold warning",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "Warning (not a fault): the room temperature is below -10 C (14 F); the refrigerator won't work well that cold.",
+   "checks": [
+    "Room/garage temperature."
+   ],
+   "steps": [
+    "Move the refrigerator to a warmer location or keep the room warmer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "ambient",
+    "garage",
+    "cold room"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-hi",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "HI",
+   "altCodes": [
+    "Hi"
+   ],
+   "title": "Room too hot warning",
+   "appliesTo": "LG refrigerators with a digital display (code may show with an Er, E or r prefix)",
+   "meaning": "Warning (not a fault): the room temperature is above 50 C (122 F); the refrigerator won't work well that hot.",
+   "checks": [
+    "Room/garage temperature."
+   ],
+   "steps": [
+    "Lower the room temperature or move the refrigerator."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "ambient",
+    "hot room",
+    "garage"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-not-cold",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Refrigerator not cold enough",
+   "appliesTo": "LG refrigerators",
+   "meaning": "The fresh-food section is too warm. LG's usual causes: temperature set too high, overfilled or blocked vents, doors not closing, or a recent install/repair still cooling down.",
+   "checks": [
+    "Set point: LG recommends 34-37 F (1-3 C); 41-43 F (5-6 C) is too warm.",
+    "Fridge no more than 70% full; nothing blocking the rear air vents.",
+    "Shelves installed correctly; nothing stopping the doors closing.",
+    "New or just repaired units can take 2-3 days to reach temperature.",
+    "Check for an error code; LG says you can force a stored code to show by pressing Freezer Temp and Express Frz together for 3 seconds (model dependent)."
+   ],
+   "steps": [
+    "Lower the setting (unlock the panel first by holding Lock 3 seconds).",
+    "Rearrange food and clear the vents; close the doors firmly.",
+    "If a code shows, follow that code. If still warm, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not cold",
+    "warm",
+    "not cooling",
+    "temperature"
+   ],
+   "sources": [
+    {
+     "title": "If Your LG Refrigerator Is Not Cold Enough",
+     "url": "https://www.lg.com/us/support/help-library/if-your-lg-refrigerator-is-not-cold-enough--20155457094933"
+    },
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-demo-mode",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "No cooling at all - display (demo) mode",
+   "appliesTo": "LG refrigerators",
+   "meaning": "Display/demo mode turns off all cooling in the fridge and freezer while the lights and display still work (used in stores).",
+   "checks": [
+    "Lights and display work but nothing gets cold."
+   ],
+   "steps": [
+    "Open the fridge door, hold the FRIDGE button and press Express FRZ 3 times; a tone confirms it is off.",
+    "On some models hold FRIDGE and Express FRZ together for 3 seconds."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no cooling",
+    "demo",
+    "display mode",
+    "not cold",
+    "lights on"
+   ],
+   "sources": [
+    {
+     "title": "[LG Refrigerator] Digital and Analog Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-refrigerator-digital-and-analog-error-codes--20154835849096"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-no-ice",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Ice maker not making ice / not enough",
+   "appliesTo": "LG refrigerators with ice makers",
+   "meaning": "Little or no ice. LG lists: recently installed, freezer too warm or door opened often, ice maker off, water valve closed or old filter, clumped ice blocking the bin, or Craft Ice bin installed wrong.",
+   "checks": [
+    "New install: allow 12 hours to 2 days for first ice, 2-3 days to fill the bin.",
+    "Ice maker is on (Ice On/Off, In-Door Ice, Cubed Ice or Craft Ice; some need a 3-second hold; unlock the panel first).",
+    "Freezer cold enough; door closes and gasket is clean.",
+    "Water valve fully open, hose not kinked; filter replaced within 6 months.",
+    "Ice in the bin is not clumped."
+   ],
+   "steps": [
+    "Lower the freezer 1-2 degrees and watch for 24 hours; use Express Freeze/Ice Plus.",
+    "Shake the bin to break clumps, discard big chunks, dry and reinstall.",
+    "After a new filter, dispense about 2.5 gallons to purge air.",
+    "Hold the ice maker test button 3 seconds, or cut power at least 3 minutes to restart.",
+    "If an error code shows, follow it. If still no ice, request service."
+   ],
+   "parts": [
+    {
+     "name": "Water filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "no ice",
+    "ice maker",
+    "ice",
+    "slow ice"
+   ],
+   "sources": [
+    {
+     "title": "If Your LG Refrigerator Is Not Making Ice or Not Making Enough",
+     "url": "https://www.lg.com/us/support/help-library/if-your-lg-refrigerator-is-not-making-ice-or-not-making-enough-CT10000021-20155433198719"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-no-water",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Water dispenser not working",
+   "appliesTo": "LG refrigerators with water dispensers",
+   "meaning": "No water from the dispenser: closed supply valve, kinked hose, clogged filter, or the internal tank/line frozen because the fridge is set too cold. Tank models must be filled by hand.",
+   "checks": [
+    "Water supply valve (under the sink or behind the fridge) is open.",
+    "Supply hose is not kinked or crushed.",
+    "Filter is not past its replacement time.",
+    "Food is not blocking the fridge temperature sensor."
+   ],
+   "steps": [
+    "Straighten the hose; replace the filter.",
+    "Raise the fridge setting 1-2 degrees; thaw a frozen tank/line with a warm damp towel and check for cracks.",
+    "Fill the built-in tank if the model has one.",
+    "If it still won't dispense, request service."
+   ],
+   "parts": [
+    {
+     "name": "Water filter",
+     "number": null
+    }
+   ],
+   "safety": [
+    "If water leaks from the supply hose or connection, close the supply valve at once."
+   ],
+   "keywords": [
+    "no water",
+    "dispenser",
+    "water",
+    "frozen line"
+   ],
+   "sources": [
+    {
+     "title": "If Your LG Refrigerator Is Not Dispensing Water",
+     "url": "https://www.lg.com/us/support/help-library/if-your-lg-refrigerator-is-not-dispensing-water--20155438680527"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-refrigerator-leaking",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Refrigerator leaking water",
+   "appliesTo": "LG refrigerators",
+   "meaning": "Water on the floor or inside. LG lists a loose or damaged water line, a dripping dispenser (air in line, melting ice, stuck lever), a non-LG or badly installed filter, or a loose dispenser line inside a French-door unit.",
+   "checks": [
+    "Back: only one black line on the tube should show at the fitting; if two show, press the collet and push the tube in.",
+    "Water lines on the back are not cracked, split or kinked.",
+    "Dispenser: flush 2-3 gallons to clear air; if the ice maker is off, empty the bin.",
+    "Lever stuck in (sugary residue): lock the panel, work the lever, clean with warm water and mild soap.",
+    "Filter is genuine LG and twisted in until it locks."
+   ],
+   "steps": [
+    "Damaged lines: close the house valve and request service.",
+    "French-door leak below the left door: remove the lower door cover and push the dispenser line fully into the reservoir fitting.",
+    "If leaking continues, request service."
+   ],
+   "parts": [
+    {
+     "name": "Water filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water",
+    "puddle",
+    "dispenser drip"
+   ],
+   "sources": [
+    {
+     "title": "LG Refrigerator - Troubleshooting a Leaking Refrigerator",
+     "url": "https://www.lg.com/us/support/help-library/troubleshooting-a-leaking-lg-refrigerator--20152715569705"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dishwasher-ae",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "AE",
+   "altCodes": [
+    "RE"
+   ],
+   "title": "Leak / overfill detected",
+   "appliesTo": "LG dishwashers (codes vary by model)",
+   "meaning": "Leak or overfill detected (LG groups AE, EI and FE, also shown as RE): more water than normal was supplied, often from suds caused by hand dish soap, or the unit is not level or the door is misaligned. Pouring water into the Heat Dry blower (Dynamic Heat Dry models) also causes it. The dishwasher keeps draining to protect the floor.",
+   "checks": [
+    "Only dishwasher detergent is used, never hand dishwashing liquid.",
+    "Big plates and pots are loaded upside down.",
+    "Unit is level and the door lines up.",
+    "Dynamic Heat Dry models: water was added to the water-softener cap, not the Heat Dry filter cap."
+   ],
+   "steps": [
+    "If it is not level, or the error stays when level, request service.",
+    "If no water is on the floor but the code shows, cut power (switch or power strip for built-ins) and request service.",
+    "If water went into the Heat Dry blower on a built-in unit, don't pull it out; request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "overfill",
+    "suds",
+    "water on floor",
+    "level"
+   ],
+   "sources": [
+    {
+     "title": "[LG Dishwasher] Guide to Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dishwasher-fe",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "FE",
+   "altCodes": [],
+   "title": "Leak / overfill detected",
+   "appliesTo": "LG dishwashers (codes vary by model)",
+   "meaning": "Leak or overfill detected (LG groups AE, EI and FE, also shown as RE): more water than normal was supplied, often from suds caused by hand dish soap, or the unit is not level or the door is misaligned. Pouring water into the Heat Dry blower (Dynamic Heat Dry models) also causes it. The dishwasher keeps draining to protect the floor.",
+   "checks": [
+    "Only dishwasher detergent is used, never hand dishwashing liquid.",
+    "Big plates and pots are loaded upside down.",
+    "Unit is level and the door lines up.",
+    "Dynamic Heat Dry models: water was added to the water-softener cap, not the Heat Dry filter cap."
+   ],
+   "steps": [
+    "If it is not level, or the error stays when level, request service.",
+    "If no water is on the floor but the code shows, cut power (switch or power strip for built-ins) and request service.",
+    "If water went into the Heat Dry blower on a built-in unit, don't pull it out; request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "overfill",
+    "suds",
+    "too much water"
+   ],
+   "sources": [
+    {
+     "title": "[LG Dishwasher] Guide to Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dishwasher-ie",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "IE",
+   "altCodes": [
+    "1E",
+    "lE"
+   ],
+   "title": "Water inlet error",
+   "appliesTo": "LG dishwashers (codes vary by model)",
+   "meaning": "Not enough water reached the tub; the dishwasher may chime. Causes: water outage, kinked inlet hose, or a closed inlet/shut-off valve (common after install or a move).",
+   "checks": [
+    "Other taps in the house have water.",
+    "Inlet hose is not kinked or pressed by objects under the sink.",
+    "Under the sink, both the dishwasher inlet valve and the shut-off valve above it are open (turn counter-clockwise)."
+   ],
+   "steps": [
+    "Straighten the hose and open the valves.",
+    "If newly installed and still IE, contact the installer; otherwise request service."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet valve",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "inlet",
+    "valve",
+    "chime"
+   ],
+   "sources": [
+    {
+     "title": "[LG Dishwasher] Guide to Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dishwasher-oe",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "OE",
+   "altCodes": [
+    "0E"
+   ],
+   "title": "Drain error",
+   "appliesTo": "LG dishwashers (codes vary by model)",
+   "meaning": "The tub did not fully drain, usually from food residue clogging the filter or a kinked drain hose.",
+   "checks": [
+    "Filter is clean (LG suggests every 1-2 weeks).",
+    "Drain hose is not pressed or kinked.",
+    "Drain hose end at the dishwasher is at least 30 cm (12 in) above the floor."
+   ],
+   "steps": [
+    "Clean the filter: remove the lower rack, turn the filter handle counter-clockwise and lift out, separate inner and stainless filters, rinse, reassemble and turn clockwise until it clicks.",
+    "Close the shut-off valve before handling the drain hose; straighten kinks (new install: contact installer).",
+    "Water left after a power cut drains on the next run; to force drain, power on and hold Start at least 3 seconds (2-3 minutes).",
+    "Some water below the filter is normal. If water pools above the filter, request service."
+   ],
+   "parts": [
+    {
+     "name": "Filter assembly",
+     "number": null
+    },
+    {
+     "name": "Drain hose",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Wait 30 minutes after a cycle before touching the filter area; the tub can be hot enough to burn."
+   ],
+   "keywords": [
+    "drain",
+    "standing water",
+    "filter",
+    "clog",
+    "won't drain"
+   ],
+   "sources": [
+    {
+     "title": "[LG Dishwasher] Guide to Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dishwasher-te",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "tE",
+   "altCodes": [
+    "TE"
+   ],
+   "title": "Temperature sensor error",
+   "appliesTo": "LG dishwashers (codes vary by model)",
+   "meaning": "Temperature sensor problem, such as poor contact or a failed sensor.",
+   "checks": [],
+   "steps": [
+    "This needs a service technician; request service."
+   ],
+   "parts": [
+    {
+     "name": "Temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "temperature",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "[LG Dishwasher] Guide to Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dishwasher-he",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "HE",
+   "altCodes": [],
+   "title": "Heater error",
+   "appliesTo": "LG dishwashers (codes vary by model)",
+   "meaning": "The water heater is not working, so water is not being heated.",
+   "checks": [],
+   "steps": [
+    "This needs a service technician; request service."
+   ],
+   "parts": [
+    {
+     "name": "Heater",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "heater",
+    "heat",
+    "cold water",
+    "not hot"
+   ],
+   "sources": [
+    {
+     "title": "[LG Dishwasher] Guide to Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dishwasher-le",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "LE",
+   "altCodes": [],
+   "title": "Wash motor error",
+   "appliesTo": "LG dishwashers (codes vary by model)",
+   "meaning": "The cleaning (wash) motor is not working normally.",
+   "checks": [],
+   "steps": [
+    "This needs a service technician; request service."
+   ],
+   "parts": [
+    {
+     "name": "Wash motor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "wash motor",
+    "not washing"
+   ],
+   "sources": [
+    {
+     "title": "[LG Dishwasher] Guide to Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dishwasher-pe",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "PE",
+   "altCodes": [],
+   "title": "Water level sensor error",
+   "appliesTo": "Certain older LG dishwasher models",
+   "meaning": "Problem with the water level sensor that guards against leaks (certain older models).",
+   "checks": [],
+   "steps": [
+    "This needs a service technician; request service."
+   ],
+   "parts": [
+    {
+     "name": "Water level sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "water level",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "[LG Dishwasher] Guide to Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dishwasher-be",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "bE",
+   "altCodes": [
+    "BE"
+   ],
+   "title": "Bubble (oversudsing) error",
+   "appliesTo": "LG dishwashers (codes vary by model)",
+   "meaning": "Too many suds were detected (from hand dish soap or too much detergent); the dishwasher stops to prevent leaks.",
+   "checks": [
+    "Test: run empty with no detergent. If suds and bE appear, the detergent is the cause."
+   ],
+   "steps": [
+    "Use powder or tablet dishwasher detergent; only a small amount if liquid. Never use dish soap.",
+    "To clear suds: set rinse aid to L0, add no detergent, put a bowl with 200 ml (7 oz) of milk in the middle of the upper rack, run Standard with Extra Dry and Rinse; repeat if needed, then reset rinse aid.",
+    "If bE shows with no suds, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "suds",
+    "bubbles",
+    "foam",
+    "detergent",
+    "soap"
+   ],
+   "sources": [
+    {
+     "title": "[LG Dishwasher] Guide to Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dishwasher-ne",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "nE",
+   "altCodes": [
+    "NE"
+   ],
+   "title": "Vario pump / impeller error",
+   "appliesTo": "LG dishwashers (codes vary by model)",
+   "meaning": "The impeller (Vario pump) is not spinning normally, or dishes are touching it.",
+   "checks": [],
+   "steps": [
+    "Rearrange the dishes and restart.",
+    "If it persists, request service."
+   ],
+   "parts": [
+    {
+     "name": "Vario motor/pump",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "impeller",
+    "pump",
+    "spray"
+   ],
+   "sources": [
+    {
+     "title": "[LG Dishwasher] Guide to Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dishwasher-cl",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "CL",
+   "altCodes": [
+    "cL"
+   ],
+   "title": "Control lock on",
+   "appliesTo": "LG dishwashers (codes vary by model)",
+   "meaning": "Not an error: the panel is locked (lock icon or CL), so buttons and cycles can't be chosen. It stays on after power off.",
+   "checks": [],
+   "steps": [
+    "Press and hold the CL button(s) for 3 seconds; on some models hold Half Load and Energy Saver together for at least 3 seconds."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "child lock",
+    "control lock",
+    "buttons",
+    "locked"
+   ],
+   "sources": [
+    {
+     "title": "[LG Dishwasher] Guide to Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dishwasher-f31",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "F31",
+   "altCodes": [],
+   "title": "Heat Dry fan error",
+   "appliesTo": "LG dishwashers with Dynamic Heat Dry",
+   "meaning": "The Heat Dry fan motor does not run (Dynamic Heat Dry models).",
+   "checks": [],
+   "steps": [
+    "Request service for inspection."
+   ],
+   "parts": [
+    {
+     "name": "Heat Dry fan motor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "dry",
+    "fan",
+    "heat dry"
+   ],
+   "sources": [
+    {
+     "title": "[LG Dishwasher] Guide to Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dishwasher-f35",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "F35",
+   "altCodes": [],
+   "title": "Heat Dry temperature error",
+   "appliesTo": "LG dishwashers with Dynamic Heat Dry",
+   "meaning": "Heat Dry part temperatures can't be measured; the Heat Dry heater or its temperature sensor may be at fault (Dynamic Heat Dry models).",
+   "checks": [],
+   "steps": [
+    "Request service for inspection."
+   ],
+   "parts": [
+    {
+     "name": "Heat Dry heater",
+     "number": null
+    },
+    {
+     "name": "Temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "dry",
+    "heat dry",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "[LG Dishwasher] Guide to Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-dishwasher-f37",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "F37",
+   "altCodes": [],
+   "title": "Auto Open Door error",
+   "appliesTo": "LG dishwashers with Auto Open Door",
+   "meaning": "The Auto Open Door feature did not work.",
+   "checks": [
+    "Nothing near the door is blocking it."
+   ],
+   "steps": [
+    "If clear and it still fails, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "auto open",
+    "dry"
+   ],
+   "sources": [
+    {
+     "title": "[LG Dishwasher] Guide to Error Codes",
+     "url": "https://www.lg.com/us/support/help-library/lg-dishwasher-guide-to-error-codes--20154464775480"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-range-pf",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "PF",
+   "altCodes": [],
+   "title": "Power interrupted",
+   "appliesTo": "LG ranges (LG range error code list; codes vary by model)",
+   "meaning": "Power to the range was interrupted.",
+   "checks": [],
+   "steps": [
+    "Press CLEAR/OFF and try the original function again.",
+    "If the code comes back, turn the range's circuit breaker off, wait 30 seconds, and turn it back on.",
+    "If it continues, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "power",
+    "outage",
+    "clock"
+   ],
+   "sources": [
+    {
+     "title": "LG Range - Error Codes List",
+     "url": "https://www.lg.com/us/support/help-library/lg-range-error-codes-list--20150154166283"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-range-hs",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "HS",
+   "altCodes": [
+    "H5"
+   ],
+   "title": "Hot surface indicator",
+   "appliesTo": "LG ranges (LG range error code list; codes vary by model)",
+   "meaning": "Not an error: the cooktop is above 150 F and too hot to touch (may look like H5).",
+   "checks": [],
+   "steps": [
+    "If the surface is at room temperature and it stays on, turn the breaker off 30 seconds and back on.",
+    "If it continues, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "hot surface",
+    "cooktop",
+    "hot"
+   ],
+   "sources": [
+    {
+     "title": "LG Range - Error Codes List",
+     "url": "https://www.lg.com/us/support/help-library/lg-range-error-codes-list--20150154166283"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-range-sb",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Sb",
+   "altCodes": [
+    "5b",
+    "SB"
+   ],
+   "title": "Sabbath mode",
+   "appliesTo": "LG ranges (LG range error code list; codes vary by model)",
+   "meaning": "Not an error: Sabbath mode is on, so temperature can't be changed and timer, light and alarm are disabled.",
+   "checks": [],
+   "steps": [
+    "To turn off: press Bake, set a temperature with +/-, press Start, then press and hold Clock for 3 seconds."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "sabbath",
+    "locked",
+    "buttons"
+   ],
+   "sources": [
+    {
+     "title": "LG Range - Error Codes List",
+     "url": "https://www.lg.com/us/support/help-library/lg-range-error-codes-list--20150154166283"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-range-f1",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F1",
+   "altCodes": [
+    "F-1"
+   ],
+   "title": "Upper oven thermistor error",
+   "appliesTo": "LG ranges (LG range error code list; codes vary by model)",
+   "meaning": "Upper oven temperature sensor (thermistor) error.",
+   "checks": [],
+   "steps": [
+    "Press CLEAR/OFF and try the original function again.",
+    "If the code comes back, turn the range's circuit breaker off, wait 30 seconds, and turn it back on.",
+    "If it continues, request service."
+   ],
+   "parts": [
+    {
+     "name": "Oven temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "sensor",
+    "thermistor",
+    "oven",
+    "temperature"
+   ],
+   "sources": [
+    {
+     "title": "LG Range - Error Codes List",
+     "url": "https://www.lg.com/us/support/help-library/lg-range-error-codes-list--20150154166283"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-range-f2",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F2",
+   "altCodes": [
+    "F-2"
+   ],
+   "title": "Upper oven thermistor error",
+   "appliesTo": "LG ranges (LG range error code list; codes vary by model)",
+   "meaning": "Upper oven temperature sensor (thermistor) error.",
+   "checks": [],
+   "steps": [
+    "Press CLEAR/OFF and try the original function again.",
+    "If the code comes back, turn the range's circuit breaker off, wait 30 seconds, and turn it back on.",
+    "If it continues, request service."
+   ],
+   "parts": [
+    {
+     "name": "Oven temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "sensor",
+    "thermistor",
+    "oven",
+    "temperature"
+   ],
+   "sources": [
+    {
+     "title": "LG Range - Error Codes List",
+     "url": "https://www.lg.com/us/support/help-library/lg-range-error-codes-list--20150154166283"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-range-f3",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F3",
+   "altCodes": [
+    "F-3"
+   ],
+   "title": "Touch pad key error",
+   "appliesTo": "LG ranges (LG range error code list; codes vary by model)",
+   "meaning": "A touch pad sensor key error.",
+   "checks": [],
+   "steps": [
+    "Turn the range's circuit breaker off, wait 30 seconds, and turn it back on.",
+    "If it continues, request service."
+   ],
+   "parts": [
+    {
+     "name": "Touch pad / control panel",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "touch pad",
+    "keypad",
+    "buttons",
+    "control"
+   ],
+   "sources": [
+    {
+     "title": "LG Range - Error Codes List",
+     "url": "https://www.lg.com/us/support/help-library/lg-range-error-codes-list--20150154166283"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-range-f4",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F4",
+   "altCodes": [
+    "F-4"
+   ],
+   "title": "Lower oven thermistor error",
+   "appliesTo": "LG ranges (LG range error code list; codes vary by model)",
+   "meaning": "Lower oven temperature sensor (thermistor) error.",
+   "checks": [],
+   "steps": [
+    "Press CLEAR/OFF and try the original function again.",
+    "If the code comes back, turn the range's circuit breaker off, wait 30 seconds, and turn it back on.",
+    "If it continues, request service."
+   ],
+   "parts": [
+    {
+     "name": "Oven temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "sensor",
+    "thermistor",
+    "lower oven",
+    "temperature"
+   ],
+   "sources": [
+    {
+     "title": "LG Range - Error Codes List",
+     "url": "https://www.lg.com/us/support/help-library/lg-range-error-codes-list--20150154166283"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-range-f6",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F6",
+   "altCodes": [
+    "F-6"
+   ],
+   "title": "Upper oven heating error",
+   "appliesTo": "LG ranges (LG range error code list; codes vary by model)",
+   "meaning": "The upper oven has a heating error.",
+   "checks": [],
+   "steps": [
+    "Press CLEAR/OFF and try the original function again.",
+    "If the code comes back, turn the range's circuit breaker off, wait 30 seconds, and turn it back on.",
+    "If it continues, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not heating",
+    "oven",
+    "heat"
+   ],
+   "sources": [
+    {
+     "title": "LG Range - Error Codes List",
+     "url": "https://www.lg.com/us/support/help-library/lg-range-error-codes-list--20150154166283"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-range-f7",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F7",
+   "altCodes": [
+    "F-7"
+   ],
+   "title": "Upper convection fan error",
+   "appliesTo": "LG ranges (LG range error code list; codes vary by model)",
+   "meaning": "Upper oven convection fan error.",
+   "checks": [],
+   "steps": [
+    "Press CLEAR/OFF and try the original function again.",
+    "If the code comes back, turn the range's circuit breaker off, wait 30 seconds, and turn it back on.",
+    "If it continues, request service."
+   ],
+   "parts": [
+    {
+     "name": "Convection fan motor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "convection",
+    "fan"
+   ],
+   "sources": [
+    {
+     "title": "LG Range - Error Codes List",
+     "url": "https://www.lg.com/us/support/help-library/lg-range-error-codes-list--20150154166283"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-range-f8",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F8",
+   "altCodes": [
+    "F-8"
+   ],
+   "title": "Meat probe error",
+   "appliesTo": "LG ranges (LG range error code list; codes vary by model)",
+   "meaning": "Oven meat probe error.",
+   "checks": [],
+   "steps": [
+    "Press CLEAR/OFF and try the original function again.",
+    "If the code comes back, turn the range's circuit breaker off, wait 30 seconds, and turn it back on.",
+    "If it continues, request service."
+   ],
+   "parts": [
+    {
+     "name": "Meat probe",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "probe",
+    "meat probe"
+   ],
+   "sources": [
+    {
+     "title": "LG Range - Error Codes List",
+     "url": "https://www.lg.com/us/support/help-library/lg-range-error-codes-list--20150154166283"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-range-f9",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F9",
+   "altCodes": [
+    "F-9"
+   ],
+   "title": "Upper oven not heating properly",
+   "appliesTo": "LG ranges (LG range error code list; codes vary by model)",
+   "meaning": "The upper oven is not heating properly.",
+   "checks": [],
+   "steps": [
+    "Press CLEAR/OFF and try the original function again.",
+    "If the code comes back, turn the range's circuit breaker off, wait 30 seconds, and turn it back on.",
+    "If it continues, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not heating",
+    "oven",
+    "preheat",
+    "heat"
+   ],
+   "sources": [
+    {
+     "title": "LG Range - Error Codes List",
+     "url": "https://www.lg.com/us/support/help-library/lg-range-error-codes-list--20150154166283"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-range-f10",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F10",
+   "altCodes": [
+    "F-10"
+   ],
+   "title": "Upper oven door lock failure",
+   "appliesTo": "LG ranges (LG range error code list; codes vary by model)",
+   "meaning": "The upper oven door locking system failed.",
+   "checks": [],
+   "steps": [
+    "Press CLEAR/OFF and try the original function again.",
+    "If the code comes back, turn the range's circuit breaker off, wait 30 seconds, and turn it back on.",
+    "If it continues, request service."
+   ],
+   "parts": [
+    {
+     "name": "Door lock assembly",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "door lock",
+    "self clean",
+    "locked"
+   ],
+   "sources": [
+    {
+     "title": "LG Range - Error Codes List",
+     "url": "https://www.lg.com/us/support/help-library/lg-range-error-codes-list--20150154166283"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "lg-range-f11",
+   "brands": [
+    "lg"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F11",
+   "altCodes": [
+    "F-11"
+   ],
+   "title": "Communication error",
+   "appliesTo": "LG ranges (LG range error code list; codes vary by model)",
+   "meaning": "A communication error inside the range controls.",
+   "checks": [],
+   "steps": [
+    "Press CLEAR/OFF and try the original function again.",
+    "If the code comes back, turn the range's circuit breaker off, wait 30 seconds, and turn it back on.",
+    "If it continues, request service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "communication",
+    "control board"
+   ],
+   "sources": [
+    {
+     "title": "LG Range - Error Codes List",
+     "url": "https://www.lg.com/us/support/help-library/lg-range-error-codes-list--20150154166283"
+    }
+   ],
+   "verified": "2026-11-29"
+  }
+ ]
+}

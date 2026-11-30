@@ -1,0 +1,5 @@
+2026-11-29 20:15 | https://www.bryant.com/en/us/Json/GetModelNumbersAsString/ | 500 server error; not retried (model list not needed)
+2026-11-29 20:50 | (WebSearch) | search usage limit reached; continued with already-found official documents only
+2026-11-30 05:20 | https://servicesgateway.carrier.com/public/icp/documents | Payne site's document API needs an app key header; request blocked by permission rules, so payne.com linking to shareddocs.com could not be confirmed
+2026-11-30 05:30 | https://www.shareddocs.com/hvac/docs/1009/Public/08/II926TC-01.pdf | code table (Fig. 60 service label, Fig. 72 troubleshooting guide) is an image; only codes 10.1 and 24.1 in text were used
+2026-11-30 05:30 | https://www.shareddocs.com/hvac/docs/1009/Public/04/IM-PG96VTAA-03.pdf | Payne document; not used because Payne's own site could not be confirmed to link to shareddocs.com

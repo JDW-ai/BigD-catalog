@@ -1,0 +1,2 @@
+2026-11-29 20:08 | https://samsungparts.com/search?q=WF45R6100AW | HTTP 429 twice (waited 60 s, retried once); partsUrlTemplate left null
+2026-11-29 20:08 | https://www.samsung.com/us/support/user-manuals-and-guide/ | HTTP 404

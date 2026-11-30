@@ -1,0 +1,5799 @@
+{
+ "group": "ge",
+ "brands": [
+  {
+   "id": "ge",
+   "name": "GE",
+   "family": "ge",
+   "aliases": [
+    "GE Appliances",
+    "General Electric"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "geappliances.com",
+    "products.geappliances.com",
+    "products-salsify.geappliances.com"
+   ],
+   "manualsUrl": "https://www.geappliances.com/ge/service-and-support/literature.htm",
+   "manualsUrlTemplate": "https://products.geappliances.com/appliance/gea-specs/{model}/troubleshoot",
+   "partsUrl": "https://www.geappliances.com/ge/parts",
+   "partsUrlTemplate": null,
+   "serialDecode": {
+    "rules": [
+     {
+      "label": "GE 2-letter date code",
+      "match": "^[A-Z]{2}[0-9]{6}[A-Z]$",
+      "month": {
+       "start": 0,
+       "length": 1,
+       "kind": "map",
+       "map": {
+        "A": 1,
+        "D": 2,
+        "F": 3,
+        "G": 4,
+        "H": 5,
+        "L": 6,
+        "M": 7,
+        "R": 8,
+        "S": 9,
+        "T": 10,
+        "V": 11,
+        "Z": 12
+       }
+      },
+      "year": {
+       "start": 1,
+       "length": 1,
+       "kind": "map",
+       "map": {
+        "A": [
+         2025,
+         2013,
+         2001,
+         1989,
+         1977
+        ],
+        "D": [
+         2026,
+         2014,
+         2002,
+         1990,
+         1978
+        ],
+        "F": [
+         2015,
+         2003,
+         1991,
+         1979
+        ],
+        "G": [
+         2016,
+         2004,
+         1992,
+         1980
+        ],
+        "H": [
+         2017,
+         2005,
+         1993,
+         1981
+        ],
+        "L": [
+         2018,
+         2006,
+         1994,
+         1982
+        ],
+        "M": [
+         2019,
+         2007,
+         1995,
+         1983
+        ],
+        "R": [
+         2020,
+         2008,
+         1996,
+         1984
+        ],
+        "S": [
+         2021,
+         2009,
+         1997,
+         1985
+        ],
+        "T": [
+         2022,
+         2010,
+         1998,
+         1986
+        ],
+        "V": [
+         2023,
+         2011,
+         1999,
+         1987
+        ],
+        "Z": [
+         2024,
+         2012,
+         2000,
+         1988
+        ]
+       }
+      },
+      "week": null,
+      "note": "First letter = month, second letter = year. Year letters repeat about every 12 years, so check the date printed next to the publication number on the owner's manual (for example 02-20) to pick the right year. GE's chart also lists pre-1977 years, not included here.",
+      "sources": [
+       {
+        "title": "GE Appliances support: GE Appliance - How to Determine the Age or Manufacture Date",
+        "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16195"
+       }
+      ],
+      "verified": "2026-11-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ge_profile",
+   "name": "GE Profile",
+   "family": "ge",
+   "aliases": [
+    "Profile",
+    "GE Profile Series"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "geappliances.com",
+    "products.geappliances.com",
+    "products-salsify.geappliances.com"
+   ],
+   "manualsUrl": "https://www.geappliances.com/ge/service-and-support/literature.htm",
+   "manualsUrlTemplate": "https://products.geappliances.com/appliance/gea-specs/{model}/troubleshoot",
+   "partsUrl": "https://www.geappliances.com/ge/parts",
+   "partsUrlTemplate": null,
+   "serialDecode": {
+    "rules": [
+     {
+      "label": "GE 2-letter date code",
+      "match": "^[A-Z]{2}[0-9]{6}[A-Z]$",
+      "month": {
+       "start": 0,
+       "length": 1,
+       "kind": "map",
+       "map": {
+        "A": 1,
+        "D": 2,
+        "F": 3,
+        "G": 4,
+        "H": 5,
+        "L": 6,
+        "M": 7,
+        "R": 8,
+        "S": 9,
+        "T": 10,
+        "V": 11,
+        "Z": 12
+       }
+      },
+      "year": {
+       "start": 1,
+       "length": 1,
+       "kind": "map",
+       "map": {
+        "A": [
+         2025,
+         2013,
+         2001,
+         1989,
+         1977
+        ],
+        "D": [
+         2026,
+         2014,
+         2002,
+         1990,
+         1978
+        ],
+        "F": [
+         2015,
+         2003,
+         1991,
+         1979
+        ],
+        "G": [
+         2016,
+         2004,
+         1992,
+         1980
+        ],
+        "H": [
+         2017,
+         2005,
+         1993,
+         1981
+        ],
+        "L": [
+         2018,
+         2006,
+         1994,
+         1982
+        ],
+        "M": [
+         2019,
+         2007,
+         1995,
+         1983
+        ],
+        "R": [
+         2020,
+         2008,
+         1996,
+         1984
+        ],
+        "S": [
+         2021,
+         2009,
+         1997,
+         1985
+        ],
+        "T": [
+         2022,
+         2010,
+         1998,
+         1986
+        ],
+        "V": [
+         2023,
+         2011,
+         1999,
+         1987
+        ],
+        "Z": [
+         2024,
+         2012,
+         2000,
+         1988
+        ]
+       }
+      },
+      "week": null,
+      "note": "First letter = month, second letter = year. Year letters repeat about every 12 years, so check the date printed next to the publication number on the owner's manual (for example 02-20) to pick the right year. GE's chart also lists pre-1977 years, not included here.",
+      "sources": [
+       {
+        "title": "GE Appliances support: GE Appliance - How to Determine the Age or Manufacture Date",
+        "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16195"
+       }
+      ],
+      "verified": "2026-11-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cafe",
+   "name": "Café",
+   "family": "ge",
+   "aliases": [
+    "Cafe",
+    "GE Cafe",
+    "Café Appliances"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "cafeappliances.com",
+    "geappliances.com",
+    "products.geappliances.com",
+    "products-salsify.geappliances.com"
+   ],
+   "manualsUrl": "https://www.geappliances.com/ge/service-and-support/literature.htm",
+   "manualsUrlTemplate": "https://products.geappliances.com/appliance/gea-specs/{model}/troubleshoot",
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": {
+    "rules": [
+     {
+      "label": "Café 2-letter date code",
+      "match": "^[A-Z]{2}[0-9]{6}[A-Z]$",
+      "month": {
+       "start": 0,
+       "length": 1,
+       "kind": "map",
+       "map": {
+        "A": 1,
+        "D": 2,
+        "F": 3,
+        "G": 4,
+        "H": 5,
+        "L": 6,
+        "M": 7,
+        "R": 8,
+        "S": 9,
+        "T": 10,
+        "V": 11,
+        "Z": 12
+       }
+      },
+      "year": {
+       "start": 1,
+       "length": 1,
+       "kind": "map",
+       "map": {
+        "A": [
+         2025,
+         2013,
+         2001
+        ],
+        "D": [
+         2026,
+         2014,
+         2002
+        ],
+        "F": [
+         2015,
+         2003
+        ],
+        "G": [
+         2016,
+         2004
+        ],
+        "H": [
+         2017,
+         2005
+        ],
+        "L": [
+         2018,
+         2006
+        ],
+        "M": [
+         2019,
+         2007
+        ],
+        "R": [
+         2020,
+         2008
+        ],
+        "S": [
+         2021,
+         2009
+        ],
+        "T": [
+         2022,
+         2010
+        ],
+        "V": [
+         2023,
+         2011
+        ],
+        "Z": [
+         2024,
+         2012
+        ]
+       }
+      },
+      "week": null,
+      "note": "First letter = month, second letter = year. Letters restart every 12 years (AD can be January 2002, 2014 or 2026); the owner's manual print date helps pick the year.",
+      "sources": [
+       {
+        "title": "GE Appliances support: Café Appliance - How to Determine the Age or Manufacture Date",
+        "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=37870"
+       }
+      ],
+      "verified": "2026-11-30"
+     }
+    ]
+   }
+  },
+  {
+   "id": "hotpoint",
+   "name": "Hotpoint",
+   "family": "ge",
+   "aliases": [],
+   "category": "appliance",
+   "officialDomains": [
+    "hotpoint.com",
+    "geappliances.com",
+    "products.geappliances.com",
+    "products-salsify.geappliances.com"
+   ],
+   "manualsUrl": "https://www.geappliances.com/ge/service-and-support/literature.htm",
+   "manualsUrlTemplate": "https://products.geappliances.com/appliance/gea-specs/{model}/troubleshoot",
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  },
+  {
+   "id": "monogram",
+   "name": "Monogram",
+   "family": "ge",
+   "aliases": [
+    "GE Monogram"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "monogram.com",
+    "geappliances.com",
+    "products.geappliances.com",
+    "products-salsify.geappliances.com"
+   ],
+   "manualsUrl": "https://www.geappliances.com/ge/service-and-support/literature.htm",
+   "manualsUrlTemplate": "https://products.geappliances.com/appliance/gea-specs/{model}/troubleshoot",
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": {
+    "rules": [
+     {
+      "label": "Monogram 2-letter date code",
+      "match": "^[A-Z]{2}[0-9]{6}[A-Z]?$",
+      "month": {
+       "start": 0,
+       "length": 1,
+       "kind": "map",
+       "map": {
+        "A": 1,
+        "D": 2,
+        "F": 3,
+        "G": 4,
+        "H": 5,
+        "L": 6,
+        "M": 7,
+        "R": 8,
+        "S": 9,
+        "T": 10,
+        "V": 11,
+        "Z": 12
+       }
+      },
+      "year": {
+       "start": 1,
+       "length": 1,
+       "kind": "map",
+       "map": {
+        "A": [
+         2025,
+         2013,
+         2001,
+         1989,
+         1977
+        ],
+        "D": [
+         2026,
+         2014,
+         2002,
+         1990,
+         1978
+        ],
+        "F": [
+         2015,
+         2003,
+         1991,
+         1979
+        ],
+        "G": [
+         2016,
+         2004,
+         1992,
+         1980
+        ],
+        "H": [
+         2017,
+         2005,
+         1993,
+         1981
+        ],
+        "L": [
+         2018,
+         2006,
+         1994,
+         1982
+        ],
+        "M": [
+         2019,
+         2007,
+         1995,
+         1983
+        ],
+        "R": [
+         2020,
+         2008,
+         1996,
+         1984
+        ],
+        "S": [
+         2021,
+         2009,
+         1997,
+         1985
+        ],
+        "T": [
+         2022,
+         2010,
+         1998,
+         1986
+        ],
+        "V": [
+         2023,
+         2011,
+         1999,
+         1987
+        ],
+        "Z": [
+         2024,
+         2012,
+         2000,
+         1988
+        ]
+       }
+      },
+      "week": null,
+      "note": "First letter = month, second letter = year. Letters restart every 12 years (AD can be January 2002 or 2014); the owner's manual print date helps pick the year. Chart also lists 1970-1976, not included here.",
+      "sources": [
+       {
+        "title": "GE Appliances support: Monogram Appliance - How to Determine the Age or Manufacture Date",
+        "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=37871"
+       }
+      ],
+      "verified": "2026-11-30"
+     }
+    ]
+   }
+  }
+ ],
+ "entries": [
+  {
+   "id": "ge-dishwasher-c1",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "C1",
+   "altCodes": [],
+   "title": "Drain pump-out took over 2 minutes",
+   "appliesTo": "Dishwashers with electronic controls; not every code is on every model",
+   "meaning": "During the drain, pumping the water out took longer than 2 minutes.",
+   "checks": [
+    "Check the air gap (if installed) for a clog.",
+    "Check the drain hose for kinks or bad routing.",
+    "If the dishwasher drains into a disposer, run the disposer to clear it."
+   ],
+   "steps": [
+    "Clean the air gap.",
+    "Replace or reposition the drain hose.",
+    "Run the disposer.",
+    "If the code keeps coming back, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Drain hose",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "draining",
+    "pump out",
+    "air gap",
+    "disposer",
+    "slow drain"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    },
+    {
+     "title": "GE Appliances support: Dishwasher - Cleaning the Air Gap",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17895"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-c2",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "C2",
+   "altCodes": [],
+   "title": "Total pump-out time over 7 minutes",
+   "appliesTo": "Dishwashers with electronic controls; not every code is on every model",
+   "meaning": "The whole pump-out cycle ran longer than 7 minutes.",
+   "checks": [],
+   "steps": [
+    "Press RESET to stop the beeping."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "pump out",
+    "beeping",
+    "slow drain"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-c3",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "C3",
+   "altCodes": [],
+   "title": "Dishwasher will not drain",
+   "appliesTo": "Dishwashers with electronic controls; not every code is on every model",
+   "meaning": "The dishwasher could not drain.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the circuit breaker for about 30 seconds, then turn it back on and reset the dishwasher.",
+    "If it happens again, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "not draining",
+    "water in bottom",
+    "standing water"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-c4",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "C4",
+   "altCodes": [],
+   "title": "Filled twice after power failure / float problem",
+   "appliesTo": "Dishwashers with electronic controls; not every code is on every model",
+   "meaning": "The machine filled twice after a power failure. The float switch may be stuck or failed, or the drain or sump may be clogged.",
+   "checks": [
+    "Check that the float moves freely. It sits under the plastic cover shaped like an upside-down cup at the front left of the tub floor.",
+    "Check the sump area at the back bottom of the tub (it looks like an upside-down silverware basket) for debris."
+   ],
+   "steps": [
+    "Press Start, then Cancel/Reset.",
+    "Tap on the float cover to free the float.",
+    "Clear any debris from the sump area.",
+    "If it happens again, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Float switch",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "float",
+    "overfill",
+    "power failure",
+    "sump",
+    "clogged"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-c5",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "C5",
+   "altCodes": [],
+   "title": "Pump-out time too short",
+   "appliesTo": "Dishwashers with electronic controls; not every code is on every model",
+   "meaning": "The pump-out time was too short.",
+   "checks": [
+    "Make sure the water supply to the dishwasher is turned on.",
+    "Make sure the float (under the cup-shaped cover at the front left of the tub floor) is not stuck."
+   ],
+   "steps": [
+    "Turn on the water supply if it was off.",
+    "Run the same cycle again.",
+    "Tap on the float cover to free the float."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "pump out",
+    "water supply",
+    "float",
+    "fill"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-c6",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "C6",
+   "altCodes": [],
+   "title": "Water temperature too low",
+   "appliesTo": "Dishwashers with electronic controls; not every code is on every model",
+   "meaning": "The incoming water is too cold. It should be at least 120 °F when it enters the dishwasher.",
+   "checks": [
+    "Check the water heater setting.",
+    "Check whether a clothes washer or shower is using hot water at the same time."
+   ],
+   "steps": [
+    "Run the faucet next to the dishwasher until the water is hot before starting a cycle.",
+    "Raise the water heater temperature if needed.",
+    "Do not run the clothes washer or showers while the dishwasher runs.",
+    "Use cycle options that make the dishwasher run longer and add more heat."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "temperature",
+    "cold water",
+    "hot water",
+    "120",
+    "water heater"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-c7",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "C7",
+   "altCodes": [],
+   "title": "Water temperature sensor circuit failed",
+   "appliesTo": "Dishwashers with electronic controls; not every code is on every model",
+   "meaning": "The water temperature sensor circuit has stopped working.",
+   "checks": [],
+   "steps": [
+    "Turn the power off at the circuit breaker for about 30 seconds, then turn it back on and reset the dishwasher.",
+    "If the code returns, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Water temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "temperature sensor",
+    "thermistor",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-c8",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "C8",
+   "altCodes": [],
+   "title": "Detergent cup blocked",
+   "appliesTo": "Dishwashers with electronic controls; not every code is on every model",
+   "meaning": "Something is keeping the detergent cup from opening all the way.",
+   "checks": [
+    "Look for a utensil, pan or dish blocking the detergent cup door."
+   ],
+   "steps": [
+    "Remove the blocking item.",
+    "Close and latch the door, then wait 30 seconds for the cup to open."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "detergent",
+    "cup",
+    "dispenser",
+    "blocked",
+    "soap"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-pf",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "PF",
+   "altCodes": [],
+   "title": "Power failure",
+   "appliesTo": "Dishwashers with electronic controls; not every code is on every model",
+   "meaning": "Power to the dishwasher was interrupted.",
+   "checks": [],
+   "steps": [
+    "Select the cycle and options you want and press Start. The dishwasher then works normally."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "power failure",
+    "power outage",
+    "pf"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-cup-open",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "Cup Open",
+   "altCodes": [],
+   "title": "Detergent cup not closed",
+   "appliesTo": "Dishwashers with electronic controls; not every code is on every model",
+   "meaning": "The detergent cup was left open. This is a reminder to add detergent and latch the cup. The cycle will not start.",
+   "checks": [],
+   "steps": [
+    "Add detergent and latch the cup closed, then start the cycle.",
+    "To run anyway, press Start again without opening the door.",
+    "If it keeps happening, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "detergent",
+    "cup",
+    "open",
+    "reminder",
+    "will not start"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-ftd",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "FTD",
+   "altCodes": [
+    "F56"
+   ],
+   "title": "Failure to drain",
+   "appliesTo": "Dishwashers with electronic controls; not every code is on every model",
+   "meaning": "The dishwasher did not drain.",
+   "checks": [
+    "Check the drain hose.",
+    "Check the air gap (if installed).",
+    "Check the disposer (if the dishwasher drains into it)."
+   ],
+   "steps": [
+    "Clear the drain hose, air gap or disposer, then run the cycle again.",
+    "If it still will not drain, follow the GE \"Dishwasher - Not Draining\" steps or call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "not draining",
+    "failure to drain",
+    "f56",
+    "ftd"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-leak-detected",
+   "brands": [
+    "ge",
+    "cafe",
+    "monogram"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "LEAK DETECTED",
+   "altCodes": [],
+   "title": "Possible leak detected",
+   "appliesTo": "Models with leak detection / Leak Protection (Floor Protect with Alert on some GE models)",
+   "meaning": "On models with leak detection (Floor Protect with Alert), a moisture sensor in the pan under the dishwasher sensed water. The dishwasher cancels the cycle and pumps out the water left in the tub.",
+   "checks": [],
+   "steps": [
+    "Service is needed to fix the leak."
+   ],
+   "parts": [],
+   "safety": [
+    "If the dishwasher is also beeping, disconnect its power until it is repaired."
+   ],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water on floor",
+    "flood",
+    "floor protect"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    },
+    {
+     "title": "GE Appliances support: Dishwasher - Floor Protect / Leak Protection Feature",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16828"
+    },
+    {
+     "title": "GE dishwasher owner manual 49-4000270 (GDT565-665 series)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--sdJa7sbq--/36ad4624ca7e5f44fdf2157a66dd9a951db34305.pdf"
+    },
+    {
+     "title": "Café dishwasher owner manual 49-4000271 (CDT800-875 series)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--3Pm_wwnS--/faa74bee6ff5b7cbe1b829c070b13c6f5b896644.pdf"
+    },
+    {
+     "title": "Monogram built-in dishwasher owner manual 49-4000215 (ZDT925 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--PTFBnK2w--/d998a434d39b048e64c5bf173fa894cf720f2463.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-delay-h",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "1H",
+   "altCodes": [
+    "2H",
+    "3H",
+    "4H",
+    "5H",
+    "6H",
+    "7H",
+    "8H",
+    "9H",
+    "10H",
+    "11H",
+    "12H",
+    "13H",
+    "14H"
+   ],
+   "title": "Delay Start is counting down (number + H)",
+   "appliesTo": "Touch-control dishwashers with Delay Start",
+   "meaning": "Not a fault. A number followed by H shows that Delay Start is on and how many hours are left before the cycle starts (1 to 14 hours; the range varies by model).",
+   "checks": [],
+   "steps": [
+    "Wait for the countdown to finish; the cycle then starts by itself. Opening or unlatching the door does not cancel Delay Start.",
+    "To cancel the delay, follow the GE \"Canceling the Delay Start Option\" article or the owner's manual."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "delay",
+    "delay start",
+    "hours",
+    "countdown",
+    "will not start"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    },
+    {
+     "title": "GE Appliances support: Dishwasher - Delay Start Option",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17913"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-999-floor-protect",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "999",
+   "altCodes": [],
+   "title": "Possible leak (Floor Protect with Alert models)",
+   "appliesTo": "Dishwashers with Floor Protect with Alert",
+   "meaning": "On models with the \"Floor Protect with Alert\" feature, 999 means a possible leak was detected. The dishwasher will not start.",
+   "checks": [],
+   "steps": [
+    "Contact service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "999",
+    "leak",
+    "floor protect",
+    "will not start"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    },
+    {
+     "title": "GE Appliances support: Dishwasher - Floor Protect / Leak Protection Feature",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16828"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-999",
+   "brands": [
+    "ge",
+    "ge_profile",
+    "monogram"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "999",
+   "altCodes": [],
+   "title": "Control needs reset",
+   "appliesTo": "Models without Floor Protect with Alert. GE lists these models for the reset: GDT225SGLBB, GDT225SGLWW, GDT225SSLSS, PDT145SGLBB, PDT145SGLWW, PDT145SSLSS, ZDT165SILII, ZDT165SSLSS",
+   "meaning": "On models without the Floor Protect with Alert feature, 999 means the control must be reset. The display may flash and the dishwasher will not start or run.",
+   "checks": [],
+   "steps": [
+    "Press and hold the Cycle Select and Start pads together for 5 seconds, or until 999 goes away.",
+    "A blank display or a different number is OK at this point.",
+    "Press any button to finish the reset. 130 or another cycle time may show.",
+    "The dishwasher should now work normally."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "999",
+    "reset",
+    "flashing",
+    "will not start",
+    "will not run"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    },
+    {
+     "title": "GE Appliances support: Dishwasher - 999 Error Code Appears in Display",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=37645"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-h2o",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "H2O",
+   "altCodes": [
+    "H20"
+   ],
+   "title": "Low or no water fill",
+   "appliesTo": "Dishwashers with electronic controls; not every code is on every model",
+   "meaning": "The dishwasher is not getting enough water, or none, during the timed fill. Most often the water supply valve is not fully on.",
+   "checks": [
+    "Common causes: first use, plumbing work just done, or the supply valve was recently turned off.",
+    "Make sure the hot water valve under the sink nearest the dishwasher is turned fully on.",
+    "Make sure the inlet water hose is not kinked.",
+    "Make sure the dishwasher is level; a tilt can make the water level look low.",
+    "If H2O shows only during the 1-Hour Wash cycle, other cycles can still be used until service."
+   ],
+   "steps": [
+    "Turn the supply valve fully on.",
+    "Level the dishwasher.",
+    "Select another cycle option, then set it back to the one you want; this clears the code.",
+    "If it continues with good water pressure, the valve fully on and the unit level, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "water",
+    "no water",
+    "not filling",
+    "fill",
+    "low water",
+    "h20",
+    "pressure"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    },
+    {
+     "title": "GE Appliances support: Dishwasher - H20 in Display",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000060671"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dishwasher-prs",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "PrS",
+   "altCodes": [],
+   "title": "Pressure sensor signal invalid",
+   "appliesTo": "Dishwashers with electronic controls; not every code is on every model",
+   "meaning": "The pressure sensor is sending a bad signal to the control. The cycle cannot start, or it cancels.",
+   "checks": [],
+   "steps": [
+    "This is most likely a wiring harness or sensor problem. Service is recommended."
+   ],
+   "parts": [
+    {
+     "name": "Pressure sensor",
+     "number": null
+    },
+    {
+     "name": "Wiring harness",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "pressure sensor",
+    "sensor",
+    "will not start",
+    "cancels"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16673"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-f0",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F0",
+   "altCodes": [],
+   "title": "Keypanel problem",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually a problem with the keypanel (touch pad). Often the keypanel needs to be replaced.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [
+    {
+     "name": "Keypanel (touch pad)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "keypad",
+    "touch pad",
+    "buttons",
+    "control panel"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-f1",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F1",
+   "altCodes": [],
+   "title": "Keypanel problem",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually a problem with the keypanel (touch pad). Often the keypanel needs to be replaced.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [
+    {
+     "name": "Keypanel (touch pad)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "keypad",
+    "touch pad",
+    "buttons",
+    "control panel"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-f2",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F2",
+   "altCodes": [
+    "F20"
+   ],
+   "title": "Oven temperature too high",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "For an unknown reason the oven temperature went above a preset limit.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "overheat",
+    "too hot",
+    "temperature",
+    "runaway"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-f3",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F3",
+   "altCodes": [],
+   "title": "Oven sensor problem",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually means the oven temperature sensor needs to be replaced.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [
+    {
+     "name": "Oven temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "sensor",
+    "temperature sensor",
+    "probe"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-f4",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F4",
+   "altCodes": [],
+   "title": "Oven sensor problem",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually means the oven temperature sensor needs to be replaced.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [
+    {
+     "name": "Oven temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "sensor",
+    "temperature sensor"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-f350",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F350",
+   "altCodes": [],
+   "title": "Upper cooling fan problem",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually means a problem in the upper cooling fan circuit, or something is blocking the cooling fan.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [
+    {
+     "name": "Upper cooling fan",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "cooling fan",
+    "fan",
+    "blocked fan"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-f5",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F5",
+   "altCodes": [],
+   "title": "Electronic control problem",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually means the electronic oven control needs to be replaced.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [
+    {
+     "name": "Electronic oven control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "control board",
+    "control"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-f6",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F6",
+   "altCodes": [],
+   "title": "Keypanel problem",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually a problem with the keypanel (touch pad). Often the keypanel needs to be replaced.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [
+    {
+     "name": "Keypanel (touch pad)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "keypad",
+    "touch pad",
+    "buttons"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-f7",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F7",
+   "altCodes": [],
+   "title": "Keypanel problem",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually a problem with the keypanel (touch pad). Often the keypanel needs to be replaced.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [
+    {
+     "name": "Keypanel (touch pad)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "keypad",
+    "touch pad",
+    "buttons",
+    "stuck key"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-f8",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F8",
+   "altCodes": [],
+   "title": "Electronic control problem",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually means the electronic oven control needs to be replaced.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [
+    {
+     "name": "Electronic oven control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "control board",
+    "control"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-f9",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F9",
+   "altCodes": [],
+   "title": "Door lock circuit problem",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually means a part in the door lock circuit has failed.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [
+    {
+     "name": "Door lock assembly",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "door lock",
+    "lock",
+    "self clean",
+    "latch"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-f96",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F96",
+   "altCodes": [],
+   "title": "Internal component failure",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually means an internal component needs to be replaced.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "internal",
+    "component"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-f97",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F97",
+   "altCodes": [],
+   "title": "Internal component failure",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually means an internal component needs to be replaced.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "internal",
+    "component"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-f7x",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F7X",
+   "altCodes": [],
+   "title": "Internal component failure",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually means an internal component needs to be replaced. (X stands for a further character.)",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "internal",
+    "component"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-fc",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "FC",
+   "altCodes": [],
+   "title": "Door lock circuit problem",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually means a part in the door lock circuit has failed.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [
+    {
+     "name": "Door lock assembly",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "door lock",
+    "lock",
+    "self clean",
+    "latch"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-fd",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "FD",
+   "altCodes": [],
+   "title": "Meat probe or probe jack problem",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually means the temperature probe or its receptacle (jack) may need to be replaced.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [
+    {
+     "name": "Temperature probe",
+     "number": null
+    },
+    {
+     "name": "Probe receptacle",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "probe",
+    "meat probe",
+    "receptacle"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-ff",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "FF",
+   "altCodes": [],
+   "title": "Electronic control problem",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Usually means the electronic oven control needs to be replaced.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the range or wall oven for a minute or two; this sometimes clears the code.",
+    "If the code does not clear or comes back, call a trained service technician."
+   ],
+   "parts": [
+    {
+     "name": "Electronic oven control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE advises leaving the range or wall oven off at the breaker until it is serviced. You may switch the breaker on just long enough to use the surface units, then off again."
+   ],
+   "keywords": [
+    "control board",
+    "control"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-bad-line",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Bad Line",
+   "altCodes": [],
+   "title": "Range wired incorrectly",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "Power is reaching the unit but it is not wired correctly.",
+   "checks": [],
+   "steps": [
+    "Have an installer or electrician correct the wiring. The oven then works normally."
+   ],
+   "parts": [],
+   "safety": [
+    "Wiring work must be done by a qualified installer or electrician."
+   ],
+   "keywords": [
+    "bad line",
+    "wiring",
+    "miswired",
+    "installation",
+    "electrician"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-unlock-door",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Unlock Door",
+   "altCodes": [
+    "UNLOCK DOOR"
+   ],
+   "title": "Door will not unlock after self-clean",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "The oven door stays locked after a self-clean cycle.",
+   "checks": [
+    "Is there food in the oven? If so, let the oven cool to room temperature and try the latch.",
+    "Very old models with a mechanical latch: after cooling (about 30 to 90 minutes), slide the latch left; on models with Set and Temperature knobs, set them to Clean first."
+   ],
+   "steps": [
+    "Disconnect power to the range for 30 seconds, then reconnect and see if the door unlatches.",
+    "If it does not and there is no food in the oven, set Self-Clean for 1 to 2 hours. Wait about 30 minutes for the oven to cool, then try to unlock the door. If it unlocks, the control has reset itself.",
+    "If the door still will not unlock, call for service."
+   ],
+   "parts": [],
+   "safety": [
+    "Never force the door latch."
+   ],
+   "keywords": [
+    "door locked",
+    "unlock",
+    "self clean",
+    "latch",
+    "locked"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    },
+    {
+     "title": "GE Appliances support: Range - Oven Door Won't Unlock",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16246"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-loc-door",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "LOC DOOR",
+   "altCodes": [
+    "Loc Door",
+    "LOCK DOOR"
+   ],
+   "title": "\"LOC DOOR\" flashing when self-clean was not set",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "LOC DOOR is flashing even though self-clean was not selected. First rule out the Control Lockout feature (not all models have it).",
+   "checks": [
+    "Check whether the Control Lockout feature was turned on (see the owner's manual)."
+   ],
+   "steps": [
+    "Motorized door lock: with the door open, find the door jamb switch (a small black post on the oven face). Push it in until the oven light goes off. While holding it in, press Self Clean and wait 10 seconds. As soon as self-clean starts, press Clear/Off or Cancel. Wait 10 seconds for the display to clear.",
+    "Manual door latch: press Self Clean, close the door, slide the latch to lock, then press Clear/Off or Cancel right away and unlock the door.",
+    "If this does not fix it, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "loc door",
+    "lock",
+    "flashing",
+    "door lock",
+    "control lockout"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    },
+    {
+     "title": "GE Appliances support: Range & Wall Oven - \"LOC DOOR\" Flashes in the Display",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16196"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-loc",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "LOC",
+   "altCodes": [],
+   "title": "Control lockout is on",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "The Child Lockout (control lock) feature is on, so the oven cannot be turned on by accident.",
+   "checks": [],
+   "steps": [
+    "Turn the lockout off as described in the owner's manual for the model."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "loc",
+    "lockout",
+    "child lock",
+    "control lock",
+    "buttons do nothing"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-err",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "ERR",
+   "altCodes": [],
+   "title": "Invalid entry",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "An invalid entry was made while setting the oven controls.",
+   "checks": [],
+   "steps": [
+    "Set the oven controls again with a valid entry (see the owner manual for the model)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "err",
+    "error",
+    "invalid",
+    "entry"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-off",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "OFF",
+   "altCodes": [],
+   "title": "Oven too hot to start that mode",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "When setting self-clean: the oven is too hot to start the self-clean cycle. When baking or broiling right after a self-clean cool-down: the oven is still too hot.",
+   "checks": [],
+   "steps": [
+    "Let the oven cool longer, then try again."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "off",
+    "self clean",
+    "too hot",
+    "will not start"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-range-sabbath",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "⊃",
+   "altCodes": [
+    "backwards C",
+    "reverse C"
+   ],
+   "title": "Sabbath Mode is on",
+   "appliesTo": "Ranges and wall ovens with electronic oven controls",
+   "meaning": "A backwards \"C\" in the display means the oven is set to Sabbath Mode.",
+   "checks": [],
+   "steps": [
+    "Turn off Sabbath Mode as described in the owner's manual if it is not wanted."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "sabbath",
+    "backwards c",
+    "reverse c",
+    "symbol"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16238"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-refrigerator-ff",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "FF",
+   "altCodes": [],
+   "title": "Freezer temperature rising",
+   "appliesTo": "Refrigerators with electronic dispenser controls (code flashes green on the dispenser panel, usually with beeping)",
+   "meaning": "The freezer temperature is rising too high. Check frozen food for thawing.",
+   "checks": [
+    "Check frozen food for signs of thawing."
+   ],
+   "steps": [
+    "Unplug the refrigerator for a minute or two to reset the control; if the code comes back, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "freezer warm",
+    "thawing",
+    "temperature",
+    "not cold",
+    "ff"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Refrigerator - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16912"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-refrigerator-pf",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "PF",
+   "altCodes": [],
+   "title": "Power failure",
+   "appliesTo": "Refrigerators with electronic dispenser controls (code flashes green on the dispenser panel, usually with beeping)",
+   "meaning": "Power to the refrigerator was interrupted.",
+   "checks": [],
+   "steps": [
+    "Unplug the refrigerator for a minute or two to reset the control; if the code comes back, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "power failure",
+    "power outage",
+    "pf"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Refrigerator - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16912"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-refrigerator-ci",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "CI",
+   "altCodes": [],
+   "title": "Check the icemaker",
+   "appliesTo": "Refrigerators with electronic dispenser controls (code flashes green on the dispenser panel, usually with beeping)",
+   "meaning": "The icemaker should be checked for proper operation.",
+   "checks": [
+    "Check that the icemaker is on and making ice."
+   ],
+   "steps": [
+    "Unplug the refrigerator for a minute or two to reset the control; if the code comes back, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "icemaker",
+    "ice maker",
+    "no ice",
+    "ci"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Refrigerator - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16912"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-refrigerator-demo-de",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "DE",
+   "altCodes": [
+    "Demo"
+   ],
+   "title": "Demo mode (capital DE)",
+   "appliesTo": "Refrigerators with electronic dispenser controls (code flashes green on the dispenser panel, usually with beeping)",
+   "meaning": "Demo mode: lights and controls work but cooling is turned off.",
+   "checks": [],
+   "steps": [
+    "Unplug the refrigerator for a minute or two, then plug it back in.",
+    "If DE still shows, contact GE Appliances with the model number."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "demo",
+    "showroom",
+    "not cooling",
+    "lights work"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Refrigerator - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16912"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-refrigerator-de",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "dE",
+   "altCodes": [],
+   "title": "Defrost system problem (small d, capital E)",
+   "appliesTo": "Refrigerators with electronic dispenser controls (code flashes green on the dispenser panel, usually with beeping)",
+   "meaning": "The defrost system has not worked properly in the last 24 hours.",
+   "checks": [],
+   "steps": [
+    "Unplug the refrigerator for a minute or two to reset the control; if the code comes back, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Defrost system parts",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "defrost",
+    "frost",
+    "ice buildup",
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Refrigerator - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16912"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-refrigerator-cc",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "CC",
+   "altCodes": [],
+   "title": "Check temperature controls",
+   "appliesTo": "Refrigerators with electronic dispenser controls (code flashes green on the dispenser panel, usually with beeping)",
+   "meaning": "The refrigerator temperature is not right; check the temperature controls.",
+   "checks": [
+    "Check the temperature control settings."
+   ],
+   "steps": [
+    "Unplug the refrigerator for a minute or two to reset the control; if the code comes back, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "temperature",
+    "controls",
+    "too warm",
+    "too cold",
+    "cc"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Refrigerator - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16912"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-refrigerator-tc",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "tC",
+   "altCodes": [
+    "EC",
+    "TC"
+   ],
+   "title": "TurboCool is on (not an error)",
+   "appliesTo": "Models with TurboCool",
+   "meaning": "Not a fault. tC shows that the TurboCool setting is on. It can look like EC or an upside-down F with a C.",
+   "checks": [],
+   "steps": [
+    "No repair needed. TurboCool runs the fresh food section at its coldest setting for 8 hours or until turned off.",
+    "To turn it off: press and hold the Fridge pad for 3 seconds, or press Express Mode on touch-screen (LCD) models."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "turbo cool",
+    "turbocool",
+    "tc",
+    "ec"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Refrigerator - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16912"
+    },
+    {
+     "title": "GE Appliances support: Refrigerator - TurboCool Setting",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16611"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-refrigerator-tf",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "tF",
+   "altCodes": [
+    "EF",
+    "TF"
+   ],
+   "title": "TurboFreeze is on (not an error)",
+   "appliesTo": "Models with TurboFreeze",
+   "meaning": "Not a fault. tF shows that the TurboFreeze setting is on. It can look like EF or an upside-down F with an F.",
+   "checks": [],
+   "steps": [
+    "No repair needed. TurboFreeze runs the freezer at its coldest setting for 2 1/2 hours or until turned off.",
+    "To turn it off: press and hold the Freezer pad for 3 seconds, or press Express Mode on touch-screen (LCD) models."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "turbo freeze",
+    "turbofreeze",
+    "tf",
+    "ef"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Refrigerator - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16912"
+    },
+    {
+     "title": "GE Appliances support: Refrigerator - TurboFreeze Setting",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18299"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-freezer-e7",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "E7",
+   "altCodes": [
+    "E and 7",
+    "E 7"
+   ],
+   "title": "Button stuck",
+   "appliesTo": "Upright freezers with electronic controls",
+   "meaning": "A button has been held or stuck for more than 30 seconds. Shown as E and 7.",
+   "checks": [],
+   "steps": [
+    "Disconnect power to the freezer for 30 seconds, then restore power.",
+    "If the code does not clear or comes back, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Control / keypad",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE recommends keeping the freezer unplugged until it is serviced."
+   ],
+   "keywords": [
+    "button",
+    "stuck",
+    "keypad"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Upright Freezer - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18010"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-freezer-e8",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "E8",
+   "altCodes": [
+    "E and 8",
+    "E 8"
+   ],
+   "title": "Thermistor shorted",
+   "appliesTo": "Upright freezers with electronic controls",
+   "meaning": "The temperature sensor (thermistor) is shorted. Shown as E and 8.",
+   "checks": [],
+   "steps": [
+    "Disconnect power to the freezer for 30 seconds, then restore power.",
+    "If the code does not clear or comes back, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Thermistor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE recommends keeping the freezer unplugged until it is serviced."
+   ],
+   "keywords": [
+    "thermistor",
+    "sensor",
+    "shorted"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Upright Freezer - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18010"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-freezer-e9",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "E9",
+   "altCodes": [
+    "E and 9",
+    "E 9"
+   ],
+   "title": "Thermistor open",
+   "appliesTo": "Upright freezers with electronic controls",
+   "meaning": "The temperature sensor (thermistor) circuit is open. Shown as E and 9.",
+   "checks": [],
+   "steps": [
+    "Disconnect power to the freezer for 30 seconds, then restore power.",
+    "If the code does not clear or comes back, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Thermistor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "GE recommends keeping the freezer unplugged until it is serviced."
+   ],
+   "keywords": [
+    "thermistor",
+    "sensor",
+    "open"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Upright Freezer - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18010"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-microwave-f1",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "F1",
+   "altCodes": [],
+   "title": "Thermal sensor open",
+   "appliesTo": "Microwave ovens; codes may vary by model (microwave drawers use F3 differently)",
+   "meaning": "The thermal sensor is open, caused by too much heat in the microwave cavity.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the microwave for 30 seconds; this sometimes clears the code.",
+    "If it does not clear, a trained service technician should diagnose it."
+   ],
+   "parts": [
+    {
+     "name": "Thermal sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "thermal sensor",
+    "overheat",
+    "too hot"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16575"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-microwave-f2",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "F2",
+   "altCodes": [],
+   "title": "Thermal sensor shorted",
+   "appliesTo": "Microwave ovens; codes may vary by model (microwave drawers use F3 differently)",
+   "meaning": "The thermal sensor is shorted.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the microwave for 30 seconds; this sometimes clears the code.",
+    "If it does not clear, a trained service technician should diagnose it."
+   ],
+   "parts": [
+    {
+     "name": "Thermal sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "thermal sensor",
+    "shorted"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16575"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-microwave-f3",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "F3",
+   "altCodes": [],
+   "title": "Touch pad shorted",
+   "appliesTo": "Microwave ovens; codes may vary by model (microwave drawers use F3 differently)",
+   "meaning": "The touch pad panel is shorted.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the microwave for 30 seconds; this sometimes clears the code.",
+    "If it does not clear, a trained service technician should diagnose it."
+   ],
+   "parts": [
+    {
+     "name": "Touch pad panel",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "touch pad",
+    "keypad",
+    "buttons",
+    "shorted"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16575"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-microwave-f4",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "F4",
+   "altCodes": [],
+   "title": "Humidity sensor open",
+   "appliesTo": "Microwave ovens; codes may vary by model (microwave drawers use F3 differently)",
+   "meaning": "The humidity sensor is open.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the microwave for 30 seconds; this sometimes clears the code.",
+    "If it does not clear, a trained service technician should diagnose it."
+   ],
+   "parts": [
+    {
+     "name": "Humidity sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "humidity sensor",
+    "sensor cook"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16575"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-microwave-f5",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "F5",
+   "altCodes": [],
+   "title": "Humidity sensor shorted",
+   "appliesTo": "Microwave ovens; codes may vary by model (microwave drawers use F3 differently)",
+   "meaning": "The humidity sensor is shorted.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the microwave for 30 seconds; this sometimes clears the code.",
+    "If it does not clear, a trained service technician should diagnose it."
+   ],
+   "parts": [
+    {
+     "name": "Humidity sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "humidity sensor",
+    "sensor cook"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16575"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-microwave-f6",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "F6",
+   "altCodes": [],
+   "title": "Temperature probe shorted",
+   "appliesTo": "Microwave ovens; codes may vary by model (microwave drawers use F3 differently)",
+   "meaning": "The temperature probe is shorted.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the microwave for 30 seconds; this sometimes clears the code.",
+    "If it does not clear, a trained service technician should diagnose it."
+   ],
+   "parts": [
+    {
+     "name": "Temperature probe",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "probe",
+    "temperature probe"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16575"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-microwave-f10",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "F10",
+   "altCodes": [],
+   "title": "Touch screen shorted",
+   "appliesTo": "Microwave ovens; codes may vary by model (microwave drawers use F3 differently)",
+   "meaning": "The touch screen is shorted.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the microwave for 30 seconds; this sometimes clears the code.",
+    "If it does not clear, a trained service technician should diagnose it."
+   ],
+   "parts": [
+    {
+     "name": "Touch screen",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "touch screen",
+    "screen",
+    "display"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16575"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-microwave-probe",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "Probe",
+   "altCodes": [
+    "PROBE"
+   ],
+   "title": "Temperature probe open or not plugged in",
+   "appliesTo": "Models with a temperature probe",
+   "meaning": "The temperature probe is open, or it was not plugged in during a temperature-cook function.",
+   "checks": [],
+   "steps": [
+    "Push the probe firmly into the jack in the microwave wall and into the food.",
+    "Turn off the breaker or fuse for the microwave for 30 seconds; this sometimes clears the code.",
+    "If it does not clear, a trained service technician should diagnose it."
+   ],
+   "parts": [
+    {
+     "name": "Temperature probe",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "probe",
+    "temp cook"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16575"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-microwave-pf",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "PF",
+   "altCodes": [
+    "888",
+    "8888"
+   ],
+   "title": "Power failure or first power-up",
+   "appliesTo": null,
+   "meaning": "Shows after installation, after the cord was unplugged, or after a power outage. Depending on model it shows PF, 888 or 8888.",
+   "checks": [],
+   "steps": [
+    "Touch Cancel/Off or Clear/Off to clear it.",
+    "Reset the clock on models that have one."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "power failure",
+    "power outage",
+    "888",
+    "8888",
+    "pf",
+    "clock"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16575"
+    },
+    {
+     "title": "GE Appliances support: Microwave - Power Failure (PF) Code",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16578"
+    },
+    {
+     "title": "GE Appliances support: Microwave Drawer - Messages and Error Codes on the Display",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000063014"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-microwave-18",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "18",
+   "altCodes": [
+    "18 power watch"
+   ],
+   "title": "\"18\" power watch code",
+   "appliesTo": null,
+   "meaning": "Points to a problem with the microwave's electronic control.",
+   "checks": [],
+   "steps": [
+    "Turn off the breaker or fuse for the microwave for 30 seconds; this sometimes clears the code.",
+    "If it does not clear, a trained service technician should diagnose it."
+   ],
+   "parts": [
+    {
+     "name": "Electronic control",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "power watch",
+    "18",
+    "control"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave - Error, Fault or Function Codes",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16575"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-microwave-food",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "FOOD",
+   "altCodes": [
+    "Insert Food"
+   ],
+   "title": "Food not detected (door not opened)",
+   "appliesTo": "Some microwave models and microwave drawers",
+   "meaning": "Safety feature on some models: the control thinks no food was put in, because the door was not opened and closed before Start. It keeps the microwave from running empty.",
+   "checks": [],
+   "steps": [
+    "Open and close the door, then press Start."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "food",
+    "insert food",
+    "will not start",
+    "door"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave - \"Food\" Appears in Control Panel Display",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18063"
+    },
+    {
+     "title": "GE Appliances support: Microwave Drawer - Messages and Error Codes on the Display",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000063014"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-microwave-drawer-err",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "ERR",
+   "altCodes": [
+    "SENSOR ERROR",
+    "SENSOR ERROR - PLEASE CLEAR"
+   ],
+   "title": "Sensor cooking error",
+   "appliesTo": "Microwave drawers (ERR or SENSOR ERROR - PLEASE CLEAR); GE Profile PVM9005 scrolls SENSOR ERROR with 4 beeps",
+   "meaning": "During a sensor cooking program the door was opened before steam was detected (or before the time started counting down), or no steam was detected by the maximum expected time. The sensor cook is cancelled.",
+   "checks": [],
+   "steps": [
+    "Press Cancel/Off (Cancel) to clear the message.",
+    "If steam was not detected, use Cook Time to heat the food longer.",
+    "On sensor programs, do not open the door until the time starts counting down; if the door is opened during the countdown, close it and press Start right away."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "err",
+    "sensor error",
+    "sensor cook",
+    "steam"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave Drawer - Messages and Error Codes on the Display",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000063014"
+    },
+    {
+     "title": "GE Profile microwave owner manual 49-7000118 (PVM9005)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--3cAFKvZS--/c53b57221d46c98d126e1168079d0431254bd385.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-microwave-drawer-loc",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "LOC",
+   "altCodes": [],
+   "title": "Control panel locked",
+   "appliesTo": "Microwave drawers",
+   "meaning": "The control panel lock is on.",
+   "checks": [],
+   "steps": [
+    "Press and hold Cancel/Off for about 3 seconds to unlock."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "loc",
+    "locked",
+    "lock",
+    "buttons do nothing"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave Drawer - Messages and Error Codes on the Display",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000063014"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-microwave-drawer-f3",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "F3",
+   "altCodes": [],
+   "title": "Key held over 60 seconds (drawer)",
+   "appliesTo": "Microwave drawers",
+   "meaning": "On microwave drawers, F3 means a key was activated for more than 60 seconds. Liquid on the control panel can cause this.",
+   "checks": [],
+   "steps": [
+    "Press Cancel/Off to clear the display.",
+    "Dry the control panel completely after cleaning."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "key stuck",
+    "keypad",
+    "liquid",
+    "wet panel"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave Drawer - Messages and Error Codes on the Display",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000063014"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-h2o-supply",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "H2O SUPPLY",
+   "altCodes": [
+    "H20 SUPPLY",
+    "IE",
+    "Wash and Rinse lights blinking"
+   ],
+   "title": "Water not entering washer",
+   "appliesTo": "2017 and newer electronic-control washers (IE / blinking Wash and Rinse lights on some models)",
+   "meaning": "The washer cannot sense water coming in. Usually one or both supply valves are off. On front-load washers it can also point to a pressure sensor problem or, rarely, very low water pressure.",
+   "checks": [
+    "Check the house water supply and make sure both supply valves are turned on (common after install or a vacation).",
+    "Front-load washers: the drain pump normally runs for 4 minutes when this error appears, to prevent an overfill."
+   ],
+   "steps": [
+    "When the message starts scrolling the washer locks its controls for 4 minutes. Unplugging it restarts the 4-minute timer, so just wait it out, then start the cycle again.",
+    "If the water supply is confirmed on and the error continues, service is recommended (possible pressure sensor issue)."
+   ],
+   "parts": [
+    {
+     "name": "Pressure sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "water",
+    "no water",
+    "not filling",
+    "no fill",
+    "supply",
+    "valve",
+    "h20",
+    "ie"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Washer - Consumer Help Indicator",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35949"
+    },
+    {
+     "title": "GE Appliances support: Washer - H2O Supply Error",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000060308"
+    },
+    {
+     "title": "GE front load washer owner's manual 49-3000368 (GFW550 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf"
+    },
+    {
+     "title": "GE Profile top load washer owner's manual 49-3000295 (PTW600 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--gTydQuci--/de19351a9c4d51423aff359549dd8c0e448f8958.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-canceled",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "CAnCELEd",
+   "altCodes": [
+    "CANCELED",
+    "CANCELLED",
+    "two farthest lights flashing"
+   ],
+   "title": "Cycle canceled",
+   "appliesTo": "Electronic-control washers, 2015 and newer",
+   "meaning": "The washer was paused for more than 24 hours, or it stopped itself before the cycle ended because of certain errors.",
+   "checks": [],
+   "steps": [
+    "When the message starts scrolling the washer locks its controls for 4 minutes. Unplugging it restarts the 4-minute timer, so just wait it out, then start the cycle again.",
+    "Top-load (2015 and newer): select Drain & Spin and press Start to try to clear the error.",
+    "If it continues, disconnect power for one minute, reconnect, then restart the cycle or run Drain & Spin.",
+    "If the problem persists, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "canceled",
+    "cancelled",
+    "stopped",
+    "paused",
+    "cycle stopped",
+    "error"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Washer - Consumer Help Indicator",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35949"
+    },
+    {
+     "title": "GE Appliances support: Top Load Washer - Does Not Spin",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=23082"
+    },
+    {
+     "title": "GE front load washer owner's manual 49-3000368 (GFW550 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf"
+    },
+    {
+     "title": "GE Profile top load washer owner's manual 49-3000295 (PTW600 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--gTydQuci--/de19351a9c4d51423aff359549dd8c0e448f8958.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-lid",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "LId",
+   "altCodes": [
+    "Lid",
+    "LID",
+    "Lid Locked light"
+   ],
+   "title": "Lid open / lid needs opening",
+   "appliesTo": "Top-load washers with electronic controls (2015 and newer)",
+   "meaning": "The cycle stopped because the lid is open, or 3 cycles were started without opening the lid. The washer will not start another cycle until the lid is opened.",
+   "checks": [],
+   "steps": [
+    "Close the lid if it is open.",
+    "If 3 cycles ran without opening the lid: open the lid, close it, and start a new cycle.",
+    "If it continues, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lid",
+    "lid open",
+    "will not start",
+    "lid lock"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Washer - Consumer Help Indicator",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35949"
+    },
+    {
+     "title": "GE Appliances support: Top Load Washer - Display and Status / Feature Lights",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35950"
+    },
+    {
+     "title": "GE Profile top load washer owner's manual 49-3000295 (PTW600 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--gTydQuci--/de19351a9c4d51423aff359549dd8c0e448f8958.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-door",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "door",
+   "altCodes": [
+    "DOOR"
+   ],
+   "title": "Door open / door needs opening",
+   "appliesTo": "Front-load washers (owner's manual 49-3000368)",
+   "meaning": "A cycle was started with the door not fully closed, or 3 cycles were started without opening the door. The washer will not start another cycle until the door is opened.",
+   "checks": [],
+   "steps": [
+    "Open the door, close it firmly, and start a new cycle.",
+    "If it continues, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "door open",
+    "will not start"
+   ],
+   "sources": [
+    {
+     "title": "GE front load washer owner's manual 49-3000368 (GFW550 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-de",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dE",
+   "altCodes": [
+    "DE",
+    "E2"
+   ],
+   "title": "Lid opened, washer paused",
+   "appliesTo": "Space-saving (compact) top-load washers; E2 on some models",
+   "meaning": "The lid was opened, so the washer paused. The code flashes for about 30 seconds, then the washer shuts off and the cycle must be restarted.",
+   "checks": [],
+   "steps": [
+    "Close the lid.",
+    "Press Start/Pause to restart the cycle. The washer will not restart by itself.",
+    "If the washer shuts down mid-cycle, make sure it is filled properly and level. Do not load clothes above the balance ring."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lid open",
+    "paused",
+    "will not spin",
+    "stops",
+    "e2"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Washer - Consumer Help Indicator",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35949"
+    },
+    {
+     "title": "GE Appliances support: Top Load Washer - Does Not Spin",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=23082"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-ue",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "UE",
+   "altCodes": [],
+   "title": "Unbalanced load",
+   "appliesTo": "2017 and newer electronic-control washers",
+   "meaning": "The load is out of balance.",
+   "checks": [],
+   "steps": [
+    "Spread the laundry evenly in the basket.",
+    "Make sure the washer is level."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "unbalanced",
+    "out of balance",
+    "shaking",
+    "will not spin",
+    "vibration"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Washer - Consumer Help Indicator",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35949"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-fe",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "FE",
+   "altCodes": [],
+   "title": "Water at critical level",
+   "appliesTo": "2017 and newer electronic-control washers",
+   "meaning": "The water has reached a critical (too high) level.",
+   "checks": [],
+   "steps": [
+    "Turn off the water and the power to the washer.",
+    "Call for service."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off water and power right away; do not keep running the washer."
+   ],
+   "keywords": [
+    "overfill",
+    "overflowing",
+    "too much water",
+    "flood",
+    "fe"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Washer - Consumer Help Indicator",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35949"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-balancing",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "bALAnCINg",
+   "altCodes": [
+    "BALANCING",
+    "SPIN light flashing",
+    "Spin light blinking"
+   ],
+   "title": "Rebalancing / spin light flashing",
+   "appliesTo": "Electronic-control top-load washers, 2015 and newer; Spin light also on front-load models",
+   "meaning": "The washer found the load out of balance and is trying to redistribute it. It may not reach full spin speed, so clothes can come out wetter than normal.",
+   "checks": [],
+   "steps": [
+    "Let the washer finish; it is correcting the balance.",
+    "If the load is wetter than normal at the end, spread the items evenly in the basket and run Drain & Spin (or a Spin-only cycle)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "balancing",
+    "unbalanced",
+    "spin light",
+    "wet clothes",
+    "will not spin"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Washer - Consumer Help Indicator",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35949"
+    },
+    {
+     "title": "GE Appliances support: Top Load Washer - Display and Status / Feature Lights",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35950"
+    },
+    {
+     "title": "GE Appliances support: Top Load Washer - Does Not Spin",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=23082"
+    },
+    {
+     "title": "GE Profile top load washer owner's manual 49-3000295 (PTW600 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--gTydQuci--/de19351a9c4d51423aff359549dd8c0e448f8958.pdf"
+    },
+    {
+     "title": "GE front load washer owner's manual 49-3000368 (GFW550 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--vwQ64Zap--/3db47a3dd4328304c8b5bad0ae62d24f2166ec55.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-harmony-error",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "A problem has been detected with this unit",
+   "altCodes": [],
+   "title": "Harmony washer error message",
+   "appliesTo": "GE Harmony washers",
+   "meaning": "The Harmony washer's electronics found a problem. Sometimes it is caused by things outside the washer, such as changes in house voltage, water pressure or temperature.",
+   "checks": [],
+   "steps": [
+    "First try turning the washer off and back on.",
+    "If the control will not work, reset it: press and hold MY CYCLES and BACK together for 3 seconds. The control lists recorded errors; write them down for service (press MORE for more, then EXIT).",
+    "Follow the screen prompts to remove power: unplug the washer and plug it right back in.",
+    "At the \"Congratulations...\" setup screen do NOT press OK. Press START/STOP and POWER together until the Home screen shows.",
+    "If the washer still does not work, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "harmony",
+    "problem detected",
+    "error",
+    "reset"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Harmony Washer - Error Message or Code",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16577"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-combo-353",
+   "brands": [
+    "ge_profile"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "353",
+   "altCodes": [],
+   "title": "Lint filter clogged",
+   "appliesTo": "GE Profile UltraFast Combo washer/dryer",
+   "meaning": "Most often the lint filter is clogged with fabric softener residue.",
+   "checks": [],
+   "steps": [
+    "Separate the foam filter from the plastic mesh screen.",
+    "Rinse the foam filter in warm water; clean the screen with water and a soft brush.",
+    "Put the lint filter back and run a wash and dry cycle."
+   ],
+   "parts": [
+    {
+     "name": "Lint filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "lint filter",
+    "softener",
+    "not drying",
+    "353"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: GE Profile UltraFast Combo Washer/Dryer - Fault & Error Codes and Status Messages",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000063878"
+    },
+    {
+     "title": "GE Appliances support: GE Profile UltraFast Combo Washer/Dryer - Filter Cleaning",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000063794"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-combo-18",
+   "brands": [
+    "ge_profile"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "18",
+   "altCodes": [],
+   "title": "Drain pump filter needs cleaning",
+   "appliesTo": "GE Profile UltraFast Combo washer/dryer",
+   "meaning": "The pump filter needs to be cleaned. Loads may also come out very wet, or dry times may get longer.",
+   "checks": [],
+   "steps": [
+    "Clean the drain pump filter (see the owner's manual or GE pump filter article).",
+    "Make sure the drain hose is not pushed too far down into the standpipe."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "pump filter",
+    "drain",
+    "wet clothes",
+    "long dry time",
+    "18"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: GE Profile UltraFast Combo Washer/Dryer - Fault & Error Codes and Status Messages",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000063878"
+    },
+    {
+     "title": "GE Appliances support: GE Profile UltraFast Combo Washer/Dryer - Cleaning the Pump Filter",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000063821"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-combo-h2o",
+   "brands": [
+    "ge_profile"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Confirm H2O Supply is ON",
+   "altCodes": [],
+   "title": "Water not entering combo",
+   "appliesTo": "GE Profile UltraFast Combo washer/dryer",
+   "meaning": "The combo senses that water is not coming in. A 4-minute control lockout starts.",
+   "checks": [
+    "Make sure water is reaching the unit and at least one supply valve is on.",
+    "With the optional sink hookup, make sure the sink faucet is on. A Y-splitter is recommended so both hot and cold inlets get water."
+   ],
+   "steps": [
+    "Wait the 4 minutes (unplugging restarts the timer), then start the cycle again."
+   ],
+   "parts": [
+    {
+     "name": "Sink unicouple hookup (optional)",
+     "number": "WH41X36697"
+    },
+    {
+     "name": "Y-splitter",
+     "number": "WX14X10014"
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "water",
+    "no water",
+    "supply",
+    "not filling"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: GE Profile UltraFast Combo Washer/Dryer - Fault & Error Codes and Status Messages",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000063878"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-combo-canceled",
+   "brands": [
+    "ge_profile"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Cycle Canceled Draining",
+   "altCodes": [],
+   "title": "Cycle canceled (combo)",
+   "appliesTo": "GE Profile UltraFast Combo washer/dryer",
+   "meaning": "The combo was paused for more than 24 hours or stopped itself before the cycle finished. A 4-minute control lockout starts.",
+   "checks": [],
+   "steps": [
+    "Wait the 4 minutes (unplugging restarts the timer), then start the cycle again."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "canceled",
+    "cancelled",
+    "stopped",
+    "draining"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: GE Profile UltraFast Combo Washer/Dryer - Fault & Error Codes and Status Messages",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000063878"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-combo-door-open",
+   "brands": [
+    "ge_profile"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "DOOR OPEN",
+   "altCodes": [],
+   "title": "Door not fully closed (combo)",
+   "appliesTo": "GE Profile UltraFast Combo washer/dryer",
+   "meaning": "A cycle was started while the door was not fully closed.",
+   "checks": [],
+   "steps": [
+    "Shut the door all the way, then start the cycle."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "door open",
+    "will not start"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: GE Profile UltraFast Combo Washer/Dryer - Fault & Error Codes and Status Messages",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000063878"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-washer-combo-pump-filter",
+   "brands": [
+    "ge_profile"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Check and Clean Drain Pump Filter",
+   "altCodes": [],
+   "title": "Drain restriction (combo)",
+   "appliesTo": "GE Profile UltraFast Combo washer/dryer",
+   "meaning": "The combo found a restriction in the drain area, often a loose item caught in the pump filter.",
+   "checks": [],
+   "steps": [
+    "Clean the pump filter as shown in the owner's manual (Care and Cleaning - Pump Filter) or the GE pump filter article."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "pump filter",
+    "drain",
+    "clog",
+    "not draining"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: GE Profile UltraFast Combo Washer/Dryer - Fault & Error Codes and Status Messages",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000063878"
+    },
+    {
+     "title": "GE Appliances support: GE Profile UltraFast Combo Washer/Dryer - Cleaning the Pump Filter",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000063821"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "ge-dryer-check-vent",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Check Vent",
+   "altCodes": [
+    "CHECK VENT"
+   ],
+   "title": "\"Check Vent\" light is on",
+   "appliesTo": "Dryers with a Check Vent light (on some models)",
+   "meaning": "The dryer senses poor airflow: the lint filter is full, or the ducting or exhaust system is blocked or wrong.",
+   "checks": [
+    "Is the lint filter full?",
+    "Is the venting installed as the Installation Instructions show?",
+    "Is the ducting clean, free of kinks and unobstructed?",
+    "Does the outside wall damper open easily?"
+   ],
+   "steps": [
+    "Clean the lint filter.",
+    "Fix or clean the ducting and exhaust system as needed.",
+    "Dry a load on an automatic cycle and make sure the light turns off."
+   ],
+   "parts": [
+    {
+     "name": "Vent duct",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "check vent",
+    "vent",
+    "lint",
+    "blocked vent",
+    "airflow",
+    "slow drying"
+   ],
+   "sources": [
+    {
+     "title": "GE dryer owner's manual 49-3000454 (GFD55 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--qJ1Q38Bx--/ef8448d7721aee4d6b0bf0a69a033deb435f54b4.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dryer-00",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "00",
+   "altCodes": [],
+   "title": "Dryer running with 00 in Time Remaining",
+   "appliesTo": "Dryers with Wrinkle Care and a time display",
+   "meaning": "Normal. The Wrinkle Care option was chosen; during extended tumbling the time remaining is not shown.",
+   "checks": [],
+   "steps": [
+    "No action needed. Extended tumbling lasts about 60 minutes."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "00",
+    "wrinkle care",
+    "time remaining",
+    "tumbling"
+   ],
+   "sources": [
+    {
+     "title": "GE dryer owner's manual 49-3000454 (GFD55 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--qJ1Q38Bx--/ef8448d7721aee4d6b0bf0a69a033deb435f54b4.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-f-dash",
+   "brands": [
+    "cafe",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F--",
+   "altCodes": [
+    "F-"
+   ],
+   "title": "Function error code (F plus a number or letter)",
+   "appliesTo": "Café CES700P slide-in ranges and GE Profile PHS930 induction ranges (per their owner's manuals)",
+   "meaning": "An \"F\" followed by a number or letter flashes in the display: the oven has a function error.",
+   "checks": [],
+   "steps": [
+    "Press Cancel/Off.",
+    "Let the oven cool for one hour, then put it back into operation.",
+    "Disconnect all power to the oven for at least 30 seconds, then reconnect.",
+    "If the function error code repeats, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "f code",
+    "function error",
+    "error code",
+    "flashing"
+   ],
+   "sources": [
+    {
+     "title": "Café radiant slide-in range owner's manual 49-2001028 (CES700P)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--xE4-dZwl--/1ccd49f056fd804d182fc6ea1318d4f560156e59.pdf"
+    },
+    {
+     "title": "GE Profile induction range owner's manual 49-80806 (PHS930 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--jyg9g821--/8ec0b954b970f6df069d5c77e20699a52802a834.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-lock-door-self-clean",
+   "brands": [
+    "cafe",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "LOCK DOOR",
+   "altCodes": [
+    "DOOR LOCKING"
+   ],
+   "title": "Lock door message flashing during self-clean set-up",
+   "appliesTo": "Café CES700P slide-in ranges and GE Profile PHS930 induction ranges (per their owner's manuals); Café shows LOCK DOOR, GE Profile shows DOOR LOCKING",
+   "meaning": "Self-clean was selected but the oven door is not closed.",
+   "checks": [],
+   "steps": [
+    "Close the oven door."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lock door",
+    "door locking",
+    "self clean",
+    "flashing",
+    "door open"
+   ],
+   "sources": [
+    {
+     "title": "Café radiant slide-in range owner's manual 49-2001028 (CES700P)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--xE4-dZwl--/1ccd49f056fd804d182fc6ea1318d4f560156e59.pdf"
+    },
+    {
+     "title": "GE Profile induction range owner's manual 49-80806 (PHS930 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--jyg9g821--/8ec0b954b970f6df069d5c77e20699a52802a834.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-door-locked-light",
+   "brands": [
+    "cafe",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "DOOR LOCKED",
+   "altCodes": [
+    "DOOR LOCK",
+    "LOCKED"
+   ],
+   "title": "Door lock light on when you want to cook",
+   "appliesTo": "Café CES700P slide-in ranges and GE Profile PHS930 induction ranges (per their owner's manuals)",
+   "meaning": "The oven door is still locked because the inside temperature has not dropped below the locking temperature.",
+   "checks": [],
+   "steps": [
+    "Press Cancel/Off.",
+    "Let the oven cool."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door locked",
+    "door lock light",
+    "locked",
+    "will not open",
+    "self clean"
+   ],
+   "sources": [
+    {
+     "title": "Café radiant slide-in range owner's manual 49-2001028 (CES700P)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--xE4-dZwl--/1ccd49f056fd804d182fc6ea1318d4f560156e59.pdf"
+    },
+    {
+     "title": "GE Profile induction range owner's manual 49-80806 (PHS930 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--jyg9g821--/8ec0b954b970f6df069d5c77e20699a52802a834.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-hot",
+   "brands": [
+    "cafe",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "HOT",
+   "altCodes": [],
+   "title": "HOT flashes when starting steam clean",
+   "appliesTo": "Café CES700P slide-in ranges and GE Profile PHS930 induction ranges (per their owner's manuals) (steam clean)",
+   "meaning": "The oven is too hot to start the steam clean cycle.",
+   "checks": [],
+   "steps": [
+    "Let the oven cool to room temperature, then set the controls again."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "hot",
+    "steam clean",
+    "flashing",
+    "too hot"
+   ],
+   "sources": [
+    {
+     "title": "Café radiant slide-in range owner's manual 49-2001028 (CES700P)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--xE4-dZwl--/1ccd49f056fd804d182fc6ea1318d4f560156e59.pdf"
+    },
+    {
+     "title": "GE Profile induction range owner's manual 49-80806 (PHS930 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--jyg9g821--/8ec0b954b970f6df069d5c77e20699a52802a834.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-probe-prompt",
+   "brands": [
+    "cafe",
+    "ge_profile"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Probe",
+   "altCodes": [
+    "PROBE"
+   ],
+   "title": "\"Probe\" appears in the display",
+   "appliesTo": "Café CES700P slide-in ranges and GE Profile PHS930 induction ranges (per their owner's manuals)",
+   "meaning": "A reminder to enter a probe temperature after the probe was plugged in.",
+   "checks": [],
+   "steps": [
+    "Enter a probe temperature."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "probe",
+    "meat probe",
+    "temperature"
+   ],
+   "sources": [
+    {
+     "title": "Café radiant slide-in range owner's manual 49-2001028 (CES700P)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--xE4-dZwl--/1ccd49f056fd804d182fc6ea1318d4f560156e59.pdf"
+    },
+    {
+     "title": "GE Profile induction range owner's manual 49-80806 (PHS930 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--jyg9g821--/8ec0b954b970f6df069d5c77e20699a52802a834.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-microwave-locked",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "Locked",
+   "altCodes": [
+    "L",
+    "LOCKED"
+   ],
+   "title": "Control lockout is on",
+   "appliesTo": "GE over-the-range microwaves like JVM3160 (owner's manual 49-7000339)",
+   "meaning": "The control panel is locked. \"Locked\" shows briefly when any button or dial is pressed, and \"L\" stays in the display.",
+   "checks": [],
+   "steps": [
+    "Press and hold Cancel/Off for three seconds to unlock (the same action locks it again)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "locked",
+    "lock",
+    "control lock",
+    "buttons do nothing",
+    "l"
+   ],
+   "sources": [
+    {
+     "title": "GE over-the-range microwave owner's manual 49-7000339 (JVM3160 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--LJl8sq0Z--/70bb8e8cb23c66be65dfe6c0a96dd0840aaa477b.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-washer-po",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Po",
+   "altCodes": [
+    "PO",
+    "RINSE light flashing"
+   ],
+   "title": "Pump-out took too long (Rinse light flashing)",
+   "appliesTo": "Top-load washers, 2015 and newer",
+   "meaning": "The washer took too long to pump the water out; there may be a clog.",
+   "checks": [],
+   "steps": [
+    "Press Start to resume, or select Drain & Spin and press Start. If it drains, the clog has likely cleared.",
+    "If water stays in the tub, check for a pinched or flattened drain hose. You may need to unplug the washer and take the hose off the machine and the plumbing to look for a clog inside it.",
+    "After clearing a clog, press Start to resume or run Drain & Spin.",
+    "If problems continue, service is needed."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect power before removing the drain hose."
+   ],
+   "keywords": [
+    "drain",
+    "not draining",
+    "pump out",
+    "clog",
+    "po",
+    "rinse light"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Top Load Washer - Will Not Drain",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=23080"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-washer-tl-wont-drain",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Top-load washer will not drain",
+   "appliesTo": "Top-load washers",
+   "meaning": "Water stays in the basket after the cycle.",
+   "checks": [
+    "A sloshing sound with no water visible is the balance ring (sealed brine-filled ring on the basket) and is normal.",
+    "Wait a few minutes; pauses of up to 3 minutes between cycle stages are normal. Do not turn a dial timer ahead after agitation or the pump-out can be skipped.",
+    "1994 or older models: the lid must be down to drain and spin.",
+    "Make sure the drain hose is not kinked or clogged.",
+    "Make sure the washer is not pumping higher than it can: about 8 ft above the floor for most full-size GE washers, 5 ft for compact or portable models (see the Installation Instructions).",
+    "Pull the drain hose out and pour a quart of water into the standpipe or drain. If it will not drain, call a plumber.",
+    "2015 and newer: Rinse light flashing or \"Po\" scrolling means pump-out took too long (see code Po)."
+   ],
+   "steps": [
+    "Clear the drain hose or plumbing problem found above.",
+    "If it still will not drain, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "not draining",
+    "water in tub",
+    "standing water",
+    "sloshing",
+    "top load"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Top Load Washer - Will Not Drain",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=23080"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-washer-fl-wont-drain",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Front-load washer will not drain or drains slowly",
+   "appliesTo": "Front-load washers",
+   "meaning": "Water does not pump out, or pumps out very slowly.",
+   "checks": [
+    "Wait a few minutes; pauses of up to 3 minutes between cycle stages are normal.",
+    "Make sure the drain hose is not kinked or clogged.",
+    "Make sure the washer is not pumping higher than it can: about 8 ft above the floor for most full-size GE washers, 5 ft for compact or portable models (see the Installation Instructions).",
+    "Pull the drain hose out and pour a quart of water into the standpipe or drain. If it will not drain, call a plumber.",
+    "Check the pump filter (models with a front access door): small items from pockets can clog it. See the owner's manual for cleaning.",
+    "Make sure the load is not out of balance; redistribute it or add items."
+   ],
+   "steps": [
+    "Clean the pump filter if your model has one you can reach.",
+    "If the tub is full of water and the washer just hums, schedule service.",
+    "If none of this helps, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump filter",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "not draining",
+    "slow drain",
+    "pump filter",
+    "hums",
+    "front load"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Front Load Washer - Will Not Drain or Drains Slowly",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=23081"
+    },
+    {
+     "title": "GE Appliances support: Front Load Washer - Troubleshooting",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18538"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-washer-no-fill",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer will not fill with water",
+   "appliesTo": "Top-load and front-load washers",
+   "meaning": "The washer does not start filling.",
+   "checks": [
+    "Check the breaker or fuse and that the plug is fully in the outlet. The washer should have its own dedicated outlet.",
+    "Make sure the hot and cold faucets feeding the washer are fully open.",
+    "Some models time out if filling takes 20 to 40 minutes, from low water pressure or clogged inlet screens. Check the screens in the inlet hoses.",
+    "Make sure the cycle was not paused or stopped by accident.",
+    "Mechanical top-load models: the timer knob must be pulled all the way out and set at the start of the wash.",
+    "If the washer was stored below freezing, ice in the pump can lock the motor; let it thaw."
+   ],
+   "steps": [
+    "Top-load 2015 and newer: if Fill is flashing or H2O SUPPLY scrolls, wait out the 3 or 4 minute lockout (unplugging restarts it), then press Start.",
+    "Top-load 2015 and newer: if CAnCELEd scrolls, run Drain & Spin; if it persists, unplug for 1 minute and try again.",
+    "If it still will not fill, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet hose screens",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before any maintenance or cleaning."
+   ],
+   "keywords": [
+    "no fill",
+    "not filling",
+    "no water",
+    "water supply",
+    "inlet screen",
+    "fill light"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Top Load Washer - No Fill",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17383"
+    },
+    {
+     "title": "GE Appliances support: Front Load Washer - No Fill",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=23094"
+    },
+    {
+     "title": "GE Appliances support: Washer - Screens in Hot & Cold Water Inlets / Connections",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=22754"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-washer-tl-no-spin",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Top-load washer does not spin",
+   "appliesTo": "Top-load washers",
+   "meaning": "The basket does not spin the water out.",
+   "checks": [
+    "Wait: pauses of up to 3 minutes between stages are normal, and pump-out can take another 3 minutes before spin. Do not advance the timer after agitation.",
+    "Check the breaker, fuse and outlet (test the outlet with a lamp).",
+    "The lid must be down; GE top-load washers will not spin with the lid up.",
+    "Compact models: dE or E2 means the lid was opened (see code dE).",
+    "2015 and newer: SPIN flashing or bALAnCINg means the load is unbalanced; spread it out and run Drain & Spin.",
+    "If SPIN is not flashing and Lid Lock is off: make sure the Options knob points at an option. It should beep each time it is turned; if it does not beep, the knob needs service."
+   ],
+   "steps": [
+    "Fix any cause above and run Drain & Spin.",
+    "HydroWave models (generally 2011 to 2015): try the motor reset procedure in GE article 17391.",
+    "If the washer pumps out and the motor runs but the basket will not spin, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no spin",
+    "will not spin",
+    "wet clothes",
+    "lid",
+    "balancing",
+    "top load"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Top Load Washer - Does Not Spin",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=23082"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-washer-fl-no-spin",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Front-load washer does not spin",
+   "appliesTo": "Front-load washers",
+   "meaning": "The drum does not spin the water out.",
+   "checks": [
+    "Wait: pauses of up to 3 minutes between stages are normal, and pump-out can take another 3 minutes before spin.",
+    "Check the breaker, fuse and outlet (test the outlet with a lamp or hair dryer).",
+    "Make sure the detergent dispenser drawer is fully closed; the washer will not spin if it is open.",
+    "A very small load may not spin; add one or two similar items to balance it.",
+    "Check the drain hose, standpipe and pump filter; drain problems can stop spinning."
+   ],
+   "steps": [
+    "If it still will not spin after these checks, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no spin",
+    "will not spin",
+    "wet clothes",
+    "dispenser drawer",
+    "small load",
+    "front load"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Front Load Washer - Does Not Spin",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16243"
+    },
+    {
+     "title": "GE Appliances support: Front Load Washer - Troubleshooting",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18538"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dryer-personality",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "1",
+   "altCodes": [
+    "2"
+   ],
+   "title": "Dryer personality not set (\"1\" or \"2\" shown)",
+   "appliesTo": "Some 2019 and newer dryers",
+   "meaning": "On some 2019 and newer dryers, the personality (electric or gas) must be selected. Until then the dryer may not turn on or tumble and shows \"1\" or \"2\".",
+   "checks": [],
+   "steps": [
+    "Press Start to switch between 1 and 2.",
+    "Choose 1 for an electric dryer or 2 for a gas dryer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "personality",
+    "will not start",
+    "will not tumble",
+    "1",
+    "2",
+    "gas",
+    "electric"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dryer - Will Not Run or Start",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17381"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dryer-wont-start",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer will not run or start",
+   "appliesTo": null,
+   "meaning": "The dryer does nothing when Start is pressed.",
+   "checks": [
+    "Is the plug pushed fully into the outlet?",
+    "Is the door closed tightly?",
+    "Is a cycle, temperature and time selected, and was Start pressed all the way?",
+    "Open the door and look at the door switch; a scorched or pushed-in switch can stop the dryer.",
+    "Are the house breakers or fuses OK? The dryer should be on its own circuit.",
+    "2019 and newer: if \"1\" or \"2\" shows, set the personality (1 electric, 2 gas).",
+    "Electric models: check the power cord at the back and the terminal block for broken, burned or loose connections."
+   ],
+   "steps": [
+    "Fix any problem found. If the cord wires or terminal block are burned, broken or frayed, replace both.",
+    "If it still will not start, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Door switch",
+     "number": null
+    },
+    {
+     "name": "Power cord",
+     "number": null
+    },
+    {
+     "name": "Terminal block",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dryer before any maintenance or cleaning."
+   ],
+   "keywords": [
+    "will not start",
+    "wont start",
+    "no power",
+    "dead",
+    "door switch",
+    "terminal block"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dryer - Will Not Run or Start",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17381"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dryer-slow-drying",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Clothes take too long to dry or do not dry",
+   "appliesTo": null,
+   "meaning": "Drying takes much longer than normal, or clothes stay wet.",
+   "checks": [
+    "Venting: 4 inch solid metal duct is recommended; flexible metal adds time; do not use white plastic duct. Check the length and number of turns against the Installation Instructions.",
+    "Look for blockages in the duct, kinks in flexible duct, and make sure the outside wall cap or damper moves freely. Clean the duct at least once a year.",
+    "Clean the lint filter every load; wash it with warm soapy water to remove softener film.",
+    "Check the breaker or fuse.",
+    "Do not overload or combine wash loads; for very small loads add a few items or use a timed cycle (under 5 items).",
+    "Eco Dry/eDry may leave items slightly damp; choose Dry or More Dry instead.",
+    "Sensor models must be level so clothes touch the moisture sensors at the lower front.",
+    "Clothes too wet from the washer (low spin speed or a washer problem) dry slowly.",
+    "An electric dryer on 120 V instead of 240 V can take up to three times longer."
+   ],
+   "steps": [
+    "Correct the venting, lint or load problem found.",
+    "If drying is still slow, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Vent duct",
+     "number": null
+    },
+    {
+     "name": "Lint filter",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dryer before any maintenance or cleaning."
+   ],
+   "keywords": [
+    "slow drying",
+    "not drying",
+    "takes too long",
+    "wet clothes",
+    "vent",
+    "lint"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dryer - Taking Too Long To Dry Clothes or Not Drying at All",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18058"
+    },
+    {
+     "title": "GE Appliances support: Dryer - Things To Check For A Venting Issue",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21557"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dryer-electric-no-heat",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Electric dryer runs but does not heat",
+   "appliesTo": "Electric dryers",
+   "meaning": "The drum turns but there is no heat.",
+   "checks": [
+    "The dryer needs its own 208/240 V outlet. It can run on 120 V (half the supply) but will not heat.",
+    "A breaker can be partly tripped even if it looks fine: turn it off and back on.",
+    "Check the breaker or fuse amperage against the Installation Instructions.",
+    "Make sure a heated dry cycle is selected, not Fluff or Cool Down.",
+    "Make sure the front of the dryer is not blocked.",
+    "Remove the cord cover at the back and check the power cord and terminal block for burned, broken, frayed or loose wires."
+   ],
+   "steps": [
+    "Reset the breaker and correct the setting or supply problem.",
+    "If the cord or terminal block is damaged, replace both.",
+    "If it still does not heat, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Power cord",
+     "number": null
+    },
+    {
+     "name": "Terminal block",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dryer before any maintenance or cleaning."
+   ],
+   "keywords": [
+    "no heat",
+    "not heating",
+    "cold air",
+    "electric dryer",
+    "breaker",
+    "240"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Electric Dryer - Runs But Does Not Heat",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16921"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dryer-gas-no-heat",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Gas dryer runs but does not heat",
+   "appliesTo": "Gas dryers",
+   "meaning": "The drum turns but there is no heat.",
+   "checks": [
+    "Make sure a heated dry cycle is selected, not Fluff or Cool Down.",
+    "Make sure the front of the dryer is not blocked.",
+    "The dryer should be on its own 120 V outlet.",
+    "New installs: make sure the gas line is turned on."
+   ],
+   "steps": [
+    "If the gas is on and the dryer still does not heat, call for service."
+   ],
+   "parts": [],
+   "safety": [
+    "Unplug the dryer before any maintenance or cleaning."
+   ],
+   "keywords": [
+    "no heat",
+    "not heating",
+    "cold air",
+    "gas dryer",
+    "gas"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Gas Dryer - Runs But Does Not Heat",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16922"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dryer-drum-not-turning",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer drum does not turn",
+   "appliesTo": null,
+   "meaning": "The drum is not tumbling.",
+   "checks": [
+    "Is the dryer overloaded? Heavy wet loads like towels or jeans can make the belt slip; take some out and try again.",
+    "With the dryer off, see if the drum turns freely by hand (it turns counter-clockwise when running). If it spins freely, the belt may be broken or loose."
+   ],
+   "steps": [
+    "Reduce the load and retry.",
+    "A broken or loose belt needs service."
+   ],
+   "parts": [
+    {
+     "name": "Drive belt",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dryer before any maintenance or cleaning."
+   ],
+   "keywords": [
+    "drum not turning",
+    "not tumbling",
+    "belt",
+    "drum"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dryer - Drum Does Not Turn",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17096"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dryer-stops-mid-cycle",
+   "brands": [
+    "ge",
+    "ge_profile"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer or timer stops during the cycle",
+   "appliesTo": null,
+   "meaning": "The dryer stops or the timer seems to stop before the cycle ends.",
+   "checks": [
+    "Electric dryers need a separate 220 V outlet with a 30 A double breaker or two 30 A fuses.",
+    "Make sure the front of the dryer is not blocked, which can cause overheating.",
+    "On automatic cycles the timer advances unevenly, so it can look stopped.",
+    "GE Profile DPSB620/DPSB650: with no load sensed, a sensor cycle shuts off after about 2 minutes and shows \"Clean Lint Filter\". A dryer tilted to the rear can cause this; level it front to back.",
+    "Models with Detangle pause briefly when they reverse direction; this is normal."
+   ],
+   "steps": [
+    "Correct the supply, blockage or leveling problem.",
+    "If the dryer still stops, call for service."
+   ],
+   "parts": [],
+   "safety": [
+    "Unplug the dryer before any maintenance or cleaning."
+   ],
+   "keywords": [
+    "stops",
+    "shuts off",
+    "timer",
+    "mid cycle",
+    "clean lint filter"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dryer - Timer Stops During the Cycle",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16896"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dishwasher-not-draining",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher not draining",
+   "appliesTo": null,
+   "meaning": "Too much water is left in the bottom of the tub after the cycle.",
+   "checks": [
+    "Normal amounts: models without an Ultra Fine filter may keep 1 to 2 cups of clean water on the tub floor; models with one keep water in the sump only, not over the tub floor.",
+    "Remove and clean the Fine and Ultra Fine filters (if equipped).",
+    "Clear paper, large objects or food (noodles, lettuce, bones) from the sump area at the back of the tub.",
+    "Check the drain hose under the sink for kinks or clogs; use the new corrugated hose supplied, not an old worn one.",
+    "Make sure the sink drain is clear; run the disposer before starting the dishwasher.",
+    "Clean out the air gap (if installed).",
+    "New or replaced disposer: make sure its drain plug was knocked out.",
+    "Too much or the wrong detergent can over-suds and stop draining.",
+    "No air gap: the drain hose needs a high loop at the height shown in the Installation Instructions."
+   ],
+   "steps": [
+    "Correct the problem found and run the cycle again.",
+    "Portable models hooked up with the sink unicouple need service if they will not drain.",
+    "If it still will not drain, call for service."
+   ],
+   "parts": [],
+   "safety": [
+    "Never put your hand into the garbage disposer to check it.",
+    "Do not use drain cleaner in the dishwasher."
+   ],
+   "keywords": [
+    "not draining",
+    "drain",
+    "water in bottom",
+    "standing water",
+    "air gap",
+    "disposer",
+    "filter"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Not Draining",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16240"
+    },
+    {
+     "title": "GE Appliances support: Dishwasher - How to Clean Fine and Ultra Fine Filters",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=35611"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dishwasher-not-filling",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher not filling with water",
+   "appliesTo": null,
+   "meaning": "No water enters the tub.",
+   "checks": [
+    "A stuck flood float stops water from coming in. Most 2015 and newer models have a float the owner can check or replace; on others it needs service.",
+    "A drain problem can keep new water from coming in; clean the fine and ultra-fine filters and check the drain.",
+    "New installs: pour 1 quart of water into the tub, let it run up to 10 minutes, then see if water entered.",
+    "Make sure the water supply valve is fully on (see code H2O)."
+   ],
+   "steps": [
+    "Free or replace the flood float (if owner-serviceable), clean filters, fix drain problems.",
+    "If it still will not fill, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Flood float",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "not filling",
+    "no water",
+    "fill",
+    "flood float",
+    "h2o"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Not Filling with Water",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=38924"
+    },
+    {
+     "title": "GE Appliances support: Dishwasher - Flood Float",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=37380"
+    },
+    {
+     "title": "GE Appliances support: Dishwasher - H20 in Display",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=000060671"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dishwasher-wont-start",
+   "brands": [
+    "ge",
+    "ge_profile",
+    "cafe",
+    "monogram"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher will not start but has lights or sounds",
+   "appliesTo": null,
+   "meaning": "Power is reaching the dishwasher (lights and beeps work), but it will not run.",
+   "checks": [
+    "Control Lock (child lockout) may be on; see the owner's manual to unlock.",
+    "Make sure nothing (trim, insulation, cabinet, countertop) keeps the door from latching fully.",
+    "Delay Start may be set; the display shows hours like 2H or 4H.",
+    "Some models have a Demo Mode; make sure it is off.",
+    "Leak Protection on LCD models may be stopping it (see LEAK DETECTED).",
+    "Sleep or Sabbath Mode turns off all lights and sounds even with power on (see the owner's manual)."
+   ],
+   "steps": [
+    "Humming but not running, models starting GDF/GDT/PDT/CDT/DDT/ADT/ZDT: pour one pint of hot tap water into the bottom, press Start and let it run 5 minutes.",
+    "Those same model prefixes: check the flood float (GE article 37380); on other models a stuck float needs a technician.",
+    "If none of this helps, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "will not start",
+    "wont start",
+    "lights on",
+    "control lock",
+    "humming",
+    "delay",
+    "door latch"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Will Not Start or Run but Has Lights or Sound",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17397"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dishwasher-poor-wash",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishes not getting clean",
+   "appliesTo": null,
+   "meaning": "Food, detergent residue, white film or spots are left on dishes.",
+   "checks": [
+    "The dishwasher must be on the hot water line, level side to side and front to back, and the drain hose not higher than 72 inches.",
+    "Water should reach the dishwasher at 120 °F or more; run the kitchen hot water first and avoid other hot water use at the same time.",
+    "Water pressure should be 20 to 120 PSI.",
+    "Use a heavier cycle for heavy soil and heat options (Hot Start, Added Heat, Wash Heat Boost).",
+    "Make sure Single Rack / Wash Zones is not selected.",
+    "Use automatic dishwasher detergent (not hand dish soap) in the right amount for your water hardness.",
+    "Clear blocked spray-arm jets with a paper clip or tweezers; clean the fine and ultra-fine filters monthly.",
+    "Load properly and scrape dishes first."
+   ],
+   "steps": [
+    "Correct the items above.",
+    "If washing is still poor, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not cleaning",
+    "dirty dishes",
+    "poor wash",
+    "film",
+    "spots",
+    "residue",
+    "spray arm"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Poor Wash Performance",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17452"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dishwasher-leak-under",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher leaks or floods underneath",
+   "appliesTo": null,
+   "meaning": "Water is coming out from under the dishwasher.",
+   "checks": [
+    "Suds in the tub: wrong or too much detergent, or spilled liquid rinse aid, can push water out. Solid rinse aids and rinse aid used with a water softener can also cause sudsing.",
+    "Water not draining with no suds, or water coming out of the sink air gap, points to a plumbing problem."
+   ],
+   "steps": [
+    "If suds are present, turn the dishwasher off and let the suds die down (can take hours); make sure the water is pumped out. Use only automatic dishwasher detergent and wipe up rinse aid spills.",
+    "Any leak from underneath not caused by plumbing: GE recommends service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water on floor",
+    "flood",
+    "suds",
+    "rinse aid"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Leaks or Floods Underneath",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18910"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dishwasher-beeping-blinking",
+   "brands": [
+    "ge",
+    "cafe",
+    "monogram"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher beeping or lights blinking",
+   "appliesTo": "Electronic-control dishwashers; double-beep setting per Café CDT and Monogram ZDT owner manuals",
+   "meaning": "Beeps or blinking lights are telling you the dishwasher needs attention. Meanings vary by model.",
+   "checks": [
+    "Beeping every 30 seconds or every minute: the door was unlatched or left open during the cycle.",
+    "Start light flashing: the door was opened or the cycle was interrupted. On some models a blinking Start or Start/Reset light means the dishwasher was reset and is shutting off (75 to 90 seconds).",
+    "Two beeps at the end of the cycle is normal on some models."
+   ],
+   "steps": [
+    "Press Start and close the door within 4 seconds to resume. Pressing Start again while running cancels the cycle.",
+    "To turn the end-of-cycle double beep off or on: press the Dry (Dry Options) pad 5 times within 3 seconds; a triple beep confirms.",
+    "Other blinking or beeping (possibly from a power surge): press Start/Reset and wait 2 minutes. If it continues, turn off the breaker for 30 seconds, then restore power.",
+    "If it keeps happening, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "beeping",
+    "beeps",
+    "blinking",
+    "flashing",
+    "start light",
+    "door open"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Dishwasher - Blinking Lights or Beeping Sounds",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17380"
+    },
+    {
+     "title": "GE dishwasher owner manual 49-4000270 (GDT565-665 series)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--sdJa7sbq--/36ad4624ca7e5f44fdf2157a66dd9a951db34305.pdf"
+    },
+    {
+     "title": "Café dishwasher owner manual 49-4000271 (CDT800-875 series)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--3Pm_wwnS--/faa74bee6ff5b7cbe1b829c070b13c6f5b896644.pdf"
+    },
+    {
+     "title": "Monogram built-in dishwasher owner manual 49-4000215 (ZDT925 and similar)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--PTFBnK2w--/d998a434d39b048e64c5bf173fa894cf720f2463.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-refrigerator-not-cooling",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Refrigerator not cooling enough",
+   "appliesTo": null,
+   "meaning": "The refrigerator runs but is not cold enough, or not cold at all.",
+   "checks": [
+    "Check the temperature settings (dial models: one number higher is colder; actual-temperature models: one degree lower).",
+    "New install: allow about 24 hours to cool down.",
+    "Keep some food or closed water containers inside to hold temperature.",
+    "Make sure doors close fully: trays, pizza boxes or ice behind the ice bin can block them. Doors should swing closed from halfway; raise the front with the leveling legs or rollers if not. Check gaskets.",
+    "Move tall items so they do not block air flow.",
+    "Dirty condenser: most 2001 and newer models do not need coil cleaning, but compact and smaller top-freezer models do (see the owner's manual).",
+    "Room should be between 60 °F and 110 °F; keep about 1 inch of clearance on the sides, top and back (varies by model).",
+    "The interior light must go off when the door is nearly closed; a light that stays on adds heat.",
+    "Just serviced? It may still be in diagnostic mode: unplug for 30 seconds."
+   ],
+   "steps": [
+    "Correct the problems above.",
+    "If it still is not cold, call for service and leave the unit plugged in until the technician arrives."
+   ],
+   "parts": [],
+   "safety": [
+    "Unplug the appliance (or turn off its breaker) before any maintenance or cleaning."
+   ],
+   "keywords": [
+    "not cooling",
+    "warm",
+    "not cold",
+    "temperature",
+    "gasket",
+    "condenser"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Refrigerator - Not Cooling Enough",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21185"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-refrigerator-not-running",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Refrigerator does not run or cool",
+   "appliesTo": null,
+   "meaning": "The refrigerator seems dead or is not running at all.",
+   "checks": [
+    "No light inside: check that it is plugged in and the outlet has power.",
+    "Lights on: make sure the controls were not turned off by accident.",
+    "Defrost cycle: compressor and fans stop for up to 30 to 45 minutes, once or twice a day. This is normal.",
+    "After a short power outage the compressor overload cycles until pressures equalize, then cooling restarts on its own; no need to unplug.",
+    "Make sure it is not in Demo mode."
+   ],
+   "steps": [
+    "If service is needed, keep the refrigerator plugged in so the technician can see the problem."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not running",
+    "dead",
+    "not cooling",
+    "no power",
+    "compressor",
+    "defrost"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Refrigerator - Does Not Run or Cool",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21631"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-refrigerator-icemaker-no-ice",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Icemaker not making ice",
+   "appliesTo": null,
+   "meaning": "The icemaker produces no ice.",
+   "checks": [
+    "Recommended settings: fresh food 37 °F, freezer 0 °F. The icemaker must reach 16 °F before it cycles; try setting the freezer a little colder.",
+    "Keep the freezer about 3/4 full for stable temperatures.",
+    "A clogged water filter restricts water; change it every 6 months (more often near new construction).",
+    "Make sure cubes are not jamming the ice mold or ejector rake."
+   ],
+   "steps": [
+    "Adjust temperatures, replace the filter, or clear jammed cubes.",
+    "If it still makes no ice, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Water filter",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The icemaker mold may be hot."
+   ],
+   "keywords": [
+    "no ice",
+    "icemaker",
+    "ice maker",
+    "not making ice",
+    "water filter"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Refrigerator - Icemaker Not Producing Ice",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17403"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-refrigerator-dispenser-no-water",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Water dispenser not working (icemaker works)",
+   "appliesTo": null,
+   "meaning": "The icemaker gets water but the door dispenser gives none.",
+   "checks": [
+    "New install or new filter: hold the dispenser for several minutes to purge air and fill the tank and tubing.",
+    "If the doors were removed during install, make sure the door wiring harness is plugged in (under the upper freezer hinge cover or at the bottom of the freezer door).",
+    "The water tank or tubing (behind the vegetable drawers or on the left side of the fresh food section) may be frozen.",
+    "Clogged filter: remove it and install the bypass plug; if water then flows, replace the filter."
+   ],
+   "steps": [
+    "If frozen: set the temperature warmer (to the recommended setting) and allow 24 to 48 hours to thaw.",
+    "Replace a clogged filter (every 6 months or when the filter light comes on).",
+    "If there is still no water, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Water filter",
+     "number": null
+    },
+    {
+     "name": "Filter bypass plug",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "no water",
+    "dispenser",
+    "water dispenser",
+    "frozen line",
+    "filter"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Refrigerator - Dispenser Not Getting Water",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=17409"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-refrigerator-water-on-floor",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Water on the floor in front of the refrigerator",
+   "appliesTo": null,
+   "meaning": "Water is pooling on the floor in front of the refrigerator.",
+   "checks": [
+    "Ice on the freezer floor or under the crisper drawers points to a clogged defrost drain tube (side-by-side owners may clear it themselves; most other models need service).",
+    "Check whether the refrigerator water valve is leaking or stuck on.",
+    "Check the copper house water line at the valve for a loose or split line (plumber).",
+    "Check the plastic fill line from the valve to the icemaker for a loose or split connection."
+   ],
+   "steps": [
+    "To stop water: turn the icemaker off first, then follow the copper line to the house shut-off (usually under the sink) and turn it clockwise.",
+    "A stuck or leaking water valve needs service."
+   ],
+   "parts": [
+    {
+     "name": "Water valve",
+     "number": null
+    },
+    {
+     "name": "Defrost drain tube",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the appliance (or turn off its breaker) before any maintenance or cleaning."
+   ],
+   "keywords": [
+    "water on floor",
+    "leak",
+    "leaking",
+    "puddle",
+    "drain tube",
+    "water line"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Refrigerator - Water on Floor",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19366"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-freezer-ice-on-wall",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Ice building up on the freezer wall",
+   "appliesTo": "Frost-free refrigerators and freezers",
+   "meaning": "Ice should not build up on the wall of a frost-free freezer.",
+   "checks": [
+    "Common causes: high humidity, frequent door openings, warm food, packages against the back wall, or packages holding the door open. After fixing these, frost should go away in a few days.",
+    "Door gaskets not sealing, torn or split.",
+    "Freezer fan not running."
+   ],
+   "steps": [
+    "Clean or replace gaskets as needed.",
+    "If the fan is not running or the frost continues, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Door gasket",
+     "number": null
+    },
+    {
+     "name": "Freezer fan",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the appliance (or turn off its breaker) before any maintenance or cleaning."
+   ],
+   "keywords": [
+    "ice buildup",
+    "frost",
+    "ice on wall",
+    "gasket",
+    "fan"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Refrigerator & Freezer - Ice on Freezer Wall",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16894"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-oven-no-heat",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Electric oven does not heat (surface burners work)",
+   "appliesTo": "Electric ranges",
+   "meaning": "The cooktop works but the oven does not get hot.",
+   "checks": [
+    "Is the oven set correctly to Bake or Broil?",
+    "Mechanical self-clean latch: is it unlocked?",
+    "If the knobs were removed for cleaning, are they back in the right places?",
+    "With power off at the breaker and the range unplugged, look at the bake (lower) element for cracks or breaks."
+   ],
+   "steps": [
+    "Replace a cracked or broken bake element.",
+    "If the oven still does not heat, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Bake element",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off the breaker or remove the fuse and unplug the range before inspecting the element."
+   ],
+   "keywords": [
+    "oven not heating",
+    "no heat",
+    "bake element",
+    "oven cold"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Electric Range - Oven Doesn't Heat But Burners Do Heat",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=16242"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-burners-no-heat",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Electric surface burners not heating",
+   "appliesTo": "Electric ranges",
+   "meaning": "One or all cooktop burners on an electric range do not heat.",
+   "checks": [
+    "Burners dead but clock works: the power cord may be wired wrong; contact the installer.",
+    "Check the breaker or fuse, and that the plug is snug in the outlet (behind the storage drawer on most ranges).",
+    "Coil models: move the dead burner to another receptacle of the same size. If it still does not heat, the element needs replacing."
+   ],
+   "steps": [
+    "Replace a failed coil element.",
+    "If none of the burners work but the oven bakes and broils, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Coil surface element",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the range before any maintenance or cleaning."
+   ],
+   "keywords": [
+    "burner not heating",
+    "surface unit",
+    "cooktop",
+    "coil",
+    "element"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Electric Range - Surface Burners Not Heating or Working",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19175"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-gas-burner-no-click",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Gas burners not clicking or lighting",
+   "appliesTo": "Gas ranges and cooktops",
+   "meaning": "A gas surface burner does not click or try to ignite.",
+   "checks": [
+    "Is the right knob being used for that burner?",
+    "Turn the knob to Lite first; only after a flame shows turn it to the cooking setting.",
+    "Is the correct size burner cap on that burner?",
+    "Does the range or cooktop have power (outlet, breaker or fuse)?",
+    "Gas ranges: if the oven works but no surface burners do, service is needed."
+   ],
+   "steps": [
+    "If the igniters still do not click, call for service."
+   ],
+   "parts": [],
+   "safety": [
+    "Unplug the appliance before any maintenance or cleaning."
+   ],
+   "keywords": [
+    "no click",
+    "will not light",
+    "igniter",
+    "gas burner",
+    "burner cap"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Gas Range & Cooktop - Surface Burners Not Clicking, Not Trying to Ignite",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19170"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-temp-wrong",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Oven temperature seems wrong",
+   "appliesTo": null,
+   "meaning": "Food cooks too fast or too slow, or the oven seems too hot or too cold.",
+   "checks": [
+    "Normal: elements cycle, so temperature swings about 30 degrees above and below the setting.",
+    "Preheat fully. Convection Conversion lowers the set temperature by 25 degrees automatically.",
+    "Use the biscuit test rather than an oven thermometer to check accuracy.",
+    "Lower the temperature 25 degrees for dark pans; leave 1 to 2 inches between pans and walls; never cover a whole rack with foil.",
+    "Racks in backwards or a torn gasket can let heat escape (a torn gasket should be replaced by a technician).",
+    "Electric ovens: the bake element should glow red; with power off, look for cracks or breaks."
+   ],
+   "steps": [
+    "If needed, adjust the oven thermostat yourself using the owner's manual instructions.",
+    "Replace a broken bake element.",
+    "If the problem continues, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Bake element",
+     "number": null
+    },
+    {
+     "name": "Oven door gasket",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "temperature",
+    "too hot",
+    "too cold",
+    "calibrate",
+    "baking",
+    "thermostat"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Range & Wall Oven - Oven Temperature Is Not Correct",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=19172"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-microwave-no-heat",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Microwave runs but does not heat",
+   "appliesTo": null,
+   "meaning": "The microwave runs but food does not get hot.",
+   "checks": [
+    "Make sure the Timer function was not used by mistake.",
+    "Open the door and close it firmly so the safety switches engage."
+   ],
+   "steps": [
+    "If it still will not heat, call for service. GE gives no do-it-yourself microwave repair advice."
+   ],
+   "parts": [],
+   "safety": [
+    "A high-voltage capacitor inside can hold a dangerous charge even when unplugged. Do not open the cabinet."
+   ],
+   "keywords": [
+    "no heat",
+    "not heating",
+    "runs but no heat",
+    "cold food"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave - Runs But Does Not Heat",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=110"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-microwave-panel-not-working",
+   "brands": [
+    "ge"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Microwave touch pad not responding",
+   "appliesTo": null,
+   "meaning": "The control panel does not respond, or the microwave is dead.",
+   "checks": [
+    "It must be plugged into a grounded 3-prong outlet.",
+    "Make sure the clock is set.",
+    "A sequence (like Delay Start) may have been entered but not started.",
+    "No display and nothing works: check for a blown fuse or tripped breaker."
+   ],
+   "steps": [
+    "Unplug the microwave or turn off its breaker for 30 seconds, then restore power and program it again.",
+    "If it still does not work, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "touch pad",
+    "keypad",
+    "buttons",
+    "not responding",
+    "dead",
+    "control panel"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave - Touch Control Panel Not Operating Correctly",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=15896"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-microwave-display-blank",
+   "brands": [
+    "ge",
+    "cafe"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Microwave display blank",
+   "appliesTo": "Over-the-range microwaves",
+   "meaning": "The display is dark on an over-the-range microwave.",
+   "checks": [
+    "The display may be turned off (Display On/Off pad or a Settings menu on some models).",
+    "Power Saver: the clock goes off one minute after use.",
+    "Over-the-range Café microwaves and all Advantium ovens made after June 2016 do not show the time all the time.",
+    "Make sure the outlet and breaker have power."
+   ],
+   "steps": [
+    "If other functions also do not work, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "display blank",
+    "no display",
+    "clock off",
+    "dark display"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances support: Microwave - Display Goes Blank, Turns Off",
+     "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=18079"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

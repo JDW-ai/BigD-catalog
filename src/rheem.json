@@ -1,0 +1,3713 @@
+{
+ "group": "rheem",
+ "brands": [
+  {
+   "id": "rheem",
+   "name": "Rheem",
+   "family": "rheem",
+   "aliases": [
+    "Rheem Manufacturing",
+    "Rheem Air"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "rheem.com",
+    "myrheem.com"
+   ],
+   "manualsUrl": "https://www.rheem.com/professionals/residential-heating-and-cooling/product-documentation/",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  },
+  {
+   "id": "ruud",
+   "name": "Ruud",
+   "family": "rheem",
+   "aliases": [
+    "Ruud Heating & Cooling"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "ruud.com",
+    "rheem.com",
+    "myrheem.com"
+   ],
+   "manualsUrl": null,
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "rheem-furnace-801t-10",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "10",
+   "altCodes": [],
+   "title": "One-hour lockout",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "The control has entered a one-hour soft lockout and will not start a heat cycle. The display alternates 10 with the code of the fault that caused it. It resets on its own after one hour.",
+   "checks": [
+    "Read the code shown alternately with 10: 11 = no flame after 4 ignition tries, 13 = flame lost 5 times in one heat call, 14 = unexpected flame, 61 = blower not running (main limit open over 150 s).",
+    "Lockout also happens when voltage is found on the gas valve circuit and goes away when the inducer shuts off."
+   ],
+   "steps": [
+    "Fix the cause shown by the second code.",
+    "All lockouts clear at once if the cause is fixed and power is cycled off and on; a soft lockout can also be cleared by turning the heat call off for more than 2 but less than 20 seconds."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "lockout",
+    "one hour",
+    "soft lockout",
+    "no heat",
+    "10"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-801t-11",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "11",
+   "altCodes": [],
+   "title": "Failed ignition",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "No flame was sensed during an ignition trial. The control tries up to 4 times (30 s pre-purge, then up to 8 s looking for flame); after 4 failures it enters a one-hour lockout and shows 10 and 11 alternately.",
+   "checks": [
+    "Is the spark igniter sparking? Check that it is connected, check its wires, look for cracks or fractures, and check its placement.",
+    "Is the gas valve energized? Verify gas valve inlet and outlet gas pressure.",
+    "Make sure gas is turned on to the furnace."
+   ],
+   "steps": [
+    "Correct the ignition or gas supply problem.",
+    "If the problem stays, check the furnace control (IFC); most failures are not the IFC, so check everything else including the ground first.",
+    "All lockouts clear at once if the cause is fixed and power is cycled off and on; a soft lockout can also be cleared by turning the heat call off for more than 2 but less than 20 seconds."
+   ],
+   "parts": [
+    {
+     "name": "Spark igniter",
+     "number": null
+    },
+    {
+     "name": "Gas valve",
+     "number": null
+    },
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "ignition",
+    "no flame",
+    "won't light",
+    "spark",
+    "igniter",
+    "11"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-801t-12",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "12",
+   "altCodes": [],
+   "title": "Low flame sense",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "The control is sensing only a weak flame signal. The amber flame LED blinks 1 to 4 times per second when the flame signal is weak.",
+   "checks": [
+    "Check the flame sensor for dirt; a dirty flame sensor can prevent flame sensing.",
+    "Check for a grounded flame sensor or sensor lead, and that the sensor is wired correctly.",
+    "Make sure the furnace has a solid, hard-wired equipment ground back to the electrical panel.",
+    "Check polarity: L1 to neutral about 115 V, L1 to cabinet ground about 115 V, neutral to ground 0 V.",
+    "Check manifold gas pressure; incorrect pressure can cause poor flame sensing."
+   ],
+   "steps": [
+    "Clean or replace the flame sensor and correct grounding, polarity or gas pressure problems as found."
+   ],
+   "parts": [
+    {
+     "name": "Flame sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "flame sense",
+    "weak flame",
+    "flame sensor",
+    "dirty sensor",
+    "12"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    },
+    {
+     "title": "Rheem Product Technical Support - Gas furnace technical FAQ",
+     "url": "https://my.rheem.com/pts/FAQ/FAQ_Gas_Furnace.asp"
+    },
+    {
+     "title": "Rheem Product Technical Support tech tip FI0096 - Does not sense flame",
+     "url": "https://my.rheem.com/pts/TechTips/FI0096.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-801t-13",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "13",
+   "altCodes": [],
+   "title": "Flame lost",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "The flame went out during a heat call. If flame is lost five times in a row, the control enters a one-hour lockout and shows 10 and 13 alternately.",
+   "checks": [
+    "Check whether the limit circuit is opening during the cycle (airflow restrictions such as a dirty filter, closed dampers or registers).",
+    "Check flame sensing: flame LED should be steady on while burners are lit; blinking or off means low or no flame sense (clean/check sensor, ground and wiring).",
+    "Verify gas valve inlet and outlet gas pressure."
+   ],
+   "steps": [
+    "Correct the cause, then reset as described for lockouts."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "flame lost",
+    "burner goes out",
+    "shuts off",
+    "13"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-801t-14",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "14",
+   "altCodes": [],
+   "title": "Unexpected flame",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "The control sensed flame when there should be none. It enters a one-hour lockout (shows 14 and 10 alternately); the one-hour period starts after the flame is no longer sensed. The amber flame LED flashes rapidly for unexpected flame.",
+   "checks": [
+    "Check whether the gas valve shuts off immediately when the heat call ends.",
+    "If voltage is present at the gas valve with no heat call, check the furnace control (a welded relay that does not clear causes hard lockout code 93)."
+   ],
+   "steps": [
+    "Have a qualified technician find and correct the cause before returning the furnace to service."
+   ],
+   "parts": [
+    {
+     "name": "Gas valve",
+     "number": null
+    },
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "unexpected flame",
+    "flame with no call",
+    "gas valve stuck",
+    "14"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-801t-20",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "20",
+   "altCodes": [],
+   "title": "Twinning fault",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "Twinning (two furnaces on one thermostat) was detected and then lost during the same power cycle.",
+   "checks": [
+    "Only twin furnaces that have identical control boards.",
+    "The 24 VAC supply to both control boards must be in phase.",
+    "C, W and TWIN terminals must be connected to their counterparts on each control."
+   ],
+   "steps": [
+    "Correct the twinning wiring or phasing, then cycle power."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "twin",
+    "twinning",
+    "two furnaces",
+    "20"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-801t-22",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "22",
+   "altCodes": [],
+   "title": "Main limit or heat-assist limit (HALC) open",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "The main limit or heat assist limit control is open, usually because the furnace is overheating. If the main limit stays open more than 150 seconds during a heat call, the display alternates 61 and 22 until the limit closes.",
+   "checks": [
+    "Check airflow: dirty filter, blocked supply or return ducts, closed dampers or registers, poor duct design.",
+    "Check the blower speed selection and that the blower runs.",
+    "Check for over-firing: temperature rise above the stated range, gas pressure, orifice size.",
+    "Check wires and connections between the control and all limits.",
+    "An incorrect evaporator coil or obstructed airflow over the limit can also trip it."
+   ],
+   "steps": [
+    "Correct the airflow or over-firing problem; the limit resets when the furnace cools."
+   ],
+   "parts": [
+    {
+     "name": "Air filter",
+     "number": null
+    },
+    {
+     "name": "Main limit switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "limit",
+    "overheat",
+    "high limit",
+    "airflow",
+    "dirty filter",
+    "22"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    },
+    {
+     "title": "Rheem Product Technical Support tech tip FI0069 - Main limit tripping",
+     "url": "https://my.rheem.com/pts/TechTips/FI0069.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-801t-26",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "26",
+   "altCodes": [],
+   "title": "Line and neutral reversed",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "The control has detected that the 115 V line and neutral wires are reversed (wrong polarity). Polarity problems can also stop the control from sensing flame.",
+   "checks": [
+    "With a meter: L1 to neutral should read about 115 V, L1 to cabinet ground about 115 V, neutral to ground 0 V.",
+    "Make sure the furnace has a hard-wired equipment ground back to the panel."
+   ],
+   "steps": [
+    "Turn off power and correct the supply wiring so line and neutral are on the proper terminals (see the manual's section on reversing the electrical connection)."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "polarity",
+    "reversed",
+    "line neutral",
+    "wiring",
+    "26"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    },
+    {
+     "title": "Rheem Product Technical Support - Gas furnace technical FAQ",
+     "url": "https://my.rheem.com/pts/FAQ/FAQ_Gas_Furnace.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-801t-33",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "33",
+   "altCodes": [],
+   "title": "Manual reset limit (rollout) open",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "The manual reset limit control (flame rollout switch) is open. It must be reset by hand after the cause is fixed.",
+   "checks": [
+    "Look for flame rollout in the burner area caused by a blocked flue or heat exchanger.",
+    "Check for lack of combustion air.",
+    "Check for a blocked or damaged heat exchanger or vent."
+   ],
+   "steps": [
+    "Have the cause found and fixed, then reset the rollout switch."
+   ],
+   "parts": [
+    {
+     "name": "Rollout switch (manual reset limit)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "Holes in the vent pipe or heat exchanger can let carbon monoxide into the home; they must be replaced if they leak."
+   ],
+   "keywords": [
+    "rollout",
+    "roll out",
+    "manual reset",
+    "flame rollout",
+    "33"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    },
+    {
+     "title": "Rheem Product Technical Support - Gas furnace technical FAQ",
+     "url": "https://my.rheem.com/pts/FAQ/FAQ_Gas_Furnace.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-801t-55",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "55",
+   "altCodes": [],
+   "title": "Pressure switch stuck closed",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "The pressure switch is closed when it should be open (before the inducer starts). The furnace will not begin the ignition sequence until the switch opens.",
+   "checks": [
+    "Check whether the pressure switch contacts are welded or stuck closed.",
+    "Check the pressure switch wiring."
+   ],
+   "steps": [
+    "Replace the pressure switch if its contacts stay closed with the inducer off."
+   ],
+   "parts": [
+    {
+     "name": "Pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "pressure switch",
+    "stuck closed",
+    "inducer",
+    "55"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    },
+    {
+     "title": "Rheem Product Technical Support - Gas furnace technical FAQ",
+     "url": "https://my.rheem.com/pts/FAQ/FAQ_Gas_Furnace.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-801t-57",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "57",
+   "altCodes": [],
+   "title": "Pressure switch stuck open",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "The pressure switch did not close when the inducer was running. If it fails to close after 60 seconds of inducer operation at the start of a heat cycle, the control enters a five-minute lockout that resets itself.",
+   "checks": [
+    "Check for a blocked or undersized vent.",
+    "Check the pressure switch tubing for water, cracks or blockage.",
+    "Make sure the inducer runs at full speed; check line voltage to the inducer, its capacitor and bearings.",
+    "Check for a blocked heat exchanger.",
+    "Check the pressure switch itself."
+   ],
+   "steps": [
+    "Correct the venting, tubing or inducer problem; replace the pressure switch if faulty."
+   ],
+   "parts": [
+    {
+     "name": "Pressure switch",
+     "number": null
+    },
+    {
+     "name": "Inducer motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "pressure switch",
+    "stuck open",
+    "inducer",
+    "vent",
+    "blocked vent",
+    "57"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    },
+    {
+     "title": "Rheem Product Technical Support tech tip FI0094 - Pressure switch not closing",
+     "url": "https://my.rheem.com/pts/TechTips/FI0094.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-801t-61",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "61",
+   "altCodes": [],
+   "title": "Blower fault - blower unable to run",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "The control declared the blower dead because the main limit stayed open more than 150 seconds. It enters a one-hour lockout (61 and 10 alternate); after four of these in one heat call it goes into hard lockout, which can be reset by cycling the heat call.",
+   "checks": [
+    "Check line voltage between HEAT and NEUTRAL on the furnace control.",
+    "Check wires, connections and continuity between the control and the blower motor.",
+    "Check the blower motor capacitor and the blower motor."
+   ],
+   "steps": [
+    "Repair the blower circuit or motor, then cycle the heat call or power to reset."
+   ],
+   "parts": [
+    {
+     "name": "Indoor blower motor",
+     "number": null
+    },
+    {
+     "name": "Blower capacitor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "blower",
+    "fan not running",
+    "dead blower",
+    "61"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-801t-93",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "93",
+   "altCodes": [],
+   "title": "Internal control fault",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "Hard lockout. Either the control found an internal fault, or it detected voltage on the gas valve contacts (welded relay) that did not clear. This lockout cannot be reset by cycling the heat call.",
+   "checks": [
+    "Most failures are not the furnace control; double-check all other causes, including the ground connection, before replacing it."
+   ],
+   "steps": [
+    "Cycle power to the furnace.",
+    "If the code returns, replace the integrated furnace control."
+   ],
+   "parts": [
+    {
+     "name": "Integrated furnace control (IFC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "internal fault",
+    "control board",
+    "welded relay",
+    "93"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-801t-flame-led-slow",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "Flame LED slow blink",
+   "altCodes": [
+    "amber led slow blink",
+    "flame light blinking"
+   ],
+   "title": "Marginal flame sense (amber LED)",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "The amber flame LED blinks 1 to 4 times per second when only a weak flame is sensed. Steady on = normal flame; off = no flame.",
+   "checks": [
+    "Check the flame sensor, ground connection, wiring and gas pressure (see code 12)."
+   ],
+   "steps": [
+    "Clean or replace the flame sensor and correct grounding or gas pressure problems."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "flame led",
+    "amber light",
+    "blinking",
+    "weak flame"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-801t-flame-led-rapid",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "Flame LED rapid flash",
+   "altCodes": [
+    "amber led rapid flash",
+    "flame light flashing fast"
+   ],
+   "title": "Unexpected flame (amber LED)",
+   "appliesTo": "(-)801T and (-)(-)80MSX upflow/horizontal single-stage 80% gas furnaces with the 7-segment display integrated furnace control (UT Electronic Controls 1194-200; manual 92-24161-144-05). The leading dash is the brand letter (Rheem or Ruud).",
+   "meaning": "The amber flame LED flashes rapidly when flame is sensed but not expected.",
+   "checks": [
+    "Check that the gas valve closes when the heat call ends (see code 14)."
+   ],
+   "steps": [
+    "Have a qualified technician correct the cause before further operation."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "flame led",
+    "amber light",
+    "rapid flash",
+    "unexpected flame"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)801T upflow/horizontal single-stage gas furnace installation instructions 92-24161-144-05",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/Gas_Furnace/IO/92-24161-144-05_801T_Upflow.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-blink-1",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "1",
+   "altCodes": [
+    "1 blink",
+    "1 flash"
+   ],
+   "title": "Soft lockout (1 hour)",
+   "appliesTo": "Older Rheem standard single-stage gas furnaces whose control board shows a blinking status LED (Rheem PTS tech tip TP0002). Rheem says this table does NOT apply to modulating, LXE or two-stage furnaces.",
+   "meaning": "Soft lockout for one hour: no flame was sensed after four ignition tries, or flame failed four times in one call for heat.",
+   "checks": [
+    "Check flame sensing: polarity and phasing, a good equipment ground, manifold gas pressure, and a clean flame sensor.",
+    "On upflow 90+ furnaces, a blocked condensate drain opens the drain switch (wired in series with the gas valve); four such openings in one call cause this lockout. Inspect and clean the drain and trap."
+   ],
+   "steps": [
+    "Reset by turning off the 115 V power or turning the thermostat off for 5 to 10 seconds."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "soft lockout",
+    "1 blink",
+    "no flame",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Rheem Product Technical Support tech tip TP0002 - Standard furnace diagnostic flash codes",
+     "url": "https://my.rheem.com/pts/TechTips/TP0002.asp"
+    },
+    {
+     "title": "Rheem Product Technical Support - Gas furnace technical FAQ",
+     "url": "https://my.rheem.com/pts/FAQ/FAQ_Gas_Furnace.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-blink-2",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "2",
+   "altCodes": [
+    "2 blinks",
+    "2 flashes"
+   ],
+   "title": "Pressure switch stays open",
+   "appliesTo": "Older Rheem standard single-stage gas furnaces whose control board shows a blinking status LED (Rheem PTS tech tip TP0002). Rheem says this table does NOT apply to modulating, LXE or two-stage furnaces.",
+   "meaning": "The pressure switch circuit is open (switch did not close).",
+   "checks": [
+    "With a manometer (Magnehelic gauge), verify the inducer pulls at least 0.1 in. w.c. beyond the switch closing setting.",
+    "Check for a blocked pressure switch tube port on the inducer housing.",
+    "Check for a blocked or restricted vent pipe."
+   ],
+   "steps": [
+    "Correct the venting or inducer problem; replace the switch if it does not close with proper pressure."
+   ],
+   "parts": [
+    {
+     "name": "Pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "pressure switch",
+    "2 blinks",
+    "open",
+    "vent"
+   ],
+   "sources": [
+    {
+     "title": "Rheem Product Technical Support tech tip TP0002 - Standard furnace diagnostic flash codes",
+     "url": "https://my.rheem.com/pts/TechTips/TP0002.asp"
+    },
+    {
+     "title": "Rheem Product Technical Support - Gas furnace technical FAQ",
+     "url": "https://my.rheem.com/pts/FAQ/FAQ_Gas_Furnace.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-blink-3",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "3",
+   "altCodes": [
+    "3 blinks",
+    "3 flashes"
+   ],
+   "title": "Limit switch open",
+   "appliesTo": "Older Rheem standard single-stage gas furnaces whose control board shows a blinking status LED (Rheem PTS tech tip TP0002). Rheem says this table does NOT apply to modulating, LXE or two-stage furnaces.",
+   "meaning": "The limit control circuit is open.",
+   "checks": [
+    "The main limit may be open from low airflow or an over-fired heat exchanger.",
+    "The manual reset rollout switch above the burners may be tripped.",
+    "Check for excessive manifold gas pressure.",
+    "Check for a blocked flue or heat exchanger."
+   ],
+   "steps": [
+    "Correct the cause; reset the rollout switch by hand only after the cause is fixed."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician.",
+    "Holes in the vent pipe or heat exchanger can let carbon monoxide into the home; they must be replaced if they leak."
+   ],
+   "keywords": [
+    "limit",
+    "rollout",
+    "3 blinks",
+    "overheat"
+   ],
+   "sources": [
+    {
+     "title": "Rheem Product Technical Support tech tip TP0002 - Standard furnace diagnostic flash codes",
+     "url": "https://my.rheem.com/pts/TechTips/TP0002.asp"
+    },
+    {
+     "title": "Rheem Product Technical Support - Gas furnace technical FAQ",
+     "url": "https://my.rheem.com/pts/FAQ/FAQ_Gas_Furnace.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-blink-4",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "4",
+   "altCodes": [
+    "4 blinks",
+    "4 flashes"
+   ],
+   "title": "Pressure switch stays closed",
+   "appliesTo": "Older Rheem standard single-stage gas furnaces whose control board shows a blinking status LED (Rheem PTS tech tip TP0002). Rheem says this table does NOT apply to modulating, LXE or two-stage furnaces.",
+   "meaning": "The pressure switch contacts stay closed during the off cycle (welded or stuck). The furnace will not start the ignition sequence if the switch did not open after the last call for heat.",
+   "checks": [
+    "Check the pressure switch for welded or stuck contacts."
+   ],
+   "steps": [
+    "Replace the pressure switch if it stays closed with the inducer off."
+   ],
+   "parts": [
+    {
+     "name": "Pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "pressure switch",
+    "stuck closed",
+    "4 blinks"
+   ],
+   "sources": [
+    {
+     "title": "Rheem Product Technical Support tech tip TP0002 - Standard furnace diagnostic flash codes",
+     "url": "https://my.rheem.com/pts/TechTips/TP0002.asp"
+    },
+    {
+     "title": "Rheem Product Technical Support - Gas furnace technical FAQ",
+     "url": "https://my.rheem.com/pts/FAQ/FAQ_Gas_Furnace.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-blink-5",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "5",
+   "altCodes": [
+    "5 blinks",
+    "5 flashes"
+   ],
+   "title": "Twinning circuit fault",
+   "appliesTo": "Older Rheem standard single-stage gas furnaces whose control board shows a blinking status LED (Rheem PTS tech tip TP0002). Rheem says this table does NOT apply to modulating, LXE or two-stage furnaces.",
+   "meaning": "Twinning circuit failure. Only applies to boards with the twinning feature. Rheem notes this code can sometimes appear when an electronic thermostat is used.",
+   "checks": [
+    "Make sure no thermostat wire is connected to the TWIN terminal of the furnace control.",
+    "Check the control board switch setting for the application.",
+    "If two furnaces are twinned, both must have the same control board.",
+    "Test for a thermostat or wiring cause: remove the thermostat wires and jumper R to W; see if the code goes away."
+   ],
+   "steps": [
+    "Correct the wiring, switch setting or thermostat issue."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "twinning",
+    "5 blinks",
+    "thermostat"
+   ],
+   "sources": [
+    {
+     "title": "Rheem Product Technical Support tech tip TP0002 - Standard furnace diagnostic flash codes",
+     "url": "https://my.rheem.com/pts/TechTips/TP0002.asp"
+    },
+    {
+     "title": "Rheem Product Technical Support - Gas furnace technical FAQ",
+     "url": "https://my.rheem.com/pts/FAQ/FAQ_Gas_Furnace.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-dfc-off-off",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "LED1 OFF / LED2 OFF",
+   "altCodes": [
+    "both leds off"
+   ],
+   "title": "Defrost control has no power",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "Both diagnostic LEDs on the defrost control are off: the control has no power.",
+   "checks": [
+    "Check for 24 V at the defrost control from the indoor unit.",
+    "Check for blown fuses or a tripped breaker.",
+    "Check for a defective transformer."
+   ],
+   "steps": [
+    "Restore power; replace fuses or reset the breaker; replace the transformer if defective."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "no power",
+    "leds off",
+    "defrost board",
+    "unit will not run"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-dfc-on-on",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "LED1 ON / LED2 ON",
+   "altCodes": [
+    "both leds on"
+   ],
+   "title": "Coil sensor failure",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "Both LEDs on steady: the defrost (coil) sensor has failed.",
+   "checks": [
+    "Check the sensor resistance against the manual's table: about 10,000 ohms at 77 F, 32,650 at 32 F, 19,903 at 50 F, 12,493 at 68 F, 8,056 at 86 F, 5,324 at 104 F.",
+    "Check that the sensor is connected and clamped in the correct location on the coil."
+   ],
+   "steps": [
+    "Replace the coil sensor if its resistance is out of range."
+   ],
+   "parts": [
+    {
+     "name": "Defrost coil sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "coil sensor",
+    "defrost sensor",
+    "sensor failure"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-dfc-off-on",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "LED1 OFF / LED2 ON",
+   "altCodes": [],
+   "title": "Ambient sensor failure",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "LED 1 off and LED 2 on steady: the outdoor ambient sensor has failed.",
+   "checks": [
+    "Check the sensor resistance against the manual's table: about 10,000 ohms at 77 F, 32,650 at 32 F, 19,903 at 50 F, 12,493 at 68 F, 8,056 at 86 F, 5,324 at 104 F."
+   ],
+   "steps": [
+    "Replace the ambient sensor if its resistance is out of range."
+   ],
+   "parts": [
+    {
+     "name": "Ambient sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "ambient sensor",
+    "outdoor sensor",
+    "sensor failure"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-dfc-flash-flash",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "LED1 FLASH / LED2 FLASH",
+   "altCodes": [
+    "both leds flashing"
+   ],
+   "title": "Normal operation",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "Both LEDs flashing together means the defrost control is operating normally.",
+   "checks": [],
+   "steps": [
+    "No repair needed for this display."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "normal",
+    "flashing"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-dfc-off-flash",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "LED1 OFF / LED2 FLASH",
+   "altCodes": [],
+   "title": "Low pressure lockout",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The control has locked out the compressor and outdoor fan after repeated low-pressure control trips. The low-pressure control opens at about 15 psig and closes at about 40 psig. In heating, 3 trips within 120 minutes of operation during one call cause lockout; if this happens below 5 F outdoors, the control leaves lockout by itself when the outdoor temperature rises 5 F.",
+   "checks": [
+    "Check system charge; the manual lists low charge as a cause of short cycling and high superheat.",
+    "Check indoor airflow: dirty filter, dirty coil, restricted or undersized duct, blower speed (the manual lists low indoor airflow for low suction pressure with an iced indoor coil)."
+   ],
+   "steps": [
+    "Fix the cause, then exit lockout by removing 24 V from the defrost control (turn off power to the indoor unit) or by shorting the two defrost control test pins together."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "low pressure",
+    "lockout",
+    "lpc",
+    "low charge"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-dfc-flash-off",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "LED1 FLASH / LED2 OFF",
+   "altCodes": [],
+   "title": "High pressure lockout",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The high-pressure control opened 3 times during one call for heating or cooling, so the control locked out the compressor and outdoor fan. The high-pressure control opens at about 610 psig and closes at about 420 psig.",
+   "checks": [
+    "Cooling: check for a dirty outdoor coil, an outdoor fan not running, refrigerant overcharge, or air/noncondensables in the system."
+   ],
+   "steps": [
+    "Fix the cause, then exit lockout by removing 24 V from the defrost control or shorting the two test pins together."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "high pressure",
+    "lockout",
+    "hpc",
+    "head pressure"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-dfc-on-flash",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "LED1 ON / LED2 FLASH",
+   "altCodes": [],
+   "title": "Low pressure control open",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The low-pressure control is open right now (opens at about 15 psig, closes at about 40 psig). The compressor and fan stop and restart when the control resets.",
+   "checks": [
+    "Check system charge and indoor airflow (dirty filter or coil, restricted duct, blower speed)."
+   ],
+   "steps": [
+    "Correct the cause; repeated trips lead to low pressure lockout."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "low pressure",
+    "lpc open"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-dfc-flash-on",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "LED1 FLASH / LED2 ON",
+   "altCodes": [],
+   "title": "High pressure control open",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The high-pressure control is open right now (opens at about 610 psig, closes at about 420 psig). The compressor and fan stop and restart when the pressure drops and the control resets.",
+   "checks": [
+    "Check for a dirty outdoor coil, outdoor fan not running (cooling), refrigerant overcharge, or noncondensables."
+   ],
+   "steps": [
+    "Correct the cause; 3 openings in one call lead to high pressure lockout."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "high pressure",
+    "hpc open"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-dfc-alternate",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "LEDs alternate flashing",
+   "altCodes": [
+    "alternate flashing"
+   ],
+   "title": "5-minute time delay",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A single-stage heat pumps with the Enhanced Feature Defrost Control (two diagnostic LEDs), manual 92-105074-04-06 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The two LEDs flashing alternately means the control's 5-minute time delay is active.",
+   "checks": [],
+   "steps": [
+    "Wait for the delay to end; no repair needed."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "delay",
+    "time delay",
+    "waiting",
+    "alternate"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-d1",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "d1",
+   "altCodes": [],
+   "title": "No model data",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The control has no model data from the memory card.",
+   "checks": [],
+   "steps": [
+    "Replace the memory card with one that has the correct system information."
+   ],
+   "parts": [
+    {
+     "name": "Memory card (model data card)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "memory card",
+    "model data",
+    "d1"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-l8",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "L8",
+   "altCodes": [],
+   "title": "Compressor model unknown (inverter identity fault A900-O)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The inverter cannot identify the compressor model (inverter fault A900-O).",
+   "checks": [
+    "Check that the model data card is properly connected."
+   ],
+   "steps": [
+    "Cycle power: remove power until all lights on the inverter go out, then restore power to the inverter and then to the ICC.",
+    "Replace the model data card if the fault stays."
+   ],
+   "parts": [
+    {
+     "name": "Model data card",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "inverter",
+    "compressor model",
+    "a900",
+    "l8"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-09",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "09",
+   "altCodes": [
+    "9"
+   ],
+   "title": "Low secondary voltage",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The 24 V control voltage at R and C is below 18 VAC.",
+   "checks": [
+    "Check whether the control transformer is overloaded.",
+    "Check for low line voltage."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "low voltage",
+    "24v",
+    "transformer",
+    "secondary",
+    "09"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-l15",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "L15",
+   "altCodes": [],
+   "title": "Inverter fault (T901, A903-A905, A908-A910, T911, T914, T917, T918, T922)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The inverter drive reported one of the listed faults.",
+   "checks": [
+    "Verify the high-voltage connections at the terminal block, filter and inverter are tight.",
+    "Verify the communication cable between the inverter and the ICC is fully connected.",
+    "Check that the U/V/W output wires are correct.",
+    "Verify there is no short in the filter or choke.",
+    "Verify input voltage is between 187 and 252 VAC.",
+    "Check outdoor airflow and that the outdoor fan runs.",
+    "Check the inverter heat sink for debris."
+   ],
+   "steps": [
+    "Replace the model data card.",
+    "If none of the above fixes it, replace the drive."
+   ],
+   "parts": [
+    {
+     "name": "Inverter drive",
+     "number": null
+    },
+    {
+     "name": "Model data card",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "inverter",
+    "drive fault",
+    "l15"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-l16",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "L16",
+   "altCodes": [],
+   "title": "Inverter fault (A912, A913, A919-A921, A929)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The inverter drive reported one of the listed faults.",
+   "checks": [
+    "Check that the U/V/W output wires are correct.",
+    "Check refrigerant charge level; reduce charge if high.",
+    "Check continuity of the discharge line thermistor and its connection at the drive."
+   ],
+   "steps": [
+    "Power-cycle the system; make sure all inverter lights are out before restoring power.",
+    "Replace the discharge thermistor if the problem persists.",
+    "If none of the above fixes it, replace the drive."
+   ],
+   "parts": [
+    {
+     "name": "Inverter drive",
+     "number": null
+    },
+    {
+     "name": "Discharge line thermistor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "inverter",
+    "drive fault",
+    "l16"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-l17",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "L17",
+   "altCodes": [],
+   "title": "Discharge line temperature fault (T916)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The inverter reports a discharge line temperature fault.",
+   "checks": [
+    "If outdoor temperature is above 125 F, let the unit cool and condensing pressure drop before restarting.",
+    "If outdoor temperature is below 0 F, let the unit warm and evaporating pressure rise before restarting.",
+    "Check refrigerant charge level; reduce charge if high.",
+    "Check the discharge thermistor (10k type) against the 10k thermistor chart."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Discharge line thermistor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "discharge temperature",
+    "thermistor",
+    "overheat",
+    "l17"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-l18",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "L18",
+   "altCodes": [],
+   "title": "Inverter communication failure (T915)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The ICC and the inverter are not communicating.",
+   "checks": [
+    "Verify the communication cable between inverter and ICC is fully connected.",
+    "Verify the cable shield is connected at the connector.",
+    "Verify the crimp terminals in the cable are fully inserted and making good contact."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "communication",
+    "inverter",
+    "cable",
+    "l18"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-21",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "21",
+   "altCodes": [],
+   "title": "Low pressure control open",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The ICC sees the low-pressure control (LPC) open.",
+   "checks": [
+    "Low refrigerant charge.",
+    "Indoor coil frozen or indoor blower not running (cooling).",
+    "Outdoor coil frozen (heating).",
+    "Expansion valve not working correctly."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "low pressure",
+    "lpc",
+    "low charge",
+    "frozen coil",
+    "21"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-21l",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "21L",
+   "altCodes": [
+    "L21"
+   ],
+   "title": "Low pressure lockout (active protection)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The low-pressure control opened 3 times in the same cooling operation and the ICC locked out the compressor. The display flashes.",
+   "checks": [
+    "Check the causes listed for code 21: low charge, frozen indoor coil, indoor blower not running, expansion valve."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "low pressure",
+    "lockout",
+    "lpc",
+    "21l"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-27",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "27",
+   "altCodes": [],
+   "title": "AC input under-voltage (A907)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The inverter sees line voltage that is too low.",
+   "checks": [
+    "Check incoming line voltage to the disconnect and the unit.",
+    "Check wiring connections."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "low voltage",
+    "line voltage",
+    "under voltage",
+    "27"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-28",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "28",
+   "altCodes": [],
+   "title": "AC input over-voltage (A906)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The inverter sees line voltage that is too high.",
+   "checks": [
+    "Check line voltage.",
+    "Check wiring connections."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "high voltage",
+    "over voltage",
+    "line voltage",
+    "28"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-29",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "29",
+   "altCodes": [],
+   "title": "High pressure control open (T923)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The ICC sees the high-pressure control (HPC) open.",
+   "checks": [
+    "Outdoor coil dirty or outdoor fan not running (cooling).",
+    "Indoor blower not running (heating).",
+    "Liquid line restriction.",
+    "Too much refrigerant charge."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "high pressure",
+    "hpc",
+    "dirty coil",
+    "fan not running",
+    "29"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-29l",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "29L",
+   "altCodes": [
+    "L29"
+   ],
+   "title": "High pressure lockout (active protection, A923)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The high-pressure control opened 3 times in the same cooling operation and the ICC locked out the compressor. The display flashes.",
+   "checks": [
+    "Check the causes listed for code 29: dirty outdoor coil, outdoor fan, indoor blower (heating), liquid line restriction, overcharge."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "high pressure",
+    "lockout",
+    "hpc",
+    "29l"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-31",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "31",
+   "altCodes": [],
+   "title": "Compressor envelope protection (T902)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The inverter found the compressor running outside its safe operating range.",
+   "checks": [
+    "Check charge level; reduce charge if high.",
+    "Charge migration can cause a high compression ratio.",
+    "Above 110 F or below 0 F outdoors the compression ratio may be too high for low-speed operation."
+   ],
+   "steps": [
+    "The ICC clears this fault and restarts on its own."
+   ],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "envelope",
+    "compression ratio",
+    "compressor",
+    "31"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-l32",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "L32",
+   "altCodes": [],
+   "title": "Compressor temperature thermistor failure (A902)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The compressor temperature thermistor has failed or is out of range.",
+   "checks": [
+    "Check thermistor continuity; it is a 10k thermistor - compare with the 10k thermistor chart."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Compressor temperature thermistor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "thermistor",
+    "compressor temperature",
+    "sensor",
+    "l32"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-l36",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "L36",
+   "altCodes": [],
+   "title": "Suction pressure sensor failure (A956)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The suction pressure sensor (transducer) reading has failed.",
+   "checks": [
+    "Check the transducer wiring harness for continuity while attached to the sensor.",
+    "Check for a steady 5 Vdc between black and red at the sensor.",
+    "Check return voltage between black and green terminals on the back of the control board.",
+    "Convert the voltage to pressure: PSIG = (375 x (Vout/Vin) - 22.8) - 14.7, and compare to gauge or displayed pressure."
+   ],
+   "steps": [
+    "If the converted readings match the gauges or display, replace the control.",
+    "If not, replace the harness and/or pressure transducer."
+   ],
+   "parts": [
+    {
+     "name": "Suction pressure transducer",
+     "number": null
+    },
+    {
+     "name": "Transducer harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "pressure sensor",
+    "transducer",
+    "suction",
+    "l36"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-l42",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "L42",
+   "altCodes": [],
+   "title": "Compressor temperature thermistor failure (T955)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "Compressor temperature thermistor fault.",
+   "checks": [
+    "Check thermistor continuity; it is a 10k thermistor - compare with the 10k thermistor chart."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Compressor temperature thermistor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "thermistor",
+    "compressor temperature",
+    "sensor",
+    "l42"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-83",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "83",
+   "altCodes": [],
+   "title": "Condenser coil temperature sensor fault",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The coil sensor reads an abnormally low or high coil temperature.",
+   "checks": [
+    "Check the sensor is installed correctly on the control."
+   ],
+   "steps": [
+    "Replace the sensor."
+   ],
+   "parts": [
+    {
+     "name": "Coil temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "coil sensor",
+    "temperature sensor",
+    "83"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-84",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "84",
+   "altCodes": [],
+   "title": "Outdoor ambient temperature sensor fault (T952)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The sensor reads an abnormally low or high outdoor temperature.",
+   "checks": [
+    "Check unit placement; if the unit is in a very hot spot, wait for the temperature to drop and re-check the reading.",
+    "Check the sensor is installed correctly on the control."
+   ],
+   "steps": [
+    "Replace the sensor."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor ambient sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "ambient sensor",
+    "outdoor temperature",
+    "sensor",
+    "84"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-p17-93",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "93",
+   "altCodes": [],
+   "title": "Configuration data restore failure (A950)",
+   "appliesTo": "(-)P17 17 SEER three-stage (inverter-driven) heat pumps with EcoNet ICC control and dual 7-segment display, manual 92-105074-05-04 (5/16). Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The control is not working properly (configuration data could not be restored).",
+   "checks": [
+    "Check the control for proper system operation."
+   ],
+   "steps": [
+    "Replace the control."
+   ],
+   "parts": [
+    {
+     "name": "ICC control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "control fault",
+    "configuration",
+    "board",
+    "93"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P17 three-stage EcoNet heat pump installation instructions 92-105074-05-04",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-05-04_RP17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-p",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "P",
+   "altCodes": [
+    "L5"
+   ],
+   "title": "Compressor protector trip",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "A call for compressor operation is present but no current is measured to the compressor. If the protector does not reset within 4 hours, the display changes to L5.",
+   "checks": [
+    "Compressor motor protector open (let it cool and reset).",
+    "Line voltage disconnected."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "protector",
+    "compressor not running",
+    "overload",
+    "p"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-01",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "01",
+   "altCodes": [
+    "1"
+   ],
+   "title": "Long compressor run time",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "The compressor has run continuously for more than 18 hours in cooling.",
+   "checks": [
+    "Low refrigerant charge.",
+    "Substantial air duct leakage.",
+    "Dirty indoor air filter.",
+    "Dirty outdoor coil."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "long run",
+    "runs constantly",
+    "not cooling",
+    "low charge",
+    "01"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-02",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "02",
+   "altCodes": [
+    "2"
+   ],
+   "title": "High side fault",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "The compressor limit has opened 4 times within one call for operation.",
+   "checks": [
+    "Dirty outdoor coil or outdoor fan not running (cooling).",
+    "Dirty indoor coil or filter, or indoor blower not running (heating).",
+    "Liquid line restriction.",
+    "Too much refrigerant charge."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "high side",
+    "high pressure",
+    "dirty coil",
+    "02"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-03",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "03",
+   "altCodes": [
+    "3"
+   ],
+   "title": "Short cycling",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "The run time for each of the last 4 compressor cycles was less than 3 minutes.",
+   "checks": [
+    "Check thermostat wire connections (R, C, 1 and 2).",
+    "Check thermostat location; it may be too close to a supply grille."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "short cycling",
+    "short cycle",
+    "thermostat",
+    "03"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-05",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "05",
+   "altCodes": [
+    "5"
+   ],
+   "title": "Open circuit - compressor will not run",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "The ICC has had a protector trip for longer than 4 hours.",
+   "checks": [
+    "Check for a damaged, miswired or wrong run capacitor.",
+    "Check for broken wires, loose connectors or miswired compressor.",
+    "Check compressor windings for continuity.",
+    "Check for an open compressor internal protector."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Run capacitor",
+     "number": null
+    },
+    {
+     "name": "Compressor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "compressor won't run",
+    "open circuit",
+    "capacitor",
+    "05"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-06",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "06",
+   "altCodes": [
+    "6"
+   ],
+   "title": "Compressor open start circuit",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "The ICC sees current in the compressor run circuit but not in the start circuit.",
+   "checks": [
+    "Check for a damaged, miswired or wrong run capacitor.",
+    "Check for broken wires, loose connectors or miswired compressor.",
+    "Check compressor windings for continuity."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Run capacitor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "start circuit",
+    "capacitor",
+    "compressor",
+    "06"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-6l",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "6L",
+   "altCodes": [
+    "L6"
+   ],
+   "title": "Open start circuit lockout (active protection)",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "The ICC saw run-circuit current without start-circuit current 4 times in one compressor call and locked out the compressor. This lockout must be reset manually.",
+   "checks": [
+    "Check for a damaged, miswired or wrong run capacitor.",
+    "Check for broken wires, loose connectors or miswired compressor.",
+    "Check compressor windings for continuity.",
+    "Check for a locked compressor rotor."
+   ],
+   "steps": [
+    "To reset an active-protection lockout: press the TEST button for 1 second with an insulated probe (preferred), or cycle line voltage to the unit, or cycle 24 VAC to the ICC (remove R or C). The ICC tries to start the unit when TEST is released."
+   ],
+   "parts": [
+    {
+     "name": "Run capacitor",
+     "number": null
+    },
+    {
+     "name": "Compressor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "lockout",
+    "start circuit",
+    "locked rotor",
+    "6l"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-21",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "21",
+   "altCodes": [],
+   "title": "Low pressure control open",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "The ICC sees the low-pressure control (LPC) open. The LPC is ignored for the first 90 seconds of compressor operation.",
+   "checks": [
+    "Low refrigerant charge.",
+    "Indoor coil frozen, or dirty indoor coil or filter (cooling).",
+    "Indoor blower not running (cooling).",
+    "Outdoor coil frozen (heating).",
+    "Expansion valve not working correctly."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "low pressure",
+    "lpc",
+    "frozen coil",
+    "low charge",
+    "21"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-21l",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "21L",
+   "altCodes": [
+    "L21"
+   ],
+   "title": "Low pressure lockout (active protection)",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "The LPC opened 3 times in the same cooling operation; the ICC locked out the compressor and flashes L and 21 alternately. Must be reset manually.",
+   "checks": [
+    "Check the causes listed for code 21."
+   ],
+   "steps": [
+    "To reset an active-protection lockout: press the TEST button for 1 second with an insulated probe (preferred), or cycle line voltage to the unit, or cycle 24 VAC to the ICC (remove R or C). The ICC tries to start the unit when TEST is released."
+   ],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "low pressure",
+    "lockout",
+    "21l"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-29",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "29",
+   "altCodes": [],
+   "title": "High pressure control open",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "The ICC sees the high-pressure control (HPC) open.",
+   "checks": [
+    "Dirty outdoor coil or outdoor fan not running (cooling).",
+    "Dirty indoor coil or filter, or indoor blower not running (heating).",
+    "Liquid line restriction.",
+    "Too much refrigerant charge."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "high pressure",
+    "hpc",
+    "dirty coil",
+    "29"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-29l",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "29L",
+   "altCodes": [
+    "L29"
+   ],
+   "title": "High pressure lockout (active protection)",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "The HPC opened 3 times during the same call for operation; the ICC locked out the compressor and flashes L and 29 alternately. Must be reset manually.",
+   "checks": [
+    "Check the causes listed for code 29."
+   ],
+   "steps": [
+    "To reset an active-protection lockout: press the TEST button for 1 second with an insulated probe (preferred), or cycle line voltage to the unit, or cycle 24 VAC to the ICC (remove R or C). The ICC tries to start the unit when TEST is released."
+   ],
+   "parts": [],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "high pressure",
+    "lockout",
+    "29l"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-83",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "83",
+   "altCodes": [],
+   "title": "Condenser coil temperature sensor fault",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "The coil sensor reads an abnormally low or high coil temperature.",
+   "checks": [
+    "Check the sensor is installed correctly on the control."
+   ],
+   "steps": [
+    "Replace the sensor."
+   ],
+   "parts": [
+    {
+     "name": "Coil temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "coil sensor",
+    "sensor",
+    "83"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-84",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "84",
+   "altCodes": [],
+   "title": "Outdoor ambient temperature sensor fault",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "The sensor reads an abnormally low or high outdoor temperature.",
+   "checks": [
+    "Check unit placement; if the unit is in a very hot spot, wait for the temperature to drop and re-check.",
+    "Check the sensor is installed correctly on the control."
+   ],
+   "steps": [
+    "Replace the sensor."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor ambient sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "ambient sensor",
+    "sensor",
+    "84"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-93",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "93",
+   "altCodes": [],
+   "title": "Internal control fault",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "The control is not functioning properly.",
+   "checks": [
+    "Check the control for proper system operation."
+   ],
+   "steps": [
+    "Replace the control."
+   ],
+   "parts": [
+    {
+     "name": "ICC control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "control fault",
+    "board",
+    "93"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-ra17-d1",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "d1",
+   "altCodes": [],
+   "title": "No shared data",
+   "appliesTo": "Rheem RA17 17 SEER two-stage air conditioners with the EcoNet Enabled 2-Stage Control (ICC board, dual 7-segment display), manual 92-104921-07-00 (5/15).",
+   "meaning": "The control has no shared (system) data from the memory card.",
+   "checks": [],
+   "steps": [
+    "Replace the memory card with one that has the correct system information (see the label on the memory card tether)."
+   ],
+   "parts": [
+    {
+     "name": "Memory card",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Press the ICC TEST/UP/SELECT buttons only with an insulated probe.",
+    "Disconnect power before servicing; the unit may start without warning when a call for operation is present.",
+    "Work on this unit is for qualified, licensed service personnel."
+   ],
+   "keywords": [
+    "memory card",
+    "shared data",
+    "d1"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 air-cooled condensing unit installation instructions (EcoNet two-stage) 92-104921-07-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-07-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-nothing-runs",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Furnace won't start - nothing runs",
+   "appliesTo": "Rheem gas furnaces in general (Rheem Product Technical Support tech tip; not tied to one model series). Possible causes are listed for a service technician.",
+   "meaning": "Nothing runs and the furnace does not fire on a call for heat.",
+   "checks": [
+    "Thermostat not calling for heat.",
+    "No line voltage.",
+    "No low (24 V) voltage.",
+    "Blown transformer fuse.",
+    "Bad low-voltage transformer.",
+    "Pressure switch stuck closed.",
+    "No power to the inducer motor.",
+    "Bad inducer motor."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "won't start",
+    "no heat",
+    "nothing runs",
+    "dead",
+    "not turning on"
+   ],
+   "sources": [
+    {
+     "title": "Rheem Product Technical Support tech tip FI0068 - Nothing runs / unit will not fire",
+     "url": "https://my.rheem.com/pts/TechTips/FI0068.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-inducer-runs-no-fire",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Inducer runs but furnace won't light",
+   "appliesTo": "Rheem gas furnaces in general (Rheem Product Technical Support tech tip; not tied to one model series). Possible causes are listed for a service technician.",
+   "meaning": "The inducer (draft) motor runs but the burners never fire.",
+   "checks": [
+    "Pressure switch not closing.",
+    "Gas valve not turned on.",
+    "No gas supply to the furnace.",
+    "Bad hot surface igniter.",
+    "Heat-assist limit open (horizontal and downflow units).",
+    "Open limit circuit.",
+    "Bad gas valve.",
+    "Bad furnace control board."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "won't light",
+    "no ignition",
+    "inducer runs",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "Rheem Product Technical Support tech tip FI0067 - Inducer motor runs / unit will not fire",
+     "url": "https://my.rheem.com/pts/TechTips/FI0067.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-short-cycling",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Furnace short cycling",
+   "appliesTo": "Rheem gas furnaces in general (Rheem Product Technical Support tech tip; not tied to one model series). Possible causes are listed for a service technician.",
+   "meaning": "The furnace turns on and off too often.",
+   "checks": [
+    "Thermostat short cycling the furnace.",
+    "Limit control opening (check airflow).",
+    "Electronic thermostat conflict."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "short cycling",
+    "turns on and off",
+    "cycles"
+   ],
+   "sources": [
+    {
+     "title": "Rheem Product Technical Support tech tip FI0075 - Furnace short cycling",
+     "url": "https://my.rheem.com/pts/TechTips/FI0075.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-insufficient-heat",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Not enough heat",
+   "appliesTo": "Rheem gas furnaces in general (Rheem Product Technical Support tech tip; not tied to one model series). Possible causes are listed for a service technician.",
+   "meaning": "The furnace runs but does not heat the house enough.",
+   "checks": [
+    "Furnace too small for the home.",
+    "Low manifold gas pressure.",
+    "Cold air leaking into the return."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "not enough heat",
+    "weak heat",
+    "cold house",
+    "insufficient heat"
+   ],
+   "sources": [
+    {
+     "title": "Rheem Product Technical Support tech tip FI0090 - Insufficient heat",
+     "url": "https://my.rheem.com/pts/TechTips/FI0090.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-blower-runs-constantly",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Indoor blower runs all the time",
+   "appliesTo": "Rheem gas furnaces in general (Rheem Product Technical Support tech tip; not tied to one model series). Possible causes are listed for a service technician.",
+   "meaning": "The indoor blower will not shut off.",
+   "checks": [
+    "Thermostat fan switch set to ON instead of AUTO.",
+    "Open limit circuit.",
+    "Bad blower relay on the furnace control board."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "blower won't stop",
+    "fan runs constantly",
+    "fan always on"
+   ],
+   "sources": [
+    {
+     "title": "Rheem Product Technical Support tech tip FI0091 - Indoor blower runs constantly",
+     "url": "https://my.rheem.com/pts/TechTips/FI0091.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-furnace-leaking-water",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "90% furnace leaking water",
+   "appliesTo": "Rheem gas furnaces in general (Rheem Product Technical Support tech tip; not tied to one model series). Possible causes are listed for a service technician.",
+   "meaning": "A high-efficiency (90%) furnace is leaking condensate water.",
+   "checks": [
+    "Heat exchanger drain lines not clamped correctly.",
+    "Cracked or broken drain lines.",
+    "Bad drain trap.",
+    "Cracked secondary heat exchanger collector box."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect power before servicing; line-voltage connections are a shock hazard.",
+    "Service must be done by a trained, qualified service technician."
+   ],
+   "keywords": [
+    "leaking water",
+    "water leak",
+    "condensate",
+    "drain"
+   ],
+   "sources": [
+    {
+     "title": "Rheem Product Technical Support tech tip FI0102 - Leaking water (90% furnaces)",
+     "url": "https://my.rheem.com/pts/TechTips/FI0102.asp"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-wont-run",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Outdoor unit will not run",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The outdoor unit does not run on a call from the thermostat.",
+   "checks": [
+    "Power off or loose electrical connection - check for correct voltage at the line-voltage connections.",
+    "Thermostat set wrong or out of calibration.",
+    "Defective control board - check its diagnostic codes.",
+    "Blown fuses or tripped breaker.",
+    "Defective transformer - check wiring.",
+    "High-pressure control open (opens at 610 psig) - see high head pressure causes.",
+    "Miswired communication wiring (communication light on steadily) - check communication wiring."
+   ],
+   "steps": [
+    "Reset the thermostat; replace fuses or reset the breaker; replace a bad transformer."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "won't run",
+    "not running",
+    "no cooling",
+    "outdoor unit dead"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-fan-runs-compressor-not",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Outdoor fan runs, compressor doesn't",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The outdoor fan runs but the compressor does not start.",
+   "checks": [
+    "Run or start capacitor defective - replace.",
+    "Start relay defective - replace.",
+    "Loose connection - check for correct voltage at the compressor and tighten connections.",
+    "Compressor stuck, grounded, open winding or open internal overload.",
+    "Low-voltage condition - add start kit components."
+   ],
+   "steps": [
+    "If the internal overload is open, wait at least 3 hours for it to reset; if still open, replace the compressor."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "compressor not running",
+    "fan runs",
+    "hums",
+    "capacitor"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-insufficient-cooling",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Not cooling enough",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The system runs but does not cool the home enough.",
+   "checks": [
+    "Unit sized wrong - recalculate the load.",
+    "Improper indoor airflow - should be about 400 CFM per ton.",
+    "Incorrect refrigerant charge - charge per the procedure on the unit service panel.",
+    "Air, noncondensables or moisture in the system."
+   ],
+   "steps": [
+    "For air or moisture in the system: recover refrigerant, evacuate, recharge and add a filter drier (licensed technician)."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "not cooling",
+    "weak cooling",
+    "warm air",
+    "ac not cooling"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-compressor-short-cycles",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Compressor short cycles",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "The compressor starts and stops too often.",
+   "checks": [
+    "Incorrect voltage - at the compressor terminals it must be within 10% of the nameplate while running.",
+    "Defective overload protector - replace and check voltage.",
+    "Refrigerant undercharge - add refrigerant."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "short cycling",
+    "compressor cycles",
+    "on and off"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-registers-sweat",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Supply registers sweating",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "Condensation forms on the supply registers.",
+   "checks": [
+    "Low indoor airflow."
+   ],
+   "steps": [
+    "Increase blower speed or reduce the restriction; replace the air filter."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "registers sweat",
+    "condensation",
+    "dripping vents"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-hp-iced-indoor-coil",
+   "brands": [
+    "rheem",
+    "ruud"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Iced indoor coil / low suction pressure",
+   "appliesTo": "(-)P13, (-)P14 and (-)P15 R-410A heat pumps - general troubleshooting chart in manual 92-105074-04-06. Leading dash = brand letter (Rheem or Ruud).",
+   "meaning": "Low suction (vapor) pressure, cool compressor and ice on the indoor coil.",
+   "checks": [
+    "Low indoor airflow - increase blower speed or reduce restriction; replace the air filter.",
+    "Operating below 65 F outdoors - add a low ambient kit.",
+    "Moisture in the system - recover, evacuate, recharge and add a filter drier."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "frozen coil",
+    "ice",
+    "iced coil",
+    "freezing up",
+    "frozen ac"
+   ],
+   "sources": [
+    {
+     "title": "Rheem/Ruud (-)P13/(-)P14/(-)P15 R-410A heat pump outdoor unit installation instructions 92-105074-04-06",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/HP/IO/92-105074-04-06_RP13_RP14_RP15.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-wont-run",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Outdoor unit will not run",
+   "appliesTo": "Rheem RA17 17 SEER non-communicating air conditioners - general troubleshooting chart in manual 92-104921-21-00 (3/18).",
+   "meaning": "The outdoor unit does not run on a call from the thermostat.",
+   "checks": [
+    "Power off or loose electrical connection - check for correct voltage at the line-voltage connections.",
+    "Thermostat set wrong or out of calibration.",
+    "Defective control board - check its diagnostic codes.",
+    "Blown fuses or tripped breaker.",
+    "Defective transformer - check wiring.",
+    "High-pressure control open (opens at 610 psig) - see high head pressure causes.",
+    "Low-pressure control open."
+   ],
+   "steps": [
+    "Reset the thermostat; replace fuses or reset the breaker; replace a bad transformer."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "won't run",
+    "not running",
+    "no cooling",
+    "outdoor unit dead"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 non-communicating condensing unit installation instructions 92-104921-21-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-21-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-fan-runs-compressor-not",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Outdoor fan runs, compressor doesn't",
+   "appliesTo": "Rheem RA17 17 SEER non-communicating air conditioners - general troubleshooting chart in manual 92-104921-21-00 (3/18).",
+   "meaning": "The outdoor fan runs but the compressor does not start.",
+   "checks": [
+    "Run or start capacitor defective - replace.",
+    "Contactor defective - replace contactor.",
+    "Loose connection - check for correct voltage at the compressor and tighten connections.",
+    "Compressor stuck, grounded, open winding or open internal overload.",
+    "Low-voltage condition - add start kit components."
+   ],
+   "steps": [
+    "If the internal overload is open, wait at least 3 hours for it to reset; if still open, replace the compressor."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "compressor not running",
+    "fan runs",
+    "hums",
+    "capacitor"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 non-communicating condensing unit installation instructions 92-104921-21-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-21-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-insufficient-cooling",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Not cooling enough",
+   "appliesTo": "Rheem RA17 17 SEER non-communicating air conditioners - general troubleshooting chart in manual 92-104921-21-00 (3/18).",
+   "meaning": "The system runs but does not cool the home enough.",
+   "checks": [
+    "Unit sized wrong - recalculate the load.",
+    "Improper indoor airflow - should be about 400 CFM per ton.",
+    "Incorrect refrigerant charge - charge per the procedure on the unit service panel.",
+    "Air, noncondensables or moisture in the system."
+   ],
+   "steps": [
+    "For air or moisture in the system: recover refrigerant, evacuate, recharge and add a filter drier (licensed technician)."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "not cooling",
+    "weak cooling",
+    "warm air",
+    "ac not cooling"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 non-communicating condensing unit installation instructions 92-104921-21-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-21-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-compressor-short-cycles",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Compressor short cycles",
+   "appliesTo": "Rheem RA17 17 SEER non-communicating air conditioners - general troubleshooting chart in manual 92-104921-21-00 (3/18).",
+   "meaning": "The compressor starts and stops too often.",
+   "checks": [
+    "Incorrect voltage - at the compressor terminals it must be within 10% of the nameplate while running.",
+    "Defective overload protector - replace and check voltage.",
+    "Refrigerant undercharge - add refrigerant."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "short cycling",
+    "compressor cycles",
+    "on and off"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 non-communicating condensing unit installation instructions 92-104921-21-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-21-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-registers-sweat",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Supply registers sweating",
+   "appliesTo": "Rheem RA17 17 SEER non-communicating air conditioners - general troubleshooting chart in manual 92-104921-21-00 (3/18).",
+   "meaning": "Condensation forms on the supply registers.",
+   "checks": [
+    "Low indoor airflow."
+   ],
+   "steps": [
+    "Increase blower speed or reduce the restriction; replace the air filter."
+   ],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "registers sweat",
+    "condensation",
+    "dripping vents"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 non-communicating condensing unit installation instructions 92-104921-21-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-21-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "rheem-ac-iced-indoor-coil",
+   "brands": [
+    "rheem"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Iced indoor coil / low suction pressure",
+   "appliesTo": "Rheem RA17 17 SEER non-communicating air conditioners - general troubleshooting chart in manual 92-104921-21-00 (3/18).",
+   "meaning": "Low suction (vapor) pressure, cool compressor and ice on the indoor coil.",
+   "checks": [
+    "Low indoor airflow - increase blower speed or reduce restriction; replace the air filter.",
+    "Operating below 65 F outdoors - add a low ambient kit.",
+    "Moisture in the system - recover, evacuate, recharge and add a filter drier."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [
+    "Disconnect all power to the unit before servicing; the contactor may break only one side of the line.",
+    "These instructions are meant for qualified, licensed service personnel; refrigerant work belongs to a licensed technician."
+   ],
+   "keywords": [
+    "frozen coil",
+    "ice",
+    "iced coil",
+    "freezing up",
+    "frozen ac"
+   ],
+   "sources": [
+    {
+     "title": "Rheem RA17 non-communicating condensing unit installation instructions 92-104921-21-00",
+     "url": "https://pts.rheem.com/docstore/webdocs/Public/ServicePublic/Trouble2a/pdfs/AC/RA17/92-104921-21-00_RA17.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  }
+ ]
+}

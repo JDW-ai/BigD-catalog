@@ -1,0 +1,2759 @@
+{
+ "group": "goodman",
+ "brands": [
+  {
+   "id": "goodman",
+   "name": "Goodman",
+   "family": "goodman",
+   "aliases": [
+    "Goodman Manufacturing",
+    "Goodman Mfg"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "goodmanmfg.com",
+    "mobile.goodmanmfg.com"
+   ],
+   "manualsUrl": "https://www.goodmanmfg.com/support/literature-library",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  },
+  {
+   "id": "amana_hvac",
+   "name": "Amana (HVAC)",
+   "family": "goodman",
+   "aliases": [
+    "Amana",
+    "Amana Heating & Air"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "amana-hac.com",
+    "goodmanmfg.com",
+    "mobile.goodmanmfg.com"
+   ],
+   "manualsUrl": "https://www.amana-hac.com/",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  },
+  {
+   "id": "daikin",
+   "name": "Daikin",
+   "family": "goodman",
+   "aliases": [
+    "Daikin Comfort",
+    "Daikin Comfort Technologies"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "daikincomfort.com",
+    "goodmanmfg.com",
+    "mobile.goodmanmfg.com"
+   ],
+   "manualsUrl": "https://daikincomfort.com/my-daikin-systems/owner-support-center",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "goodman-furnace-idl",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "IdL",
+   "altCodes": [
+    "IDL",
+    "Id L",
+    "I dL"
+   ],
+   "title": "Idle - normal standby",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The control is powered and waiting for a call from the thermostat. This is normal, not a fault.",
+   "checks": [
+    "If the furnace will not start while IdL shows, check the thermostat setting and thermostat wiring."
+   ],
+   "steps": [
+    "No repair needed for this display."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "idle",
+    "standby",
+    "normal"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ee0",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EE0",
+   "altCodes": [],
+   "title": "Lockout - too many ignition retries",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The furnace locked out after 3 failed ignition tries: flame did not light, or flame was lost after lighting.",
+   "checks": [
+    "Gas supply interrupted or gas pressure wrong",
+    "Front cover pressure switch operation and condensate drainage (hose, wiring, contacts)",
+    "Igniter condition and alignment",
+    "Flame sensor signal; sensor coated or oxidized",
+    "Flue/vent piping for blockage, length, elbows and termination",
+    "Induced draft blower performance"
+   ],
+   "steps": [
+    "Locate and correct any gas interruption.",
+    "Replace or realign the igniter if needed.",
+    "Clean the flame sensor if coated.",
+    "Clear vent restrictions and correct vent installation.",
+    "To view stored faults: press the left or right button on the control until the fault-history menu shows, press the center button to view; hold the center button 5-30 seconds to erase them."
+   ],
+   "parts": [
+    {
+     "name": "Hot surface igniter",
+     "number": null
+    },
+    {
+     "name": "Flame sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "Gas, ignition and venting repairs must be done by a qualified, trained service technician."
+   ],
+   "keywords": [
+    "lockout",
+    "ignition",
+    "no heat",
+    "flame",
+    "retries",
+    "wont light"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ee1",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EE1",
+   "altCodes": [],
+   "title": "Pressure switch closed at start of heat cycle",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The (low-stage) pressure switch circuit is already closed when a heat cycle begins, before the inducer runs.",
+   "checks": [
+    "Pressure switch contacts sticking",
+    "Short in the pressure switch circuit wiring"
+   ],
+   "steps": [
+    "Replace the low-stage pressure switch if its contacts are stuck.",
+    "Repair any short in the wiring."
+   ],
+   "parts": [
+    {
+     "name": "Low-stage pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "pressure switch",
+    "stuck closed",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ee2",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EE2",
+   "altCodes": [],
+   "title": "Pressure switch open",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The (low-stage) pressure switch did not close. The inducer may run continuously with no further furnace operation.",
+   "checks": [
+    "Pressure switch hose blocked, pinched or connected wrong",
+    "Flue or inlet air pipe blocked; condensate drain system blocked",
+    "Weak induced draft blower",
+    "Pressure switch set point or contacts faulty",
+    "Loose or wrong wiring"
+   ],
+   "steps": [
+    "Repair or replace the pressure switch hose.",
+    "Clear flue/inlet piping and check length, elbows and termination.",
+    "Check and clear the drain system.",
+    "Check inducer performance and correct as needed.",
+    "Replace the pressure switch if faulty; tighten wiring."
+   ],
+   "parts": [
+    {
+     "name": "Pressure switch",
+     "number": null
+    },
+    {
+     "name": "Induced draft blower",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "Gas, ignition and venting repairs must be done by a qualified, trained service technician."
+   ],
+   "keywords": [
+    "pressure switch",
+    "inducer",
+    "vent",
+    "drain",
+    "blocked flue",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ee3",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EE3",
+   "altCodes": [],
+   "title": "Primary limit open",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The primary (high) limit circuit opened, usually from overheating caused by too little air over the heat exchanger. The circulator blower may run continuously with no burner operation.",
+   "checks": [
+    "Dirty or blocked filters",
+    "Restricted or blocked ductwork / closed registers",
+    "Circulator blower speed setting and blower motor operation",
+    "Loose or wrong wiring in the limit circuit"
+   ],
+   "steps": [
+    "Clean or replace filters and remove duct obstructions.",
+    "Correct the blower speed or replace a failed blower motor.",
+    "Tighten or correct limit-circuit wiring."
+   ],
+   "parts": [
+    {
+     "name": "Air filter",
+     "number": null
+    },
+    {
+     "name": "Circulator blower motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "limit",
+    "overheat",
+    "filter",
+    "airflow",
+    "blower runs",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ee4",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EE4",
+   "altCodes": [],
+   "title": "Flame sensed with no call for heat",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The control detects flame when none should be present. Inducer and circulator may run continuously with no normal operation.",
+   "checks": [
+    "Short to ground in the flame sense circuit",
+    "Lingering burner flame",
+    "Slow-closing gas valve"
+   ],
+   "steps": [
+    "Correct any short at the flame sensor or its wiring.",
+    "Check for a lingering flame and verify the gas valve closes properly."
+   ],
+   "parts": [
+    {
+     "name": "Gas valve",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "Gas, ignition and venting repairs must be done by a qualified, trained service technician."
+   ],
+   "keywords": [
+    "flame",
+    "gas valve",
+    "blower runs",
+    "no call"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ee5",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EE5",
+   "altCodes": [],
+   "title": "Open fuse",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The low-voltage fuse on the control is open.",
+   "checks": [
+    "Blown fuse",
+    "Short in the low-voltage (24 V) wiring",
+    "Back of control board touching the mounting panel because standoffs are missing (two-stage manual)"
+   ],
+   "steps": [
+    "Find and correct the short in the low-voltage wiring.",
+    "Replace the fuse.",
+    "Replace any missing board standoffs."
+   ],
+   "parts": [
+    {
+     "name": "Control board fuse",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "fuse",
+    "24v",
+    "short",
+    "no power",
+    "thermostat wire"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ee6",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EE6",
+   "altCodes": [],
+   "title": "Low flame signal",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The flame sense micro-amp signal is low or minimal. The furnace may still run normally for now.",
+   "checks": [
+    "Flame sensor coated or oxidized",
+    "Flame sensor position in the burner flame",
+    "Lazy flame from wrong gas pressure or combustion air problem",
+    "Inlet air piping blockage, length, elbows and termination"
+   ],
+   "steps": [
+    "Clean the flame sensor (the modulating-furnace manual says use steel wool).",
+    "Align the sensor in the flame.",
+    "Compare gas pressure with the rating plate and adjust.",
+    "Clear inlet air piping."
+   ],
+   "parts": [
+    {
+     "name": "Flame sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "Gas, ignition and venting repairs must be done by a qualified, trained service technician."
+   ],
+   "keywords": [
+    "flame sensor",
+    "weak flame",
+    "micro amp",
+    "dirty sensor"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ee7",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EE7",
+   "altCodes": [],
+   "title": "Igniter circuit problem",
+   "appliesTo": "R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The control found a problem in the igniter circuit (two-stage and modulating boards).",
+   "checks": [
+    "Igniter wiring connected properly",
+    "Shorted igniter",
+    "Poor furnace ground",
+    "Igniter relay fault on the control"
+   ],
+   "steps": [
+    "Check and correct wiring from the control to the igniter.",
+    "Replace a shorted igniter.",
+    "Correct ground wiring.",
+    "Check igniter output from the control; replace the control if needed."
+   ],
+   "parts": [
+    {
+     "name": "Hot surface igniter",
+     "number": null
+    },
+    {
+     "name": "Integrated control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "igniter",
+    "ignitor",
+    "no heat",
+    "ground"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ee8",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EE8",
+   "altCodes": [],
+   "title": "High-stage pressure switch closed at start",
+   "appliesTo": "R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The high-stage pressure switch circuit is already closed when a heat cycle begins. The furnace may run on low stage only.",
+   "checks": [
+    "High-stage pressure switch contacts sticking",
+    "Short in the pressure switch circuit wiring"
+   ],
+   "steps": [
+    "Replace the high-stage pressure switch if needed.",
+    "Repair any wiring short."
+   ],
+   "parts": [
+    {
+     "name": "High-stage pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "pressure switch",
+    "high stage",
+    "low stage only"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ee9",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EE9",
+   "altCodes": [],
+   "title": "High-stage pressure switch open",
+   "appliesTo": "R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The high-stage pressure switch does not close while the inducer runs. The furnace may run on low stage only.",
+   "checks": [
+    "Pressure switch hose blocked, pinched or misconnected",
+    "Blocked flue or inlet pipe; blocked drain system",
+    "Weak induced draft blower",
+    "Pressure switch set point or contacts",
+    "Loose or wrong wiring"
+   ],
+   "steps": [
+    "Repair/replace the hose.",
+    "Clear and correct vent and inlet piping.",
+    "Clear the drain system.",
+    "Correct the inducer or replace the switch.",
+    "Tighten wiring."
+   ],
+   "parts": [
+    {
+     "name": "High-stage pressure switch",
+     "number": null
+    },
+    {
+     "name": "Induced draft blower",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "Gas, ignition and venting repairs must be done by a qualified, trained service technician."
+   ],
+   "keywords": [
+    "pressure switch",
+    "high stage",
+    "vent",
+    "drain",
+    "inducer"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eel",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EEL",
+   "altCodes": [],
+   "title": "Igniter circuit / igniter relay problem",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "meaning": "Problem in the igniter circuit: the igniter is miswired or shorted, the furnace ground is poor, or the igniter relay on the control has failed.",
+   "checks": [
+    "Wiring from the control to the igniter",
+    "Shorted igniter",
+    "Unit ground wiring",
+    "Igniter output from the control"
+   ],
+   "steps": [
+    "Correct the igniter wiring.",
+    "Replace a shorted igniter.",
+    "Correct ground wiring.",
+    "Replace the control if it gives no igniter output."
+   ],
+   "parts": [
+    {
+     "name": "Hot surface igniter",
+     "number": null
+    },
+    {
+     "name": "Integrated control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "igniter",
+    "ignitor",
+    "relay",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eea",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EEA",
+   "altCodes": [],
+   "title": "Reversed polarity or poor ground",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The 115 V AC supply polarity is reversed or the furnace ground is poor.",
+   "checks": [
+    "Hot and neutral connections at the furnace and control",
+    "Furnace ground wiring"
+   ],
+   "steps": [
+    "Correct the polarity using the wiring diagram.",
+    "Verify and correct the ground."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "polarity",
+    "ground",
+    "wiring",
+    "neutral"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eer",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EEr",
+   "altCodes": [],
+   "title": "Reversed 115 V polarity",
+   "appliesTo": "ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis",
+   "meaning": "The 115 V AC polarity to the furnace or control is reversed, or the unit ground is poor.",
+   "checks": [
+    "Line and neutral connections against the wiring diagram",
+    "Unit ground"
+   ],
+   "steps": [
+    "Correct the polarity.",
+    "Verify and correct the ground and wiring."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "polarity",
+    "ground",
+    "wiring"
+   ],
+   "sources": [
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eeb",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EEb",
+   "altCodes": [],
+   "title": "Gas valve not energized when it should be",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The control is not powering the gas valve when it should.",
+   "checks": [
+    "Miswired or open gas valve circuit",
+    "Gas valve relay on the control stuck open"
+   ],
+   "steps": [
+    "Check the gas valve circuit wiring.",
+    "Replace the integrated control board if the wiring is good.",
+    "The two-stage manual says do not replace the gas valve for this code."
+   ],
+   "parts": [
+    {
+     "name": "Integrated control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "Gas, ignition and venting repairs must be done by a qualified, trained service technician."
+   ],
+   "keywords": [
+    "gas valve",
+    "no heat",
+    "control board"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eec",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EEC",
+   "altCodes": [],
+   "title": "Gas valve energized when it should be off",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The gas valve is powered when it should not be.",
+   "checks": [
+    "Miswired or shorted gas valve wiring",
+    "Damaged system wiring harness"
+   ],
+   "steps": [
+    "Cycle 115 V power; if the code stays, turn power off and inspect and repair wiring.",
+    "If still active, replace the system wiring harness, then the control board if needed (two-stage manual order)."
+   ],
+   "parts": [
+    {
+     "name": "Integrated control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "Gas, ignition and venting repairs must be done by a qualified, trained service technician."
+   ],
+   "keywords": [
+    "gas valve",
+    "wiring",
+    "short"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-e10",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E10",
+   "altCodes": [
+    "E 10"
+   ],
+   "title": "Grounding fault",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "Grounding fault caused by a poor neutral connection.",
+   "checks": [
+    "Neutral wire connection to the furnace",
+    "Continuity to the ground source"
+   ],
+   "steps": [
+    "Repair the neutral connection and verify ground continuity."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "ground",
+    "neutral",
+    "wiring"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-e11",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "E11",
+   "altCodes": [
+    "E 11"
+   ],
+   "title": "Open rollout switch",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "A flame rollout switch has opened.",
+   "checks": [
+    "Gas pressure too high",
+    "Burner alignment",
+    "Restricted heat exchanger or vent"
+   ],
+   "steps": [
+    "Check and correct gas pressure.",
+    "Correct burner alignment.",
+    "Find and correct the restriction, then reset the rollout switch."
+   ],
+   "parts": [
+    {
+     "name": "Rollout switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "Gas, ignition and venting repairs must be done by a qualified, trained service technician."
+   ],
+   "keywords": [
+    "rollout",
+    "flame",
+    "burner",
+    "restriction"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-een",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EEn",
+   "altCodes": [],
+   "title": "Igniter open",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "meaning": "The igniter circuit is open: loose or wrong igniter wiring or a damaged igniter.",
+   "checks": [
+    "Igniter wiring from the control"
+   ],
+   "steps": [
+    "Correct the igniter wiring.",
+    "Replace a damaged igniter."
+   ],
+   "parts": [
+    {
+     "name": "Hot surface igniter",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "igniter",
+    "ignitor",
+    "open"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eej",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EEJ",
+   "altCodes": [],
+   "title": "Inducer relay error",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "meaning": "The inducer motor relay on the integrated control board has a problem.",
+   "checks": [
+    "Code still present after power cycle"
+   ],
+   "steps": [
+    "Replace the integrated control board. The two-stage manual says not to replace other parts based on this code."
+   ],
+   "parts": [
+    {
+     "name": "Integrated control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "inducer",
+    "relay",
+    "control board"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eeh",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EEH",
+   "altCodes": [],
+   "title": "Twinning error",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "meaning": "Error with the twinning function between two furnaces.",
+   "checks": [
+    "Both furnaces on the same 120 V supply from the breaker panel",
+    "Low-voltage and twinning wire connections",
+    "Thermostat wiring"
+   ],
+   "steps": [
+    "Power both furnaces from the same 120 V source.",
+    "Disconnect the twinning wire and power up; if one control still shows EEH, replace that control.",
+    "Reconnect and check the twinning wire.",
+    "Call for fan only (G); the twinned furnace blower should match the main one. If not, replace one control, then the other if the code stays."
+   ],
+   "parts": [
+    {
+     "name": "Integrated control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "twin",
+    "twinning",
+    "two furnaces"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eee",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EEE",
+   "altCodes": [],
+   "title": "Control board internal fault",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "meaning": "The furnace control detected an internal fault.",
+   "checks": [
+    "120 V and 24 V wiring loose, damaged or miswired",
+    "Poor ground"
+   ],
+   "steps": [
+    "Turn power off at least 3 minutes and restore it to see if the code resets.",
+    "Inspect 120 V and 24 V wiring.",
+    "Replace the integrated control board if it stays."
+   ],
+   "parts": [
+    {
+     "name": "Integrated control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "control board",
+    "internal fault"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ebl",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EbL",
+   "altCodes": [],
+   "title": "Circulator blower current too low",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "meaning": "The circulator blower motor draws very little current after the heat-on delay (below expected). The furnace may go to hard lockout.",
+   "checks": [
+    "Loose motor wiring",
+    "Blower 120 V L1 wire plugged into the CIRC-H connection on the control",
+    "Heating blower speed setting",
+    "Blower motor failure"
+   ],
+   "steps": [
+    "Correct loose wiring.",
+    "Verify motor voltage, amps and speed setting.",
+    "Replace the blower motor if it does not run correctly."
+   ],
+   "parts": [
+    {
+     "name": "Circulator blower motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "blower",
+    "circulator",
+    "low current",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ebu",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EbU",
+   "altCodes": [],
+   "title": "Circulator blower current too high during pre-purge",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "meaning": "The circulator blower motor draws more current than expected during the inducer pre-purge. The furnace may go to hard lockout.",
+   "checks": [
+    "Loose motor wiring",
+    "Blower motor power wiring reversed at the control"
+   ],
+   "steps": [
+    "Tighten motor wiring.",
+    "Correct miswired line-voltage connections between the control and blower motor."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "blower",
+    "circulator",
+    "high current",
+    "lockout",
+    "miswired"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ed8",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "Ed8",
+   "altCodes": [],
+   "title": "Invalid call - check ODS setting",
+   "appliesTo": "R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "meaning": "The ODS setting on the furnace does not match the outdoor unit.",
+   "checks": [
+    "ODS setting in the furnace menu",
+    "TON airflow setting"
+   ],
+   "steps": [
+    "Set ODS to match the outdoor unit.",
+    "Set TON airflow to match the outdoor unit."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "ods",
+    "outdoor unit",
+    "setting",
+    "airflow"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eaf",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EAF",
+   "altCodes": [],
+   "title": "Lost communication with R-32 sensor",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "meaning": "The furnace lost communication with the R-32 refrigerant sensor and is in mitigation mode (heat stops, blower runs).",
+   "checks": [
+    "Furnace may not be paired with an R-32 cooling unit (see manual R-32 section)",
+    "R-32 sensor wire connection and condition"
+   ],
+   "steps": [
+    "Secure or repair the sensor wire.",
+    "Replace the R-32 sensor if needed."
+   ],
+   "parts": [
+    {
+     "name": "R-32 refrigerant sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "R-32 (A2L) refrigerant is mildly flammable; leak checks and refrigerant work are for a qualified technician."
+   ],
+   "keywords": [
+    "r-32",
+    "r32",
+    "a2l",
+    "sensor",
+    "mitigation",
+    "fan only"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eal",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EAL",
+   "altCodes": [],
+   "title": "R-32 refrigerant leak detected",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "meaning": "The R-32 sensor detected a refrigerant leak; the furnace is in mitigation mode (heat stops, blower runs).",
+   "checks": [
+    "Indoor coil for a refrigerant leak"
+   ],
+   "steps": [
+    "Find and repair the leak. Normal operation resumes once no leak is detected and a 5-minute delay ends."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "R-32 (A2L) refrigerant is mildly flammable; leak checks and refrigerant work are for a qualified technician."
+   ],
+   "keywords": [
+    "r-32",
+    "r32",
+    "leak",
+    "refrigerant",
+    "mitigation",
+    "a2l"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eas",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EAS",
+   "altCodes": [],
+   "title": "R-32 sensor fault",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "meaning": "The R-32 sensor reported a fault; the furnace is in mitigation mode.",
+   "checks": [
+    "R-32 sensor condition"
+   ],
+   "steps": [
+    "Replace the R-32 sensor if needed."
+   ],
+   "parts": [
+    {
+     "name": "R-32 refrigerant sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "R-32 (A2L) refrigerant is mildly flammable; leak checks and refrigerant work are for a qualified technician."
+   ],
+   "keywords": [
+    "r-32",
+    "r32",
+    "sensor",
+    "a2l",
+    "mitigation"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ear",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EAr",
+   "altCodes": [
+    "Ear",
+    "EAR"
+   ],
+   "title": "A2L relay fault",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E)",
+   "meaning": "The control detected a problem with its internal A2L relay and is in mitigation mode.",
+   "checks": [
+    "Wiring connected to the control's ALARM terminal"
+   ],
+   "steps": [
+    "Disconnect wires on the ALARM terminal and cycle power; if the code clears, repair that wiring.",
+    "If it does not clear, replace the integrated control board."
+   ],
+   "parts": [
+    {
+     "name": "Integrated control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "R-32 (A2L) refrigerant is mildly flammable; leak checks and refrigerant work are for a qualified technician."
+   ],
+   "keywords": [
+    "a2l",
+    "relay",
+    "r-32",
+    "alarm",
+    "mitigation"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-no-display",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Furnace control display blank / no power",
+   "appliesTo": "R-32-era single-stage furnaces with 7-segment display: GR9S80, GD9S80, GR9S92, GR9S96, GD9S96 (Goodman) and AR9S80, AD9S80, AR9S92, AR9S96, AD9S96 (Amana); R-32-era two-stage furnaces *R9T96 / *D9T96 (Goodman GR9T96/GD9T96 and Amana-brand equivalents, manual IOG-2038E); ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "No display on the control (shown as None or nonE in the charts): no 115 V to the furnace or no 24 V to the control.",
+   "checks": [
+    "Furnace breaker tripped or fuse blown",
+    "Service switch off; door switch open",
+    "120 V at the transformer primary and 24 V at its secondary",
+    "24 V wires to the control (12-pin harness)",
+    "Control module non-functional"
+   ],
+   "steps": [
+    "Reset the breaker / replace the fuse and correct what caused it.",
+    "Close the door switch and turn on the disconnect.",
+    "Repair wiring; replace the transformer or control if they have failed."
+   ],
+   "parts": [
+    {
+     "name": "Transformer",
+     "number": null
+    },
+    {
+     "name": "Integrated control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "no display",
+    "blank",
+    "dead",
+    "no power",
+    "nothing happens",
+    "none",
+    "none"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2037B, *R9S96/*D9S96 & *R9S92 single-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2037B.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6612301, GR9S92/GR9S96/GD9S96/AR9S92/AR9S96/AD9S96 single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612301.pdf"
+    },
+    {
+     "title": "Service and troubleshooting RS6621301, GR9S80/AR9S80/GD9S80/AD9S80 80% single-stage furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6621301.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2038E, *R9T96 & *D9T96 two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2038E.pdf"
+    },
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eef",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EEF",
+   "altCodes": [],
+   "title": "Condensate (aux) switch open",
+   "appliesTo": "ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The auxiliary condensate switch opened because of high water level in the evaporator coil drain pan.",
+   "checks": [
+    "Evaporator drain pan, trap and drain piping"
+   ],
+   "steps": [
+    "Clear the drain pan, trap and piping so water drains."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "condensate",
+    "water",
+    "drain",
+    "float switch",
+    "aux switch",
+    "overflow"
+   ],
+   "sources": [
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ed0",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "Ed0",
+   "altCodes": [],
+   "title": "Data not yet on network",
+   "appliesTo": "ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The furnace has no shared data set loaded (no network data).",
+   "checks": [
+    "Shared data set present for this model"
+   ],
+   "steps": [
+    "Load the shared data set with the CoolCloud HVAC app; the code clears once data is downloaded.",
+    "On *MVC8*CA / *MVC96*BA models the manual says to load the shared data set from the memory card."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "data",
+    "shared data",
+    "app",
+    "coolcloud",
+    "setup"
+   ],
+   "sources": [
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ed1",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "Ed1",
+   "altCodes": [],
+   "title": "Invalid shared data",
+   "appliesTo": "ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The shared data set in the control is invalid or wrong for this model.",
+   "checks": [
+    "Shared data set matches the specific furnace model"
+   ],
+   "steps": [
+    "Re-load the correct shared data with the CoolCloud HVAC app; the code clears once data is downloaded.",
+    "On *MVC8*CA / *MVC96*BA models the code means invalid memory card data: re-load data from the correct memory card for the model."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "data",
+    "shared data",
+    "app",
+    "coolcloud",
+    "invalid"
+   ],
+   "sources": [
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eb0",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "Eb0",
+   "altCodes": [],
+   "title": "Circulator blower not running when it should",
+   "appliesTo": "ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The circulator blower motor is not running when it should be.",
+   "checks": [
+    "Loose or disconnected motor power leads",
+    "Open circuit or loose wiring at the inductor (3/4 and 1 hp models)",
+    "Failed blower motor"
+   ],
+   "steps": [
+    "Tighten or correct wiring.",
+    "Check continuity through the inductor; replace if open or shorted.",
+    "Replace the blower motor if failed."
+   ],
+   "parts": [
+    {
+     "name": "Circulator blower motor",
+     "number": null
+    },
+    {
+     "name": "Inductor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "blower",
+    "not running",
+    "motor",
+    "no air"
+   ],
+   "sources": [
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eb1",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "Eb1",
+   "altCodes": [],
+   "title": "Lost communication with circulator blower",
+   "appliesTo": "ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The integrated control lost communication with the circulator blower motor.",
+   "checks": [
+    "Loose motor control lead wiring",
+    "Failed blower motor",
+    "Failed integrated control"
+   ],
+   "steps": [
+    "Tighten wiring.",
+    "Check and replace the blower motor if needed.",
+    "Check and replace the control if needed."
+   ],
+   "parts": [
+    {
+     "name": "Circulator blower motor",
+     "number": null
+    },
+    {
+     "name": "Integrated control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "blower",
+    "communication",
+    "motor"
+   ],
+   "sources": [
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eb2",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "Eb2",
+   "altCodes": [],
+   "title": "Blower motor size does not match shared data",
+   "appliesTo": "ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The circulator motor horsepower does not match the shared data set in the control.",
+   "checks": [
+    "Installed motor horsepower against the furnace model",
+    "Shared data set for the model"
+   ],
+   "steps": [
+    "Install the correct motor if wrong.",
+    "Re-load correct shared data with the CoolCloud HVAC app."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "blower",
+    "horsepower",
+    "mismatch",
+    "shared data"
+   ],
+   "sources": [
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eb3",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "Eb3",
+   "altCodes": [],
+   "title": "Blower in power/temperature/speed limit",
+   "appliesTo": "ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The circulator blower is limiting its power, temperature or speed; the furnace runs at reduced performance with low airflow.",
+   "checks": [
+    "Blocked filters",
+    "Restrictive or undersized ductwork; closed registers",
+    "High ambient temperature"
+   ],
+   "steps": [
+    "Clean filters.",
+    "Clear duct obstructions and open registers.",
+    "Resize ductwork if undersized."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "airflow",
+    "filter",
+    "duct",
+    "reduced",
+    "blower"
+   ],
+   "sources": [
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-ecf",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "ECF",
+   "altCodes": [],
+   "title": "No power to gas valve",
+   "appliesTo": "ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis",
+   "meaning": "The furnace fails to operate because the gas valve has no power.",
+   "checks": [
+    "Voltage to the gas valve"
+   ],
+   "steps": [
+    "Verify and restore voltage to the gas valve."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present.",
+    "Gas, ignition and venting repairs must be done by a qualified, trained service technician."
+   ],
+   "keywords": [
+    "gas valve",
+    "no heat",
+    "voltage"
+   ],
+   "sources": [
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eb4",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "Eb4",
+   "altCodes": [],
+   "title": "Blower lost rotor control / high current",
+   "appliesTo": "ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The circulator blower motor sensed loss of rotor control or high current.",
+   "checks": [
+    "Abnormal motor loading",
+    "Sudden change in speed or torque",
+    "Sudden blockage of furnace air inlet/outlet"
+   ],
+   "steps": [
+    "Check filters, grilles, registers, ducts and furnace air inlet/outlet for blockages."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "blower",
+    "motor",
+    "blockage",
+    "high current"
+   ],
+   "sources": [
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eb5",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "Eb5",
+   "altCodes": [],
+   "title": "Blower failed to start 10 times",
+   "appliesTo": "ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The circulator blower motor failed to start 10 times in a row.",
+   "checks": [
+    "Obstruction in the blower housing",
+    "Seized motor bearings",
+    "Failed motor"
+   ],
+   "steps": [
+    "Remove obstructions.",
+    "Replace the blower wheel or motor as needed."
+   ],
+   "parts": [
+    {
+     "name": "Circulator blower motor",
+     "number": null
+    },
+    {
+     "name": "Blower wheel",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "blower",
+    "wont start",
+    "seized",
+    "motor"
+   ],
+   "sources": [
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eb6",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "Eb6",
+   "altCodes": [],
+   "title": "Blower shut down - voltage or temperature",
+   "appliesTo": "ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The circulator motor shut down for over- or under-voltage, or for over-temperature on its power module.",
+   "checks": [
+    "Line voltage to the furnace against the rating plate range",
+    "High ambient temperature"
+   ],
+   "steps": [
+    "Correct the supply voltage.",
+    "Replace the motor if needed (use the CoolCloud HVAC app to find the specific model)."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "blower",
+    "voltage",
+    "overheat",
+    "motor"
+   ],
+   "sources": [
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eb7",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "Eb7",
+   "altCodes": [],
+   "title": "Blower lacks data / failed to start 40 times",
+   "appliesTo": "ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The circulator motor does not have enough information to run, or failed to start 40 times in a row.",
+   "checks": [
+    "Control populated with the correct shared data set",
+    "Locked rotor condition"
+   ],
+   "steps": [
+    "Correct the shared data (see Ed0/Ed1).",
+    "Check for a locked rotor (see Eb5)."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "blower",
+    "motor",
+    "data",
+    "locked rotor"
+   ],
+   "sources": [
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eb9",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "Eb9",
+   "altCodes": [],
+   "title": "Airflow lower than demanded",
+   "appliesTo": "ComfortBridge modulating furnaces GMVM97, GCVM97 (Goodman) and AMVM97, ACVM97 (Amana), *BA revision and later, 34.5 in. chassis; Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "Airflow is lower than demanded; the furnace runs at reduced performance or on low stage when high stage is expected.",
+   "checks": [
+    "Blocked filters",
+    "Restrictive or undersized ductwork",
+    "Closed registers"
+   ],
+   "steps": [
+    "Clean filters.",
+    "Clear duct obstructions and open registers.",
+    "Resize ductwork if needed."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "airflow",
+    "filter",
+    "duct",
+    "low stage",
+    "reduced"
+   ],
+   "sources": [
+    {
+     "title": "Service instructions RS6612015R9, GMVM97/GCVM97/AMVM97/ACVM97 *BA modulating furnaces",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/RS6612015R9.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-eed",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "EEd",
+   "altCodes": [
+    "EED"
+   ],
+   "title": "Aux limit switch open (blower compartment)",
+   "appliesTo": "Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "An auxiliary limit in the blower compartment opened, usually from overheating caused by low airflow.",
+   "checks": [
+    "Dirty filters or blocked ductwork",
+    "Circulator blower speed and performance",
+    "Loose or wrong wiring"
+   ],
+   "steps": [
+    "Clean filters and remove duct obstructions.",
+    "Correct blower speed or replace the blower motor if needed.",
+    "Tighten or correct wiring."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "aux limit",
+    "auxiliary limit",
+    "overheat",
+    "airflow",
+    "filter"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  },
+  {
+   "id": "goodman-furnace-d0",
+   "brands": [
+    "goodman",
+    "amana_hvac"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "d0",
+   "altCodes": [
+    "d 0"
+   ],
+   "title": "Equipment lacks shared data",
+   "appliesTo": "Variable-speed furnaces with 7-segment display: *MVC8*CA / *CVC8*CA (80%, manual IOG-2016A) and *MVC96*BA / *CVC96*BA two-stage (96%, manual IOG-2015D); G = Goodman, A = Amana",
+   "meaning": "The control has no shared data set for the equipment.",
+   "checks": [
+    "Shared data set loaded"
+   ],
+   "steps": [
+    "Load the shared data set from the memory card."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power to the furnace before servicing; more than one power source may be present."
+   ],
+   "keywords": [
+    "shared data",
+    "memory card",
+    "setup",
+    "data"
+   ],
+   "sources": [
+    {
+     "title": "Goodman/Amana installation instructions IOG-2016A, *MVC8*CA & *CVC8*CA gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2016A.pdf"
+    },
+    {
+     "title": "Goodman/Amana installation instructions IOG-2015D, *CVC96*BA & *MVC96*BA two-stage gas furnace",
+     "url": "https://mobile.goodmanmfg.com/mobileapp/stellent/pdf/infoPdf/Lit/IOG-2015D.pdf"
+    }
+   ],
+   "verified": "2026-11-29"
+  }
+ ]
+}
