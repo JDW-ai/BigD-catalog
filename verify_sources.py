@@ -91,7 +91,11 @@ def main():
             problems[u] = err
             log_skip(u, err)
         else:
-            pages[u] = squash(to_text(data, ctype, u))
+            try:
+                pages[u] = squash(to_text(data, ctype, u))
+            except (FileNotFoundError, subprocess.SubprocessError) as e:  # e.g. pdftotext not installed
+                problems[u] = f"could not read PDF text ({type(e).__name__})"
+                log_skip(u, problems[u])
         if i % 25 == 0:
             print(f"  {i}/{len(urls)}", flush=True)
 
