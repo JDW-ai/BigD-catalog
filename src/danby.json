@@ -1,0 +1,2545 @@
+{
+ "group": "danby",
+ "brands": [
+  {
+   "id": "danby",
+   "name": "Danby",
+   "family": "danby",
+   "aliases": [
+    "Danby Appliances",
+    "Danby Products"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "danby.com",
+    "www.danby.com",
+    "cdnns.danby.com"
+   ],
+   "manualsUrl": "https://www.danby.com/en-us/support/product-manuals/",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "danby-dishwasher-e1",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E1",
+   "altCodes": [],
+   "title": "Not enough water coming in",
+   "appliesTo": "Danby DDW2404EBSS/DDW2404EBBB 24 in. dishwashers and DDW631WDB/DDW631SDB countertop dishwashers",
+   "meaning": "The dishwasher is not getting enough water: the water intake is restricted or the water pressure is too low.",
+   "checks": [
+    "Make sure the water supply to the dishwasher is turned on.",
+    "Check that the water intake is not restricted.",
+    "Check that the water pressure is not too low."
+   ],
+   "steps": [
+    "Power reset: unplug the dishwasher, wait about 5 minutes, then plug it back in. The manual says this may clear any error code."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "water",
+    "fill",
+    "no water",
+    "pressure",
+    "inlet",
+    "e1"
+   ],
+   "sources": [
+    {
+     "title": "Danby DDW2404EBSS / DDW2404EBBB dishwasher owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DDW2404EBSS_DDW2404EBBB_EFS_20251209.2476747.pdf"
+    },
+    {
+     "title": "Danby DDW631WDB / DDW631SDB countertop dishwasher owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DDW631WDB_DDW631SDB_EFSOM_20210928.2670155.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-dishwasher-e3",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E3",
+   "altCodes": [],
+   "title": "Heating problem",
+   "appliesTo": "Danby DDW2404EBSS/DDW2404EBBB 24 in. dishwashers and DDW631WDB/DDW631SDB countertop dishwashers",
+   "meaning": "The heating element is not working right, so the water is not reaching the correct temperature.",
+   "checks": [],
+   "steps": [
+    "Power reset: unplug the dishwasher, wait about 5 minutes, then plug it back in. The manual says this may clear any error code.",
+    "If the code comes back: Contact Danby customer support (web form at danby.com/support or 1-800-263-2629)."
+   ],
+   "parts": [
+    {
+     "name": "Heating element",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "heat",
+    "heating element",
+    "temperature",
+    "cold water",
+    "e3"
+   ],
+   "sources": [
+    {
+     "title": "Danby DDW2404EBSS / DDW2404EBBB dishwasher owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DDW2404EBSS_DDW2404EBBB_EFS_20251209.2476747.pdf"
+    },
+    {
+     "title": "Danby DDW631WDB / DDW631SDB countertop dishwasher owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DDW631WDB_DDW631SDB_EFSOM_20210928.2670155.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-dishwasher-e4",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E4",
+   "altCodes": [],
+   "title": "Water overflow",
+   "appliesTo": "Danby DDW2404EBSS/DDW2404EBBB 24 in. dishwashers and DDW631WDB/DDW631SDB countertop dishwashers",
+   "meaning": "Too much water is in the dishwasher (overflow). On the countertop model the manual lists a drain malfunction or drain clog as the cause.",
+   "checks": [
+    "Countertop model: drain clogged or not working."
+   ],
+   "steps": [
+    "Power reset: unplug the dishwasher, wait about 5 minutes, then plug it back in. The manual says this may clear any error code."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overflow",
+    "flood",
+    "drain",
+    "clog",
+    "e4"
+   ],
+   "sources": [
+    {
+     "title": "Danby DDW2404EBSS / DDW2404EBBB dishwasher owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DDW2404EBSS_DDW2404EBBB_EFS_20251209.2476747.pdf"
+    },
+    {
+     "title": "Danby DDW631WDB / DDW631SDB countertop dishwasher owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DDW631WDB_DDW631SDB_EFSOM_20210928.2670155.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-dishwasher-ed",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "Ed",
+   "altCodes": [],
+   "title": "Control board error",
+   "appliesTo": "Danby DDW631WDB/DDW631SDB countertop dishwashers",
+   "meaning": "Control board malfunction or internal communication error.",
+   "checks": [],
+   "steps": [
+    "Power reset: unplug the dishwasher, wait about 5 minutes, then plug it back in. The manual says this may clear any error code.",
+    "If the code comes back: Contact Danby customer support (web form at danby.com/support or 1-800-263-2629)."
+   ],
+   "parts": [
+    {
+     "name": "Control board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "control board",
+    "communication",
+    "ed"
+   ],
+   "sources": [
+    {
+     "title": "Danby DDW631WDB / DDW631SDB countertop dishwasher owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DDW631WDB_DDW631SDB_EFSOM_20210928.2670155.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-washer-e1",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E1",
+   "altCodes": [],
+   "title": "No water flow",
+   "appliesTo": "Danby DWM055A1WDB-6 and DWM065A1WDB-6 washers",
+   "meaning": "The washer is not getting water.",
+   "checks": [
+    "Water supply turned on.",
+    "Water pressure is high enough.",
+    "Water inlet filter screen is clean."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no water",
+    "fill",
+    "inlet",
+    "screen",
+    "pressure",
+    "e1"
+   ],
+   "sources": [
+    {
+     "title": "Danby DWM055A1WDB-6 / DWM065A1WDB-6 washer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DWM055A1WDB-6_DWM065A1WDB-6_EFSOM_20200903.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-washer-e2",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E2",
+   "altCodes": [],
+   "title": "Water level problem",
+   "appliesTo": "Danby DWM055A1WDB-6 and DWM065A1WDB-6 washers",
+   "meaning": "The washer did not reach the right water level.",
+   "checks": [
+    "Water supply turned on.",
+    "Water pressure is high enough.",
+    "Water inlet filter screen is clean."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "water level",
+    "fill",
+    "slow fill",
+    "e2"
+   ],
+   "sources": [
+    {
+     "title": "Danby DWM055A1WDB-6 / DWM065A1WDB-6 washer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DWM055A1WDB-6_DWM065A1WDB-6_EFSOM_20200903.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-washer-e3",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E3",
+   "altCodes": [],
+   "title": "Lid open",
+   "appliesTo": "Danby DWM055A1WDB-6 and DWM065A1WDB-6 washers",
+   "meaning": "The lid is open or not fully closed.",
+   "checks": [],
+   "steps": [
+    "Close the lid completely."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lid",
+    "open",
+    "e3"
+   ],
+   "sources": [
+    {
+     "title": "Danby DWM055A1WDB-6 / DWM065A1WDB-6 washer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DWM055A1WDB-6_DWM065A1WDB-6_EFSOM_20200903.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-washer-e4",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E4",
+   "altCodes": [],
+   "title": "Unbalanced load",
+   "appliesTo": "Danby DWM055A1WDB-6 and DWM065A1WDB-6 washers",
+   "meaning": "The laundry load is out of balance.",
+   "checks": [],
+   "steps": [
+    "Spread the laundry evenly so the load is balanced, then restart."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "unbalanced",
+    "spin",
+    "load",
+    "e4"
+   ],
+   "sources": [
+    {
+     "title": "Danby DWM055A1WDB-6 / DWM065A1WDB-6 washer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DWM055A1WDB-6_DWM065A1WDB-6_EFSOM_20200903.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-washer-e5",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E5",
+   "altCodes": [],
+   "title": "Drain problem",
+   "appliesTo": "Danby DWM055A1WDB-6 and DWM065A1WDB-6 washers",
+   "meaning": "Drain valve malfunction - the washer is not draining as it should.",
+   "checks": [
+    "Check whether the drain is clogged.",
+    "The drain motor may not be working correctly."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Drain motor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "water left",
+    "e5"
+   ],
+   "sources": [
+    {
+     "title": "Danby DWM055A1WDB-6 / DWM065A1WDB-6 washer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DWM055A1WDB-6_DWM065A1WDB-6_EFSOM_20200903.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-washer-e6",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E6",
+   "altCodes": [],
+   "title": "Water level sensor fault",
+   "appliesTo": "Danby DWM055A1WDB-6 and DWM065A1WDB-6 washers",
+   "meaning": "The water level sensor is not working right.",
+   "checks": [],
+   "steps": [
+    "Contact a service technician."
+   ],
+   "parts": [
+    {
+     "name": "Water level sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "sensor",
+    "water level",
+    "pressure switch",
+    "e6"
+   ],
+   "sources": [
+    {
+     "title": "Danby DWM055A1WDB-6 / DWM065A1WDB-6 washer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DWM055A1WDB-6_DWM065A1WDB-6_EFSOM_20200903.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-washer-e30",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E30",
+   "altCodes": [],
+   "title": "Door not closed",
+   "appliesTo": "Danby DWM120WDB-3 washer",
+   "meaning": "The door is not closed properly.",
+   "checks": [],
+   "steps": [
+    "Close the door firmly, then restart the cycle."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "lock",
+    "e30"
+   ],
+   "sources": [
+    {
+     "title": "Danby DWM120WDB-3 washer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DWM120WDB-3_EFSOM_20240513.1219450.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-washer-e10",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E10",
+   "altCodes": [],
+   "title": "Water pressure low",
+   "appliesTo": "Danby DWM120WDB-3 washer",
+   "meaning": "Water pressure is too low, or the drain hose/pump is installed incorrectly.",
+   "checks": [
+    "Water supply turned on and the inlet hose not bent.",
+    "Inlet filter screen not clogged."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "water pressure",
+    "no water",
+    "siphon",
+    "e10"
+   ],
+   "sources": [
+    {
+     "title": "Danby DWM120WDB-3 washer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DWM120WDB-3_EFSOM_20240513.1219450.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-washer-e21",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E21",
+   "altCodes": [],
+   "title": "Not draining",
+   "appliesTo": "Danby DWM120WDB-3 washer",
+   "meaning": "Water is not draining correctly.",
+   "checks": [
+    "Drain hose not bent or kinked.",
+    "The drain pump may have a problem."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "pump",
+    "e21"
+   ],
+   "sources": [
+    {
+     "title": "Danby DWM120WDB-3 washer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DWM120WDB-3_EFSOM_20240513.1219450.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-washer-e12",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E12",
+   "altCodes": [],
+   "title": "Water overflow",
+   "appliesTo": "Danby DWM120WDB-3 washer",
+   "meaning": "Too much water is in the washer (overflow).",
+   "checks": [],
+   "steps": [
+    "The manual gives no user fix for this code. Contact Danby customer support (web form at danby.com/support or 1-800-263-2629)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overflow",
+    "too much water",
+    "e12"
+   ],
+   "sources": [
+    {
+     "title": "Danby DWM120WDB-3 washer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DWM120WDB-3_EFSOM_20240513.1219450.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-e1-portable",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "E1",
+   "altCodes": [],
+   "title": "Room temperature sensor error (portable)",
+   "appliesTo": "Danby DPA053B4WDB, DPA070B4WDB, DPA050B7WDB/BDB, DPA058B6WDB and DPA065B6WDB-6 portable air conditioners",
+   "meaning": "The room temperature sensor has an error.",
+   "checks": [],
+   "steps": [
+    "The manual gives no user fix for this code. Contact Danby customer support (web form at danby.com/support or 1-800-263-2629)."
+   ],
+   "parts": [
+    {
+     "name": "Room temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "portable",
+    "sensor",
+    "room temperature",
+    "e1"
+   ],
+   "sources": [
+    {
+     "title": "Danby DPA053B4WDB / DPA070B4WDB / DPA050B7WDB / DPA050B7BDB portable air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DPA053B4WDB_DPA070B4WDB_DPA050B7WDB_DPA050B7BDB_EFS_20250320.1969716.pdf"
+    },
+    {
+     "title": "Danby DPA058B6WDB / DPA065B6WDB-6 portable air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DPA058B6WDB_DPA065B6WDB-6_EFS_20250211.1911198.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-e2-portable",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "E2",
+   "altCodes": [],
+   "title": "Evaporator sensor error (portable)",
+   "appliesTo": "Danby DPA053B4WDB, DPA070B4WDB, DPA050B7WDB/BDB, DPA058B6WDB and DPA065B6WDB-6 portable air conditioners",
+   "meaning": "The evaporator temperature sensor has an error.",
+   "checks": [],
+   "steps": [
+    "The manual gives no user fix for this code. Contact Danby customer support (web form at danby.com/support or 1-800-263-2629)."
+   ],
+   "parts": [
+    {
+     "name": "Evaporator temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "portable",
+    "sensor",
+    "evaporator",
+    "e2"
+   ],
+   "sources": [
+    {
+     "title": "Danby DPA053B4WDB / DPA070B4WDB / DPA050B7WDB / DPA050B7BDB portable air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DPA053B4WDB_DPA070B4WDB_DPA050B7WDB_DPA050B7BDB_EFS_20250320.1969716.pdf"
+    },
+    {
+     "title": "Danby DPA058B6WDB / DPA065B6WDB-6 portable air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DPA058B6WDB_DPA065B6WDB-6_EFS_20250211.1911198.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-e4-portable",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "E4",
+   "altCodes": [],
+   "title": "Display panel communication error (portable)",
+   "appliesTo": "Danby DPA053B4WDB, DPA070B4WDB, DPA050B7WDB/BDB, DPA058B6WDB and DPA065B6WDB-6 portable air conditioners",
+   "meaning": "The display panel is not communicating with the unit.",
+   "checks": [],
+   "steps": [
+    "The manual gives no user fix for this code. Contact Danby customer support (web form at danby.com/support or 1-800-263-2629)."
+   ],
+   "parts": [
+    {
+     "name": "Display panel",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "portable",
+    "display",
+    "communication",
+    "e4"
+   ],
+   "sources": [
+    {
+     "title": "Danby DPA053B4WDB / DPA070B4WDB / DPA050B7WDB / DPA050B7BDB portable air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DPA053B4WDB_DPA070B4WDB_DPA050B7WDB_DPA050B7BDB_EFS_20250320.1969716.pdf"
+    },
+    {
+     "title": "Danby DPA058B6WDB / DPA065B6WDB-6 portable air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DPA058B6WDB_DPA065B6WDB-6_EFS_20250211.1911198.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-e7-portable",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "E7",
+   "altCodes": [],
+   "title": "Signal detection error (portable)",
+   "appliesTo": "Danby DPA058B6WDB and DPA065B6WDB-6 portable air conditioners",
+   "meaning": "Signal detection error.",
+   "checks": [],
+   "steps": [
+    "The manual gives no user fix for this code. Contact Danby customer support (web form at danby.com/support or 1-800-263-2629)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "portable",
+    "signal",
+    "e7"
+   ],
+   "sources": [
+    {
+     "title": "Danby DPA058B6WDB / DPA065B6WDB-6 portable air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DPA058B6WDB_DPA065B6WDB-6_EFS_20250211.1911198.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-p1-portable",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "P1",
+   "altCodes": [],
+   "title": "Water tray full (portable)",
+   "appliesTo": "Danby DPA053B4WDB, DPA070B4WDB, DPA050B7WDB/BDB, DPA058B6WDB and DPA065B6WDB-6 portable air conditioners",
+   "meaning": "The internal drain pan is full. The unit beeps 8 times, shows P1 and stops cooling/dehumidifying; the fan may keep running.",
+   "checks": [],
+   "steps": [
+    "Turn the unit off, unplug it, and move it near a floor drain.",
+    "Pull out the bottom drain plug and let all the water drain out.",
+    "Push the drain plug back in firmly so it seals and does not leak.",
+    "P1 clears and the unit runs normally once power is restored.",
+    "Or attach the drain hose and drain off the excess water (continuous drain)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "portable",
+    "water",
+    "full",
+    "tank",
+    "drain",
+    "pan",
+    "p1"
+   ],
+   "sources": [
+    {
+     "title": "Danby DPA053B4WDB / DPA070B4WDB / DPA050B7WDB / DPA050B7BDB portable air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DPA053B4WDB_DPA070B4WDB_DPA050B7WDB_DPA050B7BDB_EFS_20250320.1969716.pdf"
+    },
+    {
+     "title": "Danby DPA058B6WDB / DPA065B6WDB-6 portable air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DPA058B6WDB_DPA065B6WDB-6_EFS_20250211.1911198.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-ft-portable",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "Ft",
+   "altCodes": [],
+   "title": "Water tray full (portable)",
+   "appliesTo": "Danby DPA080E3WDB-6/BDB-6 and DPA080HE3WDB-6/BDB-6 portable air conditioners",
+   "meaning": "The internal drain pan is full. The unit stops and shows Ft; the fan may keep running.",
+   "checks": [],
+   "steps": [
+    "Turn the unit off and unplug it.",
+    "Move it to where the water can be drained.",
+    "Remove the drain plug and let all the water drain out.",
+    "Push the drain plug back in firmly so it seals and does not leak.",
+    "Ft clears and the unit runs normally once power is restored.",
+    "For continuous drain, attach the supplied drain hose. There is no drain pump - the hose must run straight down to the drain with no kinks."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "portable",
+    "water",
+    "full",
+    "tank",
+    "drain",
+    "ft"
+   ],
+   "sources": [
+    {
+     "title": "Danby DPA080E3WDB-6 / DPA080E3BDB-6 / DPA080HE3WDB-6 / DPA080HE3BDB-6 portable air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DPA080E3WDB-6_DPA080E3BDB-6_DPA080HE3WDB-6_DPA080HE3BDB-6_EFS_20250320.1970023.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-lt-portable",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "Lt",
+   "altCodes": [],
+   "title": "Low temperature / icing (portable)",
+   "appliesTo": "Danby DPA080E3WDB-6/BDB-6 and DPA080HE3WDB-6/BDB-6 portable air conditioners",
+   "meaning": "Ice has formed inside the unit, so it pauses. It goes back to normal by itself when the ice melts.",
+   "checks": [],
+   "steps": [
+    "Wait for the ice to melt; the unit restarts on its own."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "portable",
+    "ice",
+    "frozen",
+    "low temperature",
+    "lt"
+   ],
+   "sources": [
+    {
+     "title": "Danby DPA080E3WDB-6 / DPA080E3BDB-6 / DPA080HE3WDB-6 / DPA080HE3BDB-6 portable air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DPA080E3WDB-6_DPA080E3BDB-6_DPA080HE3WDB-6_DPA080HE3BDB-6_EFS_20250320.1970023.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-pf-portable",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "PF",
+   "altCodes": [],
+   "title": "Sensor failure (portable)",
+   "appliesTo": "Danby DPA080E3WDB-6/BDB-6 and DPA080HE3WDB-6/BDB-6 portable air conditioners",
+   "meaning": "A sensor has failed.",
+   "checks": [],
+   "steps": [
+    "Unplug the unit for 5 minutes to reset the internal sensors, then plug it back in.",
+    "If PF stays after plugging back in, contact Danby consumer care for service."
+   ],
+   "parts": [
+    {
+     "name": "Temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "portable",
+    "sensor",
+    "pf"
+   ],
+   "sources": [
+    {
+     "title": "Danby DPA080E3WDB-6 / DPA080E3BDB-6 / DPA080HE3WDB-6 / DPA080HE3BDB-6 portable air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DPA080E3WDB-6_DPA080E3BDB-6_DPA080HE3WDB-6_DPA080HE3BDB-6_EFS_20250320.1970023.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-as-window",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "AS",
+   "altCodes": [],
+   "title": "Room (ambient) sensor error (window)",
+   "appliesTo": "Danby window air conditioners DAC080EB6WDB, DAC100EB6WDB, DAC120EB6WDB-6, DAC100EB9WDB and DAC120EB9WDB-6",
+   "meaning": "The ambient (room) temperature sensor has an error.",
+   "checks": [],
+   "steps": [
+    "Unplug the air conditioner, let it stand 5 to 10 minutes, then plug it back in.",
+    "If the code stays, call for service. Contact Danby customer support (web form at danby.com/support or 1-800-263-2629)."
+   ],
+   "parts": [
+    {
+     "name": "Ambient temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "window",
+    "sensor",
+    "room temperature",
+    "as"
+   ],
+   "sources": [
+    {
+     "title": "Danby DAC080EB6WDB / DAC100EB6WDB / DAC120EB6WDB-6 window air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DAC080EB6WDB_DAC100EB6WDB_DAC120EB6WDB-6_EFS_20230120.266398.pdf"
+    },
+    {
+     "title": "Danby DAC100EB9WDB / DAC120EB9WDB-6 window air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DAC100EB9WDB_DAC120EB9WDB-6_EFS_20230120.266393.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-es-window",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "ES",
+   "altCodes": [],
+   "title": "Evaporator sensor error (window)",
+   "appliesTo": "Danby window air conditioners DAC080EB6WDB, DAC100EB6WDB, DAC120EB6WDB-6, DAC100EB9WDB and DAC120EB9WDB-6",
+   "meaning": "The evaporator temperature sensor has an error.",
+   "checks": [],
+   "steps": [
+    "Unplug the air conditioner, let it stand 5 to 10 minutes, then plug it back in.",
+    "If the code stays, call for service. Contact Danby customer support (web form at danby.com/support or 1-800-263-2629)."
+   ],
+   "parts": [
+    {
+     "name": "Evaporator temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "window",
+    "sensor",
+    "evaporator",
+    "es"
+   ],
+   "sources": [
+    {
+     "title": "Danby DAC080EB6WDB / DAC100EB6WDB / DAC120EB6WDB-6 window air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DAC080EB6WDB_DAC100EB6WDB_DAC120EB6WDB-6_EFS_20230120.266398.pdf"
+    },
+    {
+     "title": "Danby DAC100EB9WDB / DAC120EB9WDB-6 window air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DAC100EB9WDB_DAC120EB9WDB-6_EFS_20230120.266393.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-e4-window",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "E4",
+   "altCodes": [],
+   "title": "Display board communication error (window)",
+   "appliesTo": "Danby window air conditioners DAC080EB6WDB, DAC100EB6WDB, DAC120EB6WDB-6, DAC100EB9WDB and DAC120EB9WDB-6",
+   "meaning": "The display board is not communicating with the unit.",
+   "checks": [],
+   "steps": [
+    "Unplug the air conditioner, let it stand 5 to 10 minutes, then plug it back in.",
+    "If the code stays, call for service. Contact Danby customer support (web form at danby.com/support or 1-800-263-2629)."
+   ],
+   "parts": [
+    {
+     "name": "Display board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "window",
+    "display",
+    "communication",
+    "e4"
+   ],
+   "sources": [
+    {
+     "title": "Danby DAC080EB6WDB / DAC100EB6WDB / DAC120EB6WDB-6 window air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DAC080EB6WDB_DAC100EB6WDB_DAC120EB6WDB-6_EFS_20230120.266398.pdf"
+    },
+    {
+     "title": "Danby DAC100EB9WDB / DAC120EB9WDB-6 window air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DAC100EB9WDB_DAC120EB9WDB-6_EFS_20230120.266393.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-lo-window",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "Lo",
+   "altCodes": [],
+   "title": "Room too cold (window)",
+   "appliesTo": "Danby window air conditioners DAC080EB6WDB, DAC100EB6WDB, DAC120EB6WDB-6, DAC100EB9WDB and DAC120EB9WDB-6",
+   "meaning": "The room temperature is below 0 C (32 F).",
+   "checks": [],
+   "steps": [
+    "Unplug the air conditioner, let it stand 5 to 10 minutes, then plug it back in.",
+    "If the code stays, call for service. Contact Danby customer support (web form at danby.com/support or 1-800-263-2629)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "window",
+    "cold",
+    "low temperature",
+    "lo"
+   ],
+   "sources": [
+    {
+     "title": "Danby DAC080EB6WDB / DAC100EB6WDB / DAC120EB6WDB-6 window air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DAC080EB6WDB_DAC100EB6WDB_DAC120EB6WDB-6_EFS_20230120.266398.pdf"
+    },
+    {
+     "title": "Danby DAC100EB9WDB / DAC120EB9WDB-6 window air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DAC100EB9WDB_DAC120EB9WDB-6_EFS_20230120.266393.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-hi-window",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "HI",
+   "altCodes": [],
+   "title": "Room too hot (window)",
+   "appliesTo": "Danby window air conditioners DAC080EB6WDB, DAC100EB6WDB, DAC120EB6WDB-6, DAC100EB9WDB and DAC120EB9WDB-6",
+   "meaning": "The room temperature is above 37 C (99 F).",
+   "checks": [],
+   "steps": [
+    "Unplug the air conditioner, let it stand 5 to 10 minutes, then plug it back in.",
+    "If the code stays, call for service. Contact Danby customer support (web form at danby.com/support or 1-800-263-2629)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "window",
+    "hot",
+    "high temperature",
+    "hi"
+   ],
+   "sources": [
+    {
+     "title": "Danby DAC080EB6WDB / DAC100EB6WDB / DAC120EB6WDB-6 window air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DAC080EB6WDB_DAC100EB6WDB_DAC120EB6WDB-6_EFS_20230120.266398.pdf"
+    },
+    {
+     "title": "Danby DAC100EB9WDB / DAC120EB9WDB-6 window air conditioner owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DAC100EB9WDB_DAC120EB9WDB-6_EFS_20230120.266393.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-freezer-e1",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "E1",
+   "altCodes": [],
+   "title": "Temperature sensor failure",
+   "appliesTo": "Danby DUF140A1WDB upright freezer",
+   "meaning": "The temperature sensor has failed.",
+   "checks": [],
+   "steps": [
+    "Unplug the freezer, leave it for 5 minutes, then plug it back in. This clears all error codes.",
+    "If the code comes back, contact Danby consumer care for more troubleshooting."
+   ],
+   "parts": [
+    {
+     "name": "Temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "freezer",
+    "upright",
+    "sensor",
+    "e1"
+   ],
+   "sources": [
+    {
+     "title": "Danby DUF140A1WDB upright freezer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DUF140A1WDB_EFS_20261117.2894198.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-freezer-e2",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "E2",
+   "altCodes": [],
+   "title": "Defrost sensor failure",
+   "appliesTo": "Danby DUF140A1WDB upright freezer",
+   "meaning": "The defrost sensor has failed.",
+   "checks": [],
+   "steps": [
+    "Unplug the freezer, leave it for 5 minutes, then plug it back in. This clears all error codes.",
+    "If the code comes back, contact Danby consumer care for more troubleshooting."
+   ],
+   "parts": [
+    {
+     "name": "Defrost sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "freezer",
+    "upright",
+    "sensor",
+    "e2"
+   ],
+   "sources": [
+    {
+     "title": "Danby DUF140A1WDB upright freezer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DUF140A1WDB_EFS_20261117.2894198.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-freezer-e3",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "E3",
+   "altCodes": [],
+   "title": "Temperature and defrost sensors failed",
+   "appliesTo": "Danby DUF140A1WDB upright freezer",
+   "meaning": "Both the defrost sensor and the temperature sensor have failed.",
+   "checks": [],
+   "steps": [
+    "Unplug the freezer, leave it for 5 minutes, then plug it back in. This clears all error codes.",
+    "If the code comes back, contact Danby consumer care for more troubleshooting."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "freezer",
+    "upright",
+    "sensor",
+    "e3"
+   ],
+   "sources": [
+    {
+     "title": "Danby DUF140A1WDB upright freezer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DUF140A1WDB_EFS_20261117.2894198.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-freezer-c0",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "C0",
+   "altCodes": [],
+   "title": "Communication failure",
+   "appliesTo": "Danby DUF140A1WDB upright freezer",
+   "meaning": "Communication failure.",
+   "checks": [],
+   "steps": [
+    "Unplug the freezer, leave it for 5 minutes, then plug it back in. This clears all error codes.",
+    "If the code comes back, contact Danby consumer care for more troubleshooting."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "freezer",
+    "upright",
+    "error",
+    "c0"
+   ],
+   "sources": [
+    {
+     "title": "Danby DUF140A1WDB upright freezer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DUF140A1WDB_EFS_20261117.2894198.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-freezer-h1",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "H1",
+   "altCodes": [],
+   "title": "Defrost heater failure",
+   "appliesTo": "Danby DUF140A1WDB upright freezer",
+   "meaning": "Defrost heater failure alarm.",
+   "checks": [],
+   "steps": [
+    "Unplug the freezer, leave it for 5 minutes, then plug it back in. This clears all error codes.",
+    "If the code comes back, contact Danby consumer care for more troubleshooting."
+   ],
+   "parts": [
+    {
+     "name": "Defrost heater",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "freezer",
+    "upright",
+    "error",
+    "h1"
+   ],
+   "sources": [
+    {
+     "title": "Danby DUF140A1WDB upright freezer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DUF140A1WDB_EFS_20261117.2894198.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-freezer-dr",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "dr",
+   "altCodes": [],
+   "title": "Door open alarm",
+   "appliesTo": "Danby DUF140A1WDB upright freezer",
+   "meaning": "The door is not closed.",
+   "checks": [
+    "Door fully closed."
+   ],
+   "steps": [
+    "Close the door. If the alarm continues: Unplug the freezer, leave it for 5 minutes, then plug it back in. This clears all error codes.",
+    "If the code comes back, contact Danby consumer care for more troubleshooting."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "alarm",
+    "open",
+    "dr"
+   ],
+   "sources": [
+    {
+     "title": "Danby DUF140A1WDB upright freezer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DUF140A1WDB_EFS_20261117.2894198.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-freezer-not-cold-enough",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Freezer not cold enough",
+   "appliesTo": "Danby DUF140A1WDB upright freezer",
+   "meaning": "The inside of the freezer is not getting cold enough.",
+   "checks": [
+    "Temperature setting too warm.",
+    "Door or lid not shut properly, or opened too often.",
+    "A large amount of warm food was just added.",
+    "Freezer is close to a heat source or in direct sun.",
+    "Room temperature or humidity is very high."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "warm",
+    "not cold",
+    "not freezing",
+    "temperature"
+   ],
+   "sources": [
+    {
+     "title": "Danby DUF140A1WDB upright freezer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DUF140A1WDB_EFS_20261117.2894198.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-freezer-runs-continuously",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Freezer runs all the time",
+   "appliesTo": "Danby DUF140A1WDB upright freezer",
+   "meaning": "The freezer runs continuously.",
+   "checks": [
+    "Temperature setting too cold.",
+    "Door or lid not shut properly, or opened too often.",
+    "A large amount of warm food was just added.",
+    "Freezer is close to a heat source or in direct sun.",
+    "Room temperature or humidity is very high."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "runs constantly",
+    "always running",
+    "compressor",
+    "continuous"
+   ],
+   "sources": [
+    {
+     "title": "Danby DUF140A1WDB upright freezer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DUF140A1WDB_EFS_20261117.2894198.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-freezer-gurgling",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Gurgling noise",
+   "appliesTo": "Danby DUF140A1WDB upright freezer",
+   "meaning": "A gurgling noise while running is normal: it is the refrigerant changing from liquid to gas and back.",
+   "checks": [
+    "No repair needed for a gurgling sound alone."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "gurgling",
+    "noise",
+    "sound",
+    "water sound"
+   ],
+   "sources": [
+    {
+     "title": "Danby DUF140A1WDB upright freezer owner's manual (danby.com)",
+     "url": "https://cdnns.danby.com/4973611/DUF140A1WDB_EFS_20261117.2894198.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-refrigerator-hi-lo",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "HI",
+   "altCodes": [
+    "LO",
+    "HI/LO"
+   ],
+   "title": "HI or LO flashing (beverage center / wine cooler)",
+   "appliesTo": "Danby beverage centers and wine coolers",
+   "meaning": "The unit flashes HI or LO when too many bottles or cans were put in at once or the door was not closed tightly. This is normal.",
+   "checks": [],
+   "steps": [
+    "Close the door fully and wait 5 minutes; HI/LO should go away.",
+    "If it continues, restart the unit by unplugging it and plugging it back in.",
+    "If it happens again after the restart, contact Danby support (danby.com/support)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "hi",
+    "lo",
+    "flashing",
+    "beverage",
+    "wine",
+    "temperature"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - beverage centers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/beverage-centers/"
+    },
+    {
+     "title": "Danby FAQs - wine coolers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/wine-coolers/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-refrigerator-not-cooling",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Mini / compact fridge not cooling",
+   "appliesTo": null,
+   "meaning": "The compact (mini) or apartment-size fridge is not cooling properly.",
+   "checks": [
+    "Fridge plugged in and turned on.",
+    "After delivery or moving, the unit must stand upright for 6 hours before it is plugged in."
+   ],
+   "steps": [
+    "If it still does not cool, contact Danby support (danby.com/support)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not cooling",
+    "warm",
+    "mini fridge",
+    "compact"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - compact refrigerators (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/compact-refrigerators/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-refrigerator-leaking",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Fridge leaking water",
+   "appliesTo": null,
+   "meaning": "Water is leaking from the compact or apartment-size fridge.",
+   "checks": [
+    "Defrost drain clogged.",
+    "Door seals damaged.",
+    "Fridge not level."
+   ],
+   "steps": [
+    "Clear the defrost drain, replace a damaged seal, and level the fridge.",
+    "If it still leaks, contact Danby support (danby.com/support)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "water",
+    "puddle",
+    "drain"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - compact refrigerators (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/compact-refrigerators/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-refrigerator-noise",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Fridge making unusual noises",
+   "appliesTo": null,
+   "meaning": "The compact or apartment-size fridge is making unusual noises.",
+   "checks": [
+    "Loose parts - tighten them.",
+    "Dirty fan and compressor area - clean it.",
+    "Fridge not level."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "noise",
+    "loud",
+    "rattle",
+    "buzz"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - compact refrigerators (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/compact-refrigerators/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-refrigerator-door-hard-to-open",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Door hard to open right after closing",
+   "appliesTo": null,
+   "meaning": "Right after the door was opened, warm air mixed with the cold air and creates a vacuum, so the door is hard to open again. This is normal and shows the door seal is working.",
+   "checks": [
+    "Normal - no repair needed."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "hard to open",
+    "stuck",
+    "suction",
+    "vacuum"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - apartment-size refrigerators (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/apartment-size-refrigerators/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-refrigerator-beverage-not-cooling",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Beverage center not cooling",
+   "appliesTo": null,
+   "meaning": "The beverage center is not cooling properly.",
+   "checks": [
+    "Unit plugged in and thermostat set correctly.",
+    "Vents not blocked.",
+    "Condenser coils clean.",
+    "Door fully closed and door seals in good shape."
+   ],
+   "steps": [
+    "If it still does not cool, contact Danby support (danby.com/support)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "beverage",
+    "not cooling",
+    "warm"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - beverage centers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/beverage-centers/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-refrigerator-beverage-leaking",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Beverage center leaking",
+   "appliesTo": null,
+   "meaning": "The beverage center is leaking water.",
+   "checks": [
+    "Door properly closed and seals intact.",
+    "Unit level.",
+    "Drip tray and water lines not blocked or damaged."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "beverage",
+    "leak",
+    "water",
+    "drip tray"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - beverage centers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/beverage-centers/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-refrigerator-wine-not-cooling",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Wine cooler not cooling / not holding temperature",
+   "appliesTo": null,
+   "meaning": "The wine cooler is not cooling properly or not keeping the set temperature.",
+   "checks": [
+    "Power supply.",
+    "Thermostat setting.",
+    "Door closes and seals properly; avoid opening it often.",
+    "Condenser coils clean.",
+    "Enough ventilation space around the unit."
+   ],
+   "steps": [
+    "If it continues, contact Danby customer service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "wine",
+    "not cooling",
+    "temperature",
+    "warm"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - wine coolers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/wine-coolers/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-refrigerator-wine-noise",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Wine cooler noisy",
+   "appliesTo": null,
+   "meaning": "The wine cooler is making unusual noises.",
+   "checks": [
+    "Unit level and not vibrating against anything.",
+    "Condenser fan clean.",
+    "No loose parts inside."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "wine",
+    "noise",
+    "vibration"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - wine coolers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/wine-coolers/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-freezer-not-cooling",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Freezer not cooling",
+   "appliesTo": null,
+   "meaning": "The freezer is not cooling properly.",
+   "checks": [
+    "Freezer plugged in and turned on.",
+    "The unit stood upright for 6 hours before it was plugged in."
+   ],
+   "steps": [
+    "If it still does not cool, contact Danby support (danby.com/support)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "freezer",
+    "not cooling",
+    "not freezing",
+    "warm"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - freezers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/freezers/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-freezer-frost-buildup",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Frost building up in freezer",
+   "appliesTo": null,
+   "meaning": "Frost is building up inside the freezer.",
+   "checks": [
+    "Door opened too often.",
+    "Door seals damaged.",
+    "Temperature setting not right."
+   ],
+   "steps": [
+    "On manual-defrost freezers, defrost when the frost is about 1/4 inch thick."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "frost",
+    "ice",
+    "buildup",
+    "defrost"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - freezers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/freezers/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-freezer-noise",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Freezer making unusual noises",
+   "appliesTo": null,
+   "meaning": "The freezer is making unusual noises.",
+   "checks": [
+    "Dirty fan and compressor area - clean it.",
+    "Freezer not level.",
+    "Loose objects or debris causing the noise."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "freezer",
+    "noise",
+    "loud",
+    "rattle"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - freezers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/freezers/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-dishwasher-not-draining",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher not draining",
+   "appliesTo": null,
+   "meaning": "Water stays in the dishwasher after the cycle.",
+   "checks": [
+    "Drain hose kinked or clogged.",
+    "Filter dirty - clean it.",
+    "Garbage disposal (if connected) clear.",
+    "Drain pump blocked or not working."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "standing water",
+    "won't drain",
+    "pump"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - dishwashers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/dishwashers/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-dishwasher-cycle-not-advancing",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher not going through the cycles",
+   "appliesTo": null,
+   "meaning": "The dishwasher is slow to move through its cycles. It can take up to 2 hours to heat cold water, depending on the temperature setting.",
+   "checks": [
+    "Try a higher temperature setting."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "cycle",
+    "stuck",
+    "slow",
+    "long cycle",
+    "heat"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - dishwashers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/dishwashers/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-dishwasher-leaking",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher leaking",
+   "appliesTo": null,
+   "meaning": "Water is leaking from the dishwasher.",
+   "checks": [
+    "Door gasket damaged - replace it.",
+    "Water inlet valve, hose connections and drain hose for leaks.",
+    "Dishwasher level so water does not spill over the edges."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "water",
+    "gasket",
+    "hose"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - dishwashers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/dishwashers/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-dishwasher-not-cleaning",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishes not getting clean",
+   "appliesTo": null,
+   "meaning": "The dishwasher is not cleaning dishes properly.",
+   "checks": [
+    "Not overloaded.",
+    "Correct amount of detergent.",
+    "Spray arms not blocked.",
+    "Filter clean.",
+    "Water inlet valve letting enough water in."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dirty dishes",
+    "not cleaning",
+    "spray arm",
+    "filter",
+    "detergent"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - dishwashers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/dishwashers/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-dryer-not-heating",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer not heating",
+   "appliesTo": null,
+   "meaning": "The dryer runs but does not heat.",
+   "checks": [
+    "Dryer plugged in properly.",
+    "Circuit breaker not tripped.",
+    "Lint trap and vent clean for good airflow."
+   ],
+   "steps": [
+    "If it still does not heat, professional service may be needed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no heat",
+    "not heating",
+    "cold",
+    "lint",
+    "vent"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - dryers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/dryers/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-dryer-noise",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer making loud noises",
+   "appliesTo": null,
+   "meaning": "The dryer is noisy.",
+   "checks": [
+    "Dryer level.",
+    "Not overloaded.",
+    "No foreign objects in the drum."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "noise",
+    "loud",
+    "drum"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - dryers (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/dryers/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-washer-leaking",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer leaking",
+   "appliesTo": null,
+   "meaning": "Water is leaking from the washing machine.",
+   "checks": [
+    "Hoses and connections for leaks or cracks.",
+    "Door seal clean and in good shape.",
+    "Detergent drawer not overfilled."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "water",
+    "hose",
+    "seal"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - washing machines (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/washing-machines/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-washer-vibration",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer shakes during spin",
+   "appliesTo": null,
+   "meaning": "Too much vibration during spin.",
+   "checks": [
+    "Load unbalanced - redistribute it.",
+    "Washer not level.",
+    "Shock absorbers worn or other parts damaged."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "vibration",
+    "shaking",
+    "spin",
+    "walking",
+    "unbalanced"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - washing machines (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/washing-machines/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-microwave-not-heating",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Microwave not heating food",
+   "appliesTo": null,
+   "meaning": "The microwave runs but the food does not heat.",
+   "checks": [
+    "Door fully closed and the latch working.",
+    "Microwave plugged in.",
+    "Circuit breaker not tripped."
+   ],
+   "steps": [
+    "If it still does not heat, professional repair may be needed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not heating",
+    "no heat",
+    "cold food",
+    "door latch"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - microwaves (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/microwaves/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-microwave-display-dead",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Microwave display not working",
+   "appliesTo": null,
+   "meaning": "The display stays blank.",
+   "checks": [
+    "Microwave plugged in.",
+    "Circuit breaker not tripped."
+   ],
+   "steps": [
+    "If the display still does not work, professional repair may be needed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "display",
+    "blank",
+    "dead",
+    "no power"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - microwaves (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/microwaves/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-microwave-noise",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Microwave making unusual noises",
+   "appliesTo": null,
+   "meaning": "The microwave is noisy while running.",
+   "checks": [
+    "Turntable loose.",
+    "Debris inside the cavity.",
+    "No metal or foil inside."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "noise",
+    "turntable",
+    "sparks",
+    "metal"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - microwaves (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/microwaves/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-range-burner-not-igniting",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Gas burner won't light",
+   "appliesTo": null,
+   "meaning": "A burner on the gas range does not ignite.",
+   "checks": [
+    "Burner caps placed correctly.",
+    "Igniter clean of debris.",
+    "Gas supply turned on."
+   ],
+   "steps": [
+    "If the igniter clicks but the burner does not light, professional repair may be needed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "burner",
+    "igniter",
+    "won't light",
+    "clicking",
+    "gas"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - ranges (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/ranges/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-range-oven-not-heating",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Oven not heating",
+   "appliesTo": null,
+   "meaning": "The oven does not heat up.",
+   "checks": [
+    "Oven connected to power or gas.",
+    "Circuit breaker not tripped."
+   ],
+   "steps": [
+    "If the oven has power but still does not heat, professional repair may be needed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "oven",
+    "no heat",
+    "not heating",
+    "bake"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - ranges (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/ranges/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-portable-not-cooling",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Portable AC not cooling",
+   "appliesTo": null,
+   "meaning": "The portable air conditioner is not cooling properly.",
+   "checks": [
+    "Exhaust hose installed correctly and not blocked.",
+    "Doors and windows closed.",
+    "Air filters clean.",
+    "Ice on the coils - may need to be defrosted."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "portable",
+    "not cooling",
+    "warm air",
+    "exhaust hose",
+    "filter"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - portable air conditioners (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/portable-air-conditioners/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-portable-leaking",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Portable AC leaking water",
+   "appliesTo": null,
+   "meaning": "Water is leaking from the portable air conditioner.",
+   "checks": [
+    "Unit on a level surface.",
+    "Drain hose or tank positioned correctly.",
+    "Drain hose not blocked.",
+    "Empty the water tank regularly."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "portable",
+    "leak",
+    "water",
+    "drain"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - portable air conditioners (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/portable-air-conditioners/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-portable-pan-fills",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Portable AC pan keeps filling up",
+   "appliesTo": null,
+   "meaning": "The unit removes moisture from the air, so the pan fills. On most models with heat mode, Danby recommends using the hose for direct drain so the pan does not fill too fast.",
+   "checks": [
+    "Use the drain hose for continuous drain."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "portable",
+    "pan",
+    "full",
+    "water",
+    "drain"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - portable air conditioners (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/portable-air-conditioners/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-window-not-cooling",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Window AC not cooling",
+   "appliesTo": null,
+   "meaning": "The window air conditioner is not cooling properly.",
+   "checks": [
+    "Air filter dirty - clean it.",
+    "Thermostat set correctly.",
+    "Windows and doors closed.",
+    "Nothing blocking airflow around the unit."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "window",
+    "not cooling",
+    "filter",
+    "airflow"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - window air conditioners (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/window-air-conditioners/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "danby-ac-window-leaking",
+   "brands": [
+    "danby"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Window AC leaking water",
+   "appliesTo": null,
+   "meaning": "Water is leaking from the window air conditioner.",
+   "checks": [
+    "Unit installed at a slight tilt so it drains properly.",
+    "Drain hole clean.",
+    "Drip tray not clogged."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "window",
+    "leak",
+    "water",
+    "drip",
+    "tilt"
+   ],
+   "sources": [
+    {
+     "title": "Danby FAQs - window air conditioners (danby.com)",
+     "url": "https://www.danby.com/en-us/faqs-categories/window-air-conditioners/"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

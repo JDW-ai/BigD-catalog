@@ -1,0 +1,1075 @@
+{
+ "group": "hisense",
+ "brands": [
+  {
+   "id": "hisense",
+   "name": "Hisense",
+   "family": "hisense",
+   "aliases": [
+    "Hisense USA",
+    "Hisense America"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "hisense-usa.com",
+    "www.hisense-usa.com",
+    "assets.hisense-usa.com",
+    "files.hisense-usa.com"
+   ],
+   "manualsUrl": "https://www.hisense-usa.com/support",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "hisense-dishwasher-f10",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "F10",
+   "altCodes": [],
+   "title": "Overfilling",
+   "appliesTo": "Hisense dishwashers HUI6220XCUS / HUI66360XCUS (check your model's manual)",
+   "meaning": "The dishwasher has overfilled with water.",
+   "checks": [],
+   "steps": [
+    "Clear (unblock) the drain pump - see Care and maintenance in the manual.",
+    "If the problem continues, call the Hisense Customer Care Center.",
+    "Press any button to clear the error message."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overfill",
+    "too much water",
+    "drain pump",
+    "f10"
+   ],
+   "sources": [
+    {
+     "title": "Hisense dishwasher HUI6220XCUS operating instructions",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/278/ebce3a2cab/HUI6220XCUS-owners-update-version-v2.PDF"
+    },
+    {
+     "title": "Hisense dishwasher HUI66360XCUS user manual",
+     "url": "https://files.hisense-usa.com/download/f2564775f8864f59"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-dishwasher-f11",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "F11",
+   "altCodes": [],
+   "title": "Water outlet (drain) fault",
+   "appliesTo": "Hisense dishwashers HUI6220XCUS / HUI66360XCUS (check your model's manual)",
+   "meaning": "Water is not draining out properly.",
+   "checks": [],
+   "steps": [
+    "Follow the 'Water remains in the dishwasher above the filters' checks: clean the coarse and fine filters; make sure the filter handle is locked in the stop position; clean debris out of the drain pump; make sure the colored drain pump stop is in place; remove kinks and sharp bends in the drain hose; loosen the drain hose at its end and clear any clog.",
+    "If the problem continues, call the Hisense Customer Care Center.",
+    "Press any button to clear the error message."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "water left",
+    "filter",
+    "drain pump",
+    "f11"
+   ],
+   "sources": [
+    {
+     "title": "Hisense dishwasher HUI6220XCUS operating instructions",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/278/ebce3a2cab/HUI6220XCUS-owners-update-version-v2.PDF"
+    },
+    {
+     "title": "Hisense dishwasher HUI66360XCUS user manual",
+     "url": "https://files.hisense-usa.com/download/f2564775f8864f59"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-dishwasher-f12",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "F12",
+   "altCodes": [],
+   "title": "Water inlet fault",
+   "appliesTo": "Hisense dishwashers HUI6220XCUS / HUI66360XCUS (check your model's manual)",
+   "meaning": "Water is not coming in properly.",
+   "checks": [],
+   "steps": [
+    "Check that the water supply valve is on (water pressure should be 4.2-140 psi per the HUI66360XCUS manual).",
+    "If the problem continues, call the Hisense Customer Care Center.",
+    "Press any button to clear the error message."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "water supply",
+    "inlet",
+    "f12"
+   ],
+   "sources": [
+    {
+     "title": "Hisense dishwasher HUI6220XCUS operating instructions",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/278/ebce3a2cab/HUI6220XCUS-owners-update-version-v2.PDF"
+    },
+    {
+     "title": "Hisense dishwasher HUI66360XCUS user manual",
+     "url": "https://files.hisense-usa.com/download/f2564775f8864f59"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-dishwasher-f40",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "F40",
+   "altCodes": [],
+   "title": "Inlet valve leakage",
+   "appliesTo": "Hisense dishwashers HUI6220XCUS / HUI66360XCUS (check your model's manual)",
+   "meaning": "The water inlet valve is leaking.",
+   "checks": [],
+   "steps": [
+    "Turn off the water supply valve and call the Customer Care Center.",
+    "Press any button to clear the error message."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "inlet valve",
+    "water valve",
+    "f40"
+   ],
+   "sources": [
+    {
+     "title": "Hisense dishwasher HUI6220XCUS operating instructions",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/278/ebce3a2cab/HUI6220XCUS-owners-update-version-v2.PDF"
+    },
+    {
+     "title": "Hisense dishwasher HUI66360XCUS user manual",
+     "url": "https://files.hisense-usa.com/download/f2564775f8864f59"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-dishwasher-f52",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "F52",
+   "altCodes": [],
+   "title": "Water level fault",
+   "appliesTo": "Hisense dishwasher HUI6220XCUS",
+   "meaning": "Water level fault.",
+   "checks": [],
+   "steps": [
+    "Clean the coarse and fine filters.",
+    "If the problem continues, call the Hisense Customer Care Center.",
+    "Press any button to clear the error message."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "water level",
+    "filter",
+    "f52"
+   ],
+   "sources": [
+    {
+     "title": "Hisense dishwasher HUI6220XCUS operating instructions",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/278/ebce3a2cab/HUI6220XCUS-owners-update-version-v2.PDF"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-dishwasher-f54",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "F54",
+   "altCodes": [],
+   "title": "Overfilling",
+   "appliesTo": "Hisense dishwashers HUI6220XCUS / HUI66360XCUS (check your model's manual)",
+   "meaning": "The dishwasher has overfilled.",
+   "checks": [],
+   "steps": [
+    "Turn off the water supply valve and call the Customer Care Center.",
+    "Do not unplug the dishwasher until the water supply tap has been turned off, to avoid water leaking out.",
+    "Press any button to clear the error message."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overfill",
+    "flood",
+    "too much water",
+    "f54"
+   ],
+   "sources": [
+    {
+     "title": "Hisense dishwasher HUI6220XCUS operating instructions",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/278/ebce3a2cab/HUI6220XCUS-owners-update-version-v2.PDF"
+    },
+    {
+     "title": "Hisense dishwasher HUI66360XCUS user manual",
+     "url": "https://files.hisense-usa.com/download/f2564775f8864f59"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-dishwasher-f56",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "F56",
+   "altCodes": [],
+   "title": "Circulation fault",
+   "appliesTo": "Hisense dishwasher HUI6220XCUS",
+   "meaning": "Circulation (wash pump) fault.",
+   "checks": [],
+   "steps": [
+    "Call the Customer Care Center.",
+    "Press any button to clear the error message."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "circulation",
+    "wash pump",
+    "not washing",
+    "f56"
+   ],
+   "sources": [
+    {
+     "title": "Hisense dishwasher HUI6220XCUS operating instructions",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/278/ebce3a2cab/HUI6220XCUS-owners-update-version-v2.PDF"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-dishwasher-f41",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "F41",
+   "altCodes": [],
+   "title": "Heater fault",
+   "appliesTo": "Hisense dishwasher HUI66360XCUS",
+   "meaning": "Heater fault (listed as Heater fault 1).",
+   "checks": [],
+   "steps": [
+    "Turn off the water tap, unplug the dishwasher, and contact the nearest service center.",
+    "Press any button to clear the error message."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "heater",
+    "no heat",
+    "not drying",
+    "f41"
+   ],
+   "sources": [
+    {
+     "title": "Hisense dishwasher HUI66360XCUS user manual",
+     "url": "https://files.hisense-usa.com/download/f2564775f8864f59"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-dishwasher-f67",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "F67",
+   "altCodes": [],
+   "title": "Water inlet fault",
+   "appliesTo": "Hisense dishwasher HUI66360XCUS",
+   "meaning": "Water is not coming in properly.",
+   "checks": [],
+   "steps": [
+    "Check that the water supply valve is on; water pressure should be 4.2-140 psi.",
+    "If the problem continues, call the Hisense Customer Care Center.",
+    "Press any button to clear the error message."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "water supply",
+    "inlet",
+    "f67"
+   ],
+   "sources": [
+    {
+     "title": "Hisense dishwasher HUI66360XCUS user manual",
+     "url": "https://files.hisense-usa.com/download/f2564775f8864f59"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-dishwasher-water-above-filters",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Water remains above the filters",
+   "appliesTo": "Hisense dishwashers HUI6220XCUS / HUI66360XCUS (check your model's manual)",
+   "meaning": "Water is left in the dishwasher above the filters after a cycle.",
+   "checks": [
+    "Filters blocked.",
+    "Filters not fitted right (handle not locked in the stop position).",
+    "Debris in the drain pump.",
+    "Drain pump stop (colored stop on the right in the bottom drain) missing.",
+    "Drain hose kinked or blocked; drain boot cone not cut to fit the connection."
+   ],
+   "steps": [
+    "Clean the coarse and fine filters and lock the filter handle.",
+    "Clean the drain pump and reinstall the drain pump stop (Care and maintenance).",
+    "Straighten the drain hose; loosen it at its end and clear any debris."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "standing water",
+    "filter",
+    "drain pump"
+   ],
+   "sources": [
+    {
+     "title": "Hisense dishwasher HUI6220XCUS operating instructions",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/278/ebce3a2cab/HUI6220XCUS-owners-update-version-v2.PDF"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-dishwasher-overflow-whir",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Won't start and a whirring sound is heard",
+   "appliesTo": "Hisense dishwasher HUI6220XCUS",
+   "meaning": "The overflow protection has been triggered: it pumps water out and shuts off the water supply when the water level goes above normal.",
+   "checks": [],
+   "steps": [
+    "Shut off the water.",
+    "Unplug the dishwasher.",
+    "Call the Customer Care Center."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "whirring",
+    "won't start",
+    "overflow",
+    "flood",
+    "pump running"
+   ],
+   "sources": [
+    {
+     "title": "Hisense dishwasher HUI6220XCUS operating instructions",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/278/ebce3a2cab/HUI6220XCUS-owners-update-version-v2.PDF"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-range-err001",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Err 001",
+   "altCodes": [
+    "Err001",
+    "ERR 001"
+   ],
+   "title": "Oven temperature sensor failure",
+   "appliesTo": "Hisense electric range HBE3501CPS",
+   "meaning": "The oven temperature sensor may be malfunctioning.",
+   "checks": [],
+   "steps": [
+    "Disconnect the range from power for a few minutes (switch off the breaker/main switch or remove the fuse), then reconnect.",
+    "If the problem continues, contact service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "temperature sensor",
+    "oven",
+    "sensor",
+    "err",
+    "err 001"
+   ],
+   "sources": [
+    {
+     "title": "Hisense electric range HBE3501CPS instructions for use",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/485/4ea88e2b51/User-Manual-HBE3501CPS.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-range-err003",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Err 003",
+   "altCodes": [
+    "Err003",
+    "ERR 003"
+   ],
+   "title": "Communication failure (user interface to power board)",
+   "appliesTo": "Hisense electric range HBE3501CPS",
+   "meaning": "Problem in the range electronics: the user interface and power board are not communicating.",
+   "checks": [],
+   "steps": [
+    "Disconnect the range from power for a few minutes (switch off the breaker/main switch or remove the fuse), then reconnect.",
+    "If the problem continues, contact service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "communication",
+    "control board",
+    "electronics",
+    "err",
+    "err 003"
+   ],
+   "sources": [
+    {
+     "title": "Hisense electric range HBE3501CPS instructions for use",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/485/4ea88e2b51/User-Manual-HBE3501CPS.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-range-err004",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Err 004",
+   "altCodes": [
+    "Err004",
+    "ERR 004"
+   ],
+   "title": "Touch sensor failure",
+   "appliesTo": "Hisense electric range HBE3501CPS",
+   "meaning": "Failure of the touch sensor on the user interface.",
+   "checks": [],
+   "steps": [
+    "Clean the user interface with a dry cloth.",
+    "Disconnect the range from power for a few minutes (switch off the breaker/main switch or remove the fuse), then reconnect.",
+    "If the problem continues, contact service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "touch",
+    "buttons",
+    "keypad",
+    "control panel",
+    "err",
+    "err 004"
+   ],
+   "sources": [
+    {
+     "title": "Hisense electric range HBE3501CPS instructions for use",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/485/4ea88e2b51/User-Manual-HBE3501CPS.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-range-err005",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Err 005",
+   "altCodes": [
+    "Err005",
+    "ERR 005"
+   ],
+   "title": "User interface overheating",
+   "appliesTo": "Hisense electric range HBE3501CPS",
+   "meaning": "Room temperature too high or the NTC sensor is malfunctioning.",
+   "checks": [],
+   "steps": [
+    "Check the room temperature and let the appliance cool down.",
+    "Check pot positions - pots can heat the user interface.",
+    "Disconnect the range from power for a few minutes (switch off the breaker/main switch or remove the fuse), then reconnect.",
+    "If the problem continues, contact service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overheat",
+    "hot",
+    "control panel",
+    "sensor",
+    "err",
+    "err 005"
+   ],
+   "sources": [
+    {
+     "title": "Hisense electric range HBE3501CPS instructions for use",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/485/4ea88e2b51/User-Manual-HBE3501CPS.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-range-err006",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Err 006",
+   "altCodes": [
+    "Err006",
+    "ERR 006"
+   ],
+   "title": "Self Clean door lock failure",
+   "appliesTo": "Hisense electric range HBE3501CPS",
+   "meaning": "The door lock is malfunctioning.",
+   "checks": [],
+   "steps": [
+    "Stop the Self Clean function, wait until the door unlocks, and start it again.",
+    "If the problem continues, contact service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door lock",
+    "self clean",
+    "locked",
+    "err",
+    "err 006"
+   ],
+   "sources": [
+    {
+     "title": "Hisense electric range HBE3501CPS instructions for use",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/485/4ea88e2b51/User-Manual-HBE3501CPS.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-range-err007",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Err 007",
+   "altCodes": [
+    "Err007",
+    "ERR 007"
+   ],
+   "title": "Power board relay supply failure",
+   "appliesTo": "Hisense electric range HBE3501CPS",
+   "meaning": "Failure of the power supply.",
+   "checks": [],
+   "steps": [
+    "Check for correct voltage in the house wiring.",
+    "Disconnect the range from power for a few minutes (switch off the breaker/main switch or remove the fuse), then reconnect.",
+    "If the problem continues, contact service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "power",
+    "voltage",
+    "relay",
+    "power board",
+    "err",
+    "err 007"
+   ],
+   "sources": [
+    {
+     "title": "Hisense electric range HBE3501CPS instructions for use",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/485/4ea88e2b51/User-Manual-HBE3501CPS.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-range-err008",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Err 008",
+   "altCodes": [
+    "Err008",
+    "ERR 008"
+   ],
+   "title": "Power board overheating",
+   "appliesTo": "Hisense electric range HBE3501CPS",
+   "meaning": "Room temperature too high or the NTC sensor is malfunctioning.",
+   "checks": [],
+   "steps": [
+    "Check the room temperature and let the appliance cool down.",
+    "Disconnect the range from power for a few minutes (switch off the breaker/main switch or remove the fuse), then reconnect.",
+    "If the problem continues, contact service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overheat",
+    "power board",
+    "sensor",
+    "err",
+    "err 008"
+   ],
+   "sources": [
+    {
+     "title": "Hisense electric range HBE3501CPS instructions for use",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/485/4ea88e2b51/User-Manual-HBE3501CPS.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-range-err014",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Err 014",
+   "altCodes": [
+    "Err014",
+    "ERR 014"
+   ],
+   "title": "Cooktop used during Self Clean",
+   "appliesTo": "Hisense electric range HBE3501CPS",
+   "meaning": "A cooktop element was turned on while Self Clean was running.",
+   "checks": [],
+   "steps": [
+    "Turn off any active cooktop element and start Self Clean again."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "self clean",
+    "cooktop",
+    "burner",
+    "err",
+    "err 014"
+   ],
+   "sources": [
+    {
+     "title": "Hisense electric range HBE3501CPS instructions for use",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/485/4ea88e2b51/User-Manual-HBE3501CPS.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-range-err015",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "Err 015",
+   "altCodes": [
+    "Err015",
+    "ERR 015"
+   ],
+   "title": "Zero cross failure on power board",
+   "appliesTo": "Hisense electric range HBE3501CPS",
+   "meaning": "Failure in the electronics.",
+   "checks": [],
+   "steps": [
+    "Disconnect the range from power for a few minutes (switch off the breaker/main switch or remove the fuse), then reconnect.",
+    "If the problem continues, contact service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "power board",
+    "electronics",
+    "err",
+    "err 015"
+   ],
+   "sources": [
+    {
+     "title": "Hisense electric range HBE3501CPS instructions for use",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/485/4ea88e2b51/User-Manual-HBE3501CPS.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-refrigerator-not-working",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Refrigerator not working correctly",
+   "appliesTo": "Hisense French door refrigerators (HRF254N6DSE manual)",
+   "meaning": "The refrigerator or freezer is not operating as expected.",
+   "checks": [
+    "Power cord plugged in properly; house fuse/circuit OK.",
+    "Room temperature too low.",
+    "Normal: the freezer does not run during defrost or for a short time after power-on (compressor protection)."
+   ],
+   "steps": [
+    "Plug the cord in fully; replace the fuse or reset the breaker if needed.",
+    "If the room is cold, set the refrigerator or freezer to a colder level."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not working",
+    "not cooling",
+    "dead",
+    "no power"
+   ],
+   "sources": [
+    {
+     "title": "Hisense French door refrigerator HRF254N6DSE owner's manual",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/451/19d9d9665e/HRF254N6DSE-Owners-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-refrigerator-too-warm",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Temperature inside too warm",
+   "appliesTo": "Hisense French door refrigerators (HRF254N6DSE manual)",
+   "meaning": "The compartments are not cold enough.",
+   "checks": [
+    "Doors left open too long or too often, or held open by something.",
+    "Not enough clearance at the sides, back and top."
+   ],
+   "steps": [
+    "Keep doors closed and remove anything blocking them.",
+    "Give the refrigerator proper clearance."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "warm",
+    "not cold",
+    "not cooling",
+    "temperature"
+   ],
+   "sources": [
+    {
+     "title": "Hisense French door refrigerator HRF254N6DSE owner's manual",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/451/19d9d9665e/HRF254N6DSE-Owners-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-refrigerator-frost",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Layer of frost in the compartment",
+   "appliesTo": "Hisense French door refrigerators (HRF254N6DSE manual)",
+   "meaning": "Frost builds up inside.",
+   "checks": [
+    "Air outlets blocked by food.",
+    "Door not fully closed."
+   ],
+   "steps": [
+    "Move food so air can circulate and the outlets are clear.",
+    "Close the door fully.",
+    "Remove the frost as described in Cleaning and Care."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "frost",
+    "ice buildup",
+    "freezer"
+   ],
+   "sources": [
+    {
+     "title": "Hisense French door refrigerator HRF254N6DSE owner's manual",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/451/19d9d9665e/HRF254N6DSE-Owners-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-refrigerator-runs-constantly",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Motor runs continuously",
+   "appliesTo": "Hisense French door refrigerators (HRF254N6DSE manual)",
+   "meaning": "The compressor runs a lot. More running is normal when the setting is colder than needed, after warm food is added, when the room is hot, when doors are opened often, or after install.",
+   "checks": [],
+   "steps": [
+    "Set a warmer temperature if it is colder than needed.",
+    "Limit door openings."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "runs constantly",
+    "compressor",
+    "motor",
+    "noise"
+   ],
+   "sources": [
+    {
+     "title": "Hisense French door refrigerator HRF254N6DSE owner's manual",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/451/19d9d9665e/HRF254N6DSE-Owners-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-refrigerator-doors-wont-close",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Doors can't be closed easily",
+   "appliesTo": "Hisense French door refrigerators (HRF254N6DSE manual)",
+   "meaning": "Doors do not close by themselves.",
+   "checks": [
+    "Top of the refrigerator should tilt back 0.4-0.6 in. (10-15 mm) so the doors self-close.",
+    "Something inside blocking the doors."
+   ],
+   "steps": [
+    "Adjust the leveling so the top tilts back 0.4-0.6 in.",
+    "Move items that block the doors."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "won't close",
+    "level",
+    "tilt"
+   ],
+   "sources": [
+    {
+     "title": "Hisense French door refrigerator HRF254N6DSE owner's manual",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/451/19d9d9665e/HRF254N6DSE-Owners-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-refrigerator-ice-maker",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Ice maker not making ice",
+   "appliesTo": "Hisense French door refrigerators (HRF254N6DSE manual)",
+   "meaning": "The ice maker produces no ice.",
+   "checks": [
+    "Wait 12 hours after connecting the water line; it takes longer when first installed.",
+    "Water line connected and valve open.",
+    "Ice making not turned off (Ice Off mode).",
+    "Ice jammed in the ice bucket."
+   ],
+   "steps": [
+    "Open the water valve and connect the line.",
+    "Turn off Ice Off mode.",
+    "Clear any jammed ice from the bucket."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "ice maker",
+    "no ice",
+    "ice"
+   ],
+   "sources": [
+    {
+     "title": "Hisense French door refrigerator HRF254N6DSE owner's manual",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/451/19d9d9665e/HRF254N6DSE-Owners-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "hisense-refrigerator-light",
+   "brands": [
+    "hisense"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Light not working",
+   "appliesTo": "Hisense French door refrigerators (HRF254N6DSE manual)",
+   "meaning": "The inside light is off.",
+   "checks": [
+    "Lights turn off if the door is kept open too long.",
+    "LED light may be damaged."
+   ],
+   "steps": [
+    "Close and reopen the door to turn the lights back on.",
+    "Replace the LED as shown in Cleaning and Care."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "light",
+    "led",
+    "dark"
+   ],
+   "sources": [
+    {
+     "title": "Hisense French door refrigerator HRF254N6DSE owner's manual",
+     "url": "https://assets.hisense-usa.com/assets/ProductDownloads/451/19d9d9665e/HRF254N6DSE-Owners-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

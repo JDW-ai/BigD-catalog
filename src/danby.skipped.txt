@@ -1,0 +1,2 @@
+2026-11-30 21:20 | https://www.danby.com/wp-content/uploads/2018/08/DCR044A4BBSL_EFSOM_20190213.pdf | HTTP 404
+2026-11-30 21:40 | https://www.danbyapplianceparts.com/ | HTTP 403 (blocked); partsUrl left null

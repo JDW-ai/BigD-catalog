@@ -1,0 +1,1577 @@
+{
+ "group": "speedqueen",
+ "brands": [
+  {
+   "id": "speedqueen",
+   "name": "Speed Queen",
+   "family": "speedqueen",
+   "aliases": [
+    "SpeedQueen"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "speedqueen.com",
+    "speedqueendoc.net",
+    "docs.alliancelaundry.com",
+    "alliancelaundry.com"
+   ],
+   "manualsUrl": "https://speedqueen.com/support/manuals-downloads/",
+   "manualsUrlTemplate": "https://speedqueendoc.net/en-US/Home/Results?model={model}",
+   "partsUrl": "https://speedqueen.com/support/find-parts/",
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "speedqueen-washer-er-fl",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er FL",
+   "altCodes": [
+    "ErFL",
+    "Er, FL"
+   ],
+   "title": "Fill level not reached in 30 minutes",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "The washer did not reach its fill level within 30 minutes of a wash or rinse fill.",
+   "checks": [
+    "Hot and cold water faucets turned on.",
+    "Fill hoses not kinked or twisted.",
+    "Clean the screens in the water mixing valve and the filter screens at the faucet end of the fill hoses."
+   ],
+   "steps": [
+    "Unplug the washer for 15 seconds to clear the code."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "slow fill",
+    "hoses",
+    "screens",
+    "er fl"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-er-nf",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er nF",
+   "altCodes": [
+    "ErnF",
+    "Er, nF",
+    "Er NF"
+   ],
+   "title": "No water flow",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "The washer has not filled to the right level: little or no change in water level was sensed within 5 minutes of the current fill.",
+   "checks": [
+    "Hot and cold water faucets turned on.",
+    "Fill hoses not kinked or twisted.",
+    "Clean the screens in the water mixing valve and the filter screens at the faucet end of the fill hoses."
+   ],
+   "steps": [
+    "Unplug the washer for 15 seconds to clear the code."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "water flow",
+    "screens",
+    "er nf"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-er-dr",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er dr",
+   "altCodes": [
+    "Erdr",
+    "Er, dr",
+    "Er DR"
+   ],
+   "title": "Water left at end of cycle (drain error)",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "Water is still in the washer at the end of the cycle.",
+   "checks": [
+    "Drain hose and drain receptacle installed correctly and not blocked.",
+    "Front-load models: the foreign object trap in the pump may be clogged."
+   ],
+   "steps": [
+    "Clear the drain hose or receptacle.",
+    "Front-load models: clean the pump's foreign object trap (see the Maintenance section).",
+    "Unplug the washer for 15 seconds to clear the code."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "not draining",
+    "water left",
+    "pump trap",
+    "er dr"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-er-of",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er OF",
+   "altCodes": [
+    "ErOF",
+    "Er, OF"
+   ],
+   "title": "Overflow",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "The washer filled to the overflow level. It will try to pump the water out if the lid/door is closed and locked.",
+   "checks": [
+    "Front-load models: the foreign object trap in the pump may be clogged."
+   ],
+   "steps": [
+    "Front-load models: clean the pump's foreign object trap.",
+    "If the code does not clear, unplug the washer and call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overflow",
+    "overfill",
+    "too much water",
+    "er of"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-er-ps",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er PS",
+   "altCodes": [
+    "ErPS",
+    "Er, PS"
+   ],
+   "title": "Water level sensing problem",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "The control has trouble sensing the water fill level.",
+   "checks": [],
+   "steps": [
+    "Unplug the washer and call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "water level",
+    "pressure sensor",
+    "er ps"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-er-sl",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er SL",
+   "altCodes": [
+    "ErSL",
+    "Er, SL",
+    "Sr"
+   ],
+   "title": "Oversudsing",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN). Sr with time remaining means the washer is running a routine to remove extra suds.",
+   "meaning": "Too many suds were detected. The code shows for one minute after the cycle, or until Power/Cancel is pressed.",
+   "checks": [
+    "Using low-sudsing HE detergent.",
+    "Load not too large."
+   ],
+   "steps": [
+    "Use HE detergent. With non-HE detergent, use only half the amount the detergent label recommends.",
+    "Use proper load sizes."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "suds",
+    "foam",
+    "detergent",
+    "er sl",
+    "sr"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-pf",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "PF",
+   "altCodes": [],
+   "title": "Power failure during Delay Start",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "Power went out while the washer was in Delay Start mode. The delayed start is canceled.",
+   "checks": [],
+   "steps": [
+    "Press the Power/Cancel pad to clear the code, then start again."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "power",
+    "power failure",
+    "delay start",
+    "pf"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-er-ub",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er ub",
+   "altCodes": [
+    "Erub",
+    "Er, ub",
+    "Left Decimal Point blinking"
+   ],
+   "title": "Did not reach full spin speed",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN). Top-load guide 203967 shows a blinking left decimal point; front-load guide 807493 shows Er ub or the blinking decimal point.",
+   "meaning": "The washer did not reach its top spin speed in the final spin.",
+   "checks": [
+    "Unbalanced load.",
+    "Too many suds in the load.",
+    "Too much water left in the tub from slow draining."
+   ],
+   "steps": [
+    "Use proper load sizes spread evenly in the basket.",
+    "Use HE detergent.",
+    "Open the lid/door or press a keypad (front-load: Power/Cancel) to clear the code."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "spin",
+    "unbalanced",
+    "wet clothes",
+    "suds",
+    "er ub",
+    "decimal point"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-er-lo",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er Lo",
+   "altCodes": [
+    "ErLo",
+    "Er, Lo"
+   ],
+   "title": "Lid open during cycle",
+   "appliesTo": "Speed Queen top-load washers with a digital display (User's Guide 203967, e.g. TR7003WN)",
+   "meaning": "The control senses the lid is open while a cycle is running.",
+   "checks": [],
+   "steps": [
+    "Unplug the washer to clear the code."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lid",
+    "lid open",
+    "lid switch",
+    "er lo"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-er-ll-unlocked",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er LL",
+   "altCodes": [
+    "Er, LL"
+   ],
+   "title": "Lid unlocked during cycle (capital LL)",
+   "appliesTo": "Speed Queen top-load washers with a digital display (User's Guide 203967, e.g. TR7003WN). Do not confuse with Er Ll (lid did not lock).",
+   "meaning": "The control senses the lid unlocked while a cycle was running.",
+   "checks": [],
+   "steps": [
+    "Unplug the washer to clear the code."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lid",
+    "lid lock",
+    "unlocked",
+    "er ll"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-er-lu",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er LU",
+   "altCodes": [
+    "ErLU",
+    "Er, LU"
+   ],
+   "title": "Lid will not unlock",
+   "appliesTo": "Speed Queen top-load washers with a digital display (User's Guide 203967, e.g. TR7003WN)",
+   "meaning": "The control senses the lid will not unlock.",
+   "checks": [],
+   "steps": [
+    "Unplug the washer for three minutes to unlock the lid.",
+    "If the code comes back, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lid",
+    "lid lock",
+    "won't open",
+    "locked",
+    "er lu"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-er-ll-not-locked",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er Ll",
+   "altCodes": [
+    "Er, Ll"
+   ],
+   "title": "Lid did not lock (capital L, small l)",
+   "appliesTo": "Speed Queen top-load washers with a digital display (User's Guide 203967, e.g. TR7003WN). Do not confuse with Er LL (lid unlocked during cycle).",
+   "meaning": "The lid has not locked.",
+   "checks": [
+    "Lid closed all the way."
+   ],
+   "steps": [
+    "Close the lid fully and try starting the cycle again.",
+    "Open the lid or unplug the washer to clear the code.",
+    "If it keeps happening, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lid",
+    "lid lock",
+    "won't start",
+    "er ll"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-er-do",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er do",
+   "altCodes": [
+    "Erdo",
+    "Er, do",
+    "Er DO"
+   ],
+   "title": "Door open during cycle",
+   "appliesTo": "Speed Queen front-load washers (User's Guide 807493, e.g. FF7005WN)",
+   "meaning": "The control senses the door is open while a cycle is running.",
+   "checks": [],
+   "steps": [
+    "Unplug the washer to clear the code."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "door open",
+    "er do"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-er-dl-unlocked",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er dL",
+   "altCodes": [
+    "Er, dL"
+   ],
+   "title": "Door unlocked during cycle (small d, capital L)",
+   "appliesTo": "Speed Queen front-load washers (User's Guide 807493, e.g. FF7005WN). Do not confuse with Er dl (door did not lock).",
+   "meaning": "The control senses the door unlocked while a cycle was running.",
+   "checks": [],
+   "steps": [
+    "Unplug the washer to clear the code."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "door lock",
+    "unlocked",
+    "er dl"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-er-du",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er dU",
+   "altCodes": [
+    "ErdU",
+    "Er, dU",
+    "Er DU"
+   ],
+   "title": "Door will not unlock",
+   "appliesTo": "Speed Queen front-load washers (User's Guide 807493, e.g. FF7005WN)",
+   "meaning": "The control senses the door will not unlock.",
+   "checks": [],
+   "steps": [
+    "Unplug the washer for three minutes to unlock the door.",
+    "If the code comes back, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "door lock",
+    "won't open",
+    "locked",
+    "er du"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-er-dl-not-locked",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Er dl",
+   "altCodes": [
+    "Er, dl"
+   ],
+   "title": "Door did not lock (all small letters)",
+   "appliesTo": "Speed Queen front-load washers (User's Guide 807493, e.g. FF7005WN). Do not confuse with Er dL (door unlocked during cycle).",
+   "meaning": "The door has not locked.",
+   "checks": [
+    "Door closed all the way.",
+    "Door latch adjusted correctly to the door lock."
+   ],
+   "steps": [
+    "Close the door fully and try starting the cycle again.",
+    "Open the door or unplug the washer to clear the code.",
+    "If it keeps happening, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "door lock",
+    "won't start",
+    "er dl"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-wash-rinse-flash-2",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "WASH, RINSE STATUS lights flash 2 times",
+   "altCodes": [
+    "WASH, RINSE STATUS lights flash 2"
+   ],
+   "title": "Fill error / no water flow",
+   "appliesTo": "Speed Queen top-load washers with status lights and no digital display (User's Guide 204807, e.g. TC5003WN). The flash count is followed by a pause, then repeats.",
+   "meaning": "Fill Error: the fill level was not reached within 30 minutes. No Water Flow Error: little or no change in water level within 5 minutes of the fill. The guide lists the same 2-flash signal for both.",
+   "checks": [
+    "Hot and cold water faucets turned on.",
+    "Fill hoses not kinked or twisted.",
+    "Clean the screens in the water mixing valve and the filter screens at the faucet end of the fill hoses."
+   ],
+   "steps": [
+    "Unplug the washer for 15 seconds to clear the code."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "flashing",
+    "lights",
+    "wash",
+    "rinse"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 204807 (status-light top-load, e.g. TC5003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/204807en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-wash-rinse-flash-1",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "WASH, RINSE STATUS lights flash 1 time",
+   "altCodes": [
+    "WASH, RINSE STATUS lights flash 1"
+   ],
+   "title": "Pressure sensor error",
+   "appliesTo": "Speed Queen top-load washers with status lights and no digital display (User's Guide 204807, e.g. TC5003WN). The flash count is followed by a pause, then repeats.",
+   "meaning": "The control has trouble sensing the water fill level.",
+   "checks": [],
+   "steps": [
+    "Unplug the washer and call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "water level",
+    "pressure sensor",
+    "flashing",
+    "lights"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 204807 (status-light top-load, e.g. TC5003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/204807en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-wash-rinse-on",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "WASH, RINSE STATUS lights on continuously",
+   "altCodes": [
+    "WASH, RINSE STATUS lights on con"
+   ],
+   "title": "Drain error or overflow error",
+   "appliesTo": "Speed Queen top-load washers with status lights and no digital display (User's Guide 204807, e.g. TC5003WN). The flash count is followed by a pause, then repeats. The guide lists the same steady-light signal for both errors.",
+   "meaning": "Drain Error: water is still in the washer at the end of the cycle. Overflow Error: the washer filled to the overflow level and will try to pump out if the lid is closed and locked.",
+   "checks": [
+    "Drain hose and drain receptacle installed correctly and not blocked.",
+    "Whether water is left in the tub or the tub is overfilled."
+   ],
+   "steps": [
+    "Drain error: clear the drain path, then unplug the washer for 15 seconds to clear the code.",
+    "Overflow error: if the code does not clear, unplug the washer and call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "overflow",
+    "lights on",
+    "wash",
+    "rinse"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 204807 (status-light top-load, e.g. TC5003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/204807en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-soak-flashing",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "SOAK light flashing",
+   "altCodes": [],
+   "title": "Motor overload condition",
+   "appliesTo": "Speed Queen top-load washers with status lights and no digital display (User's Guide 204807, e.g. TC5003WN). The flash count is followed by a pause, then repeats.",
+   "meaning": "The washer may be in a motor overload condition. If it happens three times, the Wash and Spin lights flash 3 times.",
+   "checks": [
+    "Washer not overloaded."
+   ],
+   "steps": [
+    "Use a smaller load."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "overload",
+    "soak light",
+    "flashing"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 204807 (status-light top-load, e.g. TC5003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/204807en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-wash-spin-flash-3",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "WASH, SPIN STATUS lights flash 3 times",
+   "altCodes": [
+    "WASH, SPIN STATUS lights flash 3"
+   ],
+   "title": "Motor overload error",
+   "appliesTo": "Speed Queen top-load washers with status lights and no digital display (User's Guide 204807, e.g. TC5003WN). The flash count is followed by a pause, then repeats.",
+   "meaning": "The motor may be overheating (overload condition happened three times).",
+   "checks": [
+    "Washer not overloaded."
+   ],
+   "steps": [
+    "Use a smaller load."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "overload",
+    "overheating",
+    "flashing",
+    "spin"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 204807 (status-light top-load, e.g. TC5003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/204807en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-all-status-flashing",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "All STATUS lights flashing",
+   "altCodes": [],
+   "title": "General control error",
+   "appliesTo": "Speed Queen top-load washers with status lights and no digital display (User's Guide 204807, e.g. TC5003WN). The flash count is followed by a pause, then repeats.",
+   "meaning": "All status lights are flashing.",
+   "checks": [],
+   "steps": [
+    "Unplug the washer for 15 seconds, then plug it back in.",
+    "If the lights still flash, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "all lights",
+    "flashing",
+    "error"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 204807 (status-light top-load, e.g. TC5003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/204807en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-dryer-er-ro",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Er ro",
+   "altCodes": [
+    "Erro",
+    "Er, ro",
+    "Er RO"
+   ],
+   "title": "Motor overload protector tripped",
+   "appliesTo": "Speed Queen dryers with a digital display (User's Guide D518541, e.g. DR7004WE)",
+   "meaning": "The dryer's motor overload protector has cycled.",
+   "checks": [],
+   "steps": [
+    "Press Start/Pause to clear the code, then press Start/Pause again to restart.",
+    "If the code comes back, stop using the dryer and call a service person."
+   ],
+   "parts": [],
+   "safety": [
+    "Do not keep running the dryer if Er ro returns."
+   ],
+   "keywords": [
+    "motor",
+    "overload",
+    "stops",
+    "er ro"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Dryers, part D518541 (e.g. DR7004WE)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/D518541en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-wont-fill",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer won't fill",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "No water comes into the washer.",
+   "checks": [
+    "Power cord fully plugged in; laundry room fuse or breaker OK.",
+    "Hot and cold faucets on; fill hoses not kinked.",
+    "Lid/door closed; Start/Pause pressed; controls set correctly.",
+    "Top-load Normal Eco cycle uses a spray rinse instead of filling for the rinse.",
+    "Drain hose installed right so water is not siphoning out (top-load).",
+    "Flood-safe stainless hoses can shut off falsely (top-load)."
+   ],
+   "steps": [
+    "Clean the screens in the water mixing valve and the filter screens at the faucet end of the fill hoses.",
+    "Replace flood-safe hoses with the hoses that came with the washer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "won't fill",
+    "hoses",
+    "screens"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-wont-start",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer won't start",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "The cycle does not start.",
+   "checks": [
+    "Lid/door closed (front-load: closed tightly, latch lined up with the lock).",
+    "Power cord fully plugged in; fuse or breaker OK.",
+    "Controls set correctly."
+   ],
+   "steps": [
+    "Press Start/Pause.",
+    "Wait five seconds after turning the washer on before pressing Start/Pause; a status light flashes during this warm-up."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't start",
+    "dead",
+    "no power",
+    "start"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-wont-spin-agitate",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer won't agitate, spin or tumble",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "The washer fills but the tub does not move.",
+   "checks": [
+    "Lid/door closed.",
+    "Power cord plugged in; fuse or breaker OK.",
+    "Front-load: foreign object trap in the pump may be clogged."
+   ],
+   "steps": [
+    "Press Start/Pause.",
+    "A broken drive belt needs a service person."
+   ],
+   "parts": [
+    {
+     "name": "Drive belt",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "won't spin",
+    "won't agitate",
+    "won't tumble",
+    "belt"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-wont-drain",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer won't drain",
+   "appliesTo": "Speed Queen digital-display top-load washers (User's Guide 203967, e.g. TR7003WN)",
+   "meaning": "Water stays in the tub.",
+   "checks": [
+    "Drain hose not kinked, twisted or clogged.",
+    "Drain receptacle not clogged.",
+    "Drain hose installed per the installation instructions."
+   ],
+   "steps": [
+    "Clear the blockage and correct the hose setup."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "not draining",
+    "water left",
+    "hose"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-leaks",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer leaks water",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "Water is on the floor around the washer.",
+   "checks": [
+    "Fill hoses installed right on the faucets and the water mixing valve.",
+    "Condition of the fill hoses (replace every five years).",
+    "Drain receptacle not clogged; laundry room plumbing.",
+    "Very low house water pressure can cause leaks.",
+    "Too many suds or an overloaded washer.",
+    "Front-load: door glass edge where the seal touches is clean."
+   ],
+   "steps": [
+    "Use less detergent or low-sudsing detergent and proper load sizes."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "water on floor",
+    "hoses",
+    "suds"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-too-many-suds",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Too many soap suds",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "The washer oversuds.",
+   "checks": [
+    "Low-sudsing HE detergent in use.",
+    "Detergent amount per the label.",
+    "Load size not too large."
+   ],
+   "steps": [
+    "With non-HE detergent use only half the label amount.",
+    "Use proper load sizes."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "suds",
+    "foam",
+    "detergent",
+    "soap"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-wrong-water-temp",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Wrong water temperature",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "Wash water is hotter or colder than expected.",
+   "checks": [
+    "Controls set correctly.",
+    "Hot faucet hose on the hot (H) valve and cold hose on the cold (C) valve.",
+    "Home water heater set right.",
+    "Normal Eco (and front-load Normal) cycles use colder water."
+   ],
+   "steps": [
+    "Swap the hoses if reversed; adjust the water heater."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "water temperature",
+    "cold water",
+    "hot water",
+    "hoses reversed"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-control-not-responding",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Control not responding to keypad",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "Pressing keypads does nothing.",
+   "checks": [
+    "Control Lock is on if the Control Lock light is lit."
+   ],
+   "steps": [
+    "Press and hold the Signal keypad for three seconds to turn Control Lock off."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "control lock",
+    "buttons",
+    "keypad",
+    "not responding",
+    "locked"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-noisy-vibrates",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer noisy or vibrates",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "The washer shakes, moves or makes noise.",
+   "checks": [
+    "Load balanced (redistribute it).",
+    "Washer level.",
+    "Front-load: shipping materials removed; solid level floor (not carpet or soft tile); rubber feet on all four legs.",
+    "Front-load: clicking from the door lock and balance ring is normal.",
+    "Top-load: a new washer that was in storage may knock until the belt loosens."
+   ],
+   "steps": [
+    "Redistribute the load and level the washer.",
+    "Top-load: run 4-5 cycles to loosen a settled belt.",
+    "Front-load: placing the washer near a corner or outside wall can help."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "noisy",
+    "vibrates",
+    "shaking",
+    "walking",
+    "knocking"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-washer-load-too-wet",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Load too wet after the cycle",
+   "appliesTo": "Speed Queen digital-display top-load washers (guide 203967, e.g. TR7003WN) and front-load washers (guide 807493, e.g. FF7005WN)",
+   "meaning": "Clothes are still very wet after the spin.",
+   "checks": [
+    "Load unbalanced; front-load washers may limit spin speed to prevent damage.",
+    "Load too small."
+   ],
+   "steps": [
+    "Redistribute the load and run a Spin cycle.",
+    "Add items to make a full load."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "wet clothes",
+    "spin",
+    "unbalanced"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Topload Washers, part 203967 (digital-display top-load, e.g. TR7003WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/203967en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Frontload Washers, part 807493 (e.g. FF7005WN)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/807493en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-dryer-wont-start",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer won't start",
+   "appliesTo": "Speed Queen dryers (User's Guides D518541, e.g. DR7004WE, and D519197, e.g. DC5004WE)",
+   "meaning": "The dryer does not start.",
+   "checks": [
+    "Power cord fully plugged in.",
+    "Loading door closed.",
+    "Laundry room fuses not blown or loose; breakers not open (the dryer has no fuse of its own; an electric dryer circuit has two).",
+    "Motor overload protector may have cycled."
+   ],
+   "steps": [
+    "Press Start (Start/Pause).",
+    "If the motor overload tripped, wait 10 minutes and try again."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't start",
+    "dead",
+    "no power",
+    "overload"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Dryers, part D518541 (e.g. DR7004WE)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/D518541en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Dryers, part D519197 (e.g. DC5004WE)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/D519197en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-dryer-wont-heat",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer won't heat",
+   "appliesTo": "Speed Queen dryers (User's Guides D518541, e.g. DR7004WE, and D519197, e.g. DC5004WE)",
+   "meaning": "The dryer runs but there is no heat.",
+   "checks": [
+    "Electric: check both fuses or breakers for the dryer.",
+    "Gas: equipment and main gas valves on.",
+    "Exhaust duct to outside not kinked, blocked or dirty.",
+    "Weather hood flapper moves freely and is not blocked.",
+    "Not in the Cooling part of the cycle and Temp not set to No Heat (DR7)."
+   ],
+   "steps": [
+    "Clean or straighten the exhaust duct and free the hood flapper."
+   ],
+   "parts": [],
+   "safety": [
+    "A blocked exhaust duct is a fire risk; clean it."
+   ],
+   "keywords": [
+    "no heat",
+    "cold",
+    "not heating",
+    "vent",
+    "gas",
+    "breaker"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Dryers, part D518541 (e.g. DR7004WE)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/D518541en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Dryers, part D519197 (e.g. DC5004WE)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/D519197en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-dryer-doesnt-dry",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer doesn't dry clothes well",
+   "appliesTo": "Speed Queen dryers (User's Guides D518541, e.g. DR7004WE, and D519197, e.g. DC5004WE)",
+   "meaning": "Clothes are still damp after the cycle.",
+   "checks": [
+    "Exhaust duct not kinked, blocked or dirty; weather hood flapper free.",
+    "Lint filter clean.",
+    "Load not too small; heavy and light items not mixed."
+   ],
+   "steps": [
+    "Auto-Sensing cycles: adjust the Dryness setting; timed cycles: add time.",
+    "Use a timed cycle for very small loads like two towels."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not drying",
+    "damp",
+    "takes too long",
+    "lint",
+    "vent"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Dryers, part D518541 (e.g. DR7004WE)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/D518541en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Dryers, part D519197 (e.g. DC5004WE)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/D519197en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "speedqueen-dryer-noisy",
+   "brands": [
+    "speedqueen"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer is noisy",
+   "appliesTo": "Speed Queen dryers (User's Guides D518541, e.g. DR7004WE, and D519197, e.g. DC5004WE)",
+   "meaning": "The dryer makes unusual noise.",
+   "checks": [
+    "Foreign objects in the drum (nails, coins, bobby pins, toys).",
+    "Dryer level.",
+    "Normal sounds include the heat turning on and off, air rushing (gas), belt thump, drum seam thump and relay clicks."
+   ],
+   "steps": [
+    "Remove foreign objects and level the dryer."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "noisy",
+    "noise",
+    "thumping",
+    "rattling"
+   ],
+   "sources": [
+    {
+     "title": "Speed Queen User's Guide for Dryers, part D518541 (e.g. DR7004WE)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/D518541en.pdf"
+    },
+    {
+     "title": "Speed Queen User's Guide for Dryers, part D519197 (e.g. DC5004WE)",
+     "url": "https://docs.alliancelaundry.com/tech_pdf/Production/D519197en.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

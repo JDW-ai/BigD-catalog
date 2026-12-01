@@ -1,0 +1,6 @@
+2026-12-01 00:10 | https://support.sharpusa.com/s/article/E4-error-in-Display | page content loads only by JavaScript (script and fetch tool got no article text); dishwasher E-codes not added
+2026-12-01 00:10 | https://support.sharpusa.com/s/article/Operational-Manual-for-Sharp-Dishwasher | page content loads only by JavaScript; no manual link readable
+2026-12-01 00:10 | https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/Dishwashers/Manuals/SDW6757ES_OM.pdf | HTTP 404
+2026-12-01 00:10 | https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/Dishwashers/Manuals/SDW6747GS_OM.pdf | HTTP 404
+2026-12-01 00:10 | https://www.sharpusa.com/Support/ProductDetail.aspx?model=SDW6757ES | redirects to the general support page (no model content)
+2026-12-01 00:10 | http://files.sharpusa.com/Downloads/ForHome/HomeAppliances/SuperSteamOvens/Manuals/(SSC0586DS)_OM_EN.pdf | opened; countertop steam oven has no troubleshooting codes and no matching app type; not used

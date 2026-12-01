@@ -1,0 +1,4 @@
+2026-11-30 21:26 | https://us.galanz.com/ | could not connect (URLError)
+2026-11-30 21:28 | https://www.galanz.com/us/ (category pages: microwaves-3, ranges, retro-refrigerators, top-freezer-refrigerators-2, etc.) | product lists load by JavaScript; no manual links in page
+2026-11-30 21:35 | https://www.galanz.com/us/wp-content/uploads/2020/09/GLR31TER-User-Manual-1.pdf (also GL31, GL17, GLR76TE, GLR74BS1E04) | PDF text is image-based or column-scrambled; troubleshooting tables not readable reliably - left out
+2026-11-30 21:35 | https://www.galanz.com/us/wp-content/uploads/2020/10/GLDW09TS2A5A-GLDW12TS2A5A-InstallationManual.pdf | image-only PDF, no text

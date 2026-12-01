@@ -1,0 +1,3 @@
+2026-11-30 22:05 | https://www.bestbuy.com/site/insignia-support/insignia-product-support/pcmcat1600204374994.c | no response in 30 s to scripts (bot block)
+2026-11-30 22:08 | https://www.bestbuy.com/product/insignia-1-6-cu-ft-countertop-microwave-with-sensor-cooking-and-inverter-technology-stainless-steel/J2FPJKSVCG/sku/6602634 | no manual/user-guide link reachable in built-in browser (specifications panel click failed); time budget used up
+2026-11-30 22:08 | Insignia group | not built: Best Buy pages block scripts and manual PDFs could not be reached within the time budget; insignia.json not created

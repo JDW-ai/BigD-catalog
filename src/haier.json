@@ -1,0 +1,2297 @@
+{
+ "group": "haier",
+ "brands": [
+  {
+   "id": "haier",
+   "name": "Haier",
+   "family": "haier",
+   "aliases": [
+    "Haier Appliances",
+    "Haier America"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "haierappliances.com",
+    "www.haierappliances.com",
+    "geappliances.com",
+    "products.geappliances.com",
+    "products-salsify.geappliances.com",
+    "geapplianceparts.com"
+   ],
+   "manualsUrl": "https://www.haierappliances.com/support/manuals",
+   "manualsUrlTemplate": "https://products.geappliances.com/appliance/gea-specs/{model}/troubleshoot",
+   "partsUrl": "https://www.geapplianceparts.com/haier-replacement-parts.html",
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "haier-washer-combo-err1",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Err1",
+   "altCodes": [],
+   "title": "Door not closed",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "The washer/dryer senses the door is not closed.",
+   "checks": [],
+   "steps": [
+    "Check that the door closes properly and the latch closes all the way.",
+    "If it still shows, service may be needed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "latch",
+    "won't start",
+    "err1"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-err2",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Err2",
+   "altCodes": [],
+   "title": "Not draining",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "The washer/dryer is not draining.",
+   "checks": [],
+   "steps": [
+    "Clear the drain pump filter (behind the access door at the bottom front).",
+    "Make sure the drain hose is not pushed too far into the standpipe and is not kinked or crimped."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "pump filter",
+    "standing water",
+    "err2"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-err5",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Err5",
+   "altCodes": [],
+   "title": "No full water fill sensed",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "The unit is not sensing a full water fill.",
+   "checks": [],
+   "steps": [
+    "Make sure both water lines are connected, not kinked or pinched, and both supply valves are on.",
+    "Do not use flood-safe inlet hoses - they restrict water flow."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "water supply",
+    "hose",
+    "err5"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-err7",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Err7",
+   "altCodes": [],
+   "title": "Fault - service required",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "Fault code that Haier says needs service; no owner fix is listed.",
+   "checks": [],
+   "steps": [
+    "Call Haier Appliances service (1-877-337-3639 or haierappliances.com/support/schedule-service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "service",
+    "err7"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-err8",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Err8",
+   "altCodes": [],
+   "title": "Fault - service required",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "Fault code that Haier says needs service; no owner fix is listed.",
+   "checks": [],
+   "steps": [
+    "Call Haier Appliances service (1-877-337-3639 or haierappliances.com/support/schedule-service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "service",
+    "err8"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-err9",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Err9",
+   "altCodes": [],
+   "title": "Fault - service required",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "Fault code that Haier says needs service; no owner fix is listed.",
+   "checks": [],
+   "steps": [
+    "Call Haier Appliances service (1-877-337-3639 or haierappliances.com/support/schedule-service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "service",
+    "err9"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-e10",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E10",
+   "altCodes": [],
+   "title": "Fault - service required",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "Fault code that Haier says needs service; no owner fix is listed.",
+   "checks": [],
+   "steps": [
+    "Call Haier Appliances service (1-877-337-3639 or haierappliances.com/support/schedule-service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "service",
+    "e10"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-e13",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E13",
+   "altCodes": [],
+   "title": "Lint buildup",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "Caused by a buildup of lint.",
+   "checks": [],
+   "steps": [
+    "Wash and dry a single dish towel (or similar size item) with a cup of white vinegar added to the drum; the vinegar helps break down the lint fibers.",
+    "Make sure the unit is properly connected to cold water."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lint",
+    "vinegar",
+    "e13"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-e1",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E1",
+   "altCodes": [],
+   "title": "Can't drain within 4 minutes",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "The washer could not drain the water within 4 minutes.",
+   "checks": [],
+   "steps": [
+    "Clear the pump (drain pump filter).",
+    "If it continues, service is required."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "pump",
+    "e1"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-e2",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E2",
+   "altCodes": [],
+   "title": "Door won't lock",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "The door could not be locked after 20 seconds.",
+   "checks": [],
+   "steps": [
+    "Call Haier Appliances service (1-877-337-3639 or haierappliances.com/support/schedule-service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door lock",
+    "lock",
+    "door",
+    "e2"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-e4",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E4",
+   "altCodes": [],
+   "title": "Water level not reached",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "The selected water level was not reached after 8 minutes.",
+   "checks": [],
+   "steps": [
+    "Check the plumbing and water hose connections.",
+    "If it continues, service is required."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "water level",
+    "no water",
+    "e4"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-e8",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E8",
+   "altCodes": [],
+   "title": "Water level too high",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "Water level is above the warning level.",
+   "checks": [],
+   "steps": [
+    "Call Haier Appliances service (1-877-337-3639 or haierappliances.com/support/schedule-service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overfill",
+    "water level",
+    "too much water",
+    "e8"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-f7",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "F7",
+   "altCodes": [],
+   "title": "Motor circuit error",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "Motor circuit error.",
+   "checks": [],
+   "steps": [
+    "Call Haier Appliances service (1-877-337-3639 or haierappliances.com/support/schedule-service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "f7"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-f9",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "F9",
+   "altCodes": [],
+   "title": "Dryer sensor circuit problem",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "Problem in the dryer sensor circuit.",
+   "checks": [],
+   "steps": [
+    "Call Haier Appliances service (1-877-337-3639 or haierappliances.com/support/schedule-service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "sensor",
+    "dryer",
+    "f9"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-fa",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "FA",
+   "altCodes": [],
+   "title": "Water level sensor circuit problem",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "Problem in the water level sensor circuit.",
+   "checks": [],
+   "steps": [
+    "Call Haier Appliances service (1-877-337-3639 or haierappliances.com/support/schedule-service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "water level sensor",
+    "pressure switch",
+    "fa"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-fc",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "FC",
+   "altCodes": [],
+   "title": "No signal from driver unit",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "No feedback signal from the driver (motor control) unit.",
+   "checks": [],
+   "steps": [
+    "Call Haier Appliances service (1-877-337-3639 or haierappliances.com/support/schedule-service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "driver",
+    "motor control",
+    "fc"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-fd",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Fd",
+   "altCodes": [],
+   "title": "Dryer heating abnormal",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "Dryer heating is not working normally.",
+   "checks": [],
+   "steps": [
+    "Call Haier Appliances service (1-877-337-3639 or haierappliances.com/support/schedule-service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "heat",
+    "no heat",
+    "heater",
+    "fd"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-fe",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "FE",
+   "altCodes": [],
+   "title": "Dryer motor abnormal",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "Dryer motor is not working normally.",
+   "checks": [],
+   "steps": [
+    "Call Haier Appliances service (1-877-337-3639 or haierappliances.com/support/schedule-service)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "motor",
+    "dryer",
+    "fe"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-combo-unb",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer",
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "Unb",
+   "altCodes": [
+    "UNB"
+   ],
+   "title": "Unbalanced load",
+   "appliesTo": "Haier combination washer/dryers",
+   "meaning": "The load is out of balance.",
+   "checks": [],
+   "steps": [
+    "Spin the unit on low speed and cancel drying.",
+    "Spread the clothes evenly in the drum."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "unbalanced",
+    "out of balance",
+    "vibration",
+    "unb"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Combination Washer/Dryer - Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34889"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-portable-do",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dO",
+   "altCodes": [
+    "E0",
+    "E2"
+   ],
+   "title": "Lid open",
+   "appliesTo": "Haier portable washers (dO, E0 or E2 depending on model)",
+   "meaning": "The lid switch is detected as open.",
+   "checks": [],
+   "steps": [
+    "Make sure the lid is closed properly."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lid",
+    "lid switch",
+    "open",
+    "do",
+    "e0",
+    "e2"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Portable Washer Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/35069"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-portable-dd",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dd",
+   "altCodes": [],
+   "title": "dd shown - not an error code",
+   "appliesTo": "Haier portable washers",
+   "meaning": "dd is not actually an error code. If it shows during spin, the lid may not be fully closed or the load may be out of balance.",
+   "checks": [],
+   "steps": [
+    "Check that the lid is closed properly.",
+    "Redistribute the clothes so the load is balanced."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dd",
+    "spin",
+    "lid",
+    "unbalanced"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Portable Washer Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/35069"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-portable-e1",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E1",
+   "altCodes": [
+    "E6"
+   ],
+   "title": "Drain problem",
+   "appliesTo": "Haier portable washers (E1 or E6 depending on model)",
+   "meaning": "There is an issue with draining.",
+   "checks": [
+    "Drain pump filter (where equipped, behind the door at the bottom of the unit) is clear.",
+    "Drain hose not pushed too far into the standpipe (siphoning).",
+    "Drain hose not kinked or crimped."
+   ],
+   "steps": [
+    "Clean the drain pump filter if equipped.",
+    "Pull the drain hose back so it is not too deep in the standpipe.",
+    "Straighten the drain hose."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "pump filter",
+    "siphon",
+    "e1",
+    "e6"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Portable Washer Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/35069"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-portable-e3",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E3",
+   "altCodes": [],
+   "title": "Spin problem",
+   "appliesTo": "Haier portable washers",
+   "meaning": "There is an issue with the spin.",
+   "checks": [
+    "Drum not overfilled with clothes.",
+    "Unit is level - all four legs carrying weight."
+   ],
+   "steps": [
+    "Remove some clothes if overloaded.",
+    "Level the unit so all four legs touch the floor firmly."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "spin",
+    "won't spin",
+    "level",
+    "overload",
+    "e3"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Portable Washer Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/35069"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-portable-e4",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E4",
+   "altCodes": [],
+   "title": "Fill problem",
+   "appliesTo": "Haier portable washers",
+   "meaning": "There is an issue with filling.",
+   "checks": [
+    "Water turned on to the washer.",
+    "Water pressure not too low."
+   ],
+   "steps": [
+    "Turn the water supply on.",
+    "If water pressure is low, correct it before running.",
+    "If it continues, call Haier service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "water pressure",
+    "e4"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Portable Washer Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/35069"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-ld",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "LD",
+   "altCodes": [
+    "Ld"
+   ],
+   "title": "LD - drain problem (too long to drain)",
+   "appliesTo": "Haier washers that show LD (for example HLPW028BXW)",
+   "meaning": "LD in the display means a draining issue: the washer is taking too long to drain the tub.",
+   "checks": [
+    "Drain pump filter (where equipped, behind the door at the bottom) is clear.",
+    "Drain hose not pushed too far into the standpipe (siphoning) and not kinked or crimped.",
+    "HLPW028: drain hose connected to the washer; top of drain outlet no higher than 60 in. above the floor; sink or drainpipe not clogged."
+   ],
+   "steps": [
+    "Clear the pump filter, fix the drain hose, and clear any clog in the sink or drainpipe.",
+    "If it continues, call Haier service (1-877-337-3639)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "ld",
+    "drain",
+    "won't drain",
+    "standing water",
+    "pump filter"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Washer Does Not Drain and/or Displays LD",
+     "url": "https://www.haierappliances.com/support/support-content/35037"
+    },
+    {
+     "title": "Haier HLPW028BXW top-load washer installation and user manual (error codes)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--2vst6-N_--/0eab0565001c97d23ab0014b35a5f1bf77a42ed2.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-hlpw-ul",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "UL",
+   "altCodes": [],
+   "title": "UL - unbalanced load",
+   "appliesTo": "Haier HLPW028BXW top-load washer",
+   "meaning": "The washer found an out-of-balance load and could not correct it by itself.",
+   "checks": [
+    "Load piled to one side.",
+    "Washer not level side to side or front to back."
+   ],
+   "steps": [
+    "Open the lid, redistribute the load, close the lid and press Start/Pause.",
+    "If the washer is not level, level it, open and close the lid, and press Start/Pause."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "ul",
+    "unbalanced",
+    "out of balance",
+    "level",
+    "shaking"
+   ],
+   "sources": [
+    {
+     "title": "Haier HLPW028BXW top-load washer installation and user manual (error codes)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--2vst6-N_--/0eab0565001c97d23ab0014b35a5f1bf77a42ed2.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-hlpw-lf",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "LF",
+   "altCodes": [],
+   "title": "LF - too long to fill",
+   "appliesTo": "Haier HLPW028BXW top-load washer",
+   "meaning": "Filling is taking too long, or the washer does not read a change in water level during fill.",
+   "checks": [
+    "Inlet hose filter screens clogged.",
+    "Faucets not fully on.",
+    "Fill hose kinked.",
+    "No water to the house or low water pressure (check another faucet).",
+    "Water leaking out."
+   ],
+   "steps": [
+    "Disconnect the hoses from the inlet valves and clean the screens.",
+    "Open the faucets fully and straighten the hoses.",
+    "Check for leaks.",
+    "If it continues, call Haier service (1-877-337-3639)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lf",
+    "fill",
+    "slow fill",
+    "no water",
+    "screens"
+   ],
+   "sources": [
+    {
+     "title": "Haier HLPW028BXW top-load washer installation and user manual (error codes)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--2vst6-N_--/0eab0565001c97d23ab0014b35a5f1bf77a42ed2.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-hlpw-fa",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "FA",
+   "altCodes": [],
+   "title": "FA - water level sensor error",
+   "appliesTo": "Haier HLPW028BXW top-load washer",
+   "meaning": "The washer detected water level sensor errors.",
+   "checks": [],
+   "steps": [
+    "Call Haier service (1-877-337-3639)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fa",
+    "water level sensor",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Haier HLPW028BXW top-load washer installation and user manual (error codes)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--2vst6-N_--/0eab0565001c97d23ab0014b35a5f1bf77a42ed2.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-hlpw-f2",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "F2",
+   "altCodes": [],
+   "title": "F2 - water level too high",
+   "appliesTo": "Haier HLPW028BXW top-load washer",
+   "meaning": "Water level is higher than normal and automatic draining did not fix it.",
+   "checks": [],
+   "steps": [
+    "Call Haier service (1-877-337-3639)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "f2",
+    "overfill",
+    "water level",
+    "too much water"
+   ],
+   "sources": [
+    {
+     "title": "Haier HLPW028BXW top-load washer installation and user manual (error codes)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--2vst6-N_--/0eab0565001c97d23ab0014b35a5f1bf77a42ed2.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-load-lights-blink-start",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "All Load Size lights blinking and won't start",
+   "appliesTo": "Haier top-load washers with Load Size lights",
+   "meaning": "If all the Load Size indicator lights blink and the washer will not start, the lid is not fully closed.",
+   "checks": [],
+   "steps": [
+    "Close the washer lid completely."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "load size",
+    "lights blinking",
+    "won't start",
+    "lid"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Washer Will Not Start and Lights Blinking",
+     "url": "https://www.haierappliances.com/support/support-content/34918"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-load-lights-flash-stop",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer stops, then all Load Size lights flash",
+   "appliesTo": "Haier top-load washers with Load Size lights",
+   "meaning": "The washer stops and all Load Size lights flash: possible unbalanced load.",
+   "checks": [],
+   "steps": [
+    "Press Stop and open the lid.",
+    "Spread the items evenly around the drum."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "load size",
+    "lights flashing",
+    "stops",
+    "unbalanced"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Washer Stops Then Lights Flash",
+     "url": "https://www.haierappliances.com/support/support-content/35059"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-fl-no-fill",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Front load washer: water does not enter or enters slowly",
+   "appliesTo": "Haier front load washers (QFW150, manual 49-3000191)",
+   "meaning": "Little or no water comes into the washer.",
+   "checks": [
+    "Normal: water starts several seconds after Start while the washer runs system checks.",
+    "Inlet valve screens or hose-end screen washers plugged.",
+    "Pump filter clogged.",
+    "Fill hoses kinked; faucets not fully open.",
+    "Door open - all functions stop, including filling.",
+    "Hoses swapped (must be hot to hot, cold to cold)."
+   ],
+   "steps": [
+    "Turn off the water, remove the hoses, clean the screens in the washer and the screen washers in the hose ends with a brush or toothpick, reconnect.",
+    "Clean the pump filter (Care and Cleaning section).",
+    "Open both faucets fully; straighten hoses; close the door firmly."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no water",
+    "slow fill",
+    "fill",
+    "screens",
+    "front load"
+   ],
+   "sources": [
+    {
+     "title": "Haier front load washer owner's manual 49-3000191 (QFW150)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--svSWEIwP--/c9d401377cb055f784fa432f5beec0a6382c482d.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-fl-door-locked",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Front load washer pauses or door stays locked",
+   "appliesTo": "Haier front load washers (QFW150, manual 49-3000191)",
+   "meaning": "The washer pauses or has to be restarted, or the door is locked and will not open.",
+   "checks": [
+    "Pump filter may be clogged (water still in the drum keeps the door locked)."
+   ],
+   "steps": [
+    "Clean the pump filter as shown in the Care and Cleaning section of the manual."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door locked",
+    "won't open",
+    "pauses",
+    "pump filter"
+   ],
+   "sources": [
+    {
+     "title": "Haier front load washer owner's manual 49-3000191 (QFW150)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--svSWEIwP--/c9d401377cb055f784fa432f5beec0a6382c482d.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-washer-fl-dead",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Front load washer has no power / dead",
+   "appliesTo": "Haier front load washers (QFW150, manual 49-3000191)",
+   "meaning": "Washer does not work at all.",
+   "checks": [
+    "Unplugged.",
+    "Breaker tripped or fuse blown (washer should have its own outlet).",
+    "Water faucets off.",
+    "First plug-in: self checks can take up to 20 seconds before it responds (normal)."
+   ],
+   "steps": [
+    "Plug the cord into a working outlet.",
+    "Reset the breaker or replace the fuse.",
+    "Turn both faucets fully on."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dead",
+    "no power",
+    "won't start",
+    "not working"
+   ],
+   "sources": [
+    {
+     "title": "Haier front load washer owner's manual 49-3000191 (QFW150)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--svSWEIwP--/c9d401377cb055f784fa432f5beec0a6382c482d.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-dryer-no-heat",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer doesn't heat",
+   "appliesTo": "Haier 24 in. electric dryers (QFD15, manual 49-3000195)",
+   "meaning": "The dryer tumbles but does not heat.",
+   "checks": [
+    "One of the two house fuses blown or one breaker tripped - the dryer can tumble without heating."
+   ],
+   "steps": [
+    "Check the fuse/breaker box; replace both fuses or reset both breakers."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no heat",
+    "not heating",
+    "cold",
+    "breaker"
+   ],
+   "sources": [
+    {
+     "title": "Haier 24 in. front load dryer owner's manual 49-3000195 (QFD15)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--1E28zSsE--/c99d09d909a6ef1cab2fc84b8069142ab8ceb1e0.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-dryer-slow-dry",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Clothes take too long to dry",
+   "appliesTo": "Haier 24 in. electric dryers (QFD15, manual 49-3000195)",
+   "meaning": "Drying takes too long or the load is still damp.",
+   "checks": [
+    "Venting wrong, dirty, kinked or blocked; outside damper sticking.",
+    "Lint filter full.",
+    "Dry sensor dirty.",
+    "Heavy and light fabrics mixed; overloaded or underloaded.",
+    "One of two fuses/breakers out."
+   ],
+   "steps": [
+    "Correct and clean the venting.",
+    "Clean the lint filter before every load.",
+    "Wipe the dry sensor with a moist cloth.",
+    "Choose More Dry for mixed loads; dry one washer load at a time.",
+    "Replace fuses or reset breakers."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "slow",
+    "long time",
+    "damp",
+    "wet",
+    "vent",
+    "lint",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Haier 24 in. front load dryer owner's manual 49-3000195 (QFD15)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--1E28zSsE--/c99d09d909a6ef1cab2fc84b8069142ab8ceb1e0.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-dryer-wont-start",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer doesn't start or buttons don't respond",
+   "appliesTo": "Haier 24 in. electric dryers (QFD15, manual 49-3000195)",
+   "meaning": "The dryer will not start or the controls do not respond.",
+   "checks": [
+    "Control panel asleep (normal) - press Power.",
+    "Unplugged; fuse blown or breaker tripped (electric dryers use two).",
+    "Start/Pause light flashing means the dryer is paused (for example after Delay Dry).",
+    "Controls in lock mode or service mode."
+   ],
+   "steps": [
+    "Press Power, then Start/Pause.",
+    "Push the plug in fully; replace fuses or reset breakers.",
+    "Hold Lock Control 3 seconds to unlock.",
+    "If the controls act wrong, reset the house breaker."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't start",
+    "dead",
+    "buttons",
+    "locked",
+    "no power"
+   ],
+   "sources": [
+    {
+     "title": "Haier 24 in. front load dryer owner's manual 49-3000195 (QFD15)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--1E28zSsE--/c99d09d909a6ef1cab2fc84b8069142ab8ceb1e0.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-dishwasher-999",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "999",
+   "altCodes": [],
+   "title": "999 in display - control needs reset",
+   "appliesTo": "Haier QDT125SSL dishwasher",
+   "meaning": "The control needs to be reset. The display may also flash, and the dishwasher will not start or run.",
+   "checks": [],
+   "steps": [
+    "Press and hold Cycle Select and Start together for 5 seconds or until 999 goes away (a blank display or another number is OK).",
+    "Press any button to finish the reset (130 or another cycle time may show).",
+    "The dishwasher should now work normally."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "999",
+    "reset",
+    "won't start",
+    "display flashing"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Dishwasher - 999 Error Code Appears in Display",
+     "url": "https://www.haierappliances.com/support/support-content/37646"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-dishwasher-start-light",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "Start status indicator light flashing",
+   "altCodes": [
+    "Start status",
+    "Start light flashing"
+   ],
+   "title": "Start light flashing",
+   "appliesTo": "Haier QDT125 and QDP555 dishwashers (manuals 49-4000275, 49-4000269)",
+   "meaning": "The door was opened or the cycle was interrupted.",
+   "checks": [],
+   "steps": [
+    "Press Start once and close the door within 4 seconds.",
+    "Pressing Start again while running cancels the cycle - only do that to cancel."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "start",
+    "flashing",
+    "blinking",
+    "light"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances / Haier compact dishwasher owner's manual 49-4000275 (covers Haier QDT125)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--wuOpX1ws--/d65477cc48e220603c2038efbf31206d99a7f175.pdf"
+    },
+    {
+     "title": "Haier dishwasher owner's manual 49-4000269 (QDP555)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--uFypx_mO--/637d89c2cf81ec9c7d2141b192fa8eb7968388e9.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-dishwasher-flood-protect",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Cycle cancelled, LEDs blink with alert tone (Active Flood Protect)",
+   "appliesTo": "Haier dishwashers with Active Flood Protect",
+   "meaning": "Active Flood Protect found too much water: either the internal water level sensor (under the filter) or the overflow pan sensor detected water. The fill valve is shut off, the drain pump runs, the cycle is cancelled, and a message shows with flashing LEDs and a tone.",
+   "checks": [
+    "Fill valve not shutting off (debris) - common on new construction if supply lines were not flushed.",
+    "Any water in the overflow pan: one drop on the pan sensor triggers it; about 1.5 oz trips it in a level unit."
+   ],
+   "steps": [
+    "Find and fix the source of water in the pan or the overfill.",
+    "The pan is fastened at the back and is not meant to come off during installation."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "flood",
+    "leak",
+    "overflow",
+    "pan",
+    "blinking",
+    "alert"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Dishwashers - Active Flood Protect",
+     "url": "https://www.haierappliances.com/support/support-content/39581"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-dishwasher-wont-drain",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher will not drain",
+   "appliesTo": null,
+   "meaning": "Water stays in the bottom of the tub. A small amount of water around the filter after a cycle is normal, and a new unit may have factory test water.",
+   "checks": [
+    "Blockage at the garbage disposal or sink air gap.",
+    "Drain hose kinked.",
+    "High drain loop or air gap not installed."
+   ],
+   "steps": [
+    "Clear the disposal (run it) and clean the air gap.",
+    "Straighten the drain hose.",
+    "Install the drain line per the Installation Instructions."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "standing water",
+    "air gap",
+    "disposal"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Dishwasher Will Not Drain",
+     "url": "https://www.haierappliances.com/support/support-content/34790"
+    },
+    {
+     "title": "Haier dishwasher owner's manual 49-4000269 (QDP555)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--uFypx_mO--/637d89c2cf81ec9c7d2141b192fa8eb7968388e9.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-dishwasher-no-fill",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher not filling with water",
+   "appliesTo": null,
+   "meaning": "No water comes into the dishwasher.",
+   "checks": [
+    "Delay Start selected.",
+    "Water supply valve (usually under the sink) closed.",
+    "Supply line kinked or clogged.",
+    "House water turned off."
+   ],
+   "steps": [
+    "Cancel Delay Start or wait for it to finish.",
+    "Open the supply valve.",
+    "Fix any kink or clog in the supply line."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no water",
+    "not filling",
+    "fill",
+    "water valve",
+    "delay"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Dishwasher Not Filling With Water",
+     "url": "https://www.haierappliances.com/support/support-content/34781"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-dishwasher-wont-run",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher won't run",
+   "appliesTo": "Haier QDP555 dishwasher (manual 49-4000269)",
+   "meaning": "The dishwasher does not start.",
+   "checks": [
+    "Fuse blown or breaker tripped.",
+    "Wall switch feeding the dishwasher (often by the disposer switch) off.",
+    "Control panel locked.",
+    "Proper start sequence not followed."
+   ],
+   "steps": [
+    "Replace the fuse or reset the breaker; remove other appliances from the circuit.",
+    "Turn the wall switch on.",
+    "Unlock the control panel (Getting Started section).",
+    "Follow the start steps in the Using the Dishwasher section."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't start",
+    "won't run",
+    "dead",
+    "locked"
+   ],
+   "sources": [
+    {
+     "title": "Haier dishwasher owner's manual 49-4000269 (QDP555)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--uFypx_mO--/637d89c2cf81ec9c7d2141b192fa8eb7968388e9.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-dishwasher-not-clean",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishes not clean",
+   "appliesTo": "Haier QDT125 and QDP555 dishwashers",
+   "meaning": "Poor wash results.",
+   "checks": [
+    "Filter assembly clogged.",
+    "Incoming water not hot enough.",
+    "Low water pressure (should be 20-120 psi).",
+    "Air gap or disposer clogged; no high drain loop/air gap (built-in models).",
+    "Items blocking the detergent dispenser or wash arms."
+   ],
+   "steps": [
+    "Clean the filter (Care and Cleaning).",
+    "Run the nearest hot faucet until hot before starting; select the boost/temp option.",
+    "Clean the air gap or run the disposer.",
+    "Reload so nothing blocks the dispenser or arms."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dirty",
+    "not clean",
+    "poor wash",
+    "filter"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances / Haier compact dishwasher owner's manual 49-4000275 (covers Haier QDT125)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--wuOpX1ws--/d65477cc48e220603c2038efbf31206d99a7f175.pdf"
+    },
+    {
+     "title": "Haier dishwasher owner's manual 49-4000269 (QDP555)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--uFypx_mO--/637d89c2cf81ec9c7d2141b192fa8eb7968388e9.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-refrigerator-not-cooling",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Refrigerator running but not cooling",
+   "appliesTo": null,
+   "meaning": "The refrigerator runs but is not cold enough. Fresh food normally averages 34-41 F and the freezer -10 to 20 F.",
+   "checks": [
+    "Plugged into a working outlet; unit turned on; control set cold.",
+    "Frequent door openings; warm food recently added.",
+    "Door gaskets not sealing.",
+    "If only one compartment is warm: air vents in that compartment blocked."
+   ],
+   "steps": [
+    "Set the control colder.",
+    "Give warm food time to cool; limit door openings.",
+    "Clear anything blocking the air vents."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not cooling",
+    "warm",
+    "not cold",
+    "gasket",
+    "vents"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Refrigerator Running but Not Cooling",
+     "url": "https://www.haierappliances.com/support/support-content/34679"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-refrigerator-not-running",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Refrigerator not coming on / not running",
+   "appliesTo": null,
+   "meaning": "The refrigerator is not working at all.",
+   "checks": [
+    "Plugged into a working outlet.",
+    "Power at the wall outlet.",
+    "Unit turned on and control set to a cold setting."
+   ],
+   "steps": [
+    "Test the outlet and restore power.",
+    "Turn the unit on and set the control cold."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dead",
+    "not running",
+    "no power",
+    "won't turn on"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Refrigerator Not Coming On / Not Running",
+     "url": "https://www.haierappliances.com/support/support-content/34938"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-refrigerator-too-cold",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Refrigerator too cold / food freezing",
+   "appliesTo": null,
+   "meaning": "Food freezes in the fresh food section.",
+   "checks": [
+    "Temperature set too low.",
+    "Items blocking the cold air outlets or return vents."
+   ],
+   "steps": [
+    "Set a slightly warmer temperature.",
+    "Move items away from the air vents."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "too cold",
+    "freezing",
+    "frozen food",
+    "vents"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Refrigerator Too Cold / Food Freezing",
+     "url": "https://www.haierappliances.com/support/support-content/34680"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-refrigerator-ice-maker",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Ice maker not making ice",
+   "appliesTo": null,
+   "meaning": "The built-in ice maker is not producing ice. Normally it harvests every 60-90 minutes; frequent door openings slow it.",
+   "checks": [
+    "Water supply connected and turned on.",
+    "Ice maker switched on.",
+    "All air bled from the water system.",
+    "Water pressure 20-60 psi.",
+    "Freezer 10 F or colder.",
+    "Cubes stuck together or a block of ice in the tray."
+   ],
+   "steps": [
+    "Correct the water supply and pressure; switch the ice maker on.",
+    "Break up or remove clumped ice from the bucket and tray.",
+    "A new refrigerator takes about 48 hours to stabilize; the ice maker can take up to 24 hours to make ice after the freezer is first turned on."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "ice maker",
+    "no ice",
+    "ice",
+    "water pressure"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Refrigerator - Ice Maker Not Making Ice",
+     "url": "https://www.haierappliances.com/support/support-content/34691"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-refrigerator-beverage-warm",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Beverage center not getting cold",
+   "appliesTo": "Haier beverage centers",
+   "meaning": "The beverage center is not cold enough.",
+   "checks": [
+    "Plugged into a working outlet; turned on; control set cold.",
+    "Frequent door openings; warm items recently added.",
+    "Gaskets not sealing."
+   ],
+   "steps": [
+    "Set a colder temperature.",
+    "Allow time for warm items to cool."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "beverage center",
+    "warm",
+    "not cold"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Beverage Center Not Getting Cold",
+     "url": "https://www.haierappliances.com/support/support-content/35009"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-refrigerator-wine-ll",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "LL",
+   "altCodes": [],
+   "title": "LL - compartment too cold",
+   "appliesTo": "Haier wine cellars",
+   "meaning": "LL flashes with a buzzing alarm: the compartment is below 23 F.",
+   "checks": [],
+   "steps": [
+    "Stop running the wine cellar until the room warms up.",
+    "Do not use it in a colder room than necessary.",
+    "Press set or light ON/OFF to silence the alarm; the code stays until the problem is fixed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "ll",
+    "too cold",
+    "alarm",
+    "wine"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Wine Cellar Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34756"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-refrigerator-wine-hh",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "HH",
+   "altCodes": [],
+   "title": "HH - compartment too warm",
+   "appliesTo": "Haier wine cellars",
+   "meaning": "HH flashes with a buzzing alarm: the compartment is above 122 F.",
+   "checks": [],
+   "steps": [
+    "Do not use the wine cellar in a very hot room.",
+    "Press set or light ON/OFF to silence the alarm."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "hh",
+    "too warm",
+    "hot",
+    "alarm",
+    "wine"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Wine Cellar Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34756"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-refrigerator-wine-ee",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "EE",
+   "altCodes": [
+    "ER"
+   ],
+   "title": "EE / ER - temperature sensor error",
+   "appliesTo": "Haier wine cellars",
+   "meaning": "Something is wrong with the temperature sensors.",
+   "checks": [],
+   "steps": [
+    "Service is required."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "ee",
+    "er",
+    "sensor",
+    "error",
+    "wine"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Wine Cellar Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34756"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-refrigerator-wine-f1",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "F1",
+   "altCodes": [
+    "F4"
+   ],
+   "title": "F1 / F4 - compressor running too long",
+   "appliesTo": "Haier wine cellars",
+   "meaning": "The compressor has run continuously for more than 3 hours.",
+   "checks": [],
+   "steps": [
+    "Service is required."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "f1",
+    "f4",
+    "compressor",
+    "runs constantly",
+    "wine"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Wine Cellar Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34756"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-refrigerator-wine-f2",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "F2",
+   "altCodes": [],
+   "title": "F2 - one sensor failed",
+   "appliesTo": "Haier wine cellars",
+   "meaning": "Red indicator on with buzzing: a single sensor has failed.",
+   "checks": [],
+   "steps": [
+    "Service is required."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "f2",
+    "sensor",
+    "red light",
+    "wine"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Wine Cellar Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34756"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-refrigerator-wine-f3",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "F3",
+   "altCodes": [],
+   "title": "F3 - both sensors failed",
+   "appliesTo": "Haier wine cellars",
+   "meaning": "Red indicator on with buzzing: both sensors have failed.",
+   "checks": [],
+   "steps": [
+    "Service is required."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "f3",
+    "sensor",
+    "red light",
+    "wine"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Wine Cellar Error Codes",
+     "url": "https://www.haierappliances.com/support/support-content/34756"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-refrigerator-wine-warm",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Wine cellar running but not cold",
+   "appliesTo": "Haier wine cellars (thermoelectric)",
+   "meaning": "The wine cellar runs but the wine is warm. Thermoelectric units depend on room temperature: at 77 F room the lowest reachable is about 50-52 F; at 73 F about 46-48 F. If the room is colder than the set point the unit will not run.",
+   "checks": [
+    "Plugged in, turned on, control set cold.",
+    "Room humid; door opened often or long; wine just added.",
+    "Gasket not sealing or door ajar.",
+    "Fan filter at the rear blocked."
+   ],
+   "steps": [
+    "Unplug, press down the two tabs at the top to release the rear fan filter, vacuum or hand wash it (rinse and air dry fully), reinstall, plug in.",
+    "If it continues, schedule service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "wine",
+    "warm",
+    "not cold",
+    "fan filter",
+    "thermoelectric"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier Wine Cellar - Running But Not Getting Cold or Wine Is Warm",
+     "url": "https://www.haierappliances.com/support/support-content/34995"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-freezer-chest-lights-blink",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Chest freezer lights blinking",
+   "appliesTo": "Haier chest freezers",
+   "meaning": "The green power light should be solid. Blinking lights need a reset. The two buttons next to the green light are not working controls (shared design).",
+   "checks": [],
+   "steps": [
+    "Disconnect power to the freezer for 30 seconds, then reconnect.",
+    "If the lights still blink, service is required."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "chest freezer",
+    "blinking",
+    "lights",
+    "green light"
+   ],
+   "sources": [
+    {
+     "title": "Haier Appliances support: Haier - Chest Freezer Buttons and Lights on the Controls",
+     "url": "https://www.haierappliances.com/support/support-content/39206"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-microwave-hot",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "HOT",
+   "altCodes": [],
+   "title": "HOT in display",
+   "appliesTo": "Haier QVM7167 over-the-range microwave (manual 49-7000114)",
+   "meaning": "The temperature inside the oven is above 200 F. This is normal; sensor cooking pads will not work while the oven is this hot.",
+   "checks": [],
+   "steps": [
+    "Let the oven cool before using sensor features."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "hot",
+    "display",
+    "sensor",
+    "won't start"
+   ],
+   "sources": [
+    {
+     "title": "Haier over-the-range microwave owner's manual 49-7000114 (QVM7167)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--bZ87Z2Ie--/028c28b22a425c01163b0e2469e54bfcf89e3f66.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-microwave-sensor-error",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "SENSOR ERROR",
+   "altCodes": [],
+   "title": "SENSOR ERROR scrolls in display",
+   "appliesTo": "Haier QVM7167 over-the-range microwave (manual 49-7000114)",
+   "meaning": "The door was opened during a sensor cook before the time started counting down. Four beeps sound and the sensor cook is cancelled.",
+   "checks": [],
+   "steps": [
+    "Press CANCEL to clear.",
+    "Restart the sensor cook and keep the door closed until the time is counting down."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "sensor error",
+    "sensor",
+    "door",
+    "beeps"
+   ],
+   "sources": [
+    {
+     "title": "Haier over-the-range microwave owner's manual 49-7000114 (QVM7167)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--bZ87Z2Ie--/028c28b22a425c01163b0e2469e54bfcf89e3f66.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "haier-microwave-wont-start",
+   "brands": [
+    "haier"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Microwave will not start",
+   "appliesTo": "Haier QVM7167 over-the-range microwave (manual 49-7000114)",
+   "meaning": "The microwave does not start, or the panel lights but it will not start.",
+   "checks": [
+    "Fuse blown or breaker tripped.",
+    "Power surge.",
+    "Plug not fully in.",
+    "Door not closed securely.",
+    "START not pressed, or an earlier selection not cleared with OFF/CLEAR.",
+    "Cooking time, food weight or food type not entered.",
+    "Control locked: hold OFF/CLEAR about 3 seconds to unlock."
+   ],
+   "steps": [
+    "Reset the breaker or replace the fuse.",
+    "Unplug the microwave, then plug it back in.",
+    "Close the door firmly.",
+    "Press OFF/CLEAR, re-enter the program and press START."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't start",
+    "dead",
+    "door",
+    "locked"
+   ],
+   "sources": [
+    {
+     "title": "Haier over-the-range microwave owner's manual 49-7000114 (QVM7167)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--bZ87Z2Ie--/028c28b22a425c01163b0e2469e54bfcf89e3f66.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

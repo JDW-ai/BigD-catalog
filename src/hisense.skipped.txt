@@ -1,0 +1,5 @@
+2026-11-30 22:50 | https://www.hisense-usa.com/appliances/laundry | HTTP 404 (no US laundry support section found)
+2026-11-30 22:50 | https://www.hisense-usa.com/us/en/support/dishwasher | HTTP 404 to script (page is built by JavaScript); used manuals on assets.hisense-usa.com instead
+2026-11-30 22:50 | https://www.hisense-usa.com/us/en/support/refrigerator | HTTP 404 to script (page is built by JavaScript)
+2026-11-30 22:50 | https://www.hisense-usa.com/us/en/support/range | HTTP 404 to script (page is built by JavaScript)
+2026-11-30 22:50 | https://www.hisense-usa.com/us/en/support/oven | HTTP 404 to script (page is built by JavaScript)

@@ -1,0 +1,8 @@
+2026-11-30 21:15 | https://www.ducane.com/ | redirects to Weber grills site (not the HVAC brand); used ducanehvac.com (linked from alliedair.com) instead
+2026-11-30 21:15 | https://www.concordair.com/ | parked "lander" page, not an official site; used concord-air.com (linked from alliedair.com) instead
+2026-11-30 21:18 | https://www.aaecdn.com/api/vtl/product-literature-model-search/ | returned "Literature currently unavailable"; used the Armstrong category listing and brand product pages instead
+2026-11-30 21:20 | https://www.ducanehvac.com/products/thermostats | HTTP 404
+2026-11-30 21:20 | https://www.concord-air.com/products/thermostats | HTTP 404
+2026-11-30 21:25 | https://s7d9.scene7.com/is/content/AlliedAir/VALUE_AC_7AC17T_R454B_SERVICEMANUALpdf | opened; no fault code table in the text, nothing used
+2026-11-30 21:25 | https://s7d9.scene7.com/is/content/AlliedAir/VALUE_HEATPUMPS_7SHP15V_R454B_SERVICEMANUALpdf | troubleshooting flowcharts (pages 87+) extract as garbled text; only the clear error-code tables and code descriptions were used
+2026-11-30 21:30 | (older Armstrong-only literature: A97MV/A98MV/A962V furnaces, 4SCU/4SHP AC/HP, ComfortSync A3, CA4 thermostat) | downloaded but not processed within the time budget; candidates for the next catalog update

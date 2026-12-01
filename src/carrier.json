@@ -53,7 +53,8 @@
    ],
    "category": "hvac",
    "officialDomains": [
-    "payne.com"
+    "payne.com",
+    "shareddocs.com"
    ],
    "manualsUrl": "https://www.payne.com/en/us/payne-is-now-weathermaker",
    "manualsUrlTemplate": null,
@@ -5669,6 +5670,1019 @@
     {
      "title": "Carrier 24AHA4 central air conditioning owner's information manual (OM24AHA4-01)",
      "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0E/OM24AHA4-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-11",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "11",
+   "altCodes": [
+    "1 short 1 long"
+   ],
+   "title": "No previous code",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "No stored code. Stored codes are erased after 72 hours, or cleared by jumpering R, W/W1 and Y/Y2 with setup switch SW1-1 ON. Usually means the history was cleared with SW1-1 ON, or the component test finished with SW1-6 ON.",
+   "checks": [
+    "Setup switch SW1-1 position.",
+    "Setup switch SW1-6 position."
+   ],
+   "steps": [
+    "Put SW1-1 and SW1-6 back to OFF.",
+    "Run the system through a heating or cooling cycle to check it.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "no previous code",
+    "stored code",
+    "setup switch",
+    "component test"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-12",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "12",
+   "altCodes": [
+    "1 short 2 long"
+   ],
+   "title": "Blower on after power up",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "The blower runs 90 seconds when power is lost and restored during a heat call, or when the heat call ends during the blower on-delay. If it repeats every couple of minutes, there is probably a direct short in the pressure switch circuits, gas valve, gas valve wiring or humidifier coil.",
+   "checks": [
+    "Pressure switch circuits, gas valve GV and its wiring, humidifier coil for a short.",
+    "Voltage across R and COM-24V on the furnace control (the guide checks for less than 17 VAC)."
+   ],
+   "steps": [
+    "With R disconnected, jumper R to W/W1 and watch: if the inducer starts, stops and the blower runs 90 seconds over and over, follow the guide to find the short.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "blower",
+    "power up",
+    "cycling",
+    "short",
+    "humidifier"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-13",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "13",
+   "altCodes": [
+    "1 short 3 long"
+   ],
+   "title": "Limit circuit lockout",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "The limit or flame rollout switch was open longer than 3 minutes, or there were 10 limit trips in a row in high heat. Resets itself after 3 hours; the flame rollout switch must be reset by hand.",
+   "checks": [
+    "Continuity across limit switch LS.",
+    "Continuity across flame rollout switch FRS.",
+    "Reversed vent and combustion-air pipes.",
+    "Return-air restriction: dampers, filters and return-air grilles (use Appendix D to check external static pressure)."
+   ],
+   "steps": [
+    "Replace an open limit switch or flame rollout switch.",
+    "Clear return-air restrictions or add return-air openings.",
+    "See code 33 for more limit checks.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "Limit switch",
+     "number": null
+    },
+    {
+     "name": "Flame rollout switch",
+     "number": null
+    },
+    {
+     "name": "Air filter",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "limit",
+    "rollout",
+    "lockout",
+    "overheat",
+    "filter",
+    "return air",
+    "static pressure"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-14",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "14",
+   "altCodes": [
+    "1 short 4 long"
+   ],
+   "title": "Ignition lockout",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "The furnace failed to light and/or prove flame in 4 tries. Resets itself after 3 hours. If the inducer is off during lockout, see code 34. If the inducer runs at full speed, flame sense was lost 3 times within 60 minutes of gas valve run time (after the valve had been on 70 seconds) - usually flame rollout causing loss of flame sense before the rollout switch trips.",
+   "checks": [
+    "Inducer running or off during the lockout.",
+    "Signs of flame rollout."
+   ],
+   "steps": [
+    "Follow code 34 checks.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "ignition lockout",
+    "no heat",
+    "flame",
+    "rollout"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-15",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "15",
+   "altCodes": [
+    "1 short 5 long"
+   ],
+   "title": "Blower motor lockout",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "The blower failed to reach 250 RPM or failed to communicate with the furnace control within 30 seconds after being turned on, in two heating cycles in a row. Resets itself after 3 hours.",
+   "checks": [
+    "See code 41 checks."
+   ],
+   "steps": [
+    "Fix the blower fault per code 41.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "Blower motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "blower",
+    "lockout",
+    "motor",
+    "ecm",
+    "rpm"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-21",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "21",
+   "altCodes": [
+    "2 short 1 long"
+   ],
+   "title": "Gas heating lockout",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "The main gas valve relay on the furnace control is stuck closed, or the gas valve wiring is miswired or shorted. Does NOT reset itself.",
+   "checks": [
+    "BLUE wire must go to gas valve terminal M and GREEN/YELLOW to terminal C.",
+    "With power off, disconnect R, then restore power: if 21 still flashes, there is a miswire or short in the gas valve wiring."
+   ],
+   "steps": [
+    "Fix the miswire or short.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "Furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "gas valve",
+    "relay",
+    "miswire",
+    "short",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-22",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "22",
+   "altCodes": [
+    "2 short 2 long"
+   ],
+   "title": "Abnormal flame-proving signal",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "Flame is sensed while the gas valve is off. The inducer runs until the fault clears.",
+   "checks": [
+    "Shut off gas at the external manual shut-off valve: does 22 stop?",
+    "If not, disconnect the flame sensor wire: does 22 stop?"
+   ],
+   "steps": [
+    "If it stops when gas is shut off, replace the gas valve.",
+    "If it stops when the sensor wire is removed, clean the flame sensor with fine steel wool and remove carbon deposits near the sensor opening in the burner box.",
+    "Otherwise replace the variable speed furnace control.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "Gas valve",
+     "number": null
+    },
+    {
+     "name": "Flame sensor",
+     "number": null
+    },
+    {
+     "name": "Furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "flame sensed",
+    "gas valve",
+    "flame sensor",
+    "inducer runs"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-23",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "23",
+   "altCodes": [
+    "2 short 3 long"
+   ],
+   "title": "Pressure switch did not open",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "The low or high heat pressure switch (LPS or HPS) is already closed when a call for heat starts. The code flashes until the switch opens, then the cycle begins.",
+   "checks": [
+    "Is the inducer motor running at the start of the call?",
+    "Low heat pressure switch LPS wiring.",
+    "High heat pressure switch HPS wiring."
+   ],
+   "steps": [
+    "If a switch is wired correctly but stays closed, replace the pressure switch assembly (for HPS the guide also says to replace the furnace control).",
+    "The guide may lead to replacing the inducer motor or inducer assembly.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "Pressure switch assembly",
+     "number": null
+    },
+    {
+     "name": "Inducer motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "pressure switch",
+    "stuck closed",
+    "inducer"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-24",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "24",
+   "altCodes": [
+    "2 short 4 long"
+   ],
+   "title": "Secondary voltage fuse is open",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "The low-voltage (24 V) fuse is open and there is a short in low-voltage wiring.",
+   "checks": [
+    "Check fuse continuity.",
+    "Disconnect all thermostat leads (and HUM wires), replace the fuse and power up; note when the fuse blows.",
+    "Shorts to chassis ground in the limit circuit (RED wires), LPS circuit (YELLOW/ORANGE), gas valve BLUE wire, HPS circuit (GRAY/BROWN).",
+    "Thermostat and its wiring, wiring to the outdoor unit, outdoor unit contactor or reversing valve (heat pump); a contactor that fails to pull in can draw too much low-voltage current.",
+    "Loose or torn insulation touching the limit switch(es)."
+   ],
+   "steps": [
+    "Repair or replace the shorted wire or part, replace the fuse.",
+    "If the fuse is not blown, replace the variable speed furnace control.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "24 V fuse",
+     "number": null
+    },
+    {
+     "name": "Gas valve",
+     "number": null
+    },
+    {
+     "name": "Furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "fuse",
+    "24v",
+    "low voltage",
+    "short",
+    "thermostat wire",
+    "contactor"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-25",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "25",
+   "altCodes": [
+    "2 short 5 long"
+   ],
+   "title": "Model selection or setup error",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "If it flashes only 4 times at power-up, model plug PL4 is missing and the control uses the model stored in memory. If it flashes continuously, the setup is invalid.",
+   "checks": [
+    "Model plug PL4 missing with no valid model in memory (forgotten on a service replacement board).",
+    "Thermostat call with SW1-1 ON, or with SW1-6 ON, or SW1-1 and SW1-6 both ON.",
+    "Two different furnace models twinned.",
+    "Board does not recognize the model plug - compare its part number with the table on the furnace wiring label."
+   ],
+   "steps": [
+    "Install the correct model plug and set the setup switches correctly.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "Model plug PL4",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "model plug",
+    "setup",
+    "dip switch",
+    "replacement board",
+    "twinned"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-31",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "31",
+   "altCodes": [
+    "3 short 1 long"
+   ],
+   "title": "High-heat pressure switch or relay did not close or reopened",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "The high heat pressure switch did not close in time or opened during high heat (or closed during low heat). Depending on when it happens the control shuts down, waits 2 minutes and retries, or limits the next cycle to high heat. A miswired gas valve can also cause it.",
+   "checks": [
+    "BLUE wire to gas valve M terminal, GREEN/YELLOW to C terminal.",
+    "Pressure drop across the heat exchangers in high heat (guide asks for at least 1.90 in. W.C.).",
+    "Inducer wheel properly mounted on the motor shaft.",
+    "Frost on the combustion-air inlet (reversed vent and combustion-air pipes or other moist air).",
+    "Sagging vent pipe, clogged drain trap or line, badly plumbed drain tubing in the furnace.",
+    "Excessive restriction in the combustion-air or vent pipe."
+   ],
+   "steps": [
+    "Correct the vent, drain or wiring problem.",
+    "Replace the pressure switch assembly, inducer motor/assembly or furnace control as the guide's test steps show.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "Pressure switch assembly",
+     "number": null
+    },
+    {
+     "name": "Inducer motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "high heat",
+    "pressure switch",
+    "vent",
+    "drain",
+    "inducer",
+    "frost"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-32",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "32",
+   "altCodes": [
+    "3 short 2 long"
+   ],
+   "title": "Low-heat pressure switch did not close or reopened",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "The low heat pressure switch LPS did not close, or the low gas pressure switch LGPS opened. The control shuts down and retries after 2 minutes (or after the blower off-delay if it opened after ignition).",
+   "checks": [
+    "Pressure drop across the heat exchangers in low heat (guide asks for at least 0.95 in. W.C.; 0.75 on the 040 model).",
+    "Inducer wheel properly mounted on the motor shaft.",
+    "Frost on the combustion-air inlet (reversed vent and combustion-air pipes or other moist air).",
+    "Sagging vent pipe, clogged drain trap or line, badly plumbed drain tubing in the furnace.",
+    "Excessive restriction in the combustion-air or vent pipe.",
+    "Low gas pressure switch LGPS (if used)."
+   ],
+   "steps": [
+    "Correct the vent or drain problem.",
+    "Replace the pressure switch assembly, inducer motor/assembly or furnace control as the guide's test steps show.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "Pressure switch assembly",
+     "number": null
+    },
+    {
+     "name": "Inducer motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "low heat",
+    "pressure switch",
+    "vent",
+    "drain",
+    "inducer",
+    "frost"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-33",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "33",
+   "altCodes": [
+    "3 short 3 long"
+   ],
+   "title": "Limit circuit fault",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "The limit or flame rollout switch is open, or the furnace runs high heat only after 2 low-heat limit trips in a row. Blower runs 4 minutes or until the switch closes. Open longer than 3 minutes changes the code to 13. The flame rollout switch must be reset by hand.",
+   "checks": [
+    "Continuity across limit switch LS and flame rollout switch FRS.",
+    "Blower wheel firmly mounted on the motor shaft.",
+    "Dirty filter.",
+    "Gas inlet pressure and burner orifices (natural or propane) correct.",
+    "Poor air distribution or high pressure drop across the filter; blocked return grilles (check external static pressure, Appendix D)."
+   ],
+   "steps": [
+    "Clean or replace the filter.",
+    "Replace an open limit or rollout switch.",
+    "Correct gas pressure/orifices.",
+    "Add turning vanes, supply openings or return-air openings if needed.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "Limit switch",
+     "number": null
+    },
+    {
+     "name": "Flame rollout switch",
+     "number": null
+    },
+    {
+     "name": "Air filter",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "limit",
+    "rollout",
+    "overheat",
+    "filter",
+    "airflow",
+    "static pressure"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-34",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "34",
+   "altCodes": [
+    "3 short 4 long"
+   ],
+   "title": "Ignition-proving fault",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "Flame was not sensed during the trial for ignition; the control tries 3 more times, then shows code 14. Can also mean flame was lost during steady operation.",
+   "checks": [
+    "Igniter glows orange/white in the component test (SW1-6 ON).",
+    "Manual gas cocks and gas valve switch ON.",
+    "Low inlet gas pressure; air leakage around the igniter bracket.",
+    "Flame sensor current (typically 4.0 to 6.0 microamps DC).",
+    "Burner pulsation: perforated disks in the combustion-air inlet, vent and combustion-air pipes not reversed."
+   ],
+   "steps": [
+    "Check harness and igniter continuity; replace the failed part.",
+    "Replace the gas valve if it does not open.",
+    "If sensor current is below 0.5 microamps, clean the flame sensor with fine sandpaper, check its position and recheck; replace the electrode if still low.",
+    "Replace the furnace control if the guide's checks pass.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "Hot surface igniter",
+     "number": null
+    },
+    {
+     "name": "Flame sensor",
+     "number": null
+    },
+    {
+     "name": "Gas valve",
+     "number": null
+    },
+    {
+     "name": "Furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "ignition",
+    "no flame",
+    "flame sensor",
+    "igniter",
+    "no heat",
+    "microamps"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-41",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "41",
+   "altCodes": [
+    "4 short 1 long"
+   ],
+   "title": "Blower motor fault",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "The blower failed to reach 250 RPM or failed to communicate with the furnace control within 30 seconds after being turned on, or within 10 seconds during steady operation.",
+   "checks": [
+    "Blower wheel rubbing the housing, turning freely and firmly mounted.",
+    "Pins and wire leads on connectors between the control and the motor.",
+    "115 VAC on the BLACK and WHITE motor power leads.",
+    "12 VDC at PL3-1 RED (+) / PL3-2 GREEN (-) and at PL13.",
+    "5 VDC serial signals on the YELLOW and BLUE wires."
+   ],
+   "steps": [
+    "Repair open wires, bad terminals or shorts to ground.",
+    "Replace the blower control module or entire blower motor; inspect the failed module for water damage and fix the water source (check A-coil and humidifier).",
+    "Replace the furnace control if the guide's checks point to it.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "Blower control module",
+     "number": null
+    },
+    {
+     "name": "Blower motor",
+     "number": null
+    },
+    {
+     "name": "Furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "blower",
+    "motor",
+    "ecm",
+    "rpm",
+    "no airflow",
+    "water damage"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-42",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "42",
+   "altCodes": [
+    "4 short 2 long"
+   ],
+   "title": "Inducer motor fault",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "The inducer did not start within 20 seconds after a heat call, its RPM is out of range, or the RPM signal was lost for 5 seconds.",
+   "checks": [
+    "115 VAC across PL11-6 and PL11-12.",
+    "Pins and wire leads on connectors between the control and the inducer.",
+    "Inducer rotating in the direction shown on the housing.",
+    "Pressure drop across the heat exchangers (guide checks for more than 1.0 in. W.C., 0.80 on the 040 model, and more than 1.9 in. W.C. in high heat).",
+    "Frost on the combustion-air inlet (reversed pipes or moist air); excessive restriction in combustion-air or vent pipe."
+   ],
+   "steps": [
+    "Replace the inducer motor or inducer motor assembly, the pressure switch assembly, or the furnace control as the guide's test steps show.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "Inducer motor",
+     "number": null
+    },
+    {
+     "name": "Pressure switch assembly",
+     "number": null
+    },
+    {
+     "name": "Furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "inducer",
+    "draft motor",
+    "rpm",
+    "vent",
+    "frost"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-43",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "43",
+   "altCodes": [
+    "4 short 3 long"
+   ],
+   "title": "Low-heat pressure switch open while high-heat switch closed",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "During a call for heat the high heat pressure switch closed but the low heat pressure switch stayed open. The control shuts down, turns the inducer off and retries after 2 minutes.",
+   "checks": [
+    "Pressure switch wiring.",
+    "24 VAC on the YELLOW and ORANGE wires at the low heat pressure switch LPS.",
+    "Continuity across the low gas pressure switch LGPS (if used) and the ORANGE interconnecting wires."
+   ],
+   "steps": [
+    "Repair open wires or bad terminals.",
+    "Replace the low heat pressure switch or pressure switch assembly, or the furnace control, as the guide's test steps show.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "Pressure switch assembly",
+     "number": null
+    },
+    {
+     "name": "Furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "low heat",
+    "pressure switch",
+    "wiring",
+    "lgps"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-45",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "45",
+   "altCodes": [
+    "4 short 5 long"
+   ],
+   "title": "Control circuitry lockout",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "The control found a flame sense circuit failure, a software check error, or a stuck-open gas valve relay. Resets itself after 1 hour.",
+   "checks": [
+    "Whether the code repeats after the reset."
+   ],
+   "steps": [
+    "Replace the variable speed furnace control if the code repeats.",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [
+    {
+     "name": "Furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "control",
+    "lockout",
+    "board",
+    "flame sense",
+    "relay"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "carrier-furnace-payne-rapid-flash",
+   "brands": [
+    "payne"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Rapid flashing amber LED",
+   "appliesTo": "Payne PG9UAA variable-speed, two-stage condensing gas furnace (guide TG-PG9UAA-01). Status code is a 2-digit number shown on the AMBER LED: first digit = short flashes, second digit = long flashes.",
+   "meaning": "Line voltage polarity is reversed, or the transformers are out of phase in twinned furnaces.",
+   "checks": [
+    "Is the furnace twinned with another furnace?",
+    "115 VAC between NEUTRAL-L2 and chassis ground means polarity is reversed."
+   ],
+   "steps": [
+    "Correct the line voltage polarity (or transformer phasing on twinned units).",
+    "After the repair, run at least one full heating cycle from the room thermostat (watch about 20 minutes for a new code), check limit and flame rollout switch operation, return setup switches to their proper positions and remove any tape from the door switch."
+   ],
+   "parts": [],
+   "safety": [
+    "Installing and servicing heating equipment can be hazardous due to gas and electrical components; only trained and qualified personnel should install, repair or service it."
+   ],
+   "keywords": [
+    "rapid flash",
+    "polarity",
+    "reversed",
+    "twinned",
+    "transformer"
+   ],
+   "sources": [
+    {
+     "title": "Payne PG9UAA variable-speed two-stage electronic condensing gas furnace troubleshooting guide (TG-PG9UAA-01)",
+     "url": "https://www.shareddocs.com/hvac/docs/1009/Public/0A/TG-PG9UAA-01.pdf"
     }
    ],
    "verified": "2026-11-30"

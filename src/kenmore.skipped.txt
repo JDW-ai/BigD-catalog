@@ -1,0 +1,2 @@
+2026-11-30 21:19 | https://www.kenmore.com/manuals | model search returned no manual for a test model and runs behind a site API; manuals reached instead through Sears PartsDirect (same owner, Transform SR Brands LLC)
+2026-11-30 21:20 | https://www.kenmore.com/products/laundry/washers/top-load-washers/kenmore-29162-44-cu-ft-top-load-washer-with-triple-action174-agitator-8211-white | page shows 'Product details not found'; no manual links

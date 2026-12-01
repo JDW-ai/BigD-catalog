@@ -1,0 +1,2 @@
+2026-11-30 23:00 | https://midea.com/content/dam/midea-aem/us/dishwashers/mdf18a1aww-built-in-dishwasher/MDF18A1AWW-user-manual.pdf | HTTP 404
+2026-11-30 23:00 | https://www.midea.com/content/dam/midea-aem/us/manuals/MLTW37A1BWW-User-Manual.pdf | opened, but no readable error code table found in its PDF text; not used (no time to check further)

@@ -1,0 +1,416 @@
+{
+ "group": "magicchef",
+ "brands": [
+  {
+   "id": "magicchef",
+   "name": "Magic Chef",
+   "family": "magicchef",
+   "aliases": [
+    "MagicChef",
+    "Magic-Chef",
+    "MC Appliance"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "magicchef.com",
+    "mcappliance.com"
+   ],
+   "manualsUrl": "https://mcappliance.com/manuals",
+   "manualsUrlTemplate": null,
+   "partsUrl": "https://mcappliance.com/find-parts",
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "magicchef-range-e0",
+   "brands": [
+    "magicchef"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E0",
+   "altCodes": [],
+   "title": "Oven temperature sensor fault",
+   "appliesTo": "Magic Chef MCSPG30SL / MCSPG36SL gas ranges",
+   "meaning": "The oven temperature control sensor (NTC) is faulty.",
+   "checks": [],
+   "steps": [
+    "Press OFF, then restart the oven.",
+    "If the code stays, disconnect all power to the range for at least 30 seconds, then reconnect it.",
+    "If that does not fix it, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Oven temperature sensor (NTC)",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "oven",
+    "gas range",
+    "error",
+    "e0",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Magic Chef MCSPG30SL / MCSPG36SL gas range user's manual (MC Appliance, mcappliance.com)",
+     "url": "https://mcappliance.com/amfile/file/download/file/921/product/6826/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "magicchef-range-e1",
+   "brands": [
+    "magicchef"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E1",
+   "altCodes": [],
+   "title": "Over-temperature sensor fault",
+   "appliesTo": "Magic Chef MCSPG30SL / MCSPG36SL gas ranges",
+   "meaning": "The over-temperature detection sensor (NTC) has a fault.",
+   "checks": [],
+   "steps": [
+    "Press OFF, then restart the oven.",
+    "If the code stays, disconnect all power to the range for at least 30 seconds, then reconnect it.",
+    "If that does not fix it, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Over-temperature sensor (NTC)",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "oven",
+    "gas range",
+    "error",
+    "e1",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Magic Chef MCSPG30SL / MCSPG36SL gas range user's manual (MC Appliance, mcappliance.com)",
+     "url": "https://mcappliance.com/amfile/file/download/file/921/product/6826/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "magicchef-range-e2",
+   "brands": [
+    "magicchef"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E2",
+   "altCodes": [],
+   "title": "Control board sensor fault",
+   "appliesTo": "Magic Chef MCSPG30SL / MCSPG36SL gas ranges",
+   "meaning": "The temperature sensor (NTC) on the circuit board is faulty.",
+   "checks": [],
+   "steps": [
+    "Press OFF, then restart the oven.",
+    "If the code stays, disconnect all power to the range for at least 30 seconds, then reconnect it.",
+    "If that does not fix it, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Control board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "oven",
+    "gas range",
+    "error",
+    "e2",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Magic Chef MCSPG30SL / MCSPG36SL gas range user's manual (MC Appliance, mcappliance.com)",
+     "url": "https://mcappliance.com/amfile/file/download/file/921/product/6826/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "magicchef-range-e3",
+   "brands": [
+    "magicchef"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E3",
+   "altCodes": [],
+   "title": "Oven not heating",
+   "appliesTo": "Magic Chef MCSPG30SL / MCSPG36SL gas ranges",
+   "meaning": "The oven is not heating.",
+   "checks": [],
+   "steps": [
+    "Press OFF, then restart the oven.",
+    "If the code stays, disconnect all power to the range for at least 30 seconds, then reconnect it.",
+    "If that does not fix it, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "oven",
+    "gas range",
+    "error",
+    "e3"
+   ],
+   "sources": [
+    {
+     "title": "Magic Chef MCSPG30SL / MCSPG36SL gas range user's manual (MC Appliance, mcappliance.com)",
+     "url": "https://mcappliance.com/amfile/file/download/file/921/product/6826/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "magicchef-range-e5",
+   "brands": [
+    "magicchef"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E5",
+   "altCodes": [],
+   "title": "Oven temperature too high",
+   "appliesTo": "Magic Chef MCSPG30SL / MCSPG36SL gas ranges",
+   "meaning": "The oven temperature went above 343 during normal cooking (the manual does not print the unit).",
+   "checks": [],
+   "steps": [
+    "Press OFF, then restart the oven.",
+    "If the code stays, disconnect all power to the range for at least 30 seconds, then reconnect it.",
+    "If that does not fix it, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "oven",
+    "gas range",
+    "error",
+    "e5"
+   ],
+   "sources": [
+    {
+     "title": "Magic Chef MCSPG30SL / MCSPG36SL gas range user's manual (MC Appliance, mcappliance.com)",
+     "url": "https://mcappliance.com/amfile/file/download/file/921/product/6826/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "magicchef-range-e6",
+   "brands": [
+    "magicchef"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E6",
+   "altCodes": [],
+   "title": "Temperature rising while not heating",
+   "appliesTo": "Magic Chef MCSPG30SL / MCSPG36SL gas ranges",
+   "meaning": "The oven is not heating, but the temperature inside the oven is abnormal (the manual's description is cut off).",
+   "checks": [],
+   "steps": [
+    "Press OFF, then restart the oven.",
+    "If the code stays, disconnect all power to the range for at least 30 seconds, then reconnect it.",
+    "If that does not fix it, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "oven",
+    "gas range",
+    "error",
+    "e6"
+   ],
+   "sources": [
+    {
+     "title": "Magic Chef MCSPG30SL / MCSPG36SL gas range user's manual (MC Appliance, mcappliance.com)",
+     "url": "https://mcappliance.com/amfile/file/download/file/921/product/6826/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "magicchef-range-e9",
+   "brands": [
+    "magicchef"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E9",
+   "altCodes": [],
+   "title": "Clock fault",
+   "appliesTo": "Magic Chef MCSPG30SL / MCSPG36SL gas ranges",
+   "meaning": "The clock has malfunctioned.",
+   "checks": [],
+   "steps": [
+    "Press OFF, then restart the oven.",
+    "If the code stays, disconnect all power to the range for at least 30 seconds, then reconnect it.",
+    "If that does not fix it, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "oven",
+    "gas range",
+    "error",
+    "e9"
+   ],
+   "sources": [
+    {
+     "title": "Magic Chef MCSPG30SL / MCSPG36SL gas range user's manual (MC Appliance, mcappliance.com)",
+     "url": "https://mcappliance.com/amfile/file/download/file/921/product/6826/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "magicchef-range-e10",
+   "brands": [
+    "magicchef"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E10",
+   "altCodes": [],
+   "title": "Chip fault",
+   "appliesTo": "Magic Chef MCSPG30SL / MCSPG36SL gas ranges",
+   "meaning": "Control chip fault.",
+   "checks": [],
+   "steps": [
+    "Press OFF, then restart the oven.",
+    "If the code stays, disconnect all power to the range for at least 30 seconds, then reconnect it.",
+    "If that does not fix it, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Control board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "oven",
+    "gas range",
+    "error",
+    "e10"
+   ],
+   "sources": [
+    {
+     "title": "Magic Chef MCSPG30SL / MCSPG36SL gas range user's manual (MC Appliance, mcappliance.com)",
+     "url": "https://mcappliance.com/amfile/file/download/file/921/product/6826/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "magicchef-range-e15",
+   "brands": [
+    "magicchef"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E15",
+   "altCodes": [],
+   "title": "Control board overheated",
+   "appliesTo": "Magic Chef MCSPG30SL / MCSPG36SL gas ranges",
+   "meaning": "The circuit board is over temperature.",
+   "checks": [],
+   "steps": [
+    "Press OFF, then restart the oven.",
+    "If the code stays, disconnect all power to the range for at least 30 seconds, then reconnect it.",
+    "If that does not fix it, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "oven",
+    "gas range",
+    "error",
+    "e15"
+   ],
+   "sources": [
+    {
+     "title": "Magic Chef MCSPG30SL / MCSPG36SL gas range user's manual (MC Appliance, mcappliance.com)",
+     "url": "https://mcappliance.com/amfile/file/download/file/921/product/6826/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "magicchef-range-e17",
+   "brands": [
+    "magicchef"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "E17",
+   "altCodes": [],
+   "title": "Cooling fan fault",
+   "appliesTo": "Magic Chef MCSPG30SL / MCSPG36SL gas ranges",
+   "meaning": "The Hall sensor of the heat dissipation (cooling) fan is faulty.",
+   "checks": [],
+   "steps": [
+    "Press OFF, then restart the oven.",
+    "If the code stays, disconnect all power to the range for at least 30 seconds, then reconnect it.",
+    "If that does not fix it, call for service."
+   ],
+   "parts": [
+    {
+     "name": "Cooling fan",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "oven",
+    "gas range",
+    "error",
+    "e17",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Magic Chef MCSPG30SL / MCSPG36SL gas range user's manual (MC Appliance, mcappliance.com)",
+     "url": "https://mcappliance.com/amfile/file/download/file/921/product/6826/"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

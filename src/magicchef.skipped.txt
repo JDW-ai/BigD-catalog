@@ -1,0 +1,4 @@
+2026-11-30 21:32 | https://www.magicchef.com/ | bot check page ("verify your connection") on second request
+2026-11-30 21:44 | https://mcappliance.com/easyfaq | HTTP 404
+2026-11-30 21:44 | https://mcappliance.com/faqs | FAQ answers load by JavaScript; nothing readable
+2026-11-30 21:46 | https://mcappliance.com/amfile/file/download/file/283/product/74/ (also files 115, 221, 93, 323) | troubleshooting tables column-scrambled in PDF text; left out to avoid wrong cause/problem pairing

@@ -1,13 +1,27 @@
-Source check 2026-11-30: 881 pages, 881 downloaded, 0 could not be downloaded
+Source check 2026-12-01: 1009 pages, 992 downloaded, 17 could not be downloaded
+allied       codes   76  confirmed   76  NOT-on-page   0  page-not-checkable    0  symptoms 0
 bosch        codes  106  confirmed  104  NOT-on-page   2  page-not-checkable    0  symptoms 19
-carrier      codes   91  confirmed   91  NOT-on-page   0  page-not-checkable    0  symptoms 7
+carrier      codes  109  confirmed  109  NOT-on-page   0  page-not-checkable    0  symptoms 8
+danby        codes   34  confirmed   34  NOT-on-page   0  page-not-checkable    0  symptoms 32
 frigidaire   codes   79  confirmed   75  NOT-on-page   4  page-not-checkable    0  symptoms 35
-ge           codes   91  confirmed   91  NOT-on-page   0  page-not-checkable    0  symptoms 30
+galanz       codes    5  confirmed    5  NOT-on-page   0  page-not-checkable    0  symptoms 0
+ge           codes   99  confirmed   99  NOT-on-page   0  page-not-checkable    0  symptoms 49
 goodman      codes   84  confirmed   84  NOT-on-page   0  page-not-checkable    0  symptoms 10
+haier        codes   39  confirmed    8  NOT-on-page   0  page-not-checkable   31  symptoms 21
+hisense      codes   18  confirmed   18  NOT-on-page   0  page-not-checkable    0  symptoms 9
+icp          codes   26  confirmed   26  NOT-on-page   0  page-not-checkable    0  symptoms 2
+jci          codes   43  confirmed   43  NOT-on-page   0  page-not-checkable    0  symptoms 0
+kenmore      codes   71  confirmed   71  NOT-on-page   0  page-not-checkable    0  symptoms 0
 lennox       codes   90  confirmed   83  NOT-on-page   7  page-not-checkable    0  symptoms 17
 lg           codes  119  confirmed  115  NOT-on-page   4  page-not-checkable    0  symptoms 8
+lippert      codes   21  confirmed   21  NOT-on-page   0  page-not-checkable    0  symptoms 21
+magicchef    codes   10  confirmed   10  NOT-on-page   0  page-not-checkable    0  symptoms 0
+midea        codes   19  confirmed   19  NOT-on-page   0  page-not-checkable    0  symptoms 2
+panasonic    codes    5  confirmed    5  NOT-on-page   0  page-not-checkable    0  symptoms 7
 rheem        codes   82  confirmed   54  NOT-on-page  28  page-not-checkable    0  symptoms 18
 samsung      codes  111  confirmed  108  NOT-on-page   3  page-not-checkable    0  symptoms 34
+sharp        codes    4  confirmed    4  NOT-on-page   0  page-not-checkable    0  symptoms 7
+speedqueen   codes   23  confirmed   23  NOT-on-page   0  page-not-checkable    0  symptoms 14
 trane        codes   84  confirmed   84  NOT-on-page   0  page-not-checkable    0  symptoms 16
 whirlpool    codes   89  confirmed   89  NOT-on-page   0  page-not-checkable    0  symptoms 27
 
@@ -60,3 +74,20 @@ NOT FOUND ON SOURCE: samsung-dishwasher-lights-door code=Delicate + Quick lights
 NOT FOUND ON SOURCE: samsung-dishwasher-lights-no-heat code=Heavy + Express 60 lights blinking sources=['https://www.samsung.com/us/support/troubleshoot/TSG10002410/']
 NOT FOUND ON SOURCE: samsung-dishwasher-lights-thermistor code=Normal + Heavy lights blinking sources=['https://www.samsung.com/us/support/troubleshoot/TSG10002410/']
 
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/34679 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/34680 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/34691 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/34756 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/34781 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/34790 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/34889 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/34918 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/34938 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/34995 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/35009 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/35037 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/35059 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/35069 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/37646 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/39206 (HTTP 403)
+COULD NOT DOWNLOAD: https://www.haierappliances.com/support/support-content/39581 (HTTP 403)

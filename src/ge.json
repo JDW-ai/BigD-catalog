@@ -5794,6 +5794,1123 @@
     }
    ],
    "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-washer-hotpoint-fill-light",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Fill light blinking",
+   "altCodes": [
+    "Fill light flashing",
+    "Fill light 2 blinks",
+    "Fill light 3 blinks"
+   ],
+   "title": "Fill light blinking - washer stopped (water or pause problem)",
+   "appliesTo": "Hotpoint HTW240 / HTW265 top-load washers (manual 49-3000373)",
+   "meaning": "The washer stopped the cycle. Causes: it did not sense water building up in the tub during fill (2 blinks), water was left in the washer 15 minutes with the lid open (3 blinks), it was paused more than 24 hours, or it stopped itself because of certain faults.",
+   "checks": [
+    "Check the house water supply: are both supply valves turned on (often missed after install or after a vacation)?",
+    "Low water flow: water valve screens may be plugged.",
+    "A less obvious home water supply problem may exist."
+   ],
+   "steps": [
+    "When the light starts flashing the washer runs the pump and locks the controls for 4 minutes. Wait it out; unplugging restarts the 4-minute timer.",
+    "After the pump sound stops, start the cycle again.",
+    "For low flow: turn off the water, remove the fill hoses from the washer and faucets, clean the hose screens (if equipped) and the screens in the washer with a brush or toothpick, reconnect and check for leaks.",
+    "If the problem keeps happening, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "not filling",
+    "water supply",
+    "blinking",
+    "flashing",
+    "fill light"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances top load washer owner's manual 49-3000373 (covers Hotpoint HTW240, HTW265)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--g83hPfT3--/5f52aba87a10fa97d6bc486bab773e518bab71ba.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-washer-hotpoint-spin-light",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Blinking Spin light",
+   "altCodes": [
+    "Spin light blinking",
+    "Spin and Rinse lights",
+    "Spin light on at end of cycle"
+   ],
+   "title": "Spin light blinking - load out of balance",
+   "appliesTo": "Hotpoint HTW240 / HTW265 top-load washers (manual 49-3000373)",
+   "meaning": "The washer found the load out of balance. The Spin light blinks for the rest of the cycle (on some models the Rinse light stays on while it redistributes). It may not be able to reach full spin speed.",
+   "checks": [
+    "Load too big or loaded unevenly - load items loosely around the outside of the basket.",
+    "Cycle selected does not match the load."
+   ],
+   "steps": [
+    "Let the cycle finish.",
+    "If clothes are wetter than normal at the end, spread the load evenly in the basket and run a Drain & Spin cycle."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "spin",
+    "unbalanced",
+    "out of balance",
+    "wet clothes",
+    "blinking",
+    "spin light"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances top load washer owner's manual 49-3000373 (covers Hotpoint HTW240, HTW265)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--g83hPfT3--/5f52aba87a10fa97d6bc486bab773e518bab71ba.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-washer-hotpoint-lid-light",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Lid Locked/Unlocked light",
+   "altCodes": [
+    "Lid Locked light flashing",
+    "Lid light flashing"
+   ],
+   "title": "Lid Locked/Unlocked light flashing",
+   "appliesTo": "Hotpoint HTW240 / HTW265 top-load washers (manual 49-3000373)",
+   "meaning": "Three cycles were started without the lid being opened. The washer will not start another cycle until the lid is opened.",
+   "checks": [],
+   "steps": [
+    "Open the lid, close it, and start a new cycle.",
+    "If the light keeps flashing, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lid",
+    "lock",
+    "locked",
+    "flashing",
+    "won't start"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances top load washer owner's manual 49-3000373 (covers Hotpoint HTW240, HTW265)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--g83hPfT3--/5f52aba87a10fa97d6bc486bab773e518bab71ba.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-washer-hotpoint-wont-drain",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Water won't drain",
+   "appliesTo": "Hotpoint HTW240 / HTW265 top-load washers (manual 49-3000373)",
+   "meaning": "Water stays in the washer after the cycle.",
+   "checks": [
+    "Drain hose kinked, pinched under the washer, or not connected right.",
+    "Top of the drain outlet must be less than 8 ft above the floor.",
+    "Water pumped out early: water left 24 hours with lid closed or 15 minutes with lid open cancels the cycle."
+   ],
+   "steps": [
+    "Straighten the drain hose and make sure the washer is not sitting on it.",
+    "If the cycle was cancelled, close the lid, pick a new cycle, and start."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "standing water",
+    "water left",
+    "hose"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances top load washer owner's manual 49-3000373 (covers Hotpoint HTW240, HTW265)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--g83hPfT3--/5f52aba87a10fa97d6bc486bab773e518bab71ba.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-washer-hotpoint-leaks",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Water leaks or too many suds",
+   "appliesTo": "Hotpoint HTW240 / HTW265 top-load washers (manual 49-3000373)",
+   "meaning": "Water on the floor or excess suds, usually from detergent or hose problems.",
+   "checks": [
+    "Too much detergent or non-HE detergent (soft water needs less).",
+    "Fill hoses or drain hose not tight or not connected right; rubber washers missing.",
+    "Household drain clogged.",
+    "Drain hose rubbing on the wall (wears the hose).",
+    "Fill hoses older than 5 years."
+   ],
+   "steps": [
+    "Use HE detergent and measure carefully; use less for soft water, small or lightly soiled loads.",
+    "Tighten hoses at the faucets and make sure the rubber washers are in place; secure the drain hose end in the drain.",
+    "Replace fill hoses every 5 years.",
+    "If the house drain is clogged, a plumber may be needed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "leaking",
+    "water on floor",
+    "suds",
+    "detergent",
+    "hose"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances top load washer owner's manual 49-3000373 (covers Hotpoint HTW240, HTW265)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--g83hPfT3--/5f52aba87a10fa97d6bc486bab773e518bab71ba.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-washer-hotpoint-siphon",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Water siphoning out of washer",
+   "appliesTo": "Hotpoint HTW240 / HTW265 top-load washers (manual 49-3000373)",
+   "meaning": "Water drains away while the washer is filling or washing because of how the drain hose is installed.",
+   "checks": [
+    "Drain standpipe too low or drain hose pushed too far into the standpipe."
+   ],
+   "steps": [
+    "The drain hose must go higher than 30 inches at some point between the back of the washer and the drain pipe.",
+    "Use the anti-siphon clip (see the Installation Instructions)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "siphon",
+    "drains while filling",
+    "water level low",
+    "standpipe"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances top load washer owner's manual 49-3000373 (covers Hotpoint HTW240, HTW265)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--g83hPfT3--/5f52aba87a10fa97d6bc486bab773e518bab71ba.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-washer-hotpoint-wont-operate",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Washer won't operate",
+   "appliesTo": "Hotpoint HTW240 / HTW265 top-load washers (manual 49-3000373)",
+   "meaning": "The washer does not start or run.",
+   "checks": [
+    "Washer unplugged.",
+    "Water faucets not on.",
+    "Lid open - it will not agitate or spin with the lid up.",
+    "Breaker tripped or fuse blown (washer should have its own outlet).",
+    "Start not pressed."
+   ],
+   "steps": [
+    "Plug the cord firmly into a working outlet.",
+    "Turn both hot and cold faucets fully on.",
+    "Close the lid and press Start.",
+    "Reset the breaker or replace the fuse.",
+    "Reset the electronics: unplug the washer, wait 2 minutes, plug it back in and press Start."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't start",
+    "dead",
+    "no power",
+    "won't run",
+    "not working"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances top load washer owner's manual 49-3000373 (covers Hotpoint HTW240, HTW265)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--g83hPfT3--/5f52aba87a10fa97d6bc486bab773e518bab71ba.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dryer-hotpoint-no-heat",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer doesn't heat",
+   "appliesTo": "Dryers covered by GE manual 49-90550 (linked for Hotpoint HTX24)",
+   "meaning": "The dryer runs but there is no heat.",
+   "checks": [
+    "Electric: one of two house fuses blown or one breaker tripped - the drum can still turn without heat.",
+    "Gas: shutoff at the dryer or main gas shutoff not fully open; LP tank empty or a natural gas outage.",
+    "No-heat setting selected."
+   ],
+   "steps": [
+    "Check the fuse/breaker box; replace both fuses or reset both breakers.",
+    "Open gas shutoffs fully; refill/replace the LP tank. It should heat once gas service is back.",
+    "Select a heat setting."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no heat",
+    "not heating",
+    "cold",
+    "fuse",
+    "breaker",
+    "gas"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances dryer owner's manual 49-90550 (owner's manual GE links for Hotpoint HTX24EASKWS)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--9VnfsWXi--/a6fae941c8ebd3924f25e236b092000342b7d28a.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dryer-hotpoint-slow-dry",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Clothes take too long to dry",
+   "appliesTo": "Dryers covered by GE manual 49-90550 (linked for Hotpoint HTX24)",
+   "meaning": "Drying takes longer than it should.",
+   "checks": [
+    "Vent/ducting wrong, kinked, dirty or blocked; outside wall damper not opening easily.",
+    "Lint filter full.",
+    "Heavy and light items mixed; large loads of heavy fabrics.",
+    "Electric: one of the two fuses/breakers out.",
+    "More than one washer load in the dryer, or only one or two items."
+   ],
+   "steps": [
+    "Check the venting against the Installation Instructions; clean out the duct and remove kinks.",
+    "Clean the lint filter before every load.",
+    "Split large heavy loads; dry one washer load at a time; add a few items to very small loads.",
+    "Replace fuses or reset breakers; make sure both are working."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "slow",
+    "long time",
+    "not drying",
+    "wet",
+    "vent",
+    "lint",
+    "duct"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances dryer owner's manual 49-90550 (owner's manual GE links for Hotpoint HTX24EASKWS)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--9VnfsWXi--/a6fae941c8ebd3924f25e236b092000342b7d28a.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dryer-hotpoint-wont-start",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dryer doesn't start",
+   "appliesTo": "Dryers covered by GE manual 49-90550 (linked for Hotpoint HTX24)",
+   "meaning": "The dryer will not start.",
+   "checks": [
+    "Plug not pushed fully into the outlet.",
+    "House fuse blown or breaker tripped (some electric dryers use two)."
+   ],
+   "steps": [
+    "Push the plug completely into the outlet.",
+    "Replace the fuse or reset the breaker; make sure both are working."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't start",
+    "dead",
+    "no power",
+    "not running"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances dryer owner's manual 49-90550 (owner's manual GE links for Hotpoint HTX24EASKWS)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--9VnfsWXi--/a6fae941c8ebd3924f25e236b092000342b7d28a.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dishwasher-hotpoint-start-light",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "Start status indicator light flashing",
+   "altCodes": [
+    "Start light flashing",
+    "Start status light flashing",
+    "Start status"
+   ],
+   "title": "Start light flashing",
+   "appliesTo": "Hotpoint HD*310-330 series dishwashers (manual 49-4000218)",
+   "meaning": "The door was opened or the cycle was interrupted.",
+   "checks": [],
+   "steps": [
+    "Press Start once and close the door within 4 seconds to start.",
+    "Pressing and holding Start 3 seconds while running cancels the cycle - only do this to cancel.",
+    "If it keeps happening, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "start",
+    "flashing",
+    "blinking",
+    "light",
+    "won't start"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances dishwasher owner's manual 49-4000218 (covers Hotpoint HD*310-330 series)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--EszXjA26--/2ee1c206fc195cd1717cedf8b41e2ab95579670c.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dishwasher-hotpoint-beeps-minute",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Beeps once every minute",
+   "appliesTo": "Hotpoint HD*310-330 series dishwashers (manual 49-4000218)",
+   "meaning": "Reminder that the door was left open during a cycle (some models). It keeps beeping until Start is pressed and the door is closed.",
+   "checks": [],
+   "steps": [
+    "Press Start and close the door."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "beep",
+    "beeping",
+    "door open"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances dishwasher owner's manual 49-4000218 (covers Hotpoint HD*310-330 series)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--EszXjA26--/2ee1c206fc195cd1717cedf8b41e2ab95579670c.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dishwasher-hotpoint-wont-run",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishwasher won't run",
+   "appliesTo": "Hotpoint HD*310-330 series dishwashers (manual 49-4000218)",
+   "meaning": "The dishwasher does not start.",
+   "checks": [
+    "House fuse blown or breaker tripped.",
+    "Wall switch that feeds the dishwasher (often next to the disposer switch) turned off.",
+    "Control panel locked.",
+    "Critical fault: if the Start LED is flashing in a sequence, call for service."
+   ],
+   "steps": [
+    "Replace the fuse or reset the breaker; remove other appliances from that circuit.",
+    "Turn the wall switch on.",
+    "Unlock the control panel (see Getting Started in the manual)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't start",
+    "won't run",
+    "dead",
+    "no power",
+    "locked"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances dishwasher owner's manual 49-4000218 (covers Hotpoint HD*310-330 series)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--EszXjA26--/2ee1c206fc195cd1717cedf8b41e2ab95579670c.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dishwasher-hotpoint-no-fill",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Controls work but no water fills",
+   "appliesTo": "Hotpoint HD*310-330 series dishwashers (manual 49-4000218)",
+   "meaning": "The control panel responded but the dishwasher never filled with water.",
+   "checks": [
+    "Door not fully closed.",
+    "Water valve (usually under the sink) turned off."
+   ],
+   "steps": [
+    "Close the door firmly.",
+    "Turn the water valve on. If it still will not fill, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no water",
+    "not filling",
+    "fill",
+    "water valve"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances dishwasher owner's manual 49-4000218 (covers Hotpoint HD*310-330 series)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--EszXjA26--/2ee1c206fc195cd1717cedf8b41e2ab95579670c.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dishwasher-hotpoint-wont-drain",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Water standing in tub / won't pump out",
+   "appliesTo": "Hotpoint HD*310-330 series dishwashers (manual 49-4000218)",
+   "meaning": "Water stays in the bottom of the tub after the cycle.",
+   "checks": [
+    "Air gap clogged.",
+    "High drain loop or air gap not installed.",
+    "Drain clogged; disposer not cleared; kitchen sink draining slowly."
+   ],
+   "steps": [
+    "Clean the air gap if there is one.",
+    "Fix the drain line per the Installation Instructions (high loop or air gap).",
+    "If it drains into a disposer, run the disposer to clear it.",
+    "If the sink drains slowly too, a plumber may be needed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "standing water",
+    "air gap",
+    "disposer"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances dishwasher owner's manual 49-4000218 (covers Hotpoint HD*310-330 series)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--EszXjA26--/2ee1c206fc195cd1717cedf8b41e2ab95579670c.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dishwasher-hotpoint-not-clean",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Dishes and flatware not clean",
+   "appliesTo": "Hotpoint HD*310-330 series dishwashers (manual 49-4000218)",
+   "meaning": "Poor wash results.",
+   "checks": [
+    "Ultra-Fine or Fine filter clogged.",
+    "Incoming water not hot enough.",
+    "Water pressure low (should be 20-120 psi).",
+    "Air gap or disposer clogged; no high drain loop or air gap.",
+    "Large dishes blocking the detergent dispenser or wash arms.",
+    "Low-quality detergent."
+   ],
+   "steps": [
+    "Clean the filters (Care and Cleaning section).",
+    "Run the hot water at the sink nearest the dishwasher until it is hot, then start the dishwasher; use Wash Temp Boost/High if available.",
+    "Wait for normal water pressure before running.",
+    "Clean the air gap or flush the disposer.",
+    "Reload so nothing blocks the dispenser or arms."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dirty",
+    "not clean",
+    "poor wash",
+    "filter",
+    "food left"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances dishwasher owner's manual 49-4000218 (covers Hotpoint HD*310-330 series)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--EszXjA26--/2ee1c206fc195cd1717cedf8b41e2ab95579670c.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-dishwasher-hotpoint-clean-flashing",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "CLEAN",
+   "altCodes": [
+    "CLEAN light flashing",
+    "Clean light blinking"
+   ],
+   "title": "CLEAN light flashing with beeping - control error",
+   "appliesTo": "Standard tub dishwashers covered by GE manual 49-55114 (linked for Hotpoint HDA2100)",
+   "meaning": "A flashing CLEAN light plus beeping means a control error.",
+   "checks": [],
+   "steps": [
+    "Press START/RESET to stop the beeping.",
+    "If the CLEAN light keeps flashing, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "clean light",
+    "flashing",
+    "beeping",
+    "control error"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances standard tub dishwasher owner's manual 49-55114 (owner's manual GE links for Hotpoint HDA2100HWW)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--hgnQOj1a--/f5b8d2e4bf4305c1a51f7889c681d5f7f5ea4d0c.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-hotpoint-f-code",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F--",
+   "altCodes": [
+    "F-- and a number or letter"
+   ],
+   "title": "F and a number or letter flashing - function error code",
+   "appliesTo": "Hotpoint RBS160/RBS330/RBS360/RBS400 electric and RGBS400 gas ranges (manuals 49-2001027, 49-2000316)",
+   "meaning": "The oven control is showing a function error code.",
+   "checks": [],
+   "steps": [
+    "Press Cancel/Off and let the oven cool for one hour, then use it again.",
+    "If the code repeats, disconnect all power to the oven for at least 30 seconds, then reconnect.",
+    "If the code still repeats, call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "f code",
+    "error code",
+    "function error",
+    "flashing",
+    "oven"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances electric free-standing range owner's manual 49-2001027 (covers Hotpoint RBS160, RBS330, RBS360, RBS400)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--N6eEhHUt--/4afeb69c5924ed57486415e4abfd71da37b051e6.pdf"
+    },
+    {
+     "title": "GE Appliances gas range owner's manual 49-2000316 (covers Hotpoint RGBS400)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--aYyLhVyq--/110bf5697fefdb2c99b65a1563569ccef11b8810.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-hotpoint-lock-door",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "LOCK DOOR",
+   "altCodes": [],
+   "title": "\"LOCK DOOR\" flashes in the display",
+   "appliesTo": "Hotpoint RBS160/RBS330/RBS360/RBS400 electric and RGBS400 gas ranges (manuals 49-2001027, 49-2000316)",
+   "meaning": "Self-clean (or steam-clean on some models) was selected but the door is not closed/locked.",
+   "checks": [],
+   "steps": [
+    "Close the oven door (and lock it on models with a door lock)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lock door",
+    "self clean",
+    "door",
+    "flashing"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances electric free-standing range owner's manual 49-2001027 (covers Hotpoint RBS160, RBS330, RBS360, RBS400)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--N6eEhHUt--/4afeb69c5924ed57486415e4abfd71da37b051e6.pdf"
+    },
+    {
+     "title": "GE Appliances gas range owner's manual 49-2000316 (covers Hotpoint RGBS400)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--aYyLhVyq--/110bf5697fefdb2c99b65a1563569ccef11b8810.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-hotpoint-loc-on",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "LOC ON",
+   "altCodes": [],
+   "title": "LOC ON - controls locked",
+   "appliesTo": "Hotpoint RGBS400 gas range (manual 49-2000316)",
+   "meaning": "The range control is locked (Lock Controls / Control Lockout is on).",
+   "checks": [],
+   "steps": [
+    "Turn the lock feature off to use the range (see the Oven Controls section of the manual)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "loc",
+    "locked",
+    "control lock",
+    "lockout",
+    "won't respond"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances gas range owner's manual 49-2000316 (covers Hotpoint RGBS400)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--aYyLhVyq--/110bf5697fefdb2c99b65a1563569ccef11b8810.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-hotpoint-burners-no-light",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Gas burners do not light",
+   "appliesTo": "Hotpoint RGBS400 gas range (manual 49-2000316)",
+   "meaning": "Surface burners will not light.",
+   "checks": [
+    "Range plug not fully in a live, grounded outlet.",
+    "Gas supply not connected or turned on.",
+    "House fuse blown or breaker tripped.",
+    "Burner parts not put back correctly.",
+    "Burner slots near the electrode (or lighter port on the oval burner) clogged.",
+    "Food residue on the electrode."
+   ],
+   "steps": [
+    "Plug the range in fully.",
+    "Check the gas connection (Installation Instructions).",
+    "Reset the breaker or replace the fuse.",
+    "Remove and clean the burners; check the electrode area for burned-on food or grease.",
+    "Lightly polish the flat tip of the electrode with a nail file or sandpaper until shiny."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "burner",
+    "won't light",
+    "no flame",
+    "igniter",
+    "clicking",
+    "gas"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances gas range owner's manual 49-2000316 (covers Hotpoint RGBS400)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--aYyLhVyq--/110bf5697fefdb2c99b65a1563569ccef11b8810.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-hotpoint-oven-no-light",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Surface burners light but oven bake/broil burners do not",
+   "appliesTo": "Hotpoint RGBS400 gas range (manual 49-2000316)",
+   "meaning": "The cooktop works but the oven burners do not light.",
+   "checks": [
+    "Gas to the oven burners may be shut off at the regulator."
+   ],
+   "steps": [
+    "Find the oven gas shut-off lever on the gas regulator near where the gas line connects to the range, and flip it open."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "oven",
+    "won't heat",
+    "bake",
+    "broil",
+    "no flame",
+    "gas",
+    "regulator"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances gas range owner's manual 49-2000316 (covers Hotpoint RGBS400)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--aYyLhVyq--/110bf5697fefdb2c99b65a1563569ccef11b8810.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-range-hotpoint-oven-not-work",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Oven does not work or display shows a single bracket",
+   "appliesTo": "Hotpoint RBS160/RBS330/RBS360/RBS400 electric and RGBS400 gas ranges (manuals 49-2001027, 49-2000316)",
+   "meaning": "The oven appears not to work.",
+   "checks": [
+    "House fuse blown or breaker tripped.",
+    "Controls set wrong.",
+    "A single bracket ( ] ) shows in the display."
+   ],
+   "steps": [
+    "Replace the fuse or reset the breaker.",
+    "For the single bracket: hold Bake and Broil together 3 seconds until SF shows, press Set Clock or Cook Time until On shows, then press Start. The display returns to the time of day."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "oven",
+    "not working",
+    "dead",
+    "display",
+    "bracket",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances electric free-standing range owner's manual 49-2001027 (covers Hotpoint RBS160, RBS330, RBS360, RBS400)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--N6eEhHUt--/4afeb69c5924ed57486415e4abfd71da37b051e6.pdf"
+    },
+    {
+     "title": "GE Appliances gas range owner's manual 49-2000316 (covers Hotpoint RGBS400)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--aYyLhVyq--/110bf5697fefdb2c99b65a1563569ccef11b8810.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-microwave-hotpoint-wont-start",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Microwave will not start",
+   "appliesTo": "Hotpoint RVM5160 over-the-range microwave (manual 49-7000340)",
+   "meaning": "The microwave does not start, or the panel lights up but it will not start.",
+   "checks": [
+    "House fuse blown or breaker tripped.",
+    "Power surge.",
+    "3-prong plug not fully in the outlet.",
+    "Door not closed securely.",
+    "Start/Pause not pressed, or an earlier setting not cancelled.",
+    "Cooking time not entered after pressing Cook Time."
+   ],
+   "steps": [
+    "Reset the breaker or replace the fuse.",
+    "Unplug the microwave and plug it back in.",
+    "Open and firmly close the door.",
+    "Press Cancel/Off, re-enter the program, and press Start/Pause."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't start",
+    "not starting",
+    "dead",
+    "door",
+    "no power"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances over-the-range microwave owner's manual 49-7000340 (covers Hotpoint RVM5160)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--NryO_wFt--/adf69c2dbd9636f095b0b4020294a4d28f8789c7.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-microwave-hotpoint-fan-auto",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Vent fan comes on by itself",
+   "appliesTo": "Hotpoint RVM5160 over-the-range microwave (manual 49-7000340)",
+   "meaning": "Normal: the vent fan turns on automatically to protect the microwave when it senses too much heat rising from the cooktop below.",
+   "checks": [],
+   "steps": [
+    "No repair needed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fan",
+    "vent",
+    "turns on",
+    "by itself",
+    "runs"
+   ],
+   "sources": [
+    {
+     "title": "GE Appliances over-the-range microwave owner's manual 49-7000340 (covers Hotpoint RVM5160)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--NryO_wFt--/adf69c2dbd9636f095b0b4020294a4d28f8789c7.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-refrigerator-hotpoint-compact-not-run",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Compact refrigerator does not run",
+   "appliesTo": "Hotpoint HME02GGM / HME03GGM compact refrigerators (manual 49-1000667)",
+   "meaning": "The compact refrigerator is not running.",
+   "checks": [
+    "Unplugged.",
+    "Breaker tripped/turned off or fuse blown.",
+    "Temperature control set to 0."
+   ],
+   "steps": [
+    "Plug into a grounded 3-prong outlet.",
+    "Reset/turn on the breaker or replace the fuse.",
+    "Turn the temperature control to a setting between 1 and 7."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not running",
+    "dead",
+    "warm",
+    "no power",
+    "compact",
+    "mini fridge"
+   ],
+   "sources": [
+    {
+     "title": "Hotpoint compact refrigerator owner's manual 49-1000667 (HME02GGM, HME03GGM)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--QCZD-VJf--/35205ff61ac1c9b3873ea6884987270665615521.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "ge-refrigerator-hotpoint-compact-warm",
+   "brands": [
+    "hotpoint"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Compact refrigerator food too warm",
+   "appliesTo": "Hotpoint HME02GGM / HME03GGM compact refrigerators (manual 49-1000667)",
+   "meaning": "Food in the compact refrigerator is not cold enough.",
+   "checks": [
+    "Door opened often or left ajar; items blocking the door.",
+    "Lots of warm food added recently.",
+    "Door gasket not sealing.",
+    "Control not set cold enough."
+   ],
+   "steps": [
+    "Limit door openings and close the door fully.",
+    "Give newly added food time to cool.",
+    "Clean the door gasket.",
+    "Turn the control to a colder setting."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "warm",
+    "not cold",
+    "not cooling",
+    "temperature",
+    "gasket",
+    "compact"
+   ],
+   "sources": [
+    {
+     "title": "Hotpoint compact refrigerator owner's manual 49-1000667 (HME02GGM, HME03GGM)",
+     "url": "https://products-salsify.geappliances.com/image/upload/s--QCZD-VJf--/35205ff61ac1c9b3873ea6884987270665615521.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
   }
  ]
 }

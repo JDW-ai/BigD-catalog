@@ -1,0 +1,768 @@
+{
+ "group": "midea",
+ "brands": [
+  {
+   "id": "midea",
+   "name": "Midea",
+   "family": "midea",
+   "aliases": [
+    "Midea America",
+    "Midea Appliances"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "midea.com",
+    "www.midea.com"
+   ],
+   "manualsUrl": "https://www.midea.com/us/support",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "midea-washer-tl-e1",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E1",
+   "altCodes": [],
+   "title": "Fill problem",
+   "appliesTo": "Midea MLTW44A1AWW top-load washer (check your model's manual)",
+   "meaning": "Fill took too long (over 30 min at low, 45 min at medium, or 60 min at high water level), or the water level did not change for 10 minutes after fill.",
+   "checks": [],
+   "steps": [
+    "Make sure the lid is not open.",
+    "Make sure water is not leaking.",
+    "Check the 'No water or not enough water' items: both faucets fully on, water pressure in range, inlet hoses not kinked, hose screens clean.",
+    "Contact the Midea service center."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "slow fill",
+    "water level",
+    "e1"
+   ],
+   "sources": [
+    {
+     "title": "Midea top-load washer MLTW44A1AWW user manual (4.4 cu ft agitator)",
+     "url": "https://midea.com/content/dam/midea-aem/us/laundry/washer/mltw44a1aww/User-manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-tl-e2",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E2",
+   "altCodes": [],
+   "title": "Drain too slow",
+   "appliesTo": "Midea MLTW44A1AWW top-load washer (check your model's manual)",
+   "meaning": "The washer takes more than 10 minutes to drain.",
+   "checks": [],
+   "steps": [
+    "Close the lid and press Start Pause (it will not spin with the lid open).",
+    "Straighten the drain hose.",
+    "Check the drain hose height is within the limits in Drainage requirements.",
+    "Sewer pipes may be clogged - call a plumber.",
+    "Check the fuse or reset the breaker."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "won't spin",
+    "standing water",
+    "e2"
+   ],
+   "sources": [
+    {
+     "title": "Midea top-load washer MLTW44A1AWW user manual (4.4 cu ft agitator)",
+     "url": "https://midea.com/content/dam/midea-aem/us/laundry/washer/mltw44a1aww/User-manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-tl-e3",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E3",
+   "altCodes": [],
+   "title": "Lid open",
+   "appliesTo": "Midea MLTW44A1AWW top-load washer (check your model's manual)",
+   "meaning": "The lid is open.",
+   "checks": [],
+   "steps": [
+    "Close the lid."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lid",
+    "open",
+    "e3"
+   ],
+   "sources": [
+    {
+     "title": "Midea top-load washer MLTW44A1AWW user manual (4.4 cu ft agitator)",
+     "url": "https://midea.com/content/dam/midea-aem/us/laundry/washer/mltw44a1aww/User-manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-tl-e4",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E4",
+   "altCodes": [],
+   "title": "Out of balance",
+   "appliesTo": "Midea MLTW44A1AWW top-load washer (check your model's manual)",
+   "meaning": "The washer was out of balance more than three times during spin.",
+   "checks": [],
+   "steps": [
+    "Rearrange (relevel) the load.",
+    "If that does not fix it, contact the Midea service center."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "unbalanced",
+    "out of balance",
+    "spin",
+    "vibration",
+    "e4"
+   ],
+   "sources": [
+    {
+     "title": "Midea top-load washer MLTW44A1AWW user manual (4.4 cu ft agitator)",
+     "url": "https://midea.com/content/dam/midea-aem/us/laundry/washer/mltw44a1aww/User-manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-tl-e5",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E5",
+   "altCodes": [],
+   "title": "Washer not level / impact switch",
+   "appliesTo": "Midea MLTW44A1AWW top-load washer (check your model's manual)",
+   "meaning": "The washer is not level, or the impact switch failed.",
+   "checks": [],
+   "steps": [
+    "Level the washer as shown in the installation section.",
+    "If it continues, call the Midea service center."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "level",
+    "impact switch",
+    "shaking",
+    "e5"
+   ],
+   "sources": [
+    {
+     "title": "Midea top-load washer MLTW44A1AWW user manual (4.4 cu ft agitator)",
+     "url": "https://midea.com/content/dam/midea-aem/us/laundry/washer/mltw44a1aww/User-manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-tl-f2",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "F2",
+   "altCodes": [],
+   "title": "EEPROM failed",
+   "appliesTo": "Midea MLTW44A1AWW top-load washer (check your model's manual)",
+   "meaning": "The control's EEPROM (memory) failed.",
+   "checks": [],
+   "steps": [
+    "Contact the Midea service center."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "eeprom",
+    "control board",
+    "f2"
+   ],
+   "sources": [
+    {
+     "title": "Midea top-load washer MLTW44A1AWW user manual (4.4 cu ft agitator)",
+     "url": "https://midea.com/content/dam/midea-aem/us/laundry/washer/mltw44a1aww/User-manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-tl-f5",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "F5",
+   "altCodes": [],
+   "title": "Load sensing failed",
+   "appliesTo": "Midea MLTW44A1AWW top-load washer (check your model's manual)",
+   "meaning": "Load sensing failed.",
+   "checks": [],
+   "steps": [
+    "Contact the Midea service center."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "load sensing",
+    "f5"
+   ],
+   "sources": [
+    {
+     "title": "Midea top-load washer MLTW44A1AWW user manual (4.4 cu ft agitator)",
+     "url": "https://midea.com/content/dam/midea-aem/us/laundry/washer/mltw44a1aww/User-manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-tl-f8",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "F8",
+   "altCodes": [],
+   "title": "Water level sensor failed",
+   "appliesTo": "Midea MLTW44A1AWW top-load washer (check your model's manual)",
+   "meaning": "The water level sensor failed.",
+   "checks": [],
+   "steps": [
+    "Contact the Midea service center."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "water level sensor",
+    "pressure switch",
+    "f8"
+   ],
+   "sources": [
+    {
+     "title": "Midea top-load washer MLTW44A1AWW user manual (4.4 cu ft agitator)",
+     "url": "https://midea.com/content/dam/midea-aem/us/laundry/washer/mltw44a1aww/User-manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-tl-fd",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "Fd",
+   "altCodes": [],
+   "title": "Lid lock failed",
+   "appliesTo": "Midea MLTW44A1AWW top-load washer (check your model's manual)",
+   "meaning": "The lid lock failed.",
+   "checks": [],
+   "steps": [
+    "Contact the Midea service center."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lid lock",
+    "lock",
+    "fd"
+   ],
+   "sources": [
+    {
+     "title": "Midea top-load washer MLTW44A1AWW user manual (4.4 cu ft agitator)",
+     "url": "https://midea.com/content/dam/midea-aem/us/laundry/washer/mltw44a1aww/User-manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-tl-c9",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "C9",
+   "altCodes": [],
+   "title": "PCB failed",
+   "appliesTo": "Midea MLTW44A1AWW top-load washer (check your model's manual)",
+   "meaning": "The control board (PCB) failed.",
+   "checks": [],
+   "steps": [
+    "Contact the Midea service center."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "pcb",
+    "control board",
+    "c9"
+   ],
+   "sources": [
+    {
+     "title": "Midea top-load washer MLTW44A1AWW user manual (4.4 cu ft agitator)",
+     "url": "https://midea.com/content/dam/midea-aem/us/laundry/washer/mltw44a1aww/User-manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-tl-cl",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "CL",
+   "altCodes": [],
+   "title": "Lid open with Child Lock on",
+   "appliesTo": "Midea MLTW44A1AWW top-load washer (check your model's manual)",
+   "meaning": "The lid has been open more than 20 seconds while Child Lock is on.",
+   "checks": [],
+   "steps": [
+    "Press Power to turn the washer off.",
+    "Turn off Child Lock (see Setting the Child Lock in the manual).",
+    "If needed, contact the Midea service center."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "child lock",
+    "lid",
+    "locked",
+    "cl"
+   ],
+   "sources": [
+    {
+     "title": "Midea top-load washer MLTW44A1AWW user manual (4.4 cu ft agitator)",
+     "url": "https://midea.com/content/dam/midea-aem/us/laundry/washer/mltw44a1aww/User-manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-tl-wont-start",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Top-load washer does not start",
+   "appliesTo": "Midea MLTW44A1AWW top-load washer (check your model's manual)",
+   "meaning": "The washer will not start.",
+   "checks": [
+    "Plugged in; fuse/breaker OK.",
+    "Lid closed.",
+    "Water faucets open.",
+    "Start Pause pressed.",
+    "Normal: it clicks while locking the lid, and on automatic cycles it agitates dry for up to a minute to sense the load before filling."
+   ],
+   "steps": [
+    "Plug it in, reset the breaker or replace the fuse.",
+    "Close the lid, open the faucets, and press Start Pause."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't start",
+    "dead",
+    "no power"
+   ],
+   "sources": [
+    {
+     "title": "Midea top-load washer MLTW44A1AWW user manual (4.4 cu ft agitator)",
+     "url": "https://midea.com/content/dam/midea-aem/us/laundry/washer/mltw44a1aww/User-manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-tl-lid-locked",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Lid is locked or will not open",
+   "appliesTo": "Midea MLTW44A1AWW top-load washer (check your model's manual)",
+   "meaning": "The lid stays locked.",
+   "checks": [],
+   "steps": [
+    "Press Start Pause to pause; the lid cannot open while running and may take a few seconds to release.",
+    "If it is locked while not running, press Power to turn the washer on.",
+    "After a power failure the lid unlocks when power returns; the washer waits 3 minutes and finishes the cycle."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lid locked",
+    "won't open",
+    "lid"
+   ],
+   "sources": [
+    {
+     "title": "Midea top-load washer MLTW44A1AWW user manual (4.4 cu ft agitator)",
+     "url": "https://midea.com/content/dam/midea-aem/us/laundry/washer/mltw44a1aww/User-manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-fl-e30",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E30",
+   "altCodes": [],
+   "title": "Door not closed properly",
+   "appliesTo": "Midea MLH25N7BWW front-load washer",
+   "meaning": "The door is not closed properly.",
+   "checks": [],
+   "steps": [
+    "Check that no clothes are caught in the door.",
+    "Close the door and restart."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "e30",
+    "won't start"
+   ],
+   "sources": [
+    {
+     "title": "Midea front loading washer MLH25N7BWW user manual",
+     "url": "https://midea.com/content/dam/midea-aem/us/manuals/MLH25N7BWW-User-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-fl-e10",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E10",
+   "altCodes": [],
+   "title": "Water inlet problem",
+   "appliesTo": "Midea MLH25N7BWW front-load washer",
+   "meaning": "Problem getting water in while washing.",
+   "checks": [
+    "Water pressure too low.",
+    "Water hoses kinked.",
+    "Inlet valve filter blocked."
+   ],
+   "steps": [
+    "Correct low water pressure.",
+    "Straighten the hoses.",
+    "Clean the inlet valve filter."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "inlet",
+    "e10"
+   ],
+   "sources": [
+    {
+     "title": "Midea front loading washer MLH25N7BWW user manual",
+     "url": "https://midea.com/content/dam/midea-aem/us/manuals/MLH25N7BWW-User-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-fl-e21",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E21",
+   "altCodes": [],
+   "title": "Draining takes too long",
+   "appliesTo": "Midea MLH25N7BWW front-load washer",
+   "meaning": "Draining is taking too long.",
+   "checks": [],
+   "steps": [
+    "Check that the drain hose is not blocked.",
+    "Clean the drain filter."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "drain",
+    "won't drain",
+    "drain filter",
+    "e21"
+   ],
+   "sources": [
+    {
+     "title": "Midea front loading washer MLH25N7BWW user manual",
+     "url": "https://midea.com/content/dam/midea-aem/us/manuals/MLH25N7BWW-User-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-washer-fl-e12",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E12",
+   "altCodes": [],
+   "title": "Water overflow",
+   "appliesTo": "Midea MLH25N7BWW front-load washer",
+   "meaning": "Too much water (overflow).",
+   "checks": [],
+   "steps": [
+    "Restart the washer.",
+    "If it returns, call the Midea service line."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overflow",
+    "too much water",
+    "e12"
+   ],
+   "sources": [
+    {
+     "title": "Midea front loading washer MLH25N7BWW user manual",
+     "url": "https://midea.com/content/dam/midea-aem/us/manuals/MLH25N7BWW-User-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-dishwasher-ct-e1",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E1",
+   "altCodes": [],
+   "title": "Fill takes too long",
+   "appliesTo": "Midea MDC22P1ABB countertop dishwasher",
+   "meaning": "Water inlet time is too long.",
+   "checks": [
+    "Faucet not opened.",
+    "Water intake restricted.",
+    "Water pressure too low."
+   ],
+   "steps": [
+    "Open the faucet fully and remove any restriction in the supply.",
+    "If it continues, get professional service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "faucet",
+    "e1"
+   ],
+   "sources": [
+    {
+     "title": "Midea countertop dishwasher MDC22P1ABB user manual",
+     "url": "https://midea.com/content/dam/midea-aem/us/dishwashers/counter-top/mdc22p1abb/MDC22P1ABB-User-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-dishwasher-ct-e3",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E3",
+   "altCodes": [],
+   "title": "Not reaching temperature",
+   "appliesTo": "Midea MDC22P1ABB countertop dishwasher",
+   "meaning": "The water is not reaching the required temperature: heating element malfunction.",
+   "checks": [],
+   "steps": [
+    "Request professional service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "heat",
+    "not hot",
+    "heater",
+    "e3"
+   ],
+   "sources": [
+    {
+     "title": "Midea countertop dishwasher MDC22P1ABB user manual",
+     "url": "https://midea.com/content/dam/midea-aem/us/dishwashers/counter-top/mdc22p1abb/MDC22P1ABB-User-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-dishwasher-ct-e4",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "E4",
+   "altCodes": [],
+   "title": "Overflow",
+   "appliesTo": "Midea MDC22P1ABB countertop dishwasher",
+   "meaning": "Overflow: some part of the dishwasher is leaking.",
+   "checks": [],
+   "steps": [
+    "Turn off the water supply before calling for service.",
+    "Remove any water from the base pan before restarting.",
+    "Request professional service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "overflow",
+    "leak",
+    "flood",
+    "e4"
+   ],
+   "sources": [
+    {
+     "title": "Midea countertop dishwasher MDC22P1ABB user manual",
+     "url": "https://midea.com/content/dam/midea-aem/us/dishwashers/counter-top/mdc22p1abb/MDC22P1ABB-User-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "midea-dishwasher-ct-ed",
+   "brands": [
+    "midea"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "Ed",
+   "altCodes": [],
+   "title": "Main board / display board communication failure",
+   "appliesTo": "Midea MDC22P1ABB countertop dishwasher",
+   "meaning": "The main PCB and the TFT (display) PCB are not communicating: open circuit or broken communication wiring.",
+   "checks": [],
+   "steps": [
+    "Request professional service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "communication",
+    "display",
+    "pcb",
+    "ed"
+   ],
+   "sources": [
+    {
+     "title": "Midea countertop dishwasher MDC22P1ABB user manual",
+     "url": "https://midea.com/content/dam/midea-aem/us/dishwashers/counter-top/mdc22p1abb/MDC22P1ABB-User-Manual.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

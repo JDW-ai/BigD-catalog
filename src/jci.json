@@ -1,0 +1,2148 @@
+{
+ "group": "jci",
+ "brands": [
+  {
+   "id": "york",
+   "name": "York",
+   "family": "jci",
+   "aliases": [
+    "YORK",
+    "York HVAC",
+    "York International",
+    "Johnson Controls York"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "york.com",
+    "hvacnavigator.com"
+   ],
+   "manualsUrl": null,
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  },
+  {
+   "id": "coleman",
+   "name": "Coleman (HVAC)",
+   "family": "jci",
+   "aliases": [
+    "Coleman",
+    "Coleman Heating and Air",
+    "Coleman HVAC"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "colemanac.com",
+    "hvacnavigator.com"
+   ],
+   "manualsUrl": null,
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  },
+  {
+   "id": "luxaire",
+   "name": "Luxaire",
+   "family": "jci",
+   "aliases": [
+    "Luxaire Heating and Air",
+    "Luxaire Acclimate"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "luxaire.com",
+    "hvacnavigator.com"
+   ],
+   "manualsUrl": "https://www.luxaire.com/residential-equipment/heating-and-cooling",
+   "manualsUrlTemplate": null,
+   "partsUrl": "https://www.luxaire.com/parts",
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "jci-ac-00",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "00",
+   "altCodes": [
+    "0 0"
+   ],
+   "title": "Control failure",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "The outdoor control has detected its own failure (red LED solid).",
+   "checks": [],
+   "steps": [
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "control",
+    "board",
+    "failure",
+    "red light"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-01",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "01",
+   "altCodes": [
+    "0 1"
+   ],
+   "title": "High-pressure switch opened (no lockout yet)",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "The high-pressure switch (HPS) opened. Fault only, no lockout yet (red LED solid).",
+   "checks": [
+    "High-pressure switch (HPS) opening - the condition the manual gives for this code."
+   ],
+   "steps": [
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped).",
+    "A soft or hard lockout can be cleared by pressing the PUSH BUTTON (2-6 seconds or over 6 seconds), except fault codes 25, 26 and 30. Pressing over 6 seconds with no call clears the stored fault list."
+   ],
+   "parts": [
+    {
+     "name": "High-pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "high pressure",
+    "hps",
+    "pressure switch",
+    "head pressure"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-02",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "02",
+   "altCodes": [
+    "0 2"
+   ],
+   "title": "High-pressure switch lockout",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "Soft lockout (2 red flashes) after 2 high-pressure switch faults within 6 hours. Hard lockout (3 red flashes) after 4 HPS soft lockouts (or any 4 soft lockouts) within 12 hours.",
+   "checks": [
+    "Repeated high-pressure switch openings."
+   ],
+   "steps": [
+    "A soft or hard lockout can be cleared by pressing the PUSH BUTTON (2-6 seconds or over 6 seconds), except fault codes 25, 26 and 30. Pressing over 6 seconds with no call clears the stored fault list.",
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [
+    {
+     "name": "High-pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "high pressure",
+    "hps",
+    "lockout",
+    "pressure switch"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-04",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "04",
+   "altCodes": [
+    "0 4"
+   ],
+   "title": "Low-pressure switch lockout",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "Soft lockout (2 red flashes) when the low-pressure switch (LPS) is open more than 5 seconds, 1 occurrence. Hard lockout (3 red flashes) after 4 LPS soft lockouts (or any 4 soft lockouts) within 12 hours.",
+   "checks": [
+    "Low-pressure switch open more than 5 seconds."
+   ],
+   "steps": [
+    "A soft or hard lockout can be cleared by pressing the PUSH BUTTON (2-6 seconds or over 6 seconds), except fault codes 25, 26 and 30. Pressing over 6 seconds with no call clears the stored fault list.",
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [
+    {
+     "name": "Low-pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "low pressure",
+    "lps",
+    "lockout",
+    "pressure switch",
+    "low charge"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-05",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "05",
+   "altCodes": [
+    "0 5"
+   ],
+   "title": "Cooling low-temperature cutout active",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "There is a call for cooling with outdoor temperature below 35 F. Fault only, no lockout.",
+   "checks": [
+    "Outdoor temperature below 35 F during a cooling call."
+   ],
+   "steps": [
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "low ambient",
+    "cold",
+    "ltco",
+    "cooling below 35"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-06",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "06",
+   "altCodes": [
+    "0 6"
+   ],
+   "title": "Low voltage - relay outputs held off",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "Control voltage is below 19.2 VAC, so further relay outputs are blocked for more than 2 seconds. Fault only, no lockout.",
+   "checks": [
+    "24 V control voltage at the outdoor control (below 19.2 VAC triggers this)."
+   ],
+   "steps": [
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "low voltage",
+    "24v",
+    "transformer",
+    "relay"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-07",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "07",
+   "altCodes": [
+    "0 7"
+   ],
+   "title": "Low voltage - relay outputs stopped",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "Control voltage is below 16 VAC, so running relay outputs were stopped for more than 2 seconds. Fault only, no lockout.",
+   "checks": [
+    "24 V control voltage at the outdoor control (below 16 VAC triggers this)."
+   ],
+   "steps": [
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "low voltage",
+    "24v",
+    "transformer",
+    "relay",
+    "contactor drops"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-09",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "09",
+   "altCodes": [
+    "0 9"
+   ],
+   "title": "Outdoor ambient sensor shorted",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "The control senses a shorted outdoor ambient sensor. Fault, no lockout; the outdoor fan runs at the unit's maximum PWM.",
+   "checks": [
+    "Outdoor ambient sensor and its wiring for a short."
+   ],
+   "steps": [
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor ambient sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "ambient sensor",
+    "outdoor sensor",
+    "shorted",
+    "fan full speed"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-10",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "10",
+   "altCodes": [
+    "1 0"
+   ],
+   "title": "Outdoor ambient sensor open",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "The control senses an open outdoor ambient sensor. Fault, no lockout; the outdoor fan runs at the unit's maximum PWM.",
+   "checks": [
+    "Outdoor ambient sensor and its wiring for an open circuit."
+   ],
+   "steps": [
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor ambient sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "ambient sensor",
+    "outdoor sensor",
+    "open",
+    "fan full speed"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-13",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "13",
+   "altCodes": [
+    "1 3"
+   ],
+   "title": "Discharge line sensor shorted",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "The control senses a shorted discharge line temperature sensor (1 occurrence). Soft lockout, 2 red flashes.",
+   "checks": [
+    "Discharge line sensor and wiring for a short."
+   ],
+   "steps": [
+    "A soft or hard lockout can be cleared by pressing the PUSH BUTTON (2-6 seconds or over 6 seconds), except fault codes 25, 26 and 30. Pressing over 6 seconds with no call clears the stored fault list.",
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [
+    {
+     "name": "Discharge line temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "discharge sensor",
+    "shorted",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-14",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "14",
+   "altCodes": [
+    "1 4"
+   ],
+   "title": "Discharge line sensor open",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "The control senses an open discharge line temperature sensor (1 occurrence). Soft lockout, 2 red flashes.",
+   "checks": [
+    "Discharge line sensor and wiring for an open circuit."
+   ],
+   "steps": [
+    "A soft or hard lockout can be cleared by pressing the PUSH BUTTON (2-6 seconds or over 6 seconds), except fault codes 25, 26 and 30. Pressing over 6 seconds with no call clears the stored fault list.",
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [
+    {
+     "name": "Discharge line temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "discharge sensor",
+    "open",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-15",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "15",
+   "altCodes": [
+    "1 5"
+   ],
+   "title": "High discharge line temperature",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "Discharge temperature above 263 F. Fault at first (red solid); soft lockout (2 red flashes) after 3 occurrences; hard lockout (3 red flashes) after 4 soft lockouts within 12 hours.",
+   "checks": [
+    "Discharge line temperature above 263 F."
+   ],
+   "steps": [
+    "A soft or hard lockout can be cleared by pressing the PUSH BUTTON (2-6 seconds or over 6 seconds), except fault codes 25, 26 and 30. Pressing over 6 seconds with no call clears the stored fault list.",
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "high discharge",
+    "hot compressor",
+    "overheat",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-16",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "16",
+   "altCodes": [
+    "1 6"
+   ],
+   "title": "Low discharge line temperature",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "Discharge temperature below 90 F. Fault at first (red solid); soft lockout (2 red flashes) after 3 occurrences; hard lockout (3 red flashes) after 4 soft lockouts within 12 hours.",
+   "checks": [
+    "Discharge line temperature below 90 F."
+   ],
+   "steps": [
+    "A soft or hard lockout can be cleared by pressing the PUSH BUTTON (2-6 seconds or over 6 seconds), except fault codes 25, 26 and 30. Pressing over 6 seconds with no call clears the stored fault list.",
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "low discharge",
+    "flooding",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-18",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "18",
+   "altCodes": [
+    "1 8"
+   ],
+   "title": "O signal received in AC mode",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "The control sees an O (reversing valve) signal while set up as an air conditioner. Soft lockout, 2 red flashes.",
+   "checks": [
+    "Thermostat wiring: an O signal should not reach an air conditioner."
+   ],
+   "steps": [
+    "A soft or hard lockout can be cleared by pressing the PUSH BUTTON (2-6 seconds or over 6 seconds), except fault codes 25, 26 and 30. Pressing over 6 seconds with no call clears the stored fault list.",
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "o terminal",
+    "thermostat wiring",
+    "reversing valve",
+    "miswire"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-19",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "19",
+   "altCodes": [
+    "1 9"
+   ],
+   "title": "W signal received in AC mode",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "The control sees a W (heat) signal while set up as an air conditioner. Soft lockout, 2 red flashes.",
+   "checks": [
+    "Thermostat wiring: a W signal should not reach the outdoor air conditioner."
+   ],
+   "steps": [
+    "A soft or hard lockout can be cleared by pressing the PUSH BUTTON (2-6 seconds or over 6 seconds), except fault codes 25, 26 and 30. Pressing over 6 seconds with no call clears the stored fault list.",
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "w terminal",
+    "thermostat wiring",
+    "miswire"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-20",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "20",
+   "altCodes": [
+    "2 0"
+   ],
+   "title": "W and O signals received in AC mode",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "The control sees both W and O signals while set up as an air conditioner. Soft lockout, 2 red flashes.",
+   "checks": [
+    "Thermostat wiring at the outdoor unit."
+   ],
+   "steps": [
+    "A soft or hard lockout can be cleared by pressing the PUSH BUTTON (2-6 seconds or over 6 seconds), except fault codes 25, 26 and 30. Pressing over 6 seconds with no call clears the stored fault list.",
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "thermostat wiring",
+    "miswire",
+    "o terminal",
+    "w terminal"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-25",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "25",
+   "altCodes": [
+    "2 5"
+   ],
+   "title": "Configured as AC, now sees heat pump",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "No reversing valve was found at configuration, but one is present at a later startup. Soft lockout, 2 red flashes.",
+   "checks": [
+    "Whether the unit is really an AC or HP (AC/HP status is found from the reversing valve)."
+   ],
+   "steps": [
+    "This code is not cleared by a normal lockout reset: hold the PUSH BUTTON over 6 seconds so the AC/HP configuration is written to the control and shown on the displays."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "configuration",
+    "heat pump",
+    "reversing valve",
+    "ac hp mode"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-26",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "26",
+   "altCodes": [
+    "2 6"
+   ],
+   "title": "Configured as HP, now sees air conditioner",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "A reversing valve was found at configuration but is missing at a later startup. Fault (red solid), or soft lockout in cooling mode only (2 red flashes).",
+   "checks": [
+    "Reversing valve and its wiring.",
+    "Whether the unit is really an AC or HP."
+   ],
+   "steps": [
+    "This code is not cleared by a normal lockout reset: hold the PUSH BUTTON over 6 seconds so the AC/HP configuration is written to the control and shown on the displays."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "configuration",
+    "reversing valve",
+    "ac hp mode"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-27",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "27",
+   "altCodes": [
+    "2 7"
+   ],
+   "title": "Y2 without Y1",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "The control sees a Y2 (second stage) call without Y1. Soft lockout, 2 red flashes.",
+   "checks": [
+    "Thermostat wiring for Y1 and Y2."
+   ],
+   "steps": [
+    "A soft or hard lockout can be cleared by pressing the PUSH BUTTON (2-6 seconds or over 6 seconds), except fault codes 25, 26 and 30. Pressing over 6 seconds with no call clears the stored fault list.",
+    "With no thermostat call (set thermostat to SYSTEM OFF), press the PUSH BUTTON 2-6 seconds to show the active fault or the stored faults (10 most recent are kept, time stamped)."
+   ],
+   "parts": [],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "y2",
+    "y1",
+    "thermostat wiring",
+    "second stage"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-ac-30",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "30",
+   "altCodes": [
+    "3 0",
+    "0t"
+   ],
+   "title": "Configuration error (tonnage not set)",
+   "appliesTo": "Johnson Controls 2-stage R-410A outdoor air conditioners, 17 and 19 SEER, 2-5 ton single phase: YFK, CC17, TC17, YXT, AC19, AL19 series (manual 5512532-UIM-D). Code shows on the outdoor control's two 7-segment displays (Display 1 + Display 2) with a red status LED.",
+   "meaning": "Jumpers set to 00000 without a factory configuration, no tonnage selected, or wrong tonnage. A non-configured control shows 0t at power-up and then code 30. Service replacement controls are not programmed at the factory.",
+   "checks": [
+    "Tonnage dip switch setting.",
+    "If an HxTM thermostat was connected before, it programs the replacement control's tonnage."
+   ],
+   "steps": [
+    "Set the tonnage dip switches, then hold the PUSH BUTTON over 6 seconds with no compressor call; the new tonnage is shown. No power cycle needed.",
+    "If a restore-defaults was done on the HxTM thermostat or the system is conventionally wired, set model and tonnage by hand."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off electrical power before servicing to prevent electrical shock; open the remote disconnect.",
+    "R-410A systems run at higher pressures than R-22: do not use R-22 service equipment or parts. Refrigerant charging must be done by a qualified air conditioning contractor; it is unlawful to vent refrigerant."
+   ],
+   "keywords": [
+    "tonnage",
+    "configuration",
+    "dip switch",
+    "replacement board",
+    "0t"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 5512532-UIM-D-0320, R-410A 2-stage outdoor split-system air conditioning, 17 & 19 SEER (YFK, CC17, TC17, YXT, AC19, AL19 series)",
+     "url": "https://files.hvacnavigator.com/p/5512532-uim-d-0320.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-1",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "1",
+   "altCodes": [],
+   "title": "Outdoor ambient temperature sensor fault",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The outdoor ambient temperature sensor reading is faulty.",
+   "checks": [
+    "Sensor connection (poor connection).",
+    "Failed sensor.",
+    "Failed sampling circuit on the control board."
+   ],
+   "steps": [
+    "Reconnect the sensor.",
+    "Replace the outdoor ambient sensor.",
+    "Replace the outdoor control board."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor ambient temperature sensor",
+     "number": null
+    },
+    {
+     "name": "Outdoor control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "ambient sensor",
+    "outdoor sensor",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-2",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "2",
+   "altCodes": [],
+   "title": "Outdoor coil temperature sensor fault",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The outdoor coil temperature sensor reading is faulty.",
+   "checks": [
+    "Sensor connection.",
+    "Failed sensor.",
+    "Sensor circuit failure."
+   ],
+   "steps": [
+    "Reconnect the sensor.",
+    "Replace the outdoor coil sensor.",
+    "Replace the outdoor control board."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor coil temperature sensor",
+     "number": null
+    },
+    {
+     "name": "Outdoor control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "coil sensor",
+    "outdoor coil",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-3",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "3",
+   "altCodes": [],
+   "title": "Unit overcurrent shutdown",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The unit shut off for overcurrent.",
+   "checks": [
+    "Failed current sampling circuit on the control board.",
+    "High current from low supply voltage.",
+    "Failed compressor.",
+    "Overload in cooling (manual Table 11) or heating (Table 12)."
+   ],
+   "steps": [
+    "Replace the control board if its sampling circuit failed.",
+    "Low supply voltage: normal protection - correct the supply.",
+    "Replace a failed compressor.",
+    "Work through the overload causes in Tables 11/12 (for cooling: too much charge, high outdoor temperature, dirty outdoor coil, slow or blocked fan, blocked air inlet/outlet)."
+   ],
+   "parts": [
+    {
+     "name": "Compressor",
+     "number": null
+    },
+    {
+     "name": "Outdoor control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "overcurrent",
+    "amps",
+    "low voltage",
+    "compressor",
+    "overload"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-4",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "4",
+   "altCodes": [],
+   "title": "EEPROM data error",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The control's EEPROM (EE) memory data is bad.",
+   "checks": [
+    "EE component failed, its control circuit failed, or it is inserted wrong."
+   ],
+   "steps": [
+    "Reset/reseat the EE component.",
+    "Replace the board / outdoor control board."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "eeprom",
+    "memory",
+    "board"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-5",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "5",
+   "altCodes": [],
+   "title": "Indoor coil freeze protection (cooling) or heating overload",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The indoor coil is too cold in cooling or too hot in heating.",
+   "checks": [
+    "Indoor airflow restriction.",
+    "Room too cold in cooling or too hot in heating.",
+    "Dirty filter.",
+    "Duct resistance too high (low airflow).",
+    "Indoor fan speed set too low.",
+    "Indoor unit not installed per instructions (air inlet too close to outlet)."
+   ],
+   "steps": [
+    "Check that the indoor fan, fan motor and coil work normally.",
+    "Clean the filter.",
+    "Correct the duct system.",
+    "Correct the indoor fan speed.",
+    "Reinstall the indoor unit per its instructions."
+   ],
+   "parts": [
+    {
+     "name": "Air filter",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "freeze",
+    "icing",
+    "airflow",
+    "filter",
+    "indoor coil",
+    "overheat"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-7",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "7",
+   "altCodes": [],
+   "title": "Indoor-outdoor communication fault",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The indoor and outdoor units are not communicating.",
+   "checks": [
+    "Low-voltage cable connected wrong between indoor and outdoor units.",
+    "Loose low-voltage connection.",
+    "Damaged or wrong type of low-voltage cable.",
+    "Failed outdoor control board.",
+    "Open low-voltage circuit fuse."
+   ],
+   "steps": [
+    "Reconnect the cable per the wiring diagram.",
+    "Replace a damaged or unsuitable cable (see installation instructions).",
+    "Check the low-voltage circuit, DIP switch and short-circuit fuse.",
+    "Replace the outdoor control board."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "communication",
+    "low voltage",
+    "wiring",
+    "fuse",
+    "thermostat cable"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-13",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "13",
+   "altCodes": [],
+   "title": "Compressor overheat protector",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The compressor overheat (overload) protector opened.",
+   "checks": [
+    "Protector wiring connection.",
+    "Failed overload protector.",
+    "Low refrigerant charge.",
+    "Long lineset without added charge.",
+    "Failed TXV/EEV.",
+    "Failed outdoor control board."
+   ],
+   "steps": [
+    "Reconnect protector wiring or replace the protector.",
+    "Leak check braze joints and recharge.",
+    "Add refrigerant for the line length.",
+    "Replace the expansion valve.",
+    "Replace the outdoor control board."
+   ],
+   "parts": [
+    {
+     "name": "Overload protector",
+     "number": null
+    },
+    {
+     "name": "Expansion valve",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "compressor hot",
+    "overheat",
+    "low charge",
+    "leak",
+    "lineset"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-14",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "14",
+   "altCodes": [],
+   "title": "High-pressure protection",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The high-pressure switch opened or the unit shut off for high pressure (models with a high-pressure switch or pressure sensor).",
+   "checks": [
+    "High-pressure switch wiring.",
+    "Failed high-pressure switch.",
+    "Faulty outdoor control board.",
+    "Overload in cooling (Table 11) or heating (Table 12)."
+   ],
+   "steps": [
+    "Reconnect wiring or replace the switch.",
+    "Replace the outdoor control board.",
+    "Fix the overload causes listed in Tables 11/12."
+   ],
+   "parts": [
+    {
+     "name": "High-pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "high pressure",
+    "head pressure",
+    "dirty coil",
+    "overcharge"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-15",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "15",
+   "altCodes": [],
+   "title": "Low-pressure protection",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The low-pressure switch opened or the unit shut off for low pressure (models with a low-pressure switch or pressure sensor).",
+   "checks": [
+    "Low-pressure switch wiring.",
+    "Failed low-pressure switch.",
+    "Low refrigerant charge.",
+    "Expansion valve failed in heating mode.",
+    "Faulty outdoor control board."
+   ],
+   "steps": [
+    "Reconnect wiring or replace the switch.",
+    "Leak check and adjust the charge.",
+    "Replace the expansion valve.",
+    "Replace the outdoor control board."
+   ],
+   "parts": [
+    {
+     "name": "Low-pressure switch",
+     "number": null
+    },
+    {
+     "name": "Expansion valve",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "low pressure",
+    "low charge",
+    "leak",
+    "expansion valve"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-16",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "16",
+   "altCodes": [],
+   "title": "Overload protection in cooling",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The system is overloaded in cooling mode (see manual Table 11).",
+   "checks": [
+    "Too much refrigerant.",
+    "Outdoor temperature too high.",
+    "Outdoor air short-circuiting from outlet to inlet.",
+    "Dirty outdoor coil.",
+    "Outdoor fan too slow, damaged or blocked.",
+    "Air inlet or outlet blocked."
+   ],
+   "steps": [
+    "Recover and recharge per the rating label.",
+    "Use within the allowed temperature range.",
+    "Correct the outdoor unit installation.",
+    "Clean the outdoor coil.",
+    "Check the fan motor and replace if needed.",
+    "Remove obstructions."
+   ],
+   "parts": [],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "overload",
+    "cooling",
+    "dirty coil",
+    "overcharge",
+    "fan"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-17",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "17",
+   "altCodes": [],
+   "title": "Discharge temperature sensor fault",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The discharge temperature sensor reading is faulty.",
+   "checks": [
+    "Sensor connection.",
+    "Failed sensor.",
+    "Abnormal sampling circuit."
+   ],
+   "steps": [
+    "Reconnect the sensor.",
+    "Replace the discharge sensor.",
+    "Replace the outdoor control board."
+   ],
+   "parts": [
+    {
+     "name": "Discharge temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "discharge sensor",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-18",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "18",
+   "altCodes": [],
+   "title": "AC supply voltage abnormal",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "Supply voltage is above 275 V or below 160 V, or the drive board's voltage sampling circuit is faulty.",
+   "checks": [
+    "Supply voltage at the unit."
+   ],
+   "steps": [
+    "Normal protection: check and correct the power supply.",
+    "Replace the drive board if its sampling circuit is faulty."
+   ],
+   "parts": [
+    {
+     "name": "Drive board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "voltage",
+    "high voltage",
+    "low voltage",
+    "supply"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-19",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "19",
+   "altCodes": [],
+   "title": "Suction temperature sensor fault",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The suction temperature sensor reading is faulty.",
+   "checks": [
+    "Sensor connection.",
+    "Failed sensor.",
+    "Sensor circuit failure."
+   ],
+   "steps": [
+    "Reconnect the sensor wiring.",
+    "Replace the sensor.",
+    "Replace the outdoor control board."
+   ],
+   "parts": [],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "suction sensor",
+    "thermistor"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-22",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "22",
+   "altCodes": [],
+   "title": "Defrost sensor fault",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The defrost temperature sensor reading is faulty.",
+   "checks": [
+    "Sensor connection.",
+    "Failed sensor.",
+    "Sensor circuit failure."
+   ],
+   "steps": [
+    "Reconnect the defrost sensor.",
+    "Replace the defrost sensor.",
+    "Replace the outdoor control board."
+   ],
+   "parts": [
+    {
+     "name": "Defrost temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "defrost sensor",
+    "thermistor",
+    "defrost"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-43",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "43",
+   "altCodes": [],
+   "title": "High-pressure sensor fault",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The high-pressure sensor reading is faulty.",
+   "checks": [
+    "Sensor wiring.",
+    "Failed sensor.",
+    "Failed sensor circuit."
+   ],
+   "steps": [
+    "Reconnect the wiring.",
+    "Replace the high-pressure sensor.",
+    "Replace the outdoor control board."
+   ],
+   "parts": [
+    {
+     "name": "High-pressure sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "pressure sensor",
+    "transducer"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-45",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "45",
+   "altCodes": [],
+   "title": "IPM fault",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "Drive or amplifier fault. The drive fault code gives the exact cause.",
+   "checks": [
+    "Read the drive fault code (the drive board lamp flashes; the number of flashes is the drive code) and use manual Tables 13/14."
+   ],
+   "steps": [
+    "Follow the drive fault table for the code shown."
+   ],
+   "parts": [
+    {
+     "name": "Drive board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "ipm",
+    "drive",
+    "inverter",
+    "compressor drive"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-46",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "46",
+   "altCodes": [],
+   "title": "IPM to control board communication fault",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The main control board and the drive board are not communicating.",
+   "checks": [
+    "Cable between control board and drive board (poor connection or failed).",
+    "Failed drive board.",
+    "Failed control board."
+   ],
+   "steps": [
+    "Reconnect or replace the communication cable.",
+    "Replace the drive board or control board."
+   ],
+   "parts": [
+    {
+     "name": "Drive board",
+     "number": null
+    },
+    {
+     "name": "Outdoor control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "communication",
+    "drive board",
+    "cable"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-47",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "47",
+   "altCodes": [],
+   "title": "Excessive discharge temperature",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "Compressor discharge temperature is too high.",
+   "checks": [
+    "Low refrigerant charge.",
+    "Low charge from an extended lineset.",
+    "Metering device failure.",
+    "Very high outdoor temperature."
+   ],
+   "steps": [
+    "Leak check.",
+    "Correct the charge.",
+    "Replace the metering device.",
+    "High outdoor temperature: normal protection."
+   ],
+   "parts": [
+    {
+     "name": "Metering device",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "discharge temperature",
+    "low charge",
+    "leak",
+    "metering"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-48",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "48",
+   "altCodes": [],
+   "title": "Outdoor DC fan motor fault (upper fan)",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The upper outdoor DC fan motor has a fault.",
+   "checks": [
+    "Fan motor connection and wiring.",
+    "Failed fan motor.",
+    "Failed fan drive circuit.",
+    "Outdoor airflow blockage."
+   ],
+   "steps": [
+    "Replace wiring or the fan motor.",
+    "Replace the fan motor drive board.",
+    "Clear the airflow restriction."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor DC fan motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "outdoor fan",
+    "fan motor",
+    "dc motor"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-49",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "49",
+   "altCodes": [],
+   "title": "Outdoor DC fan motor fault (lower fan)",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The lower outdoor DC fan motor has a fault.",
+   "checks": [
+    "Fan motor connection and wiring.",
+    "Failed fan motor.",
+    "Failed fan drive circuit.",
+    "Outdoor airflow blockage."
+   ],
+   "steps": [
+    "Replace wiring or the fan motor.",
+    "Replace the fan motor drive board.",
+    "Clear the airflow restriction."
+   ],
+   "parts": [
+    {
+     "name": "Outdoor DC fan motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "outdoor fan",
+    "fan motor",
+    "dc motor"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-91",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "91",
+   "altCodes": [],
+   "title": "IPM board overheating",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The unit stopped because the IPM (drive) board overheated.",
+   "checks": [
+    "Outdoor temperature too high.",
+    "Outdoor fan speed too low.",
+    "Outdoor unit not installed per instructions.",
+    "Supply power too low."
+   ],
+   "steps": [
+    "High outdoor temperature or low supply: normal protection.",
+    "Check the fan motor; replace if needed.",
+    "Reinstall the outdoor unit per instructions."
+   ],
+   "parts": [],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "ipm",
+    "overheat",
+    "drive board",
+    "fan"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-96",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "96",
+   "altCodes": [],
+   "title": "Low charge",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The system charge is too low.",
+   "checks": [
+    "System refrigerant charge."
+   ],
+   "steps": [
+    "Recover the refrigerant and charge correctly (see the Tabular Data Sheet)."
+   ],
+   "parts": [],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "low charge",
+    "refrigerant",
+    "leak"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "jci-hp-hmh7-97",
+   "brands": [
+    "york",
+    "coleman",
+    "luxaire"
+   ],
+   "types": [
+    "heat_pump"
+   ],
+   "kind": "code",
+   "code": "97",
+   "altCodes": [],
+   "title": "4-way valve failure",
+   "appliesTo": "Johnson Controls HMH7 series 17 SEER horizontal discharge modulating (inverter) heat pump, R-410A, HMH72B24/36/48/60 (manual 6046972-UIM-A). Fault code is read on the outdoor main control: parameter P.0 on the digital display board, or LED1 (two-digit part) and LED2 (single-digit part) on 24/36 models; LED3 on means a drive fault.",
+   "meaning": "The reversing (4-way) valve has a fault.",
+   "checks": [
+    "4-way valve coil wiring.",
+    "Failed coil.",
+    "Failed valve.",
+    "Failed 4-way valve drive board."
+   ],
+   "steps": [
+    "Repair the wiring.",
+    "Replace the coil, the valve or the drive board as found."
+   ],
+   "parts": [
+    {
+     "name": "4-way valve coil",
+     "number": null
+    },
+    {
+     "name": "4-way valve",
+     "number": null
+    }
+   ],
+   "safety": [
+    "The inverter drive stores hazardous energy for up to 5 minutes after power is removed: wait more than 5 minutes before electrical work.",
+    "R-410A system at higher pressure than R-22: use only R-410A rated service equipment. Refrigerant charging only by a licensed, qualified air conditioning contractor."
+   ],
+   "keywords": [
+    "reversing valve",
+    "4-way valve",
+    "defrost",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "Johnson Controls installation manual 6046972-UIM-A-0221, HMH7 series 17 SEER horizontal discharge modulating heat pump (Table 10 outdoor unit fault codes)",
+     "url": "https://files.hvacnavigator.com/p/6046972-uim-a-0221.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

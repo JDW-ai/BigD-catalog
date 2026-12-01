@@ -1,0 +1,1816 @@
+{
+ "group": "lippert",
+ "brands": [
+  {
+   "id": "everchill",
+   "name": "Everchill",
+   "family": "lippert",
+   "aliases": [
+    "Ever Chill",
+    "EverChill",
+    "Everchill by Lippert",
+    "Furrion Everchill"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "lci1.com",
+    "support.lci1.com",
+    "lippert.com",
+    "furrion.com",
+    "lci-support-doc.s3.amazonaws.com"
+   ],
+   "manualsUrl": "https://support.lci1.com/everchill-refrigerator",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  },
+  {
+   "id": "greystone",
+   "name": "Greystone",
+   "family": "lippert",
+   "aliases": [
+    "Grey Stone",
+    "Greystone by Furrion"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "lci1.com",
+    "support.lci1.com",
+    "lippert.com",
+    "furrion.com",
+    "lci-support-doc.s3.amazonaws.com"
+   ],
+   "manualsUrl": "https://support.lci1.com/greystone/",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "lippert-refrigerator-uc-162",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "UC",
+   "altCodes": [],
+   "title": "Communication failure / model mismatch",
+   "appliesTo": "Everchill 16.2 cu.ft. 120V AC built-in frost-free refrigerator-freezer SRM-418CB-C",
+   "meaning": "Communication failure or model mismatch. Shown on the display in fault mode.",
+   "checks": [],
+   "steps": [
+    "The manual gives no user fix for this code; have it serviced by an authorized service technician."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "fault",
+    "display",
+    "uc"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16.2 cu.ft. 120V AC built-in vehicle frost-free refrigerator-freezer troubleshooting and service manual CCD-0009302 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0009302.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-rs-162",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "RS",
+   "altCodes": [],
+   "title": "Refrigerator sensor failure",
+   "appliesTo": "Everchill 16.2 cu.ft. 120V AC built-in frost-free refrigerator-freezer SRM-418CB-C",
+   "meaning": "Sensor failure in the refrigerating (fresh food) chamber. Shown on the display in fault mode.",
+   "checks": [],
+   "steps": [
+    "The manual gives no user fix for this code; have it serviced by an authorized service technician."
+   ],
+   "parts": [
+    {
+     "name": "Refrigerator temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "fault",
+    "display",
+    "rs",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16.2 cu.ft. 120V AC built-in vehicle frost-free refrigerator-freezer troubleshooting and service manual CCD-0009302 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0009302.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-cs-162",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "CS",
+   "altCodes": [],
+   "title": "Drinks box sensor failure",
+   "appliesTo": "Everchill 16.2 cu.ft. 120V AC built-in frost-free refrigerator-freezer SRM-418CB-C",
+   "meaning": "Sensor failure in the drinks box. Shown on the display in fault mode.",
+   "checks": [],
+   "steps": [
+    "The manual gives no user fix for this code; have it serviced by an authorized service technician."
+   ],
+   "parts": [
+    {
+     "name": "Drinks box sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "fault",
+    "display",
+    "cs",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16.2 cu.ft. 120V AC built-in vehicle frost-free refrigerator-freezer troubleshooting and service manual CCD-0009302 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0009302.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-fs-162",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "FS",
+   "altCodes": [],
+   "title": "Freezer sensor failure",
+   "appliesTo": "Everchill 16.2 cu.ft. 120V AC built-in frost-free refrigerator-freezer SRM-418CB-C",
+   "meaning": "Sensor failure in the freezing chamber. Shown on the display in fault mode.",
+   "checks": [],
+   "steps": [
+    "The manual gives no user fix for this code; have it serviced by an authorized service technician."
+   ],
+   "parts": [
+    {
+     "name": "Freezer temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "fault",
+    "display",
+    "fs",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16.2 cu.ft. 120V AC built-in vehicle frost-free refrigerator-freezer troubleshooting and service manual CCD-0009302 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0009302.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-fd-162",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "FD",
+   "altCodes": [],
+   "title": "Defrost sensor failure",
+   "appliesTo": "Everchill 16.2 cu.ft. 120V AC built-in frost-free refrigerator-freezer SRM-418CB-C",
+   "meaning": "Defrosting sensor failure. Shown on the display in fault mode.",
+   "checks": [],
+   "steps": [
+    "The manual gives no user fix for this code; have it serviced by an authorized service technician."
+   ],
+   "parts": [
+    {
+     "name": "Defrost sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "fault",
+    "display",
+    "fd",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16.2 cu.ft. 120V AC built-in vehicle frost-free refrigerator-freezer troubleshooting and service manual CCD-0009302 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0009302.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-ff-162",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "FF",
+   "altCodes": [],
+   "title": "Fan failure",
+   "appliesTo": "Everchill 16.2 cu.ft. 120V AC built-in frost-free refrigerator-freezer SRM-418CB-C",
+   "meaning": "Fan failure. Shown on the display in fault mode.",
+   "checks": [],
+   "steps": [
+    "The manual gives no user fix for this code; have it serviced by an authorized service technician."
+   ],
+   "parts": [
+    {
+     "name": "Fan",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "fault",
+    "display",
+    "ff"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16.2 cu.ft. 120V AC built-in vehicle frost-free refrigerator-freezer troubleshooting and service manual CCD-0009302 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0009302.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-es-162",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "ES",
+   "altCodes": [],
+   "title": "Ambient sensor failure",
+   "appliesTo": "Everchill 16.2 cu.ft. 120V AC built-in frost-free refrigerator-freezer SRM-418CB-C",
+   "meaning": "Failure of the ambient (room) temperature sensor. Shown on the display in fault mode.",
+   "checks": [],
+   "steps": [
+    "The manual gives no user fix for this code; have it serviced by an authorized service technician."
+   ],
+   "parts": [
+    {
+     "name": "Ambient temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "fault",
+    "display",
+    "es",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16.2 cu.ft. 120V AC built-in vehicle frost-free refrigerator-freezer troubleshooting and service manual CCD-0009302 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0009302.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-lu-162",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "LU",
+   "altCodes": [],
+   "title": "Low voltage alarm",
+   "appliesTo": "Everchill 16.2 cu.ft. 120V AC built-in frost-free refrigerator-freezer SRM-418CB-C",
+   "meaning": "Low voltage alarm. Shown on the display in fault mode.",
+   "checks": [],
+   "steps": [
+    "The manual gives no user fix for this code; have it serviced by an authorized service technician."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "fault",
+    "display",
+    "lu"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16.2 cu.ft. 120V AC built-in vehicle frost-free refrigerator-freezer troubleshooting and service manual CCD-0009302 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0009302.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-ou-162",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "OU",
+   "altCodes": [],
+   "title": "Over voltage alarm",
+   "appliesTo": "Everchill 16.2 cu.ft. 120V AC built-in frost-free refrigerator-freezer SRM-418CB-C",
+   "meaning": "Over voltage alarm. Shown on the display in fault mode.",
+   "checks": [],
+   "steps": [
+    "The manual gives no user fix for this code; have it serviced by an authorized service technician."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "fault",
+    "display",
+    "ou"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16.2 cu.ft. 120V AC built-in vehicle frost-free refrigerator-freezer troubleshooting and service manual CCD-0009302 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0009302.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-light-1-107",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "Light 1",
+   "altCodes": [
+    "Light 1 flashing",
+    "Indicator light 1"
+   ],
+   "title": "Refrigerator sensor fault",
+   "appliesTo": "Everchill 10.7 cu.ft. 12V refrigerators SRD-360WTG-E, SRD-360WTG-ED, BCD280WEV804H-6 / BCD280WEV804H-B-6, WD-280FWDC-ES-6 and WD-282FWDC-BS-6 (LHH/RHH)",
+   "meaning": "Indicator light 1 on the control panel keeps flashing: refrigerator sensor fault.",
+   "checks": [],
+   "steps": [
+    "When the indicator lights flash this way, contact customer service for maintenance."
+   ],
+   "parts": [
+    {
+     "name": "Refrigerator temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "flashing",
+    "indicator",
+    "light",
+    "blinking",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass doors troubleshooting and service manual CCD-0008004 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008004.pdf"
+    },
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass dual swing troubleshooting and service manual CCD-0007985 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/ccd-0007985.pdf"
+    },
+    {
+     "title": "Everchill/Cannon 10.7 cu.ft. 12V refrigerator troubleshooting and service manual CCD-0007978 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0007978.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-light-2-107",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "Light 2",
+   "altCodes": [
+    "Light 2 flashing",
+    "Indicator light 2"
+   ],
+   "title": "Ambient temperature sensor fault",
+   "appliesTo": "Everchill 10.7 cu.ft. 12V refrigerators SRD-360WTG-E, SRD-360WTG-ED, BCD280WEV804H-6 / BCD280WEV804H-B-6, WD-280FWDC-ES-6 and WD-282FWDC-BS-6 (LHH/RHH)",
+   "meaning": "Indicator light 2 on the control panel keeps flashing: ambient temperature sensor fault.",
+   "checks": [],
+   "steps": [
+    "When the indicator lights flash this way, contact customer service for maintenance."
+   ],
+   "parts": [
+    {
+     "name": "Ambient temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "flashing",
+    "indicator",
+    "light",
+    "blinking",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass doors troubleshooting and service manual CCD-0008004 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008004.pdf"
+    },
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass dual swing troubleshooting and service manual CCD-0007985 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/ccd-0007985.pdf"
+    },
+    {
+     "title": "Everchill/Cannon 10.7 cu.ft. 12V refrigerator troubleshooting and service manual CCD-0007978 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0007978.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-light-3-107",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "Light 3",
+   "altCodes": [
+    "Light 3 flashing",
+    "Indicator light 3"
+   ],
+   "title": "Freezer defrost sensor fault",
+   "appliesTo": "Everchill 10.7 cu.ft. 12V refrigerators SRD-360WTG-E, SRD-360WTG-ED, BCD280WEV804H-6 / BCD280WEV804H-B-6, WD-280FWDC-ES-6 and WD-282FWDC-BS-6 (LHH/RHH)",
+   "meaning": "Indicator light 3 on the control panel keeps flashing: freezer defrost sensor fault.",
+   "checks": [],
+   "steps": [
+    "When the indicator lights flash this way, contact customer service for maintenance."
+   ],
+   "parts": [
+    {
+     "name": "Freezer defrost sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "flashing",
+    "indicator",
+    "light",
+    "blinking",
+    "sensor"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass doors troubleshooting and service manual CCD-0008004 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008004.pdf"
+    },
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass dual swing troubleshooting and service manual CCD-0007985 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/ccd-0007985.pdf"
+    },
+    {
+     "title": "Everchill/Cannon 10.7 cu.ft. 12V refrigerator troubleshooting and service manual CCD-0007978 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0007978.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-light-4-107",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "Light 4",
+   "altCodes": [
+    "Light 4 flashing",
+    "Indicator light 4"
+   ],
+   "title": "Under-voltage alarm",
+   "appliesTo": "Everchill 10.7 cu.ft. 12V refrigerators SRD-360WTG-E, SRD-360WTG-ED, BCD280WEV804H-6 / BCD280WEV804H-B-6, WD-280FWDC-ES-6 and WD-282FWDC-BS-6 (LHH/RHH)",
+   "meaning": "Indicator light 4 on the control panel keeps flashing: under-voltage alarm.",
+   "checks": [],
+   "steps": [
+    "When the indicator lights flash this way, contact customer service for maintenance."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "flashing",
+    "indicator",
+    "light",
+    "blinking"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass doors troubleshooting and service manual CCD-0008004 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008004.pdf"
+    },
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass dual swing troubleshooting and service manual CCD-0007985 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/ccd-0007985.pdf"
+    },
+    {
+     "title": "Everchill/Cannon 10.7 cu.ft. 12V refrigerator troubleshooting and service manual CCD-0007978 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0007978.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-light-5-107",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "Light 5",
+   "altCodes": [
+    "Light 5 flashing",
+    "Indicator light 5"
+   ],
+   "title": "Over-voltage alarm",
+   "appliesTo": "Everchill 10.7 cu.ft. 12V refrigerators SRD-360WTG-E, SRD-360WTG-ED, BCD280WEV804H-6 / BCD280WEV804H-B-6, WD-280FWDC-ES-6 and WD-282FWDC-BS-6 (LHH/RHH)",
+   "meaning": "Indicator light 5 on the control panel keeps flashing: over-voltage alarm.",
+   "checks": [],
+   "steps": [
+    "When the indicator lights flash this way, contact customer service for maintenance."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "flashing",
+    "indicator",
+    "light",
+    "blinking"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass doors troubleshooting and service manual CCD-0008004 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008004.pdf"
+    },
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass dual swing troubleshooting and service manual CCD-0007985 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/ccd-0007985.pdf"
+    },
+    {
+     "title": "Everchill/Cannon 10.7 cu.ft. 12V refrigerator troubleshooting and service manual CCD-0007978 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0007978.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-light-1-3-107",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "Light 1 and 3",
+   "altCodes": [
+    "Light 1 and 3 flashing",
+    "Indicator light 1 and 3"
+   ],
+   "title": "Fan failure",
+   "appliesTo": "Everchill 10.7 cu.ft. 12V refrigerators SRD-360WTG-E, SRD-360WTG-ED, BCD280WEV804H-6 / BCD280WEV804H-B-6, WD-280FWDC-ES-6 and WD-282FWDC-BS-6 (LHH/RHH)",
+   "meaning": "Indicator light 1 and 3 on the control panel keeps flashing: fan failure.",
+   "checks": [],
+   "steps": [
+    "When the indicator lights flash this way, contact customer service for maintenance."
+   ],
+   "parts": [
+    {
+     "name": "Fan",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "flashing",
+    "indicator",
+    "light",
+    "blinking"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass doors troubleshooting and service manual CCD-0008004 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008004.pdf"
+    },
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass dual swing troubleshooting and service manual CCD-0007985 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/ccd-0007985.pdf"
+    },
+    {
+     "title": "Everchill/Cannon 10.7 cu.ft. 12V refrigerator troubleshooting and service manual CCD-0007978 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0007978.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-temp-control-2-3-107",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "Temp Control 2 & 3",
+   "altCodes": [
+    "Lights 2 and 3 flashing"
+   ],
+   "title": "Defrost temperature sensor (service procedure)",
+   "appliesTo": "Everchill 10.7 cu.ft. 12V refrigerator SRD-360WTG-E (black glass doors) - service procedure; note this differs from the manual's fault display table",
+   "meaning": "Service section: flashing Temp Control lights 2 and 3 mean the defrost temperature sensor is not reading correctly or is unplugged.",
+   "checks": [
+    "Check the freezer temperature sensor and its plug (sensor not reading correctly or unplugged)."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Freezer / defrost temperature sensor",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "flashing",
+    "defrost",
+    "sensor",
+    "unplugged"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass doors troubleshooting and service manual CCD-0008004 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-temp-control-3-4-107",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "code",
+   "code": "Temp Control 3 & 4",
+   "altCodes": [
+    "Lights 3 and 4 flashing"
+   ],
+   "title": "Freezer fan fault (service procedure)",
+   "appliesTo": "Everchill 10.7 cu.ft. 12V refrigerator SRD-360WTG-E (black glass doors) - service procedure; note this differs from the manual's fault display table",
+   "meaning": "Service section: flashing Temp Control lights 3 and 4 mean a freezer fan fault.",
+   "checks": [
+    "Check the fan for power: red and black wires should have 12 volts."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "Freezer fan",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "flashing",
+    "fan",
+    "freezer fan",
+    "12 volts"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass doors troubleshooting and service manual CCD-0008004 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-f1-t50",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "F1",
+   "altCodes": [],
+   "title": "Low vehicle voltage protection",
+   "appliesTo": "Everchill T50-12V-COOLER 12V 40 qt. electric cooler",
+   "meaning": "Protection mode for low car (vehicle) voltage.",
+   "checks": [],
+   "steps": [
+    "Change the battery protection setting from H to M, or from M to L."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "cooler",
+    "12v",
+    "portable",
+    "f1"
+   ],
+   "sources": [
+    {
+     "title": "Everchill T50 12V 40 qt. electric cooler troubleshooting and service manual CCD-0011084 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0011084.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-f2-t50",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "F2",
+   "altCodes": [],
+   "title": "Fan overload protection",
+   "appliesTo": "Everchill T50-12V-COOLER 12V 40 qt. electric cooler",
+   "meaning": "Protection mode for an overloaded fan.",
+   "checks": [],
+   "steps": [
+    "Turn the cooler off for 30 minutes, then restart it."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "cooler",
+    "12v",
+    "portable",
+    "f2"
+   ],
+   "sources": [
+    {
+     "title": "Everchill T50 12V 40 qt. electric cooler troubleshooting and service manual CCD-0011084 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0011084.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-f3-t50",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "F3",
+   "altCodes": [],
+   "title": "Compressor cycling protection",
+   "appliesTo": "Everchill T50-12V-COOLER 12V 40 qt. electric cooler",
+   "meaning": "Protection mode because the compressor is working too frequently.",
+   "checks": [],
+   "steps": [
+    "Turn the cooler off for 30 minutes, then restart it."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "cooler",
+    "12v",
+    "portable",
+    "f3"
+   ],
+   "sources": [
+    {
+     "title": "Everchill T50 12V 40 qt. electric cooler troubleshooting and service manual CCD-0011084 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0011084.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-f4-t50",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "F4",
+   "altCodes": [],
+   "title": "Compressor overload / low speed",
+   "appliesTo": "Everchill T50-12V-COOLER 12V 40 qt. electric cooler",
+   "meaning": "The compressor is overloaded or working at a low speed.",
+   "checks": [],
+   "steps": [
+    "Turn the cooler off for 30 minutes, then restart it."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "cooler",
+    "12v",
+    "portable",
+    "f4"
+   ],
+   "sources": [
+    {
+     "title": "Everchill T50 12V 40 qt. electric cooler troubleshooting and service manual CCD-0011084 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0011084.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-t50-not-working",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "12V cooler not working",
+   "appliesTo": "Everchill T50-12V-COOLER 12V 40 qt. electric cooler",
+   "meaning": "The T50 electric cooler does not run.",
+   "checks": [
+    "Power supply working.",
+    "Plug and socket connected well.",
+    "Fuse not burnt out.",
+    "Switch turned on.",
+    "The compressor has a 3-minute start delay after the cooler is switched on."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "cooler",
+    "not working",
+    "dead",
+    "no power",
+    "fuse"
+   ],
+   "sources": [
+    {
+     "title": "Everchill T50 12V 40 qt. electric cooler troubleshooting and service manual CCD-0011084 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0011084.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-t50-food-frozen",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "12V cooler freezing food",
+   "appliesTo": "Everchill T50-12V-COOLER 12V 40 qt. electric cooler",
+   "meaning": "Food in the cooler is freezing because the temperature is set too low.",
+   "checks": [],
+   "steps": [
+    "Raise the temperature setting."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "cooler",
+    "frozen",
+    "too cold"
+   ],
+   "sources": [
+    {
+     "title": "Everchill T50 12V 40 qt. electric cooler troubleshooting and service manual CCD-0011084 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0011084.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-hard-reset-12v",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "12V fridge not working right - hard reset",
+   "appliesTo": "12V DC Furrion, Everchill and Girard RV refrigerators",
+   "meaning": "Lippert's hard reset for 12V DC Furrion, Everchill and Girard RV refrigerators removes all three power sources: shore power (120V AC to the converter), battery (12V DC) and solar (12V DC).",
+   "checks": [],
+   "steps": [
+    "Remove the RV from shore power (120V AC).",
+    "Disconnect all battery negative terminals, then remove all battery positive terminals. A battery disconnect switch is not enough - the fridge may be wired straight to the battery.",
+    "If equipped, disconnect any solar system (check for quick disconnects).",
+    "Open and close the fridge door to confirm all lights are off; if it has a control panel, confirm it does not respond.",
+    "Wait 5 to 10 minutes, then restore power."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "reset",
+    "hard reset",
+    "12v",
+    "not cooling",
+    "not working",
+    "battery",
+    "solar"
+   ],
+   "sources": [
+    {
+     "title": "QR-182 Furrion, Everchill and Girard 12V refrigerator hard reset procedure CCD-0008369 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/qr/ccd-0008369.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-not-cooling-service-8-10",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Not running / not cooling - service tests (8 & 10 cu.ft.)",
+   "appliesTo": "Everchill 8 and 10 cu.ft. 12V built-in refrigerators ECR08DCGTA-PR-RHH/LHH and ECR10DCGTA-PR-RHH/LHH",
+   "meaning": "Lippert's step-by-step service tests for these 12V built-in models when the fridge is not working or not cooling.",
+   "checks": [],
+   "steps": [
+    "Test 1 (thermostat): turn the temperature dial OFF, then back ON. If it now runs, read the amp draw; if 3-12 A, replace the thermostat (part 2021128850). If the reset does not help, go to Test 2.",
+    "Test 2 (hard reset): take the RV off shore power, disconnect the battery negative terminal and solar, wait 5-10 minutes, restore power. A battery disconnect switch is not enough. If it now runs at 3-12 A, run it 24 hours and check temperatures; if still not right, go to Test 3.",
+    "Test 3 (short to ground): with RV power off, unplug the fridge's 3-wire pigtail and check for continuity between the hot (power) wire and the fridge frame. If continuity is found, remove the back cover and look for a pinched wire shorting to ground.",
+    "Test 4 (wiring): with power off, look for loose or disconnected terminals at the compressor control module and between the module and the compressor; repair and re-test.",
+    "Test 5 (bench test): power the fridge from a different source, not the RV. If it runs and cools, the problem is RV power. If it does not start, replace the compressor control module (part 2021149633 for R600A models, 2021124093 for R134A models).",
+    "After any repair: run 24 hours. Freezer should read -10 to 15 F and refrigerator 32 to 43 F."
+   ],
+   "parts": [
+    {
+     "name": "Thermostat",
+     "number": "2021128850"
+    },
+    {
+     "name": "Compressor control module (R600A refrigerant models)",
+     "number": "2021149633"
+    },
+    {
+     "name": "Compressor control module (R134A refrigerant models)",
+     "number": "2021124093"
+    }
+   ],
+   "safety": [
+    "Disconnect power to the RV and the appliance before working on it."
+   ],
+   "keywords": [
+    "rv",
+    "not cooling",
+    "not running",
+    "compressor",
+    "thermostat",
+    "control module",
+    "amp draw",
+    "12v"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 8 & 10 cu.ft. 12V top-mount freezer built-in refrigerator troubleshooting and service manual CCD-0008006 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008006.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-not-working-8-10",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Fridge not working (8 & 10 cu.ft.)",
+   "appliesTo": "Everchill 8 and 10 cu.ft. 12V built-in refrigerators ECR08DCGTA-PR-RHH/LHH and ECR10DCGTA-PR-RHH/LHH",
+   "meaning": "The 12V refrigerator does not work at all.",
+   "checks": [
+    "Power wiring connection.",
+    "Breakers and fuses - replace a blown fuse.",
+    "Whether the inside lamp works."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "dead",
+    "no power",
+    "fuse",
+    "not working"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 8 & 10 cu.ft. 12V top-mount freezer built-in refrigerator troubleshooting and service manual CCD-0008006 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008006.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-poor-cooling",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Poor cooling",
+   "appliesTo": "Everchill 8 and 10 cu.ft. 12V built-in refrigerators ECR08DCGTA-PR-RHH/LHH and ECR10DCGTA-PR-RHH/LHH; Everchill 16.2 cu.ft. 120V AC built-in frost-free refrigerator-freezer SRM-418CB-C",
+   "meaning": "The refrigerator is not cooling well.",
+   "checks": [
+    "Hot food or too much food put in at once - let hot food cool first.",
+    "Door opened too often.",
+    "Door gasket sealing well.",
+    "Fridge in direct sun or near a heat source.",
+    "Enough ventilation space.",
+    "Temperature setting too high (too warm)."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "warm",
+    "not cooling",
+    "poor cooling",
+    "gasket"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 8 & 10 cu.ft. 12V top-mount freezer built-in refrigerator troubleshooting and service manual CCD-0008006 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008006.pdf"
+    },
+    {
+     "title": "Everchill 16.2 cu.ft. 120V AC built-in vehicle frost-free refrigerator-freezer troubleshooting and service manual CCD-0009302 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0009302.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-compressor-low-battery",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Compressor not running - low battery voltage",
+   "appliesTo": "Everchill 8 and 10 cu.ft. 12V built-in refrigerators ECR08DCGTA-PR-RHH/LHH and ECR10DCGTA-PR-RHH/LHH; Everchill 16.2 cu.ft. 120V AC built-in frost-free refrigerator-freezer SRM-418CB-C; Everchill 10.7 cu.ft. 12V refrigerator SRD-360WTG-E (black glass doors)",
+   "meaning": "If the battery drops below 9 V, the compressor's under-voltage protection can stop it.",
+   "checks": [
+    "Check the battery voltage; charge or replace the battery if it has fallen below 9 V."
+   ],
+   "steps": [
+    "Once the battery is above 11 V (or a good battery is in), wait 5 minutes and see if the fridge returns to normal.",
+    "If not, contact a qualified service technician."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "compressor",
+    "battery",
+    "low voltage",
+    "9v",
+    "not running"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 8 & 10 cu.ft. 12V top-mount freezer built-in refrigerator troubleshooting and service manual CCD-0008006 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008006.pdf"
+    },
+    {
+     "title": "Everchill 16.2 cu.ft. 120V AC built-in vehicle frost-free refrigerator-freezer troubleshooting and service manual CCD-0009302 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0009302.pdf"
+    },
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass doors troubleshooting and service manual CCD-0008004 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-noise",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Abnormal noise / vibration",
+   "appliesTo": "Everchill 8 and 10 cu.ft. 12V built-in refrigerators ECR08DCGTA-PR-RHH/LHH and ECR10DCGTA-PR-RHH/LHH; Everchill 16.2 cu.ft. 120V AC built-in frost-free refrigerator-freezer SRM-418CB-C; Everchill 16 cu.ft. 12V side-by-side refrigerators ECR16DCASA-SG and ECR16DCASA-BG",
+   "meaning": "The refrigerator makes an abnormal or vibrating noise.",
+   "checks": [
+    "Fridge stable - adjust the leveling feet.",
+    "Fridge touching the wall or cabinet - move it away.",
+    "Side-by-side: floor uneven or weak, or items on top of the fridge vibrating."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "noise",
+    "vibration",
+    "rattle",
+    "level"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 8 & 10 cu.ft. 12V top-mount freezer built-in refrigerator troubleshooting and service manual CCD-0008006 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008006.pdf"
+    },
+    {
+     "title": "Everchill 16.2 cu.ft. 120V AC built-in vehicle frost-free refrigerator-freezer troubleshooting and service manual CCD-0009302 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0009302.pdf"
+    },
+    {
+     "title": "Everchill 16 cu.ft. side-by-side refrigerator troubleshooting and service manual CCD-0008083 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/ccd-0008083.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-odor",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Bad smell inside",
+   "appliesTo": "Everchill 8 and 10 cu.ft. 12V built-in refrigerators ECR08DCGTA-PR-RHH/LHH and ECR10DCGTA-PR-RHH/LHH; Everchill 16.2 cu.ft. 120V AC built-in frost-free refrigerator-freezer SRM-418CB-C",
+   "meaning": "There is a strange smell inside the refrigerator.",
+   "checks": [
+    "Spoiled food - throw it away.",
+    "Dirt inside - clean the fridge.",
+    "Strong-smelling food - pack it properly."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "smell",
+    "odor",
+    "stink"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 8 & 10 cu.ft. 12V top-mount freezer built-in refrigerator troubleshooting and service manual CCD-0008006 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008006.pdf"
+    },
+    {
+     "title": "Everchill 16.2 cu.ft. 120V AC built-in vehicle frost-free refrigerator-freezer troubleshooting and service manual CCD-0009302 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0009302.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-light-not-working",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Inside light not working",
+   "appliesTo": "Everchill 16.2 cu.ft. 120V AC built-in frost-free refrigerator-freezer SRM-418CB-C; Everchill 10.7 cu.ft. 12V refrigerator SRD-360WTG-E (black glass doors)",
+   "meaning": "The inside light does not come on.",
+   "checks": [
+    "If the door was left open too long, the control turns the lights off - close and reopen the door to turn them back on.",
+    "If the LED light is damaged, replace it (on SRD-360WTG-E the temperature control / wind channel assembly comes off to reach the light)."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "LED light",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "light",
+    "lamp",
+    "led",
+    "dark"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16.2 cu.ft. 120V AC built-in vehicle frost-free refrigerator-freezer troubleshooting and service manual CCD-0009302 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/troubleshooting/ccd-0009302.pdf"
+    },
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass doors troubleshooting and service manual CCD-0008004 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-water-leak-107",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Water leaking in refrigerator compartment",
+   "appliesTo": "Everchill 10.7 cu.ft. 12V refrigerator SRD-360WTG-E (black glass doors)",
+   "meaning": "Water is leaking inside the refrigerator compartment.",
+   "checks": [
+    "Check whether the drain tube or the wind channel drip tray is blocked."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "leak",
+    "water",
+    "drain tube",
+    "drip tray"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass doors troubleshooting and service manual CCD-0008004 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-fan-noise-107",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Fan making noise",
+   "appliesTo": "Everchill 10.7 cu.ft. 12V refrigerator SRD-360WTG-E (black glass doors)",
+   "meaning": "The fan is noisy.",
+   "checks": [],
+   "steps": [
+    "Remove the fan assembly from the freezer compartment and check how the wires are routed.",
+    "Put the wires back in their clips so they cannot touch the fan."
+   ],
+   "parts": [
+    {
+     "name": "Fan assembly",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "fan",
+    "noise",
+    "clicking",
+    "wires"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 10.7 cu.ft. 12V refrigerator, black glass doors troubleshooting and service manual CCD-0008004 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-no-display-16",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "No display on control panel (side-by-side)",
+   "appliesTo": "Everchill 16 cu.ft. 12V side-by-side refrigerators ECR16DCASA-SG and ECR16DCASA-BG",
+   "meaning": "The display panel stays blank.",
+   "checks": [
+    "Appliance switched on.",
+    "RV batteries not empty - recharge the 12V source (connect the RV to shore power).",
+    "Fuse not blown - replace if needed.",
+    "12V wires intermittent or broken - have an electrician repair."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "display",
+    "blank",
+    "dead",
+    "no power",
+    "fuse",
+    "battery"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16 cu.ft. side-by-side refrigerator troubleshooting and service manual CCD-0008083 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/ccd-0008083.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-alarm-16",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Alarm sounding (side-by-side)",
+   "appliesTo": "Everchill 16 cu.ft. 12V side-by-side refrigerators ECR16DCASA-SG and ECR16DCASA-BG",
+   "meaning": "An alarm sounds when a door is slightly open or not closed for more than 1 minute.",
+   "checks": [],
+   "steps": [
+    "Close the door completely."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "alarm",
+    "beeping",
+    "door open"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16 cu.ft. side-by-side refrigerator troubleshooting and service manual CCD-0008083 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/ccd-0008083.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-compressor-16",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Compressor doesn't run (side-by-side)",
+   "appliesTo": "Everchill 16 cu.ft. 12V side-by-side refrigerators ECR16DCASA-SG and ECR16DCASA-BG",
+   "meaning": "The compressor does not work.",
+   "checks": [
+    "12V power source voltage too low or too weak - charge or replace it."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "compressor",
+    "not running",
+    "battery",
+    "low voltage"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16 cu.ft. side-by-side refrigerator troubleshooting and service manual CCD-0008083 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/ccd-0008083.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-frost-16",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Layer of frost in compartment (side-by-side)",
+   "appliesTo": "Everchill 16 cu.ft. 12V side-by-side refrigerators ECR16DCASA-SG and ECR16DCASA-BG",
+   "meaning": "Frost builds up inside a compartment.",
+   "checks": [
+    "Air outlets blocked - clear them and place food so air can flow."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "frost",
+    "ice",
+    "buildup",
+    "air outlet"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16 cu.ft. side-by-side refrigerator troubleshooting and service manual CCD-0008083 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/ccd-0008083.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-refrigerator-door-close-16",
+   "brands": [
+    "everchill"
+   ],
+   "types": [
+    "refrigerator",
+    "freezer"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Doors hard to close (side-by-side)",
+   "appliesTo": "Everchill 16 cu.ft. 12V side-by-side refrigerators ECR16DCASA-SG and ECR16DCASA-BG",
+   "meaning": "The doors do not close easily.",
+   "checks": [
+    "Something inside is blocking the door.",
+    "Tilt the refrigerator back so the self-closing mechanism works."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "door",
+    "won't close",
+    "self-closing"
+   ],
+   "sources": [
+    {
+     "title": "Everchill 16 cu.ft. side-by-side refrigerator troubleshooting and service manual CCD-0008083 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/everchill_refrigeration/ccd-0008083.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-microwave-wont-operate",
+   "brands": [
+    "greystone"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Microwave won't operate",
+   "appliesTo": "Greystone microwaves P90D23AP-X3-FR03 / P90D23AP-YX-FR03 (0.9 cu.ft.), P100D48AL-JC (1.6 cu.ft.), RED500JAH-SA0H0A (1.7 cu.ft. OTR), D100N30ASPRIII-B5-FR01 (1.1 cu.ft. convection)",
+   "meaning": "The Greystone microwave fails to operate.",
+   "checks": [
+    "Plugged in securely - if not, unplug, wait 10 seconds, and plug in again securely.",
+    "Blown fuse or tripped main breaker; if those are fine, test the outlet with another appliance.",
+    "Control panel programmed correctly and the timer set.",
+    "Door securely closed so the door safety lock system engages - otherwise microwave energy will not flow."
+   ],
+   "steps": [
+    "If none of these fixes it, contact a qualified technician. Do not try to adjust or repair the oven yourself."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "dead",
+    "won't start",
+    "not working",
+    "door",
+    "fuse",
+    "breaker"
+   ],
+   "sources": [
+    {
+     "title": "Greystone 0.9 cu.ft. microwave P90D23AP troubleshooting and service manual CCD-0007979 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/greystone_appliances/troubleshooting/ccd-0007979.pdf"
+    },
+    {
+     "title": "Greystone 1.6 cu.ft. 1000 W microwave P100D48AL-JC troubleshooting and service manual CCD-0008003 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/greystone_appliances/troubleshooting/ccd-0008003.pdf"
+    },
+    {
+     "title": "Greystone 1.7 cu.ft. convection OTR microwave RED500JAH-SA0H0A troubleshooting and service manual CCD-0007998 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/greystone_appliances/troubleshooting/ccd-0007998.pdf"
+    },
+    {
+     "title": "Greystone 1.1 cu.ft. convection microwave D100N30ASPRIII-B5-FR01 troubleshooting and service manual CCD-0007856 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/greystone_appliances/troubleshooting/ccd-0007856.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-range-burner-wont-light-cf",
+   "brands": [
+    "greystone"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Surface burners won't light or burn unevenly",
+   "appliesTo": "Greystone RV gas ranges CF-RV17 / CF-RV21 series (analog) and CF-RV17-D / CF-RV21-D digital series",
+   "meaning": "A cooktop burner does not light, or burns unevenly.",
+   "checks": [
+    "Control knob turned fully to the LIGHT position.",
+    "Gas valve open.",
+    "Burner slots clogged - with the burner off, clean them with a small wire, toothbrush or needle.",
+    "Low gas in the tank - refill or replace it.",
+    "Low igniter battery - replace the AAA battery under the igniter cap.",
+    "Moisture on the burner - with the burner off, dry it completely."
+   ],
+   "steps": [],
+   "parts": [
+    {
+     "name": "AAA battery (igniter)",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "burner",
+    "won't light",
+    "igniter",
+    "propane",
+    "gas",
+    "clicking"
+   ],
+   "sources": [
+    {
+     "title": "Greystone RV gas ranges 17 and 21 inch troubleshooting and service manual CCD-0007980 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/greystone_appliances/troubleshooting/ccd-0007980.pdf"
+    },
+    {
+     "title": "Greystone 17D and 21D inch digital gas range troubleshooting and service manual CCD-0007847 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion_cooking/ranges/ccd-0007847.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-range-burner-wont-light-ggr",
+   "brands": [
+    "greystone"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Surface burners won't ignite or ignite unevenly",
+   "appliesTo": "Greystone digital gas ranges GGR17D3DA1B / GGR21D3DA1B (2-in-1 with FFD) and GGR21D3DA3B (21 in. freestanding)",
+   "meaning": "A cooktop burner does not ignite, or ignites unevenly.",
+   "checks": [
+    "Control knob turned fully to the LIGHT position (HI position on the 21 in. freestanding model).",
+    "Gas valve open.",
+    "Burner ports and slots clogged - with the burner off, clean them with a small wire, toothbrush or needle.",
+    "Low gas in the tank - refill or replace it (2-in-1 models).",
+    "Hold the burner knob in for at least 5 seconds after the burner lights.",
+    "Moisture on the burner - with the burner off, dry it thoroughly."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "rv",
+    "burner",
+    "won't light",
+    "ignite",
+    "propane",
+    "gas",
+    "goes out"
+   ],
+   "sources": [
+    {
+     "title": "Greystone 17 and 21 inch 2-in-1 digital gas range with FFD troubleshooting and service manual CCD-0011094 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion_cooking/ranges/ccd-0011094.pdf"
+    },
+    {
+     "title": "Greystone 21 inch freestanding digital gas range troubleshooting and service manual CCD-0011087 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/greystone_appliances/troubleshooting/ccd-0011087.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "lippert-range-yellow-flame",
+   "brands": [
+    "greystone"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Burner flame yellow or orange",
+   "appliesTo": "Greystone RV gas ranges CF-RV17 / CF-RV21 series (analog) and CF-RV17-D / CF-RV21-D digital series; Greystone digital gas ranges GGR17D3DA1B / GGR21D3DA1B (2-in-1 with FFD) and GGR21D3DA3B (21 in. freestanding)",
+   "meaning": "The surface burner flame is yellow or orange instead of blue.",
+   "checks": [
+    "Debris may be in the gas line - let the burner run a few minutes to see if the flame turns blue.",
+    "Humid air (for example from a humidifier) can make flames burn yellow."
+   ],
+   "steps": [],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "flame",
+    "yellow",
+    "orange",
+    "burner",
+    "gas"
+   ],
+   "sources": [
+    {
+     "title": "Greystone RV gas ranges 17 and 21 inch troubleshooting and service manual CCD-0007980 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/greystone_appliances/troubleshooting/ccd-0007980.pdf"
+    },
+    {
+     "title": "Greystone 17D and 21D inch digital gas range troubleshooting and service manual CCD-0007847 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion_cooking/ranges/ccd-0007847.pdf"
+    },
+    {
+     "title": "Greystone 17 and 21 inch 2-in-1 digital gas range with FFD troubleshooting and service manual CCD-0011094 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/furrion_cooking/ranges/ccd-0011094.pdf"
+    },
+    {
+     "title": "Greystone 21 inch freestanding digital gas range troubleshooting and service manual CCD-0011087 (Lippert, support.lci1.com)",
+     "url": "https://lci-support-doc.s3.amazonaws.com/greystone_appliances/troubleshooting/ccd-0011087.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

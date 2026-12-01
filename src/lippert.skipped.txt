@@ -1,0 +1,5 @@
+2026-12-01 00:20 | https://lci-support-doc.s3.amazonaws.com/furrion%20documentation/refrigeration/troubleshooting/ccd-0008005.pdf | 17 cu.ft. French door table: problem/cause columns misaligned in PDF text; left out to avoid wrong pairing
+2026-12-01 00:25 | https://lci-support-doc.s3.amazonaws.com/greystone_appliances/troubleshooting/ccd-0007844.pdf | 0.9 cu.ft. built-in microwave GSMW09: troubleshooting text not extractable; left out
+2026-12-01 00:25 | https://lci-support-doc.s3.amazonaws.com/greystone_appliances/troubleshooting/ccd-0007857.pdf | 1.3 cu.ft. built-in microwave P10034AP: troubleshooting text not extractable; left out
+2026-12-01 00:30 | https://support.lci1.com/greystone-cooktops-griddles | cooktop/griddle/induction manuals not processed (time budget)
+2026-12-01 00:30 | https://support.lci1.com/documents/everchill-11-cubic-foot-12-volt-refrigerator-faq (and Everchill/Greystone set-up and use guides) | not processed (time budget)

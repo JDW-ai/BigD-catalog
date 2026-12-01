@@ -1,0 +1,9 @@
+2026-11-30 21:17 | https://www.york.com/ | Imperva security check with hCaptcha (blocked for scripts and browser); York pages not opened, manualsUrl left null
+2026-11-30 21:18 | https://www.colemanac.com/ | Imperva security check (blocked); Coleman pages not opened, manualsUrl left null
+2026-11-30 21:21 | https://files.hvacnavigator.com/s/6100758-uim-b-0323.pdf | 403 expired signed link on Luxaire furnace pages (furnace installation manual with flash code table not reachable)
+2026-11-30 21:21 | https://files.hvacnavigator.com/s/6411591-uim-c-0125.pdf | 403 expired signed link on Luxaire product page
+2026-11-30 21:21 | https://files.hvacnavigator.com/s/6445225-uim-b-0125.pdf | 403 expired signed link on Luxaire product page
+2026-11-30 21:21 | https://files.hvacnavigator.com/s/6519070-uim-a-0125.pdf | 403 expired signed link on Luxaire product page
+2026-11-30 21:23 | https://www.hvacnavigator.com/ | redirects to Solution Navigator login portal; no public document search
+2026-11-30 21:24 | https://www.upgnet.com/ | 403 forbidden
+2026-11-30 21:25 | https://docs.johnsoncontrols.com/ductedsystems/ | public portal only holds residential user's manuals (no fault code tables) for York/Coleman/Luxaire furnaces; not used

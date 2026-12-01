@@ -1,0 +1,456 @@
+{
+ "group": "sharp",
+ "brands": [
+  {
+   "id": "sharp",
+   "name": "Sharp",
+   "family": "sharp",
+   "aliases": [
+    "Sharp USA",
+    "Sharp Electronics",
+    "Sharp Home Appliances"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "sharpusa.com",
+    "www.sharpusa.com",
+    "files.sharpusa.com",
+    "support.sharpusa.com"
+   ],
+   "manualsUrl": "https://www.sharpusa.com/support",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "sharp-microwave-er01",
+   "brands": [
+    "sharp"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "Er01",
+   "altCodes": [],
+   "title": "Er01 - sensor error",
+   "appliesTo": "Sharp over-the-range microwave SMO1752JS",
+   "meaning": "SENSOR ERROR: the door was opened or STOP/CLEAR was pressed during a sensor cook before the cooking time showed, so the vapor measurement was interrupted.",
+   "checks": [],
+   "steps": [
+    "Press STOP/CLEAR and finish cooking manually.",
+    "Next time, do not open the door or press STOP/CLEAR until the cook time appears."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "er01",
+    "sensor error",
+    "sensor",
+    "door"
+   ],
+   "sources": [
+    {
+     "title": "Sharp over-the-range microwave oven SMO1752JS operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMO1752JS_OM.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "sharp-microwave-drawer-error",
+   "brands": [
+    "sharp"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "ERROR",
+   "altCodes": [],
+   "title": "ERROR in the display",
+   "appliesTo": "Sharp Microwave Drawer SMD2470AS/SMD2470AH/SMD3070AS and SMD2489ES",
+   "meaning": "Shown in two cases: (1) during a sensor cook (except Popcorn) the sensor did not detect vapor properly, and the microwave turns off; (2) an incorrect clock time was entered (12-hour clock).",
+   "checks": [],
+   "steps": [
+    "Sensor cook: check the food and finish cooking manually if more time is needed.",
+    "Clock: touch STOP/CLEAR and enter the time again."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "sensor",
+    "clock",
+    "turns off"
+   ],
+   "sources": [
+    {
+     "title": "Sharp Microwave Drawer SMD2470AS / SMD2470AH / SMD3070AS operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMD2470AS_SMD2470AH_SMD3070AS_OM_EN_v02.pdf"
+    },
+    {
+     "title": "Sharp Microwave Drawer SMD2489ES operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMD2489ES_%20OM.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "sharp-microwave-drawer-2-hour",
+   "brands": [
+    "sharp"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "ERROR 2 HOUR MAX TIME TOUCH CLEAR",
+   "altCodes": [
+    "ERROR 2 HOUR MAX TIME"
+   ],
+   "title": "ERROR 2 HOUR MAX TIME",
+   "appliesTo": "Sharp Convection Microwave Drawer SMD2499FS",
+   "meaning": "A cook time over the 2-hour maximum was entered on a convection cycle.",
+   "checks": [],
+   "steps": [
+    "Touch CLEAR and enter a time of 2 hours or less."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "error",
+    "2 hour",
+    "max time",
+    "convection"
+   ],
+   "sources": [
+    {
+     "title": "Sharp Convection Microwave Drawer SMD2499FS operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveDrawerOvens/Manuals/SMD2499FS_Operation_Manual_TINSEB579MRR0.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "sharp-microwave-drawer-lock-on",
+   "brands": [
+    "sharp"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "LOCK ON",
+   "altCodes": [],
+   "title": "LOCK ON - touch controls will not operate",
+   "appliesTo": "Sharp Microwave Drawer SMD2470AS/SMD2470AH/SMD3070AS and SMD2489ES",
+   "meaning": "Control Lock is on, so the touch controls do not work.",
+   "checks": [],
+   "steps": [
+    "Touch and hold STOP/CLEAR for 3 seconds; LOCK OFF shows."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lock",
+    "locked",
+    "control lock",
+    "buttons don't work",
+    "touch controls"
+   ],
+   "sources": [
+    {
+     "title": "Sharp Microwave Drawer SMD2470AS / SMD2470AH / SMD3070AS operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMD2470AS_SMD2470AH_SMD3070AS_OM_EN_v02.pdf"
+    },
+    {
+     "title": "Sharp Microwave Drawer SMD2489ES operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMD2489ES_%20OM.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "sharp-microwave-drawer-not-operate",
+   "brands": [
+    "sharp"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Microwave Drawer does not operate (all or part)",
+   "appliesTo": "Sharp Microwave Drawer SMD2470AS/SMD2470AH/SMD3070AS and SMD2489ES",
+   "meaning": "Part or all of the Microwave Drawer does not work.",
+   "checks": [
+    "Power cord not fully plugged in.",
+    "Power outage (check the house lights).",
+    "House fuse/breaker out.",
+    "Demo Mode is on (drawer does not heat in Demo Mode; display counts down quickly)."
+   ],
+   "steps": [
+    "Plug the cord in tightly.",
+    "Replace the fuse or reset the breaker.",
+    "Cancel Demo Mode: touch HELP/SETTINGS five times (DEMO OFF? TOUCH START), then touch START/+30 SEC."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dead",
+    "won't work",
+    "no power",
+    "demo",
+    "not heating"
+   ],
+   "sources": [
+    {
+     "title": "Sharp Microwave Drawer SMD2470AS / SMD2470AH / SMD3070AS operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMD2470AS_SMD2470AH_SMD3070AS_OM_EN_v02.pdf"
+    },
+    {
+     "title": "Sharp Microwave Drawer SMD2489ES operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMD2489ES_%20OM.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "sharp-microwave-drawer-no-heat",
+   "brands": [
+    "sharp"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Food in Microwave Drawer is not heated",
+   "appliesTo": "Sharp Microwave Drawer SMD2470AS/SMD2470AH/SMD3070AS and SMD2489ES",
+   "meaning": "The drawer runs but food does not heat.",
+   "checks": [
+    "No power to the appliance (see 'does not operate').",
+    "Controls set wrong.",
+    "Demo Mode is on."
+   ],
+   "steps": [
+    "Check the controls are set correctly.",
+    "Cancel Demo Mode (HELP/SETTINGS five times, then START/+30 SEC)."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no heat",
+    "not heating",
+    "cold food",
+    "demo"
+   ],
+   "sources": [
+    {
+     "title": "Sharp Microwave Drawer SMD2470AS / SMD2470AH / SMD3070AS operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMD2470AS_SMD2470AH_SMD3070AS_OM_EN_v02.pdf"
+    },
+    {
+     "title": "Sharp Microwave Drawer SMD2489ES operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMD2489ES_%20OM.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "sharp-microwave-drawer-light",
+   "brands": [
+    "sharp"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Microwave Drawer light does not work",
+   "appliesTo": "Sharp Microwave Drawer SMD2470AS/SMD2470AH/SMD3070AS and SMD2489ES",
+   "meaning": "The drawer light is out: the bulb is loose or burned out.",
+   "checks": [],
+   "steps": [
+    "Call for service."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "light",
+    "bulb",
+    "lamp"
+   ],
+   "sources": [
+    {
+     "title": "Sharp Microwave Drawer SMD2470AS / SMD2470AH / SMD3070AS operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMD2470AS_SMD2470AH_SMD3070AS_OM_EN_v02.pdf"
+    },
+    {
+     "title": "Sharp Microwave Drawer SMD2489ES operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMD2489ES_%20OM.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "sharp-microwave-drawer-display-flash",
+   "brands": [
+    "sharp"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Display flashes",
+   "appliesTo": "Sharp Microwave Drawer SMD2470AS/SMD2470AH/SMD3070AS and SMD2489ES",
+   "meaning": "There was a power failure.",
+   "checks": [],
+   "steps": [
+    "Touch Clear and reset the clock.",
+    "If the drawer was cooking, set the cooking function again."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "display flashing",
+    "power failure",
+    "clock"
+   ],
+   "sources": [
+    {
+     "title": "Sharp Microwave Drawer SMD2470AS / SMD2470AH / SMD3070AS operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMD2470AS_SMD2470AH_SMD3070AS_OM_EN_v02.pdf"
+    },
+    {
+     "title": "Sharp Microwave Drawer SMD2489ES operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMD2489ES_%20OM.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "sharp-microwave-otr-not-cooking",
+   "brands": [
+    "sharp"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Time counts down but oven is not cooking",
+   "appliesTo": "Sharp over-the-range microwave SMO1752JS",
+   "meaning": "The display counts down but the food is not being cooked.",
+   "checks": [
+    "Door not firmly closed."
+   ],
+   "steps": [
+    "Close the door firmly."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "not heating",
+    "no heat",
+    "counting down",
+    "door"
+   ],
+   "sources": [
+    {
+     "title": "Sharp over-the-range microwave oven SMO1752JS operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMO1752JS_OM.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "sharp-microwave-otr-arcing",
+   "brands": [
+    "sharp"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Arcing (sparks) in the oven",
+   "appliesTo": "Sharp over-the-range microwave SMO1752JS",
+   "meaning": "Sparks inside the microwave.",
+   "checks": [
+    "Dishes not microwave-safe.",
+    "Wire twist ties used.",
+    "Oven run empty."
+   ],
+   "steps": [
+    "Use only microwave-safe dishes, remove twist ties, and never run the oven empty."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "arcing",
+    "sparks",
+    "sparking"
+   ],
+   "sources": [
+    {
+     "title": "Sharp over-the-range microwave oven SMO1752JS operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMO1752JS_OM.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "sharp-microwave-otr-undercooked",
+   "brands": [
+    "sharp"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Food is undercooked",
+   "appliesTo": "Sharp over-the-range microwave SMO1752JS",
+   "meaning": "Food is not cooked enough.",
+   "checks": [
+    "Recipe directions (amount, time, power level) not followed.",
+    "Low household voltage.",
+    "Food not fully defrosted."
+   ],
+   "steps": [
+    "Check household voltage.",
+    "Try plugging the oven into an outlet on a separate circuit.",
+    "Fully defrost food before cooking."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "undercooked",
+    "weak",
+    "slow",
+    "voltage",
+    "not heating well"
+   ],
+   "sources": [
+    {
+     "title": "Sharp over-the-range microwave oven SMO1752JS operation manual",
+     "url": "https://files.sharpusa.com/Downloads/ForHome/HomeAppliances/MicrowaveOvens/Manuals/SMO1752JS_OM.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

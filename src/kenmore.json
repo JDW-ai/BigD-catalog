@@ -1,0 +1,3595 @@
+{
+ "group": "kenmore",
+ "brands": [
+  {
+   "id": "kenmore",
+   "name": "Kenmore",
+   "family": "kenmore",
+   "aliases": [
+    "Kenmore Elite",
+    "Sears Kenmore",
+    "Kenmore Appliances"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "kenmore.com",
+    "www.kenmore.com",
+    "searspartsdirect.com",
+    "www.searspartsdirect.com",
+    "c.searspartsdirect.com"
+   ],
+   "manualsUrl": "https://www.kenmore.com/manuals",
+   "manualsUrlTemplate": null,
+   "partsUrl": "https://www.searspartsdirect.com/brand/0582/kenmore-parts",
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "kenmore-washer-ie-796fl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "IE",
+   "altCodes": [],
+   "title": "Water inlet (fill) error",
+   "appliesTo": "Kenmore and Kenmore Elite front-load washers with model numbers starting 796",
+   "meaning": "The washer did not reach its first water level within 8 minutes, or its final level within 25 minutes.",
+   "checks": [
+    "Water faucets behind the washer fully open.",
+    "Inlet water valves working."
+   ],
+   "steps": [
+    "If the inlet valves are bad, replace the inlet water valve assembly.",
+    "If the valves are fine, replace the main electronic control board."
+   ],
+   "parts": [
+    {
+     "name": "Inlet water valve assembly",
+     "number": null
+    },
+    {
+     "name": "Main electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "fill",
+    "no water",
+    "water supply",
+    "inlet",
+    "valve",
+    "ie"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-ue-796fl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "UE",
+   "altCodes": [],
+   "title": "Unbalanced load",
+   "appliesTo": "Kenmore and Kenmore Elite front-load washers with model numbers starting 796",
+   "meaning": "The load cannot be balanced for spin.",
+   "checks": [
+    "Washer is level.",
+    "Load is not too small; a very small load cannot balance.",
+    "Load is not tangled, and heavy items are not mixed with light ones."
+   ],
+   "steps": [
+    "Add a towel or two (or more items) to a small load.",
+    "Untangle and spread out the load, then restart the spin."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "unbalanced",
+    "spin",
+    "shaking",
+    "load",
+    "ue"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-oe-796fl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "OE",
+   "altCodes": [],
+   "title": "Drains slowly / drain error",
+   "appliesTo": "Kenmore and Kenmore Elite front-load washers with model numbers starting 796",
+   "meaning": "The washer is not draining fast enough.",
+   "checks": [
+    "House drain clear.",
+    "Drain hose not kinked or blocked.",
+    "Wire harness between the control board and drain pump connected and not damaged."
+   ],
+   "steps": [
+    "Clear any clog in the drain or hose.",
+    "Reconnect loose wires or replace a damaged harness.",
+    "If the drain pump does not run when it should, replace it."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    },
+    {
+     "name": "Wire harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "drain",
+    "not draining",
+    "water left",
+    "pump",
+    "oe"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-fe-796fl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "FE",
+   "altCodes": [],
+   "title": "Water overflow (overfill)",
+   "appliesTo": "Kenmore and Kenmore Elite front-load washers with model numbers starting 796",
+   "meaning": "Too much water is in the washer. The drain pump runs nonstop while this code shows.",
+   "checks": [
+    "Check whether the inlet water valves shut off fully after the washer fills."
+   ],
+   "steps": [
+    "If the inlet valves do not shut off, replace the inlet water valve assembly."
+   ],
+   "parts": [
+    {
+     "name": "Inlet water valve assembly",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Shut off the water supply if the washer keeps filling."
+   ],
+   "keywords": [
+    "overfill",
+    "overflow",
+    "too much water",
+    "valve",
+    "fe"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-pe-796",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "PE",
+   "altCodes": [],
+   "title": "Water level sensor failure",
+   "appliesTo": "Kenmore and Kenmore Elite front-load and top-load washers with model numbers starting 796",
+   "meaning": "The control has a problem with the water level sensor.",
+   "checks": [
+    "Wire harness connections between the water level sensor and the control board."
+   ],
+   "steps": [
+    "Reconnect loose wires or replace a damaged harness.",
+    "If the wiring is fine, replace the water level sensor."
+   ],
+   "parts": [
+    {
+     "name": "Water level sensor",
+     "number": null
+    },
+    {
+     "name": "Wire harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "water level",
+    "pressure",
+    "sensor",
+    "pe"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-front-load-washer/0582"
+    },
+    {
+     "title": "Kenmore 796 model top-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-top-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-de-796fl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dE",
+   "altCodes": [
+    "DE"
+   ],
+   "title": "Door open / door lock error",
+   "appliesTo": "Kenmore and Kenmore Elite front-load washers with model numbers starting 796",
+   "meaning": "The control senses the door is open or not locked.",
+   "checks": [
+    "Door for anything blocking it from closing.",
+    "Door parts for damage.",
+    "Wiring to the door lock/switch assembly."
+   ],
+   "steps": [
+    "Replace any damaged door parts.",
+    "If the door closes properly and wiring is fine, the door lock/switch assembly usually needs replacing."
+   ],
+   "parts": [
+    {
+     "name": "Door lock/switch assembly",
+     "number": null
+    },
+    {
+     "name": "Washer door parts",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "door",
+    "door lock",
+    "won't start",
+    "latch",
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-te-796fl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "tE",
+   "altCodes": [
+    "TE"
+   ],
+   "title": "Heating / water temperature sensor error",
+   "appliesTo": "Kenmore and Kenmore Elite front-load washers with model numbers starting 796",
+   "meaning": "The control has a problem with the drum thermistor (temperature sensor) or the heater.",
+   "checks": [
+    "Wiring connections on the drum thermistor.",
+    "Thermistor resistance: about 40,000 ohms at 85 F.",
+    "Heating element for damage."
+   ],
+   "steps": [
+    "Replace the thermistor if it reads wrong.",
+    "Replace the heating element if it is bad."
+   ],
+   "parts": [
+    {
+     "name": "Drum thermistor",
+     "number": null
+    },
+    {
+     "name": "Heating element",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "heater",
+    "temperature",
+    "thermistor",
+    "hot water",
+    "te"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-le-796fl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "LE",
+   "altCodes": [],
+   "title": "Locked motor",
+   "appliesTo": "Kenmore and Kenmore Elite front-load washers with model numbers starting 796",
+   "meaning": "The control senses the drive motor is locked or not turning right.",
+   "checks": [
+    "Wire harness connections on the motor and the hall sensor (tachometer)."
+   ],
+   "steps": [
+    "Repair any wiring problem.",
+    "If wiring is fine, look for damaged motor parts and replace them.",
+    "If the motor checks out, the hall sensor may need replacing."
+   ],
+   "parts": [
+    {
+     "name": "Drive motor parts",
+     "number": null
+    },
+    {
+     "name": "Hall sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "motor",
+    "locked",
+    "won't spin",
+    "won't tumble",
+    "le"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-ee-796fl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "EE",
+   "altCodes": [],
+   "title": "Control board memory (EEPROM) error",
+   "appliesTo": "Kenmore and Kenmore Elite front-load washers with model numbers starting 796",
+   "meaning": "The memory chip on the main control board is corrupted.",
+   "checks": [],
+   "steps": [
+    "Unplug the washer for 5 minutes, then plug it back in.",
+    "If the code does not clear, replace the main control board."
+   ],
+   "parts": [
+    {
+     "name": "Main electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "control board",
+    "eeprom",
+    "memory",
+    "ee"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-ie-796tl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "IE",
+   "altCodes": [],
+   "title": "Fills slowly",
+   "appliesTo": "Kenmore and Kenmore Elite top-load washers with model numbers starting 796",
+   "meaning": "Water is coming in too slowly.",
+   "checks": [
+    "Water faucets behind the washer fully open.",
+    "Fill hoses not kinked or frozen (winter).",
+    "Screens on the water inlet valves for debris or deposits."
+   ],
+   "steps": [
+    "Replace the water inlet valve assembly if its screens are clogged."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet valve assembly",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "slow fill",
+    "no water",
+    "inlet",
+    "valve",
+    "ie"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model top-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-top-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-dl-796tl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "dL",
+   "altCodes": [
+    "DL"
+   ],
+   "title": "Lid lock failure",
+   "appliesTo": "Kenmore and Kenmore Elite top-load washers with model numbers starting 796",
+   "meaning": "The lid lock did not lock or report its position correctly.",
+   "checks": [
+    "Debris in the lid lock that keeps it from engaging.",
+    "Wiring on the lid lock/switch assembly."
+   ],
+   "steps": [
+    "Clear any debris.",
+    "If wiring is fine, replace the lid lock/switch assembly."
+   ],
+   "parts": [
+    {
+     "name": "Lid lock/switch assembly",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "lid",
+    "lid lock",
+    "won't start",
+    "locked",
+    "dl"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model top-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-top-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-fe-796tl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "FE",
+   "altCodes": [],
+   "title": "Water level too high",
+   "appliesTo": "Kenmore and Kenmore Elite top-load washers with model numbers starting 796",
+   "meaning": "The washer keeps filling, usually because a water valve failed.",
+   "checks": [],
+   "steps": [
+    "Unplug the washer and shut off the water supply.",
+    "Replace the water inlet valve assembly."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet valve assembly",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Shut off the water supply right away to stop flooding."
+   ],
+   "keywords": [
+    "overfill",
+    "overflow",
+    "keeps filling",
+    "valve",
+    "fe"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model top-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-top-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-e6-796tl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E6",
+   "altCodes": [],
+   "title": "Clutch error",
+   "appliesTo": "Kenmore and Kenmore Elite top-load washers with model numbers starting 796",
+   "meaning": "The control senses a problem with the clutch motor.",
+   "checks": [
+    "Wire harness connections between the main control board and the clutch motor."
+   ],
+   "steps": [
+    "If wiring is fine, the clutch motor or the main control board usually needs replacing."
+   ],
+   "parts": [
+    {
+     "name": "Clutch motor",
+     "number": null
+    },
+    {
+     "name": "Main electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "clutch",
+    "won't spin",
+    "won't agitate",
+    "e6"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model top-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-top-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-ue-796tl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "uE",
+   "altCodes": [
+    "UE"
+   ],
+   "title": "Load out of balance or too small",
+   "appliesTo": "Kenmore and Kenmore Elite top-load washers with model numbers starting 796",
+   "meaning": "The load is unbalanced or too small to spin.",
+   "checks": [
+    "If the tub bangs hard during spin, check the suspension rod/spring assemblies."
+   ],
+   "steps": [
+    "For a small load, add a few towels or garments.",
+    "For a normal load, spread it out and try the spin again.",
+    "Replace damaged suspension rod/spring assemblies."
+   ],
+   "parts": [
+    {
+     "name": "Suspension rod/spring assembly",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "unbalanced",
+    "spin",
+    "banging",
+    "shaking",
+    "ue"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model top-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-top-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-le-796tl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "LE",
+   "altCodes": [],
+   "title": "Drive motor overload",
+   "appliesTo": "Kenmore and Kenmore Elite top-load washers with model numbers starting 796",
+   "meaning": "The motor's thermal overload tripped, from a failed motor or something dragging in the drive system.",
+   "checks": [
+    "With the washer unplugged, see if the basket turns freely.",
+    "Wiring between the drive motor and control board.",
+    "Motor winding resistance: 5 to 15 ohms."
+   ],
+   "steps": [
+    "If the basket does not turn freely, find and fix what is binding.",
+    "Replace the motor if it is bad."
+   ],
+   "parts": [
+    {
+     "name": "Drive motor",
+     "number": null
+    },
+    {
+     "name": "Drive system parts",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "motor",
+    "overload",
+    "won't spin",
+    "hot",
+    "le"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model top-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-796-model-top-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-f8e1-110vmw",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "F8 E1",
+   "altCodes": [
+    "F8E1",
+    "Wash LED on"
+   ],
+   "title": "No fill or long fill",
+   "appliesTo": "Kenmore top-load VMW washers with model numbers starting 110. Models without a display may show the Wash light on.",
+   "meaning": "The washer does not sense water coming in.",
+   "checks": [
+    "Water faucets behind the washer fully open.",
+    "Fill hoses and inlet water valves."
+   ],
+   "steps": [
+    "Replace the inlet water valve assembly if it is bad.",
+    "If water does come in but is not sensed, the main control board (it holds the water level pressure switch) usually needs replacing."
+   ],
+   "parts": [
+    {
+     "name": "Inlet water valve assembly",
+     "number": null
+    },
+    {
+     "name": "Main electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "fill",
+    "no water",
+    "long fill",
+    "valve",
+    "f8e1"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 110 model VMW top-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-110-model-vmw-top-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-f9e1-110vmw",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "F9 E1",
+   "altCodes": [
+    "F9E1",
+    "Spin LED on"
+   ],
+   "title": "Long drain time",
+   "appliesTo": "Kenmore top-load VMW washers with model numbers starting 110. Models without a display may show the Spin light on.",
+   "meaning": "The washer did not drain after the drain pump ran for 10 minutes.",
+   "checks": [
+    "House drain and drain hose for clogs or kinks."
+   ],
+   "steps": [
+    "If the drain path is clear, check the drain pump and replace it if bad."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "drain",
+    "not draining",
+    "pump",
+    "f9e1"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 110 model VMW top-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-110-model-vmw-top-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-f5e2-110vmw",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "F5 E2",
+   "altCodes": [
+    "F5E2"
+   ],
+   "title": "Lid lock fault",
+   "appliesTo": "Kenmore top-load VMW washers with model numbers starting 110",
+   "meaning": "The lid did not lock.",
+   "checks": [
+    "Debris or an object stopping the lock from catching the lid strike."
+   ],
+   "steps": [
+    "If nothing is in the way, replace the lid lock/switch assembly."
+   ],
+   "parts": [
+    {
+     "name": "Lid lock/switch assembly",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "lid",
+    "lid lock",
+    "won't start",
+    "f5e2"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 110 model VMW top-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-110-model-vmw-top-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-f7e1-110vmw",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "F7 E1",
+   "altCodes": [
+    "F7E1"
+   ],
+   "title": "Basket speed sensor fault",
+   "appliesTo": "Kenmore top-load VMW washers with model numbers starting 110",
+   "meaning": "The control cannot read basket speed.",
+   "checks": [
+    "See if the basket turns freely.",
+    "Wiring on the shifter assembly (it holds the speed sensor)."
+   ],
+   "steps": [
+    "Replace damaged drive parts if the basket binds.",
+    "If the basket turns fine and wiring is good, the shifter usually needs replacing."
+   ],
+   "parts": [
+    {
+     "name": "Shifter assembly",
+     "number": null
+    },
+    {
+     "name": "Drive system parts",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "speed sensor",
+    "shifter",
+    "won't spin",
+    "f7e1"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 110 model VMW top-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-110-model-vmw-top-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-f0e5-110vmw",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "F0 E5",
+   "altCodes": [
+    "F0E5"
+   ],
+   "title": "Unbalanced load",
+   "appliesTo": "Kenmore top-load VMW washers with model numbers starting 110",
+   "meaning": "The load is out of balance.",
+   "checks": [
+    "Suspension rods and springs."
+   ],
+   "steps": [
+    "Spread the load evenly in the basket.",
+    "If a suspension rod/spring is broken, replace all of them (sold as a kit of 4)."
+   ],
+   "parts": [
+    {
+     "name": "Suspension rod/spring kit",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "unbalanced",
+    "spin",
+    "shaking",
+    "f0e5"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 110 model VMW top-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-110-model-vmw-top-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-f02-110fl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "F/02",
+   "altCodes": [
+    "F02",
+    "F 02"
+   ],
+   "title": "Drains slowly",
+   "appliesTo": "Kenmore front-load washers with model numbers starting 110",
+   "meaning": "The washer is draining too slowly.",
+   "checks": [
+    "Too many suds; the washer cannot drain very sudsy water.",
+    "Large-item filter in the drain pump for a clog."
+   ],
+   "steps": [
+    "Clear the suds and any clog.",
+    "Replace the drain pump if it is bad."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "drain",
+    "slow drain",
+    "suds",
+    "pump",
+    "f02"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 110 model high-efficiency front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-110-model-high-efficiency-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-f09-110fl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "F/09",
+   "altCodes": [
+    "F09",
+    "F 09"
+   ],
+   "title": "Overflow",
+   "appliesTo": "Kenmore front-load washers with model numbers starting 110",
+   "meaning": "The control senses too much water. The drain pump runs nonstop.",
+   "checks": [
+    "If the tub is overfilled, check that the water inlet valve shuts off fully."
+   ],
+   "steps": [
+    "Replace the water inlet valve assembly if it leaks through.",
+    "If the tub is empty when this code shows, replace the water-level pressure switch."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet valve assembly",
+     "number": null
+    },
+    {
+     "name": "Water-level pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "overfill",
+    "overflow",
+    "valve",
+    "pressure switch",
+    "f09"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 110 model high-efficiency front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-110-model-high-efficiency-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-fdl-110fl",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "F/dL",
+   "altCodes": [
+    "FdL",
+    "F/dU",
+    "FdU"
+   ],
+   "title": "Door lock or unlock error",
+   "appliesTo": "Kenmore front-load washers with model numbers starting 110. F/dL = will not lock, F/dU = will not unlock.",
+   "meaning": "The door lock cannot lock (F/dL) or unlock (F/dU).",
+   "checks": [
+    "Door lock assembly for damage or loose wiring."
+   ],
+   "steps": [
+    "If nothing is found, the door lock assembly usually needs replacing."
+   ],
+   "parts": [
+    {
+     "name": "Door lock assembly",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "door",
+    "door lock",
+    "locked",
+    "won't open",
+    "fdl",
+    "fdu"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 110 model high-efficiency front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-110-model-high-efficiency-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-e11-417",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E11",
+   "altCodes": [],
+   "title": "Fill time too long",
+   "appliesTo": "Kenmore front-load washers with model numbers starting 417. Models without a display blink the status lights (first digit) and the Start light (second digit).",
+   "meaning": "The washer took too long to fill.",
+   "checks": [
+    "Water faucets fully open; fill lines not frozen.",
+    "Water flow through the fill hoses (disconnect them and check).",
+    "Inlet screens on the water inlet valve.",
+    "Drain hose installed correctly; a wrong install lets fill water siphon out.",
+    "Drain pump for debris (coins, clips)."
+   ],
+   "steps": [
+    "If water flow is weak, the house supply needs repair.",
+    "If the inlet screens are clogged, replace the valve assembly instead of cleaning the screens (cleaning can let debris jam the valves open and flood).",
+    "If nothing else fixes it, replace the water inlet valve assembly."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet valve assembly",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "fill",
+    "no water",
+    "slow fill",
+    "siphon",
+    "e11"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 417 model front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-417-model-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-e21-417",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E21",
+   "altCodes": [],
+   "title": "Drains slowly",
+   "appliesTo": "Kenmore front-load washers with model numbers starting 417",
+   "meaning": "The washer is draining too slowly.",
+   "checks": [
+    "House drain and washer drain hose for clogs.",
+    "Drain pump for a clog."
+   ],
+   "steps": [
+    "Clear any clogs.",
+    "If the drain path is clear, the drain pump usually needs replacing."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "drain",
+    "not draining",
+    "pump",
+    "e21"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 417 model front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-417-model-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-e43-417",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E43",
+   "altCodes": [
+    "E47",
+    "E48"
+   ],
+   "title": "Door lock circuit problem",
+   "appliesTo": "Kenmore front-load washers with model numbers starting 417. E47 = door lock circuit open in spin; E48 = door lock circuit problem.",
+   "meaning": "The control senses a problem in the door lock circuit.",
+   "checks": [
+    "Wire harness between the door lock assembly and the control board."
+   ],
+   "steps": [
+    "Reconnect loose wires or replace a damaged harness.",
+    "If wiring is fine, the door lock assembly usually needs replacing.",
+    "For E43: if a new door lock does not fix it, replace the control board."
+   ],
+   "parts": [
+    {
+     "name": "Door lock assembly",
+     "number": null
+    },
+    {
+     "name": "Wire harness",
+     "number": null
+    },
+    {
+     "name": "Electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "door",
+    "door lock",
+    "won't start",
+    "won't spin",
+    "e43",
+    "e47",
+    "e48"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 417 model front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-417-model-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-washer-e52-417",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "washer"
+   ],
+   "kind": "code",
+   "code": "E52",
+   "altCodes": [
+    "E59"
+   ],
+   "title": "Motor tachometer signal problem",
+   "appliesTo": "Kenmore front-load washers with model numbers starting 417. E59 = no tachometer signal for 3 seconds.",
+   "meaning": "The control gets a bad or no speed signal from the drive motor tachometer.",
+   "checks": [
+    "Wire harness between the drive motor and the motor control board.",
+    "Tachometer resistance at the motor: 105 to 130 ohms.",
+    "For E59 also: remove the belt and check that the motor and the tub pulley turn freely; motor windings 4 to 6 ohms."
+   ],
+   "steps": [
+    "Reconnect loose wires or replace a damaged harness.",
+    "If the tachometer reads outside 105-130 ohms, replace the drive motor (the tachometer is built in).",
+    "If the tachometer is fine, replace the motor control board."
+   ],
+   "parts": [
+    {
+     "name": "Drive motor",
+     "number": null
+    },
+    {
+     "name": "Motor control board",
+     "number": null
+    },
+    {
+     "name": "Wire harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the washer before checking wiring or parts."
+   ],
+   "keywords": [
+    "motor",
+    "tachometer",
+    "won't spin",
+    "won't tumble",
+    "e52",
+    "e59"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 417 model front-load washer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/washer-repair/1234598/kenmore-417-model-front-load-washer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dryer-te1-796",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "tE1",
+   "altCodes": [
+    "TE1",
+    "tE2",
+    "TE2"
+   ],
+   "title": "Thermistor failure",
+   "appliesTo": "Kenmore dryers with model numbers starting 796",
+   "meaning": "The control senses the thermistor (temperature sensor) has failed.",
+   "checks": [
+    "Thermistor resistance: about 10,000 ohms at room temperature."
+   ],
+   "steps": [
+    "Replace the thermistor if it reads wrong."
+   ],
+   "parts": [
+    {
+     "name": "Thermistor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dryer before checking wiring or parts."
+   ],
+   "keywords": [
+    "thermistor",
+    "temperature",
+    "no heat",
+    "te1",
+    "te2"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model dryer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dryer-repair/1234594/kenmore-796-model-dryer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dryer-de-796",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "dE",
+   "altCodes": [
+    "DE"
+   ],
+   "title": "Door switch error",
+   "appliesTo": "Kenmore dryers with model numbers starting 796",
+   "meaning": "The control has a problem with the door switch.",
+   "checks": [
+    "Test the door switch with the diagnostic test mode in the tech sheet (usually stored in the console)."
+   ],
+   "steps": [
+    "Replace the door switch if it is bad."
+   ],
+   "parts": [
+    {
+     "name": "Door switch",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "door",
+    "door switch",
+    "won't start",
+    "de"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 796 model dryer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dryer-repair/1234594/kenmore-796-model-dryer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dryer-e1-110",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E1",
+   "altCodes": [
+    "E2"
+   ],
+   "title": "Thermistor failure",
+   "appliesTo": "Kenmore electronic-control dryers with model numbers starting 110",
+   "meaning": "The control senses the thermistor (temperature sensor) has failed.",
+   "checks": [
+    "Thermistor resistance: about 10,000 ohms at room temperature."
+   ],
+   "steps": [
+    "Replace the thermistor if it reads wrong."
+   ],
+   "parts": [
+    {
+     "name": "Thermistor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dryer before checking wiring or parts."
+   ],
+   "keywords": [
+    "thermistor",
+    "temperature",
+    "e1",
+    "e2"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 110 series electronic control dryer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dryer-repair/1234594/kenmore-110-series-electronic-control-model-dryer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dryer-e3-110",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E3",
+   "altCodes": [],
+   "title": "Control parts do not match",
+   "appliesTo": "Kenmore electronic-control dryers with model numbers starting 110",
+   "meaning": "The user interface and the main control board do not match, usually after a wrong replacement part.",
+   "checks": [
+    "Part numbers of the user interface and the main control board."
+   ],
+   "steps": [
+    "Replace the wrong part with the correct one."
+   ],
+   "parts": [
+    {
+     "name": "User interface",
+     "number": null
+    },
+    {
+     "name": "Main electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "control board",
+    "mismatch",
+    "e3"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 110 series electronic control dryer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dryer-repair/1234594/kenmore-110-series-electronic-control-model-dryer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dryer-e24-417",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E24",
+   "altCodes": [
+    "E25"
+   ],
+   "title": "Thermistor error",
+   "appliesTo": "Kenmore dryers with model numbers starting 417. Models without a display flash the Drying/Cool Down/Wrinkle Rid/Clean Lint Filter lights (first digit) and the Start light (second digit; 10 = A, 11 = B).",
+   "meaning": "The control has a problem with the thermistor (temperature sensor).",
+   "checks": [
+    "Thermistor resistance: about 50,000 ohms."
+   ],
+   "steps": [
+    "Replace the thermistor if it is bad."
+   ],
+   "parts": [
+    {
+     "name": "Thermistor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dryer before checking wiring or parts."
+   ],
+   "keywords": [
+    "thermistor",
+    "temperature",
+    "e24",
+    "e25"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 417 model dryer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dryer-repair/1234594/kenmore-417-model-dryer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dryer-e4a-417",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E4A",
+   "altCodes": [],
+   "title": "Long dry time",
+   "appliesTo": "Kenmore dryers with model numbers starting 417. Models without a display flash the Drying/Cool Down/Wrinkle Rid/Clean Lint Filter lights (first digit) and the Start light (second digit; 10 = A, 11 = B).",
+   "meaning": "The normal dry time was exceeded, usually from a heating system problem.",
+   "checks": [
+    "Heating element (electric) or gas burner parts (gas)."
+   ],
+   "steps": [
+    "Replace any bad heating parts."
+   ],
+   "parts": [
+    {
+     "name": "Heating system parts",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dryer before checking wiring or parts."
+   ],
+   "keywords": [
+    "long dry",
+    "takes too long",
+    "no heat",
+    "e4a"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 417 model dryer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dryer-repair/1234594/kenmore-417-model-dryer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dryer-e5b-417",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E5B",
+   "altCodes": [],
+   "title": "No heat",
+   "appliesTo": "Kenmore dryers with model numbers starting 417. Models without a display flash the Drying/Cool Down/Wrinkle Rid/Clean Lint Filter lights (first digit) and the Start light (second digit; 10 = A, 11 = B).",
+   "meaning": "The dryer is not heating.",
+   "checks": [
+    "Electric: house circuit breakers not tripped.",
+    "Gas: gas shut-off valve fully open.",
+    "Heating system parts."
+   ],
+   "steps": [
+    "Replace any bad heating parts."
+   ],
+   "parts": [
+    {
+     "name": "Heating system parts",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dryer before checking wiring or parts."
+   ],
+   "keywords": [
+    "no heat",
+    "cold",
+    "not drying",
+    "e5b"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 417 model dryer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dryer-repair/1234594/kenmore-417-model-dryer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dryer-e8c-417",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dryer"
+   ],
+   "kind": "code",
+   "code": "E8C",
+   "altCodes": [],
+   "title": "High-limit thermostat trips often",
+   "appliesTo": "Kenmore dryers with model numbers starting 417. Models without a display flash the Drying/Cool Down/Wrinkle Rid/Clean Lint Filter lights (first digit) and the Start light (second digit; 10 = A, 11 = B).",
+   "meaning": "The dryer is overheating and tripping the high-limit thermostat.",
+   "checks": [
+    "Exhaust vent path for any blockage."
+   ],
+   "steps": [
+    "Clear the vent blockage.",
+    "If the dryer heats nonstop because a relay on the control board is stuck, replace the control board."
+   ],
+   "parts": [
+    {
+     "name": "Electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "A blocked vent makes the dryer overheat; clear it before running more loads."
+   ],
+   "keywords": [
+    "overheating",
+    "hot",
+    "vent",
+    "lint",
+    "high limit",
+    "e8c"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 417 model dryer error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dryer-repair/1234594/kenmore-417-model-dryer/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-clean-7-blinks-665",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "Clean light blinks 7 times",
+   "altCodes": [
+    "7 blinks"
+   ],
+   "title": "Heater circuit failure",
+   "appliesTo": "Kenmore and Kenmore Elite dishwashers with model numbers starting 665",
+   "meaning": "The control did not see the water warm up when the heating element was on.",
+   "checks": [
+    "Heating element, its wiring, the thermistor and the control board."
+   ],
+   "steps": [
+    "Replace the failed part."
+   ],
+   "parts": [
+    {
+     "name": "Heating element",
+     "number": null
+    },
+    {
+     "name": "Electronic control board",
+     "number": null
+    },
+    {
+     "name": "Thermistor",
+     "number": null
+    },
+    {
+     "name": "Circuit wiring",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off power to the dishwasher before checking wiring or parts."
+   ],
+   "keywords": [
+    "heater",
+    "not heating",
+    "blinking",
+    "clean light",
+    "7"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 665 model dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-665-model-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-sanitized-blinks-665",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "Sanitized LED blinks at end of cycle",
+   "altCodes": [
+    "Sanitized light blinks"
+   ],
+   "title": "Sanitize temperature not reached",
+   "appliesTo": "Kenmore and Kenmore Elite dishwashers with model numbers starting 665",
+   "meaning": "The control could not confirm the sanitize water temperature (150 F, heater on for 10 minutes).",
+   "checks": [
+    "Incoming water temperature: below 120 F may be too cold to reach 150 F; above 150 F can keep the heater from staying on 10 minutes.",
+    "Heating element for damage."
+   ],
+   "steps": [
+    "Replace the heating element if it is damaged or does not heat."
+   ],
+   "parts": [
+    {
+     "name": "Heating element",
+     "number": null
+    }
+   ],
+   "safety": [],
+   "keywords": [
+    "sanitize",
+    "temperature",
+    "blinking",
+    "heater"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 665 model dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-665-model-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-3-1-he",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "3-1",
+   "altCodes": [
+    "F3E1",
+    "3-2",
+    "F3E2"
+   ],
+   "title": "Thermistor/OWI sensor failure",
+   "appliesTo": "Kenmore HE and Kenmore Elite HE dishwashers. Display models show F#E#; others flash the Clean light: first number of flashes, 2-second pause, then second number. 3-2 = shorted sensor.",
+   "meaning": "The water temperature sensor / optical water indicator (OWI) has failed or is shorted.",
+   "checks": [
+    "Wiring between the control board and the thermistor/OWI sensor."
+   ],
+   "steps": [
+    "Repair or replace a broken harness.",
+    "If wiring is fine, replace the thermistor/OWI sensor."
+   ],
+   "parts": [
+    {
+     "name": "Thermistor/OWI sensor",
+     "number": null
+    },
+    {
+     "name": "Wire harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dishwasher before checking wiring or parts."
+   ],
+   "keywords": [
+    "sensor",
+    "thermistor",
+    "owi",
+    "3-1",
+    "f3e1"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore HE dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-he-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-5-1-he",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "5-1",
+   "altCodes": [
+    "F5E1"
+   ],
+   "title": "Door switch failure",
+   "appliesTo": "Kenmore HE and Kenmore Elite HE dishwashers. Display models show F#E#; others flash the Clean light: first number of flashes, 2-second pause, then second number.",
+   "meaning": "The door was not closed within 4 seconds of pressing Start/Resume, or the door latch is broken.",
+   "checks": [
+    "Close the door within 4 seconds after pressing Start/Resume.",
+    "Door switch wire harness."
+   ],
+   "steps": [
+    "Reconnect loose wires or replace a damaged harness.",
+    "If the harness is fine, replace the door latch assembly."
+   ],
+   "parts": [
+    {
+     "name": "Door latch assembly",
+     "number": null
+    },
+    {
+     "name": "Wire harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dishwasher before taking the door apart."
+   ],
+   "keywords": [
+    "door",
+    "latch",
+    "won't start",
+    "5-1",
+    "f5e1"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore HE dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-he-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-6-1-he",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "6-1",
+   "altCodes": [
+    "F6E1"
+   ],
+   "title": "Won't fill",
+   "appliesTo": "Kenmore HE and Kenmore Elite HE dishwashers. Display models show F#E#; others flash the Clean light: first number of flashes, 2-second pause, then second number.",
+   "meaning": "The control does not sense water coming into the tub.",
+   "checks": [
+    "Something stuck under the overfill float (a float stuck up stops filling).",
+    "Water inlet valve screen for clogs.",
+    "Water flow from the supply line (put the end in a pan and open the valve briefly).",
+    "Wiring on the water inlet valve."
+   ],
+   "steps": [
+    "If the screen is clogged, replace the valve (do not just clean it; debris can make it stick open and flood).",
+    "If there is no flow from the line, the water supply needs repair.",
+    "If wiring is fine, the inlet valve or control board may need replacing."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet valve",
+     "number": null
+    },
+    {
+     "name": "Wire harness",
+     "number": null
+    },
+    {
+     "name": "Electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dishwasher and shut off the water before disconnecting the supply line."
+   ],
+   "keywords": [
+    "fill",
+    "no water",
+    "float",
+    "valve",
+    "6-1",
+    "f6e1"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore HE dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-he-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-6-3-he",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "6-3",
+   "altCodes": [
+    "F6E3"
+   ],
+   "title": "Suds or air in the pump",
+   "appliesTo": "Kenmore HE and Kenmore Elite HE dishwashers. Display models show F#E#; others flash the Clean light: first number of flashes, 2-second pause, then second number.",
+   "meaning": "There are too many suds or air in the water pump, often from low water.",
+   "checks": [
+    "Sudsy water (dish soap instead of dishwasher detergent causes suds).",
+    "Detergent dispenser for damage.",
+    "Water level should just touch the bottom of the overfill float.",
+    "Bowls or containers flipped over and holding water.",
+    "Water inlet valve screen."
+   ],
+   "steps": [
+    "Cancel the cycle to drain; the pump runs 3 minutes. Remove leftover suds by hand or wet/dry vac if needed.",
+    "Use only dishwasher detergent.",
+    "Load items so they cannot flip and hold water.",
+    "Replace a damaged dispenser or a bad inlet valve."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet valve",
+     "number": null
+    },
+    {
+     "name": "Detergent dispenser",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dishwasher and shut off the water before working on the valve."
+   ],
+   "keywords": [
+    "suds",
+    "foam",
+    "low water",
+    "6-3",
+    "f6e3"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore HE dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-he-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-7-1-he",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "7-1",
+   "altCodes": [
+    "F7E1"
+   ],
+   "title": "Heating element does not work",
+   "appliesTo": "Kenmore HE and Kenmore Elite HE dishwashers. Display models show F#E#; others flash the Clean light: first number of flashes, 2-second pause, then second number.",
+   "meaning": "The heating element is not heating.",
+   "checks": [
+    "Heating element for visible damage.",
+    "Wiring to the heating element."
+   ],
+   "steps": [
+    "Replace the heating element if damaged or if wiring is fine."
+   ],
+   "parts": [
+    {
+     "name": "Heating element",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off power to the dishwasher before checking wiring or parts."
+   ],
+   "keywords": [
+    "heater",
+    "not heating",
+    "not drying",
+    "7-1",
+    "f7e1"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore HE dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-he-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-8-1-he",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "8-1",
+   "altCodes": [
+    "F8E1"
+   ],
+   "title": "Slow drain",
+   "appliesTo": "Kenmore HE and Kenmore Elite HE dishwashers. Display models show F#E#; others flash the Clean light: first number of flashes, 2-second pause, then second number.",
+   "meaning": "The dishwasher is draining too slowly.",
+   "checks": [
+    "Drain path for an obstruction.",
+    "Wiring on the drain pump."
+   ],
+   "steps": [
+    "Clear any blockage.",
+    "If wiring is fine, replace the drain pump."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Turn off power and water to the dishwasher first."
+   ],
+   "keywords": [
+    "drain",
+    "not draining",
+    "standing water",
+    "8-1",
+    "f8e1"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore HE dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-he-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-9-1-he",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "9-1",
+   "altCodes": [
+    "F9E1"
+   ],
+   "title": "Diverter position problem",
+   "appliesTo": "Kenmore HE and Kenmore Elite HE dishwashers. Display models show F#E#; others flash the Clean light: first number of flashes, 2-second pause, then second number.",
+   "meaning": "The control cannot tell the position of the diverter disc that sends water to the lower or upper spray arm.",
+   "checks": [
+    "Wiring to the diverter motor."
+   ],
+   "steps": [
+    "Reconnect loose wires or replace a damaged harness.",
+    "If wiring is fine, replace the diverter motor."
+   ],
+   "parts": [
+    {
+     "name": "Diverter motor",
+     "number": null
+    },
+    {
+     "name": "Wire harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dishwasher before checking wiring or parts."
+   ],
+   "keywords": [
+    "diverter",
+    "spray arm",
+    "not cleaning",
+    "9-1",
+    "f9e1"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore HE dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-he-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-c3-363",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "C3",
+   "altCodes": [
+    "C1",
+    "C2"
+   ],
+   "title": "Drain problem",
+   "appliesTo": "Kenmore electronic-control dishwashers with model numbers starting 363. C1 = drain took over 2 minutes, C2 = over 7 minutes, C3 = won't drain.",
+   "meaning": "The dishwasher is draining slowly or not at all.",
+   "checks": [
+    "Sink drain for clogs.",
+    "Dishwasher drain hose for clogs or damage.",
+    "Drain pump for a clog or damage."
+   ],
+   "steps": [
+    "Clear clogs.",
+    "Replace a damaged drain hose or drain pump."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    },
+    {
+     "name": "Drain hose",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dishwasher before checking the hose and pump."
+   ],
+   "keywords": [
+    "drain",
+    "not draining",
+    "standing water",
+    "c1",
+    "c2",
+    "c3"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 363 electronic control dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-363-electronic-control-model-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-c4-363",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "C4",
+   "altCodes": [],
+   "title": "Overfilled",
+   "appliesTo": "Kenmore electronic-control dishwashers with model numbers starting 363",
+   "meaning": "The dishwasher has too much water.",
+   "checks": [
+    "Cancel the cycle; if it does not drain, follow the C3 steps.",
+    "Something stuck under the overfill float.",
+    "Overfill float switch for damage."
+   ],
+   "steps": [
+    "Free the float.",
+    "Replace a damaged overfill float switch."
+   ],
+   "parts": [
+    {
+     "name": "Overfill float switch",
+     "number": null
+    },
+    {
+     "name": "Drain pump",
+     "number": null
+    },
+    {
+     "name": "Drain hose",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dishwasher before checking the float switch."
+   ],
+   "keywords": [
+    "overfill",
+    "too much water",
+    "float",
+    "c4"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 363 electronic control dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-363-electronic-control-model-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-c5-363",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "C5",
+   "altCodes": [],
+   "title": "Underfilled",
+   "appliesTo": "Kenmore electronic-control dishwashers with model numbers starting 363",
+   "meaning": "The dishwasher is not getting enough water.",
+   "checks": [
+    "Water supply fully open.",
+    "Overfill float not stuck up.",
+    "Inlet water valve screen and wiring."
+   ],
+   "steps": [
+    "If the inlet screen is clogged, replace the valve rather than cleaning the screen (debris can make it stick open and flood).",
+    "Secure loose wiring on the valve."
+   ],
+   "parts": [
+    {
+     "name": "Overfill float switch",
+     "number": null
+    },
+    {
+     "name": "Inlet water valve",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dishwasher and shut off the water before disconnecting the fill line."
+   ],
+   "keywords": [
+    "fill",
+    "low water",
+    "no water",
+    "c5"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 363 electronic control dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-363-electronic-control-model-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-ie-722",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "IE",
+   "altCodes": [],
+   "title": "Not filling",
+   "appliesTo": "Kenmore dishwashers with model numbers starting 722.146",
+   "meaning": "The dishwasher is not filling.",
+   "checks": [
+    "Water shut-off valve fully open; supply hose not kinked.",
+    "Filter screen on the inlet water valve.",
+    "Water flow through the supply hose into a container.",
+    "Inlet guide for clogs.",
+    "Inlet valve wiring; valve resistance about 25 ohms."
+   ],
+   "steps": [
+    "Replace the inlet valve if its screen is clogged or it reads open (infinite ohms).",
+    "Repair the water supply if no water flows from the hose.",
+    "Clear a clogged inlet guide.",
+    "If the valve and wiring are good, the control board may need replacing."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet valve",
+     "number": null
+    },
+    {
+     "name": "Electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dishwasher and shut off the water first."
+   ],
+   "keywords": [
+    "fill",
+    "no water",
+    "valve",
+    "ie"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 722 series dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-722-series-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-oe-722",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "OE",
+   "altCodes": [],
+   "title": "Not draining",
+   "appliesTo": "Kenmore dishwashers with model numbers starting 722.146",
+   "meaning": "The dishwasher is not draining.",
+   "checks": [
+    "Sink drain or garbage disposal for a clog.",
+    "End of the drain hose for grease; air gap if used.",
+    "Whole drain hose, sump and drain pump for clogs.",
+    "Drain pump wiring; motor 4 to 5 ohms across each pin pair."
+   ],
+   "steps": [
+    "Clear any clog found.",
+    "Replace the drain pump if any pin pair reads open (infinite ohms).",
+    "If the pump and wiring are good, the control board may need replacing."
+   ],
+   "parts": [
+    {
+     "name": "Drain pump",
+     "number": null
+    },
+    {
+     "name": "Electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dishwasher before checking the pump."
+   ],
+   "keywords": [
+    "drain",
+    "not draining",
+    "standing water",
+    "disposal",
+    "oe"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 722 series dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-722-series-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-ae-722",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "AE",
+   "altCodes": [
+    "E1"
+   ],
+   "title": "Water leak detected",
+   "appliesTo": "Kenmore dishwashers with model numbers starting 722.146",
+   "meaning": "Water in the base tripped the flood switch, or the circulation pump ran too fast from low water.",
+   "checks": [
+    "Water in the cabinet base; leaks from the fill line, inlet guide, drain pump, drain hose, door seals or sump.",
+    "With the base dry, the flood switch should read open (infinite ohms).",
+    "Drain hose set up so water cannot siphon out."
+   ],
+   "steps": [
+    "Fix the leak and dry the base.",
+    "Replace the flood switch if it reads near 0 ohms while dry.",
+    "Repair shorted flood switch wires."
+   ],
+   "parts": [
+    {
+     "name": "Flood switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dishwasher and shut off the water first."
+   ],
+   "keywords": [
+    "leak",
+    "water under",
+    "flood",
+    "ae",
+    "e1"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 722 series dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-722-series-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-fe-722",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "FE",
+   "altCodes": [],
+   "title": "Water overflow",
+   "appliesTo": "Kenmore dishwashers with model numbers starting 722.146",
+   "meaning": "Water keeps filling. The drain pump runs on its own when this shows.",
+   "checks": [
+    "Unplug the dishwasher and watch if water keeps coming in."
+   ],
+   "steps": [
+    "If it keeps filling while unplugged, shut off the water and replace the water inlet valve.",
+    "If filling stops when unplugged, the control board is likely stuck on and needs replacing."
+   ],
+   "parts": [
+    {
+     "name": "Water inlet valve",
+     "number": null
+    },
+    {
+     "name": "Electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Shut off the water supply if it keeps filling."
+   ],
+   "keywords": [
+    "overfill",
+    "overflow",
+    "keeps filling",
+    "fe"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 722 series dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-722-series-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-he-722",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "HE",
+   "altCodes": [],
+   "title": "Heating failure",
+   "appliesTo": "Kenmore dishwashers with model numbers starting 722.146",
+   "meaning": "Water is not heating, or the sensor reads water hotter than 194 F.",
+   "checks": [
+    "If water is very hot (near 190 F), a stuck heater relay on the control board is likely.",
+    "Otherwise: wiring on the heating element and pressure switch; element about 12 ohms; thermistor about 11,320 ohms at 75 F."
+   ],
+   "steps": [
+    "Replace the control board for a stuck heater relay.",
+    "Reconnect loose wires.",
+    "Replace the heating element (it includes the thermistor) if it reads open or the thermistor is out of range."
+   ],
+   "parts": [
+    {
+     "name": "Heating element",
+     "number": null
+    },
+    {
+     "name": "Pressure switch",
+     "number": null
+    },
+    {
+     "name": "Electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dishwasher before replacing parts."
+   ],
+   "keywords": [
+    "heater",
+    "not heating",
+    "too hot",
+    "he"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 722 series dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-722-series-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-dishwasher-le-722",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "dishwasher"
+   ],
+   "kind": "code",
+   "code": "LE",
+   "altCodes": [],
+   "title": "Circulation pump motor locked",
+   "appliesTo": "Kenmore dishwashers with model numbers starting 722.146",
+   "meaning": "The circulation pump motor is stuck or not turning.",
+   "checks": [
+    "Debris in the sump stopping the impeller.",
+    "Wiring on the pump.",
+    "Motor windings 8 to 20 ohms across pins 1-2, 2-3 and 1-3."
+   ],
+   "steps": [
+    "Remove debris.",
+    "Reconnect loose wires.",
+    "Replace the circulation pump motor if the windings read wrong; otherwise the control board may be at fault."
+   ],
+   "parts": [
+    {
+     "name": "Circulation pump motor",
+     "number": null
+    },
+    {
+     "name": "Electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the dishwasher before checking the pump."
+   ],
+   "keywords": [
+    "pump",
+    "motor",
+    "humming",
+    "not washing",
+    "le"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 722 series dishwasher error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/dishwasher-repair/1234583/kenmore-722-series-dishwasher/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-refrigerator-er-fs-795",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Er FS",
+   "altCodes": [
+    "ErFS",
+    "Er rS",
+    "ErrS"
+   ],
+   "title": "Temperature sensor error",
+   "appliesTo": "Kenmore and Kenmore Elite bottom-freezer refrigerators with model numbers starting 795. Er FS = freezer sensor, Er rS = refrigerator sensor.",
+   "meaning": "A compartment temperature sensor or its wiring has a problem. Some codes stop cooling.",
+   "checks": [
+    "Sensor and its wiring connector."
+   ],
+   "steps": [
+    "Replace the bad sensor, harness or power control board."
+   ],
+   "parts": [
+    {
+     "name": "Thermistor (temperature sensor)",
+     "number": null
+    },
+    {
+     "name": "Wiring harness",
+     "number": null
+    },
+    {
+     "name": "Power control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the refrigerator before checking wiring or parts."
+   ],
+   "keywords": [
+    "sensor",
+    "temperature",
+    "not cooling",
+    "er fs",
+    "er rs"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 795 model bottom-freezer refrigerator error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/refrigerator-repair/1234589/kenmore-795-model-bottom-freezer-refrigerator/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-refrigerator-f-ds-795",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "F dS",
+   "altCodes": [
+    "FdS",
+    "r dS",
+    "rdS"
+   ],
+   "title": "Defrost sensor error",
+   "appliesTo": "Kenmore and Kenmore Elite bottom-freezer refrigerators with model numbers starting 795. F dS = freezer, r dS = refrigerator.",
+   "meaning": "The defrost sensor is shorted or has a wiring problem.",
+   "checks": [
+    "Defrost sensor and wiring."
+   ],
+   "steps": [
+    "Replace the controller assembly (it holds the defrost thermistor and defrost fuse)."
+   ],
+   "parts": [
+    {
+     "name": "Controller assembly (defrost thermistor and fuse)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the refrigerator before checking wiring or parts."
+   ],
+   "keywords": [
+    "defrost",
+    "sensor",
+    "frost",
+    "ice buildup",
+    "f ds",
+    "r ds"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 795 model bottom-freezer refrigerator error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/refrigerator-repair/1234589/kenmore-795-model-bottom-freezer-refrigerator/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-refrigerator-f-dh-795",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "F dH",
+   "altCodes": [
+    "FdH",
+    "r dH",
+    "rdH"
+   ],
+   "title": "Defrost not warming",
+   "appliesTo": "Kenmore and Kenmore Elite bottom-freezer refrigerators with model numbers starting 795. F dH = freezer, r dH = refrigerator.",
+   "meaning": "During defrost the sensor did not get above 40 F.",
+   "checks": [
+    "Defrost fuse, defrost heater and the relay on the control board."
+   ],
+   "steps": [
+    "Replace the faulty part."
+   ],
+   "parts": [
+    {
+     "name": "Controller assembly",
+     "number": null
+    },
+    {
+     "name": "Defrost heater",
+     "number": null
+    },
+    {
+     "name": "Control board relay",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the refrigerator before checking wiring or parts."
+   ],
+   "keywords": [
+    "defrost",
+    "frost",
+    "ice buildup",
+    "not cooling",
+    "f dh",
+    "r dh"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 795 model bottom-freezer refrigerator error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/refrigerator-repair/1234589/kenmore-795-model-bottom-freezer-refrigerator/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-refrigerator-er-ff-795",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Er FF",
+   "altCodes": [
+    "ErFF"
+   ],
+   "title": "Evaporator fan failed",
+   "appliesTo": "Kenmore and Kenmore Elite bottom-freezer refrigerators with model numbers starting 795",
+   "meaning": "The evaporator (freezer) fan is not running right.",
+   "checks": [
+    "Fan motor, control board and wiring harness."
+   ],
+   "steps": [
+    "Replace the failed part."
+   ],
+   "parts": [
+    {
+     "name": "Evaporator fan motor",
+     "number": null
+    },
+    {
+     "name": "Power control board",
+     "number": null
+    },
+    {
+     "name": "Wiring harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the refrigerator before checking wiring or parts."
+   ],
+   "keywords": [
+    "fan",
+    "not cooling",
+    "warm",
+    "er ff"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 795 model bottom-freezer refrigerator error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/refrigerator-repair/1234589/kenmore-795-model-bottom-freezer-refrigerator/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-refrigerator-er-cf-795",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Er CF",
+   "altCodes": [
+    "ErCF"
+   ],
+   "title": "Condenser fan failed",
+   "appliesTo": "Kenmore and Kenmore Elite bottom-freezer refrigerators with model numbers starting 795",
+   "meaning": "The condenser fan motor is not running right.",
+   "checks": [
+    "Condenser fan motor, wiring and control board."
+   ],
+   "steps": [
+    "Replace the failed part."
+   ],
+   "parts": [
+    {
+     "name": "Condenser fan motor",
+     "number": null
+    },
+    {
+     "name": "Power control board",
+     "number": null
+    },
+    {
+     "name": "Wiring harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the refrigerator before checking wiring or parts."
+   ],
+   "keywords": [
+    "condenser",
+    "fan",
+    "not cooling",
+    "warm",
+    "er cf"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 795 model bottom-freezer refrigerator error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/refrigerator-repair/1234589/kenmore-795-model-bottom-freezer-refrigerator/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-refrigerator-er-if-795",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Er IF",
+   "altCodes": [
+    "ErIF"
+   ],
+   "title": "Ice compartment fan failed",
+   "appliesTo": "Kenmore and Kenmore Elite bottom-freezer refrigerators with model numbers starting 795",
+   "meaning": "The ice compartment fan has failed.",
+   "checks": [
+    "Fan blocked by ice or an object.",
+    "Ice fan motor, its wiring and the control board."
+   ],
+   "steps": [
+    "Clear the blockage or replace the failed part."
+   ],
+   "parts": [
+    {
+     "name": "Ice fan motor",
+     "number": null
+    },
+    {
+     "name": "Wiring harness",
+     "number": null
+    },
+    {
+     "name": "Power control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the refrigerator before checking wiring or parts."
+   ],
+   "keywords": [
+    "ice",
+    "ice maker",
+    "fan",
+    "no ice",
+    "er if"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 795 model bottom-freezer refrigerator error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/refrigerator-repair/1234589/kenmore-795-model-bottom-freezer-refrigerator/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-refrigerator-er-co-795",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "Er CO",
+   "altCodes": [
+    "ErCO"
+   ],
+   "title": "Communication error",
+   "appliesTo": "Kenmore and Kenmore Elite bottom-freezer refrigerators with model numbers starting 795",
+   "meaning": "The main board and the display board are not talking.",
+   "checks": [
+    "Wiring between the main board and the display board."
+   ],
+   "steps": [
+    "Replace the faulty board or harness."
+   ],
+   "parts": [
+    {
+     "name": "Display control board",
+     "number": null
+    },
+    {
+     "name": "Power control board",
+     "number": null
+    },
+    {
+     "name": "Wiring harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the refrigerator before checking wiring or parts."
+   ],
+   "keywords": [
+    "display",
+    "communication",
+    "control board",
+    "er co"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 795 model bottom-freezer refrigerator error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/refrigerator-repair/1234589/kenmore-795-model-bottom-freezer-refrigerator/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-refrigerator-cf-106",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "CF",
+   "altCodes": [],
+   "title": "Control communication failure",
+   "appliesTo": "Kenmore refrigerators with model numbers starting 106 (shown on the freezer display)",
+   "meaning": "The main control board and the user interface control are not talking.",
+   "checks": [
+    "Wire harness connections on the user interface and the main control board."
+   ],
+   "steps": [
+    "Reconnect loose wires.",
+    "If wiring is fine, replace the user interface control; if it continues, replace the main control board."
+   ],
+   "parts": [
+    {
+     "name": "User interface control",
+     "number": null
+    },
+    {
+     "name": "Main control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the refrigerator before checking wiring or parts."
+   ],
+   "keywords": [
+    "display",
+    "communication",
+    "control board",
+    "cf"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 106 model refrigerator error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/refrigerator-repair/1234589/kenmore-106-model-refrigerator/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-refrigerator-d-106",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "d",
+   "altCodes": [],
+   "title": "Air damper stuck",
+   "appliesTo": "Kenmore refrigerators with model numbers starting 106 (shown on the refrigerator display)",
+   "meaning": "The air damper that lets cold air from the freezer into the fridge is stuck.",
+   "checks": [
+    "Air damper for damage."
+   ],
+   "steps": [
+    "Replace the air damper if it is broken."
+   ],
+   "parts": [
+    {
+     "name": "Air damper",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the refrigerator before checking wiring or parts."
+   ],
+   "keywords": [
+    "damper",
+    "fridge warm",
+    "not cooling",
+    "d"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 106 model refrigerator error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/refrigerator-repair/1234589/kenmore-106-model-refrigerator/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-refrigerator-op-253",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "OP",
+   "altCodes": [
+    "SH"
+   ],
+   "title": "Temperature sensor open or shorted",
+   "appliesTo": "Kenmore French-door refrigerators with model numbers starting 253.7031. Shown in the freezer or refrigerator temperature display. OP = open, SH = shorted.",
+   "meaning": "The freezer or refrigerator temperature sensor circuit is open (OP) or shorted (SH).",
+   "checks": [
+    "Wiring between the sensor and the control board.",
+    "Freezer sensor: 84,925 ohms at 0 F, 32,566 at 32 F, 11,304 at 72 F.",
+    "Refrigerator sensor: 28,300 ohms at 37 F, 32,566 at 32 F, 11,304 at 72 F."
+   ],
+   "steps": [
+    "Reconnect loose wires.",
+    "Replace the sensor if it reads wrong (SH: under 10 ohms).",
+    "If the sensor is fine, the control board may need replacing."
+   ],
+   "parts": [
+    {
+     "name": "Thermistor (temperature sensor)",
+     "number": null
+    },
+    {
+     "name": "Electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the refrigerator before checking wiring or parts."
+   ],
+   "keywords": [
+    "sensor",
+    "temperature",
+    "op",
+    "sh"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 253 series French-door refrigerator error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/refrigerator-repair/1234589/kenmore-253-series-french-door-refrigerator/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-refrigerator-sy-ef-253",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "SY EF",
+   "altCodes": [
+    "SYEF"
+   ],
+   "title": "Evaporator fan circuit failure",
+   "appliesTo": "Kenmore French-door refrigerators with model numbers starting 253.7031",
+   "meaning": "The evaporator fan circuit has failed.",
+   "checks": [
+    "Evaporator fan harness plug in the freezer.",
+    "Fan wires at the control board (J4A / J4B)."
+   ],
+   "steps": [
+    "Reconnect a loose plug.",
+    "If wiring is fine, replace the evaporator fan; if it continues, replace the control board."
+   ],
+   "parts": [
+    {
+     "name": "Evaporator fan",
+     "number": null
+    },
+    {
+     "name": "Electronic control board",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the refrigerator before checking wiring or parts."
+   ],
+   "keywords": [
+    "fan",
+    "not cooling",
+    "warm",
+    "sy ef"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 253 series French-door refrigerator error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/refrigerator-repair/1234589/kenmore-253-series-french-door-refrigerator/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-refrigerator-sy-ce-253",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "refrigerator"
+   ],
+   "kind": "code",
+   "code": "SY CE",
+   "altCodes": [
+    "SYCE",
+    "SY CF",
+    "SYCF"
+   ],
+   "title": "Control communication failure",
+   "appliesTo": "Kenmore French-door refrigerators with model numbers starting 253.7031",
+   "meaning": "The control board and the user interface are not talking.",
+   "checks": [
+    "Wire harness connections between the user interface and the control board."
+   ],
+   "steps": [
+    "If wiring is fine, replace the control board; if it continues, replace the user interface."
+   ],
+   "parts": [
+    {
+     "name": "Electronic control board",
+     "number": null
+    },
+    {
+     "name": "User interface",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Unplug the refrigerator before checking wiring or parts."
+   ],
+   "keywords": [
+    "display",
+    "communication",
+    "control board",
+    "sy ce",
+    "sy cf"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 253 series French-door refrigerator error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/refrigerator-repair/1234589/kenmore-253-series-french-door-refrigerator/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-range-f1-790",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F1",
+   "altCodes": [],
+   "title": "Oven sensor or oven control failure",
+   "appliesTo": "Kenmore self-cleaning freestanding ranges with model numbers starting 790 (2-digit F codes)",
+   "meaning": "The oven temperature sensor or the oven control board has failed.",
+   "checks": [
+    "Unplug for 30 seconds, then restore power; see if the code returns.",
+    "Sensor circuit at the control board: about 1,080 ohms at room temperature."
+   ],
+   "steps": [
+    "If off by more than 200 ohms, check right at the sensor and replace the sensor if it is off.",
+    "If the sensor is fine at the sensor, replace the wire harness.",
+    "If the reading at the board is correct, replace the oven control board."
+   ],
+   "parts": [
+    {
+     "name": "Oven temperature sensor",
+     "number": null
+    },
+    {
+     "name": "Oven electronic control board",
+     "number": null
+    },
+    {
+     "name": "Wire harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power to the range before checking wiring or parts."
+   ],
+   "keywords": [
+    "oven",
+    "sensor",
+    "not heating",
+    "f1"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 790 model self-cleaning range error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/range-repair/1234574/kenmore-790-model-self-cleaning-range/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-range-f3-790",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F3",
+   "altCodes": [],
+   "title": "Oven temperature sensor failure",
+   "appliesTo": "Kenmore self-cleaning freestanding ranges with model numbers starting 790 (2-digit F codes)",
+   "meaning": "The oven temperature sensor circuit has failed.",
+   "checks": [
+    "Sensor circuit at the control board: about 1,080 ohms at room temperature."
+   ],
+   "steps": [
+    "If off by more than 200 ohms, check right at the sensor; replace the sensor if it is off.",
+    "If the sensor is fine, replace the wire harness.",
+    "If the circuit reads correct at the board, replace the oven control board."
+   ],
+   "parts": [
+    {
+     "name": "Oven temperature sensor",
+     "number": null
+    },
+    {
+     "name": "Oven electronic control board",
+     "number": null
+    },
+    {
+     "name": "Wire harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power to the range before checking wiring or parts."
+   ],
+   "keywords": [
+    "oven",
+    "sensor",
+    "temperature",
+    "f3"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 790 model self-cleaning range error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/range-repair/1234574/kenmore-790-model-self-cleaning-range/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-range-f9-790",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F9",
+   "altCodes": [],
+   "title": "Oven door lock failure",
+   "appliesTo": "Kenmore self-cleaning freestanding ranges with model numbers starting 790 (2-digit F codes)",
+   "meaning": "The oven door lock is not working right.",
+   "checks": [
+    "Wire harness between the door lock and the control board.",
+    "Lock switch: near 0 ohms pushed in, OL extended.",
+    "Lock motor resistance."
+   ],
+   "steps": [
+    "Reconnect loose wires or replace a damaged harness.",
+    "Replace the door lock assembly if the switch reads the same both ways or the lock motor reads open."
+   ],
+   "parts": [
+    {
+     "name": "Oven door lock assembly",
+     "number": null
+    },
+    {
+     "name": "Wire harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power to the range before checking wiring or parts."
+   ],
+   "keywords": [
+    "door lock",
+    "self clean",
+    "locked",
+    "f9"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 790 model self-cleaning range error codes (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/range-repair/1234574/kenmore-790-model-self-cleaning-range/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-range-f10-790",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F10",
+   "altCodes": [],
+   "title": "Runaway oven temperature",
+   "appliesTo": "Kenmore electric self-cleaning freestanding ranges with model numbers starting 790 (2004 and newer, F10-F94 codes)",
+   "meaning": "The oven is over 600 F and still rising.",
+   "checks": [
+    "Whether the oven is really overheating."
+   ],
+   "steps": [
+    "If it is not overheating, check the oven sensor probe and replace if needed.",
+    "If it is overheating, disconnect power. If it overheats again when power is restored, replace the oven control board.",
+    "Heavy overheating damage may mean replacing the range."
+   ],
+   "parts": [
+    {
+     "name": "Oven temperature sensor probe",
+     "number": null
+    },
+    {
+     "name": "Electronic oven control board and overlay",
+     "number": null
+    }
+   ],
+   "safety": [
+    "If the oven is overheating, disconnect power right away."
+   ],
+   "keywords": [
+    "overheating",
+    "too hot",
+    "runaway",
+    "oven",
+    "f10"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 2004 and newer self-cleaning electric range error codes, 790 models (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/range-repair/1234574/kenmore-2004-and-newer-model-self-cleaning-electric-range/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-range-f30-790",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F30",
+   "altCodes": [
+    "F31"
+   ],
+   "title": "Oven sensor open or shorted",
+   "appliesTo": "Kenmore electric self-cleaning freestanding ranges with model numbers starting 790 (2004 and newer, F10-F94 codes). F30 = open, F31 = shorted.",
+   "meaning": "The oven temperature sensor probe circuit is open (F30) or shorted (F31).",
+   "checks": [
+    "Sensor probe resistance at room temperature against the sensor chart.",
+    "Harness between the oven control and the sensor connector.",
+    "F31: under 500 ohms means a bad sensor."
+   ],
+   "steps": [
+    "Replace the sensor probe if it reads wrong.",
+    "Repair or replace a bad harness.",
+    "If sensor and wiring are fine, replace the oven control board."
+   ],
+   "parts": [
+    {
+     "name": "Oven temperature sensor probe",
+     "number": null
+    },
+    {
+     "name": "Electronic oven control board and overlay",
+     "number": null
+    },
+    {
+     "name": "Wire harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Shut off power before checking the sensor."
+   ],
+   "keywords": [
+    "oven",
+    "sensor",
+    "not heating",
+    "f30",
+    "f31"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 2004 and newer self-cleaning electric range error codes, 790 models (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/range-repair/1234574/kenmore-2004-and-newer-model-self-cleaning-electric-range/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "kenmore-range-f90-790",
+   "brands": [
+    "kenmore"
+   ],
+   "types": [
+    "range"
+   ],
+   "kind": "code",
+   "code": "F90",
+   "altCodes": [
+    "F91",
+    "F92",
+    "F93",
+    "F94"
+   ],
+   "title": "Oven door lock time or attempts exceeded",
+   "appliesTo": "Kenmore electric self-cleaning freestanding ranges with model numbers starting 790 (2004 and newer, F10-F94 codes). F90/F91 = unlock time/attempts, F92 = door open time, F93/F94 = lock time/attempts.",
+   "meaning": "The door lock did not lock or unlock in time or after several tries.",
+   "checks": [
+    "Wiring between the oven control and the lock motor microswitch.",
+    "Binding of the latch cam, lock motor rod and lock motor cam.",
+    "Lock motor coil for an open circuit."
+   ],
+   "steps": [
+    "Replace the door latch motor assembly if the coil is open or the motor runs nonstop with the switch open.",
+    "If that does not fix it, replace the oven control board."
+   ],
+   "parts": [
+    {
+     "name": "Oven door latch motor assembly",
+     "number": null
+    },
+    {
+     "name": "Electronic oven control board and overlay",
+     "number": null
+    },
+    {
+     "name": "Wire harness",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Disconnect power to the range before checking wiring or parts."
+   ],
+   "keywords": [
+    "door lock",
+    "self clean",
+    "locked",
+    "f90",
+    "f93"
+   ],
+   "sources": [
+    {
+     "title": "Kenmore 2004 and newer self-cleaning electric range error codes, 790 models (Sears PartsDirect, Kenmore brand owner)",
+     "url": "https://www.searspartsdirect.com/diy/error-codes/range-repair/1234574/kenmore-2004-and-newer-model-self-cleaning-electric-range/0582"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

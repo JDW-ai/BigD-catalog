@@ -1,0 +1,4 @@
+2026-11-30 21:15 | https://www.menards.com/main/search.html?search=everchill | page needs JavaScript; no results in HTML
+2026-11-30 21:16 | https://www.menards.com/main/appliances/refrigerators/mini-refrigerators/portable-mini-refrigerator-cooler/ecl502/p-4422729494765541-c-1496238287888.htm | blocked by bot protection ("Pardon Our Interruption")
+2026-11-30 21:17 | https://www.campingworld.com/c/brand-d-f/everchill | opened; no manual links found
+2026-11-30 21:17 | https://www.campingworld.com/greystone-1.1-cu-ft-microwave-134243.html | opened; no manual links found

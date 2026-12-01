@@ -1,0 +1,527 @@
+{
+ "group": "panasonic",
+ "brands": [
+  {
+   "id": "panasonic",
+   "name": "Panasonic",
+   "family": "panasonic",
+   "aliases": [
+    "Panasonic USA",
+    "Panasonic North America",
+    "Panasonic Canada"
+   ],
+   "category": "appliance",
+   "officialDomains": [
+    "panasonic.com",
+    "help.na.panasonic.com",
+    "na.panasonic.com"
+   ],
+   "manualsUrl": "https://help.na.panasonic.com/manuals/",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "panasonic-microwave-h97",
+   "brands": [
+    "panasonic"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "H97",
+   "altCodes": [],
+   "title": "H97 - power supply / microwave generation fault",
+   "appliesTo": "Panasonic microwaves (owner's manuals NN-SN76LS, NN-SN686S/SN67HS, NN-ST975S series, NN-CF770M/CF781S)",
+   "meaning": "The oven stopped cooking and shows this code: the oven's power supply has failed (the manuals also describe it as a problem with the microwave generation system). It is a service issue, not a user setting.",
+   "checks": [],
+   "steps": [
+    "Contact an authorized Panasonic Service Center."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "h97",
+    "error",
+    "stops cooking",
+    "no heat",
+    "service"
+   ],
+   "sources": [
+    {
+     "title": "Panasonic microwave owner's manual NN-SN76LS / NN-SN75LB / NN-SN75LW / NN-SN74PB / NN-SN74PW",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2024/08/NNSN76LS_NNSN75LB_NNSN75LW_NNSN74PB_NNSN74PW_ENG.pdf"
+    },
+    {
+     "title": "Panasonic microwave owner's manual NN-SN686S / NN-SN67HS",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/NNSN67HS_SN686_PA0216-30817_ENG.pdf"
+    },
+    {
+     "title": "Panasonic microwave owner's manual NN-ST765S / NN-ST785S / NN-ST975S",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2024/10/NNST765S_NNST785S_NNST975S_F0003CV50CW_ENG.pdf"
+    },
+    {
+     "title": "Panasonic convection microwave operating instructions NN-CF770M / NN-CF781S",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/NNCF770_CF781_IP0910_ENG.pdf"
+    },
+    {
+     "title": "Panasonic support: No Heat, Low Heat (microwave troubleshooting)",
+     "url": "https://help.na.panasonic.com/answers/troubleshooting-no-cooking-no-heating-step-by-step-microwave/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "panasonic-microwave-h98",
+   "brands": [
+    "panasonic"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "H98",
+   "altCodes": [],
+   "title": "H98 - power supply / microwave generation fault",
+   "appliesTo": "Panasonic microwaves (owner's manuals NN-SN76LS, NN-SN686S/SN67HS, NN-ST975S series, NN-CF770M/CF781S)",
+   "meaning": "The oven stopped cooking and shows this code: the oven's power supply has failed (the manuals also describe it as a problem with the microwave generation system). It is a service issue, not a user setting.",
+   "checks": [],
+   "steps": [
+    "Contact an authorized Panasonic Service Center."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "h98",
+    "error",
+    "stops cooking",
+    "no heat",
+    "service"
+   ],
+   "sources": [
+    {
+     "title": "Panasonic microwave owner's manual NN-SN76LS / NN-SN75LB / NN-SN75LW / NN-SN74PB / NN-SN74PW",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2024/08/NNSN76LS_NNSN75LB_NNSN75LW_NNSN74PB_NNSN74PW_ENG.pdf"
+    },
+    {
+     "title": "Panasonic microwave owner's manual NN-SN686S / NN-SN67HS",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/NNSN67HS_SN686_PA0216-30817_ENG.pdf"
+    },
+    {
+     "title": "Panasonic microwave owner's manual NN-ST765S / NN-ST785S / NN-ST975S",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2024/10/NNST765S_NNST785S_NNST975S_F0003CV50CW_ENG.pdf"
+    },
+    {
+     "title": "Panasonic convection microwave operating instructions NN-CF770M / NN-CF781S",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/NNCF770_CF781_IP0910_ENG.pdf"
+    },
+    {
+     "title": "Panasonic support: No Heat, Low Heat (microwave troubleshooting)",
+     "url": "https://help.na.panasonic.com/answers/troubleshooting-no-cooking-no-heating-step-by-step-microwave/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "panasonic-microwave-h00",
+   "brands": [
+    "panasonic"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "H00",
+   "altCodes": [],
+   "title": "H00 - power supply / microwave generation fault",
+   "appliesTo": "Panasonic microwaves NN-SN76LS series, NN-SN686S/SN67HS, NN-ST975S series",
+   "meaning": "The oven stopped cooking and shows this code: the oven's power supply has failed (the manuals also describe it as a problem with the microwave generation system). It is a service issue, not a user setting.",
+   "checks": [],
+   "steps": [
+    "Contact an authorized Panasonic Service Center."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "h00",
+    "error",
+    "stops cooking",
+    "no heat",
+    "service"
+   ],
+   "sources": [
+    {
+     "title": "Panasonic microwave owner's manual NN-SN76LS / NN-SN75LB / NN-SN75LW / NN-SN74PB / NN-SN74PW",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2024/08/NNSN76LS_NNSN75LB_NNSN75LW_NNSN74PB_NNSN74PW_ENG.pdf"
+    },
+    {
+     "title": "Panasonic microwave owner's manual NN-SN686S / NN-SN67HS",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/NNSN67HS_SN686_PA0216-30817_ENG.pdf"
+    },
+    {
+     "title": "Panasonic microwave owner's manual NN-ST765S / NN-ST785S / NN-ST975S",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2024/10/NNST765S_NNST785S_NNST975S_F0003CV50CW_ENG.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "panasonic-microwave-lock",
+   "brands": [
+    "panasonic"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "LOCK",
+   "altCodes": [],
+   "title": "LOCK shows - child safety lock on",
+   "appliesTo": "Panasonic microwaves with Child Safety Lock (for example NN-CF770M/CF781S; other models show a lock symbol)",
+   "meaning": "The Child Safety Lock was turned on by pressing Start three times; the controls will not run the oven.",
+   "checks": [],
+   "steps": [
+    "Press Stop/Reset three times to turn the lock off."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "lock",
+    "child lock",
+    "locked",
+    "won't start",
+    "buttons"
+   ],
+   "sources": [
+    {
+     "title": "Panasonic convection microwave operating instructions NN-CF770M / NN-CF781S",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/NNCF770_CF781_IP0910_ENG.pdf"
+    },
+    {
+     "title": "Panasonic microwave owner's manual NN-SN76LS / NN-SN75LB / NN-SN75LW / NN-SN74PB / NN-SN74PW",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2024/08/NNSN76LS_NNSN75LB_NNSN75LW_NNSN74PB_NNSN74PW_ENG.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "panasonic-microwave-demo",
+   "brands": [
+    "panasonic"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "code",
+   "code": "DEMO MODE PRESS ANY KEY",
+   "altCodes": [
+    "DEMO MODE",
+    "DEMO"
+   ],
+   "title": "DEMO MODE - no cooking power",
+   "appliesTo": "Panasonic NN-CF770M / NN-CF781S (other models may differ)",
+   "meaning": "The oven is in demonstration (store display) mode: controls work but no microwave power is produced.",
+   "checks": [],
+   "steps": [
+    "NN-CF770M/CF781S: press Micro Power once, then press Start 4 times to cancel.",
+    "Other models: follow the Demo Mode steps in that model's manual."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "demo",
+    "no heat",
+    "not heating",
+    "store mode"
+   ],
+   "sources": [
+    {
+     "title": "Panasonic convection microwave operating instructions NN-CF770M / NN-CF781S",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/NNCF770_CF781_IP0910_ENG.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "panasonic-microwave-wont-turn-on",
+   "brands": [
+    "panasonic"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Oven will not turn on",
+   "appliesTo": "Panasonic microwaves (owner's manuals NN-SN76LS, NN-SN686S/SN67HS, NN-ST975S series, NN-CF770M/CF781S)",
+   "meaning": "The microwave is dead.",
+   "checks": [
+    "Plug not in securely, or the oven needs a reset.",
+    "House breaker tripped or fuse blown.",
+    "Outlet not working (test it with another appliance)."
+   ],
+   "steps": [
+    "Unplug, wait 10 seconds, plug back in.",
+    "Reset the main breaker or replace the fuse.",
+    "Fix the outlet if another appliance does not work in it."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "dead",
+    "won't turn on",
+    "no power",
+    "no display"
+   ],
+   "sources": [
+    {
+     "title": "Panasonic microwave owner's manual NN-SN76LS / NN-SN75LB / NN-SN75LW / NN-SN74PB / NN-SN74PW",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2024/08/NNSN76LS_NNSN75LB_NNSN75LW_NNSN74PB_NNSN74PW_ENG.pdf"
+    },
+    {
+     "title": "Panasonic convection microwave operating instructions NN-CF770M / NN-CF781S",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/NNCF770_CF781_IP0910_ENG.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "panasonic-microwave-wont-start",
+   "brands": [
+    "panasonic"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Oven will not start cooking",
+   "appliesTo": "Panasonic microwaves (owner's manuals NN-SN76LS, NN-SN686S/SN67HS, NN-ST975S series, NN-CF770M/CF781S)",
+   "meaning": "The oven has power but does not start.",
+   "checks": [
+    "Door not completely closed.",
+    "Start not pressed after programming.",
+    "Another program already entered.",
+    "Program entered wrong, or Stop/Reset pressed by accident.",
+    "Child Safety Lock on (press Stop/Reset 3 times)."
+   ],
+   "steps": [
+    "Close the door securely.",
+    "Press Stop/Reset to cancel the old program, program again, and press Start."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "won't start",
+    "not starting",
+    "door",
+    "start"
+   ],
+   "sources": [
+    {
+     "title": "Panasonic microwave owner's manual NN-SN76LS / NN-SN75LB / NN-SN75LW / NN-SN74PB / NN-SN74PW",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2024/08/NNSN76LS_NNSN75LB_NNSN75LW_NNSN74PB_NNSN74PW_ENG.pdf"
+    },
+    {
+     "title": "Panasonic convection microwave operating instructions NN-CF770M / NN-CF781S",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/NNCF770_CF781_IP0910_ENG.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "panasonic-microwave-no-heat",
+   "brands": [
+    "panasonic"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Runs but does not heat (no heat / low heat)",
+   "appliesTo": null,
+   "meaning": "The microwave turns on but food does not heat.",
+   "checks": [
+    "Door not securely closed or something blocking it.",
+    "Power level set too low (P10 is maximum).",
+    "Glass tray and roller ring not placed right; food debris or damage inside.",
+    "H97 or H98 in the display = service issue.",
+    "Demo Mode on (older models)."
+   ],
+   "steps": [
+    "Heat a cup of water 1-2 minutes to test.",
+    "Press Stop/Reset and try again; if needed unplug 5 minutes and restart.",
+    "Turn off Demo Mode if shown.",
+    "If it still does not heat, contact an authorized service center."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "no heat",
+    "not heating",
+    "low heat",
+    "cold food",
+    "magnetron"
+   ],
+   "sources": [
+    {
+     "title": "Panasonic support: No Heat, Low Heat (microwave troubleshooting)",
+     "url": "https://help.na.panasonic.com/answers/troubleshooting-no-cooking-no-heating-step-by-step-microwave/"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "panasonic-microwave-tray-wobbles",
+   "brands": [
+    "panasonic"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Glass tray wobbles or is noisy",
+   "appliesTo": "Panasonic microwaves (owner's manuals NN-SN76LS, NN-SN686S/SN67HS, NN-ST975S series, NN-CF770M/CF781S)",
+   "meaning": "The glass tray wobbles or makes noise while turning.",
+   "checks": [
+    "Glass tray not seated on the roller ring, or food under the roller ring.",
+    "Roller ring and oven bottom dirty."
+   ],
+   "steps": [
+    "Remove the glass tray and roller ring, wipe them and the oven bottom with a damp cloth, and set them back properly."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "tray",
+    "turntable",
+    "wobble",
+    "noise",
+    "roller ring"
+   ],
+   "sources": [
+    {
+     "title": "Panasonic microwave owner's manual NN-SN76LS / NN-SN75LB / NN-SN75LW / NN-SN74PB / NN-SN74PW",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2024/08/NNSN76LS_NNSN75LB_NNSN75LW_NNSN74PB_NNSN74PW_ENG.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "panasonic-microwave-tv-interference",
+   "brands": [
+    "panasonic"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Interference with TV, radio or Wi-Fi",
+   "appliesTo": "Panasonic microwaves (owner's manuals NN-SN76LS, NN-SN686S/SN67HS, NN-ST975S series, NN-CF770M/CF781S)",
+   "meaning": "Some interference with wireless devices while cooking is normal (like small appliances such as mixers) and does not mean the oven has a problem.",
+   "checks": [],
+   "steps": [
+    "No repair needed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "interference",
+    "tv",
+    "wifi",
+    "radio"
+   ],
+   "sources": [
+    {
+     "title": "Panasonic microwave owner's manual NN-SN76LS / NN-SN75LB / NN-SN75LW / NN-SN74PB / NN-SN74PW",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2024/08/NNSN76LS_NNSN75LB_NNSN75LW_NNSN74PB_NNSN74PW_ENG.pdf"
+    },
+    {
+     "title": "Panasonic convection microwave operating instructions NN-CF770M / NN-CF781S",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/NNCF770_CF781_IP0910_ENG.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "panasonic-microwave-fan-runs",
+   "brands": [
+    "panasonic"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Fan keeps running after cooking",
+   "appliesTo": "Panasonic NN-CF770M / NN-CF781S",
+   "meaning": "Normal: the fan runs for several minutes after cooking to cool the electrical parts.",
+   "checks": [],
+   "steps": [
+    "No repair needed."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "fan",
+    "keeps running",
+    "noise after cooking"
+   ],
+   "sources": [
+    {
+     "title": "Panasonic convection microwave operating instructions NN-CF770M / NN-CF781S",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/NNCF770_CF781_IP0910_ENG.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "panasonic-microwave-smoke-convection",
+   "brands": [
+    "panasonic"
+   ],
+   "types": [
+    "microwave"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Smoke or odor using convection / grill / combination",
+   "appliesTo": "Panasonic NN-CF770M / NN-CF781S",
+   "meaning": "Some smoke on first use of grill, combination or convection comes from oil in the cavity (rust protection). Later smoke and odor come from fat and grease built up on the roof and walls.",
+   "checks": [],
+   "steps": [
+    "Wipe out the oven regularly, especially after convection, combination or grill cooking."
+   ],
+   "parts": [],
+   "safety": [],
+   "keywords": [
+    "smoke",
+    "odor",
+    "smell",
+    "convection",
+    "grill"
+   ],
+   "sources": [
+    {
+     "title": "Panasonic convection microwave operating instructions NN-CF770M / NN-CF781S",
+     "url": "https://help.na.panasonic.com/wp-content/uploads/2023/02/NNCF770_CF781_IP0910_ENG.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

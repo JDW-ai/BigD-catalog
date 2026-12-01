@@ -1,0 +1,1946 @@
+{
+ "group": "icp",
+ "brands": [
+  {
+   "id": "heil",
+   "name": "Heil",
+   "family": "icp",
+   "aliases": [
+    "Heil Heating and Cooling",
+    "Heil HVAC"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "heil-hvac.com",
+    "shareddocs.com"
+   ],
+   "manualsUrl": "https://www.heil-hvac.com/en/us/products",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  },
+  {
+   "id": "tempstar",
+   "name": "Tempstar",
+   "family": "icp",
+   "aliases": [
+    "Tempstar Heating and Cooling"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "tempstar.com",
+    "shareddocs.com"
+   ],
+   "manualsUrl": "https://www.tempstar.com/en/us/products",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  },
+  {
+   "id": "comfortmaker",
+   "name": "Comfortmaker",
+   "family": "icp",
+   "aliases": [
+    "Comfort Maker",
+    "Comfortmaker Heating and Cooling"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "comfortmaker.com",
+    "shareddocs.com"
+   ],
+   "manualsUrl": "https://www.comfortmaker.com/en/us/products",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  },
+  {
+   "id": "arcoaire",
+   "name": "Arcoaire",
+   "family": "icp",
+   "aliases": [
+    "Arco Aire",
+    "Arcoaire Heating and Cooling"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "arcoaire.com",
+    "shareddocs.com"
+   ],
+   "manualsUrl": "https://www.arcoaire.com/en/us/products",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  },
+  {
+   "id": "day_night",
+   "name": "Day & Night",
+   "family": "icp",
+   "aliases": [
+    "Day and Night",
+    "Day&Night",
+    "Day & Night Heating and Cooling"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "dayandnightcomfort.com",
+    "shareddocs.com"
+   ],
+   "manualsUrl": "https://www.dayandnightcomfort.com/en/us/products",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  },
+  {
+   "id": "keeprite",
+   "name": "KeepRite",
+   "family": "icp",
+   "aliases": [
+    "Keep Rite",
+    "KeepRite Heating and Cooling"
+   ],
+   "category": "hvac",
+   "officialDomains": [
+    "keeprite.com",
+    "shareddocs.com"
+   ],
+   "manualsUrl": "https://www.keeprite.com/en/us/products",
+   "manualsUrlTemplate": null,
+   "partsUrl": null,
+   "partsUrlTemplate": null,
+   "serialDecode": null
+  }
+ ],
+ "entries": [
+  {
+   "id": "icp-furnace-1-2",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "1+2",
+   "altCodes": [
+    "1 + 2",
+    "1 short 2 long"
+   ],
+   "title": "Blower on after power up",
+   "appliesTo": "ICP-built 35 in. condensing gas furnaces (F/G)9MXE, (F/G)9MXT, N9MSB, N9MSE, (F/G)9MVE and (F/G)9MAE (F = Tempstar/Arcoaire, G = Heil/Comfortmaker/Day & Night/KeepRite, N = all ICP brands). Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "Normal operation. The blower runs for 90 seconds when power is restored during a call for heat (R-W/W1 closed), or when the heat call ends (R-W/W1 opens) during the blower on-delay.",
+   "checks": [
+    "No fault - wait for the 90-second blower period to end; the furnace then answers the thermostat normally."
+   ],
+   "steps": [
+    "To recall the last stored code: briefly (2-3 seconds) jumper the TEST/TWIN terminal to the C thermostat terminal. A stored code repeats 4 times, then a component test runs. Stored codes are erased after 72 hours."
+   ],
+   "parts": [],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection."
+   ],
+   "keywords": [
+    "blower",
+    "power up",
+    "power outage",
+    "fan runs",
+    "normal"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4311 12, (F/G)9MXE single-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/02/44004431112.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4321 10, (F/G)9MXT two-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/09/44004432110.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4413 02, N9MSB single-stage PSC condensing gas furnace (B and C series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/03/44004441302.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4402 02, N9MSE single-stage PSC condensing gas furnace (A series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/01/44004440202_ICP_27392.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4801 03, (F/G)9MVE two-stage variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0A/44004480103.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-2",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "2",
+   "altCodes": [
+    "2 short flashes"
+   ],
+   "title": "Pressure switch did not open",
+   "appliesTo": "ICP-built 35 in. condensing gas furnaces (F/G)9MXE, (F/G)9MXT, N9MSB, N9MSE, (F/G)9MVE and (F/G)9MAE (F = Tempstar/Arcoaire, G = Heil/Comfortmaker/Day & Night/KeepRite, N = all ICP brands). Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "A pressure switch is already closed when a call for heat starts, so the control will not start the inducer cycle.",
+   "checks": [
+    "Obstructed pressure tube.",
+    "Pressure switch stuck closed."
+   ],
+   "steps": [
+    "Clear the pressure tube or replace the stuck pressure switch.",
+    "To recall the last stored code: briefly (2-3 seconds) jumper the TEST/TWIN terminal to the C thermostat terminal. A stored code repeats 4 times, then a component test runs. Stored codes are erased after 72 hours."
+   ],
+   "parts": [
+    {
+     "name": "Pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection."
+   ],
+   "keywords": [
+    "pressure switch",
+    "stuck closed",
+    "inducer",
+    "no heat"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4311 12, (F/G)9MXE single-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/02/44004431112.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4321 10, (F/G)9MXT two-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/09/44004432110.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4413 02, N9MSB single-stage PSC condensing gas furnace (B and C series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/03/44004441302.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4402 02, N9MSE single-stage PSC condensing gas furnace (A series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/01/44004440202_ICP_27392.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4801 03, (F/G)9MVE two-stage variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0A/44004480103.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-3",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "3",
+   "altCodes": [
+    "3 short flashes"
+   ],
+   "title": "Pressure switch did not close or reopened",
+   "appliesTo": "ICP-built 35 in. condensing gas furnaces (F/G)9MXE, (F/G)9MXT, N9MSB, N9MSE, (F/G)9MVE and (F/G)9MAE (F = Tempstar/Arcoaire, G = Heil/Comfortmaker/Day & Night/KeepRite, N = all ICP brands). Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "The low-heat/low pressure switch (or, on single-stage models, the LPS or HPS pressure switch) did not close or opened during the cycle. If it opens during the blower on-delay, the blower runs for the off-delay. On two-stage and single-stage models, if open longer than 5 minutes the inducer shuts off for 15 minutes before a retry. On single-stage (F/G)9MXE, N9MSB and N9MSE, if the HPS is open for one minute the furnace locks out for three hours. On the (F/G)9MAE, if it opens within 5 minutes after ignition the next cycle is limited to maximum heat.",
+   "checks": [
+    "Proper vent sizing.",
+    "Air leak between vestibule and blower compartment.",
+    "Low inlet gas pressure (if a low gas pressure switch LGPS is used).",
+    "Restricted vent.",
+    "Disconnected or obstructed pressure tubing.",
+    "Defective or miswired pressure switches.",
+    "Excessive wind.",
+    "Plugged condensate drain.",
+    "Water in vent piping, possible sagging pipe.",
+    "Defective inducer motor or low inducer voltage (115 VAC) - listed for two-stage and single-stage models."
+   ],
+   "steps": [
+    "Correct the vent, drain or tubing problem found.",
+    "(F/G)9MAE only: if the problem persists, turn setup switch SW1-3 ON to boost inducer speed.",
+    "To recall the last stored code: briefly (2-3 seconds) jumper the TEST/TWIN terminal to the C thermostat terminal. A stored code repeats 4 times, then a component test runs. Stored codes are erased after 72 hours."
+   ],
+   "parts": [
+    {
+     "name": "Pressure switch",
+     "number": null
+    },
+    {
+     "name": "Inducer motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection."
+   ],
+   "keywords": [
+    "pressure switch",
+    "vent",
+    "condensate",
+    "drain",
+    "inducer",
+    "wind",
+    "no heat",
+    "trap"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4311 12, (F/G)9MXE single-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/02/44004431112.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4321 10, (F/G)9MXT two-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/09/44004432110.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4413 02, N9MSB single-stage PSC condensing gas furnace (B and C series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/03/44004441302.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4402 02, N9MSE single-stage PSC condensing gas furnace (A series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/01/44004440202_ICP_27392.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4801 03, (F/G)9MVE two-stage variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0A/44004480103.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-4",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "4",
+   "altCodes": [
+    "4 short flashes"
+   ],
+   "title": "Limit circuit fault",
+   "appliesTo": "ICP-built 35 in. condensing gas furnaces (F/G)9MXE, (F/G)9MXT, N9MSB, N9MSE, (F/G)9MVE and (F/G)9MAE (F = Tempstar/Arcoaire, G = Heil/Comfortmaker/Day & Night/KeepRite, N = all ICP brands). Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "A limit or flame rollout switch is open. The blower runs for 4 minutes or until the switch closes, whichever is longer. If open longer than 3 minutes the code changes to lockout 7. The flame rollout switch must be reset by hand. On (F/G)9MVE and (F/G)9MAE it can also mean the furnace is running in high/maximum heat only after 2 limit trips in a row at the lower rate.",
+   "checks": [
+    "Loose blower wheel.",
+    "Defective switch or connections.",
+    "Dirty filter or restricted duct system.",
+    "Improper gas input adjustment.",
+    "Improper limit switch or no limit gasket."
+   ],
+   "steps": [
+    "Clean or replace the filter and clear duct restrictions.",
+    "Correct gas input if it is wrong.",
+    "Reset the flame rollout switch by hand only after finding why it tripped.",
+    "To recall the last stored code: briefly (2-3 seconds) jumper the TEST/TWIN terminal to the C thermostat terminal. A stored code repeats 4 times, then a component test runs. Stored codes are erased after 72 hours."
+   ],
+   "parts": [
+    {
+     "name": "Limit switch",
+     "number": null
+    },
+    {
+     "name": "Flame rollout switch",
+     "number": null
+    },
+    {
+     "name": "Air filter",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection.",
+    "Carbon monoxide poisoning and fire hazard. Installation or repairs by unqualified persons can cause injury, death or property damage; this information is for qualified service technicians."
+   ],
+   "keywords": [
+    "limit",
+    "rollout",
+    "overheat",
+    "filter",
+    "airflow",
+    "duct",
+    "blower wheel"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4311 12, (F/G)9MXE single-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/02/44004431112.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4321 10, (F/G)9MXT two-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/09/44004432110.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4413 02, N9MSB single-stage PSC condensing gas furnace (B and C series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/03/44004441302.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4402 02, N9MSE single-stage PSC condensing gas furnace (A series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/01/44004440202_ICP_27392.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4801 03, (F/G)9MVE two-stage variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0A/44004480103.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-5",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "5",
+   "altCodes": [
+    "5 short flashes"
+   ],
+   "title": "Abnormal flame-proving signal",
+   "appliesTo": "ICP-built 35 in. condensing gas furnaces (F/G)9MXE, (F/G)9MXT, N9MSB, N9MSE, (F/G)9MVE and (F/G)9MAE (F = Tempstar/Arcoaire, G = Heil/Comfortmaker/Day & Night/KeepRite, N = all ICP brands). Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "Flame is sensed while the gas valve is off. The inducer keeps running until the fault clears.",
+   "checks": [
+    "Stuck open or leaky gas valve."
+   ],
+   "steps": [
+    "Replace the gas valve if it is stuck open or leaking.",
+    "To recall the last stored code: briefly (2-3 seconds) jumper the TEST/TWIN terminal to the C thermostat terminal. A stored code repeats 4 times, then a component test runs. Stored codes are erased after 72 hours."
+   ],
+   "parts": [
+    {
+     "name": "Gas valve",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection."
+   ],
+   "keywords": [
+    "flame sensed",
+    "gas valve",
+    "leaking",
+    "inducer runs"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4311 12, (F/G)9MXE single-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/02/44004431112.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4321 10, (F/G)9MXT two-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/09/44004432110.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4413 02, N9MSB single-stage PSC condensing gas furnace (B and C series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/03/44004441302.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4402 02, N9MSE single-stage PSC condensing gas furnace (A series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/01/44004440202_ICP_27392.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4801 03, (F/G)9MVE two-stage variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0A/44004480103.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-6",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "6",
+   "altCodes": [
+    "6 short flashes"
+   ],
+   "title": "Ignition proving failure",
+   "appliesTo": "ICP-built 35 in. condensing gas furnaces (F/G)9MXE, (F/G)9MXT, N9MSB, N9MSE, (F/G)9MVE and (F/G)9MAE (F = Tempstar/Arcoaire, G = Heil/Comfortmaker/Day & Night/KeepRite, N = all ICP brands). Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "Flame was not sensed during the trial for ignition. The control tries 3 more times before lockout 6+1. If flame is lost during the blower on-delay, the blower runs for the off-delay.",
+   "checks": [
+    "Gas valve turned off.",
+    "Manual shut-off valve open?",
+    "Green/yellow ground wire must be connected to furnace sheet metal.",
+    "Flame sensor must not be grounded.",
+    "Run the component test: does the igniter glow orange/white by the end of the 15-second warm-up?",
+    "Does the gas valve get 24 V and open?",
+    "Flame sensor current during trial for ignition (typical 4.0-6.0 microamps DC)."
+   ],
+   "steps": [
+    "If the igniter does not glow and 115 V reaches it, check harness continuity and replace the bad igniter or harness.",
+    "If the flame sensor reading is very low (below 0.5), clean the sensor with fine steel wool and recheck; replace the electrode if still low.",
+    "If current is normal but burners still will not stay on, replace the furnace control.",
+    "To recall the last stored code: briefly (2-3 seconds) jumper the TEST/TWIN terminal to the C thermostat terminal. A stored code repeats 4 times, then a component test runs. Stored codes are erased after 72 hours."
+   ],
+   "parts": [
+    {
+     "name": "Hot surface igniter",
+     "number": null
+    },
+    {
+     "name": "Flame sensor",
+     "number": null
+    },
+    {
+     "name": "Gas valve",
+     "number": null
+    },
+    {
+     "name": "Furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection.",
+    "Carbon monoxide poisoning and fire hazard. Installation or repairs by unqualified persons can cause injury, death or property damage; this information is for qualified service technicians."
+   ],
+   "keywords": [
+    "ignition",
+    "no flame",
+    "flame sensor",
+    "igniter",
+    "no heat",
+    "gas valve"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4311 12, (F/G)9MXE single-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/02/44004431112.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4321 10, (F/G)9MXT two-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/09/44004432110.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4413 02, N9MSB single-stage PSC condensing gas furnace (B and C series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/03/44004441302.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4402 02, N9MSE single-stage PSC condensing gas furnace (A series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/01/44004440202_ICP_27392.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4801 03, (F/G)9MVE two-stage variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0A/44004480103.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-6-1",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "6+1",
+   "altCodes": [
+    "6 + 1",
+    "6 short 1 long"
+   ],
+   "title": "Ignition lockout",
+   "appliesTo": "ICP-built 35 in. condensing gas furnaces (F/G)9MXE, (F/G)9MXT, N9MSB, N9MSE, (F/G)9MVE and (F/G)9MAE (F = Tempstar/Arcoaire, G = Heil/Comfortmaker/Day & Night/KeepRite, N = all ICP brands). Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "The furnace failed to light and prove flame in 4 tries. The control resets itself after 3 hours.",
+   "checks": [
+    "Work through the checks for status code 6 (gas supply, igniter, flame sensor, ground wire)."
+   ],
+   "steps": [
+    "Find and fix the ignition problem (see code 6), then reset power to restart.",
+    "To recall the last stored code: briefly (2-3 seconds) jumper the TEST/TWIN terminal to the C thermostat terminal. A stored code repeats 4 times, then a component test runs. Stored codes are erased after 72 hours."
+   ],
+   "parts": [
+    {
+     "name": "Hot surface igniter",
+     "number": null
+    },
+    {
+     "name": "Flame sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection.",
+    "Carbon monoxide poisoning and fire hazard. Installation or repairs by unqualified persons can cause injury, death or property damage; this information is for qualified service technicians."
+   ],
+   "keywords": [
+    "ignition lockout",
+    "lockout",
+    "no heat",
+    "flame"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4311 12, (F/G)9MXE single-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/02/44004431112.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4321 10, (F/G)9MXT two-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/09/44004432110.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4413 02, N9MSB single-stage PSC condensing gas furnace (B and C series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/03/44004441302.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4402 02, N9MSE single-stage PSC condensing gas furnace (A series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/01/44004440202_ICP_27392.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4801 03, (F/G)9MVE two-stage variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0A/44004480103.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-7",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "7",
+   "altCodes": [
+    "7 short flashes"
+   ],
+   "title": "Limit circuit lockout",
+   "appliesTo": "ICP-built 35 in. condensing gas furnaces (F/G)9MXE, (F/G)9MXT, N9MSB, N9MSE, (F/G)9MVE and (F/G)9MAE (F = Tempstar/Arcoaire, G = Heil/Comfortmaker/Day & Night/KeepRite, N = all ICP brands). Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "Lockout because the limit or flame rollout switch was open longer than 3 minutes (on (F/G)9MVE and (F/G)9MAE also after 10 limit trips in a row at high/maximum heat). The control resets itself after 3 hours.",
+   "checks": [
+    "Work through the checks for status code 4 (filter, ducts, blower wheel, gas input, limit and rollout switch)."
+   ],
+   "steps": [
+    "Fix the overheating cause, reset the rollout switch by hand if it tripped, then restart.",
+    "To recall the last stored code: briefly (2-3 seconds) jumper the TEST/TWIN terminal to the C thermostat terminal. A stored code repeats 4 times, then a component test runs. Stored codes are erased after 72 hours."
+   ],
+   "parts": [
+    {
+     "name": "Limit switch",
+     "number": null
+    },
+    {
+     "name": "Flame rollout switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection.",
+    "Carbon monoxide poisoning and fire hazard. Installation or repairs by unqualified persons can cause injury, death or property damage; this information is for qualified service technicians."
+   ],
+   "keywords": [
+    "limit lockout",
+    "rollout",
+    "overheat",
+    "lockout"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4311 12, (F/G)9MXE single-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/02/44004431112.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4321 10, (F/G)9MXT two-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/09/44004432110.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4413 02, N9MSB single-stage PSC condensing gas furnace (B and C series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/03/44004441302.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4402 02, N9MSE single-stage PSC condensing gas furnace (A series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/01/44004440202_ICP_27392.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4801 03, (F/G)9MVE two-stage variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0A/44004480103.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-8",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "8",
+   "altCodes": [
+    "8 short flashes"
+   ],
+   "title": "Gas heating lockout",
+   "appliesTo": "ICP-built 35 in. condensing gas furnaces (F/G)9MXE, (F/G)9MXT, N9MSB, N9MSE, (F/G)9MVE and (F/G)9MAE (F = Tempstar/Arcoaire, G = Heil/Comfortmaker/Day & Night/KeepRite, N = all ICP brands). Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "The control does NOT reset itself. Turn off power and wait 5 minutes to retry.",
+   "checks": [
+    "Gas valve relay on the control stuck closed.",
+    "Miswire or short to the gas valve wire."
+   ],
+   "steps": [
+    "Correct the gas valve wiring; replace the furnace control if the relay is stuck."
+   ],
+   "parts": [
+    {
+     "name": "Furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection.",
+    "Carbon monoxide poisoning and fire hazard. Installation or repairs by unqualified persons can cause injury, death or property damage; this information is for qualified service technicians."
+   ],
+   "keywords": [
+    "gas valve relay",
+    "lockout",
+    "miswire",
+    "short"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4311 12, (F/G)9MXE single-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/02/44004431112.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4321 10, (F/G)9MXT two-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/09/44004432110.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4413 02, N9MSB single-stage PSC condensing gas furnace (B and C series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/03/44004441302.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4402 02, N9MSE single-stage PSC condensing gas furnace (A series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/01/44004440202_ICP_27392.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4801 03, (F/G)9MVE two-stage variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0A/44004480103.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-9",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "9",
+   "altCodes": [
+    "9 short flashes"
+   ],
+   "title": "High-heat pressure switch or relay did not close or reopened",
+   "appliesTo": "ICP-built two-stage and modulating condensing gas furnaces (F/G)9MXT, (F/G)9MVE and (F/G)9MAE. Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "On two-stage models the high-heat pressure switch or relay did not close or reopened. On the (F/G)9MAE it is the medium or high pressure switch or the PSR relay.",
+   "checks": [
+    "Control relay (PSR relay on (F/G)9MAE) may be defective.",
+    "Gas valve miswired (two-stage models).",
+    "Also go through the checks for status code 3."
+   ],
+   "steps": [
+    "Correct wiring or replace the defective relay/control.",
+    "To recall the last stored code: briefly (2-3 seconds) jumper the TEST/TWIN terminal to the C thermostat terminal. A stored code repeats 4 times, then a component test runs. Stored codes are erased after 72 hours."
+   ],
+   "parts": [
+    {
+     "name": "Pressure switch",
+     "number": null
+    },
+    {
+     "name": "Furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection."
+   ],
+   "keywords": [
+    "high heat",
+    "pressure switch",
+    "relay",
+    "second stage"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4321 10, (F/G)9MXT two-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/09/44004432110.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4801 03, (F/G)9MVE two-stage variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0A/44004480103.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-10",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "10",
+   "altCodes": [
+    "flashes rapidly"
+   ],
+   "title": "Polarity",
+   "appliesTo": "ICP-built 35 in. condensing gas furnaces (F/G)9MXE, (F/G)9MXT, N9MSB, N9MSE, (F/G)9MVE and (F/G)9MAE (F = Tempstar/Arcoaire, G = Heil/Comfortmaker/Day & Night/KeepRite, N = all ICP brands). Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "Line voltage polarity is wrong (or, for twinned furnaces, the 24 V transformers are out of phase). The furnace will not heat. The (F/G)9MXE manual describes this as the status light flashing rapidly (status code 10).",
+   "checks": [
+    "Correct line voltage polarity at the furnace.",
+    "If units are twinned, check proper low-voltage (24 V) transformer phasing."
+   ],
+   "steps": [
+    "Correct the wiring, then restart."
+   ],
+   "parts": [],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection."
+   ],
+   "keywords": [
+    "polarity",
+    "reversed",
+    "neutral",
+    "twinned",
+    "transformer",
+    "phasing"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4311 12, (F/G)9MXE single-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/02/44004431112.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4321 10, (F/G)9MXT two-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/09/44004432110.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4413 02, N9MSB single-stage PSC condensing gas furnace (B and C series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/03/44004441302.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4402 02, N9MSE single-stage PSC condensing gas furnace (A series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/01/44004440202_ICP_27392.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4801 03, (F/G)9MVE two-stage variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0A/44004480103.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-2-5",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "2+5",
+   "altCodes": [
+    "2 + 5",
+    "2 short 5 long"
+   ],
+   "title": "Invalid model selection or setup error",
+   "appliesTo": "ICP-built variable-speed condensing gas furnaces (F/G)9MVE (two-stage) and (F/G)9MAE (modulating). Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "If it flashes only 4 times at power-up, model plug PL4 is missing and the control is using the model stored in memory. If it flashes all the time, the setup is invalid.",
+   "checks": [
+    "Model plug PL4 missing and no valid model stored (common after fitting a service replacement control).",
+    "Thermostat call with setup switch SW1-1 ON.",
+    "Thermostat call with SW1-6 ON.",
+    "SW1-1 and SW1-6 both ON.",
+    "Two different furnace models twinned.",
+    "Wrong service replacement control (9MVE needs a non-modulating board, software V24 or later; 9MAE needs a modulating board, software V17 or later)."
+   ],
+   "steps": [
+    "Install the correct model plug PL4 and set the setup switches correctly."
+   ],
+   "parts": [
+    {
+     "name": "Model plug PL4",
+     "number": null
+    },
+    {
+     "name": "Furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection."
+   ],
+   "keywords": [
+    "model plug",
+    "setup",
+    "dip switch",
+    "replacement board",
+    "twinned"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4801 03, (F/G)9MVE two-stage variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0A/44004480103.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-1-5",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "1+5",
+   "altCodes": [
+    "1 + 5",
+    "1 short 5 long"
+   ],
+   "title": "Blower motor lockout",
+   "appliesTo": "ICP-built (F/G)9MAE modulating, variable-speed 35 in. condensing gas furnace only. Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "The blower did not reach 250 RPM, or did not communicate within 30 seconds after being turned on, in two heat cycles in a row. The control resets itself after 3 hours.",
+   "checks": [
+    "See status code 4+1 for blower motor checks."
+   ],
+   "steps": [
+    "Fix the blower fault (see 4+1), then restart."
+   ],
+   "parts": [
+    {
+     "name": "Blower motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection."
+   ],
+   "keywords": [
+    "blower",
+    "motor",
+    "lockout",
+    "rpm",
+    "ecm"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-3-5",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "3+5",
+   "altCodes": [
+    "3 + 5",
+    "3 short 5 long"
+   ],
+   "title": "Gas valve fault",
+   "appliesTo": "ICP-built (F/G)9MAE modulating, variable-speed 35 in. condensing gas furnace only. Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "The modulating gas valve did not respond to a command from the furnace control, or power to the gas valve electronics was interrupted.",
+   "checks": [
+    "Intermittent RED, YELLOW or ORANGE wire at the gas valve or the PL8 connections."
+   ],
+   "steps": [
+    "Repair the wiring/connections to the modulating gas valve."
+   ],
+   "parts": [
+    {
+     "name": "Modulating gas valve",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection."
+   ],
+   "keywords": [
+    "gas valve",
+    "modulating",
+    "wiring",
+    "connector"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-4-1",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "4+1",
+   "altCodes": [
+    "4 + 1",
+    "4 short 1 long"
+   ],
+   "title": "Blower motor fault",
+   "appliesTo": "ICP-built (F/G)9MAE modulating, variable-speed 35 in. condensing gas furnace only. Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "The blower did not reach 250 RPM or did not communicate in time (30 seconds after being turned on, or 10 seconds during steady operation).",
+   "checks": [
+    "Rubbing or loose blower wheel.",
+    "Wiring from the furnace control to the blower motor.",
+    "115 VAC at PL14-5 and PL14-4; 12 VDC at PL13-1 (RED +) and PL13-4 (GREEN -).",
+    "5 VDC signal on the YELLOW and BLUE wires (PL3/PL13); the reading should be steady."
+   ],
+   "steps": [
+    "Repair open wires or bad terminals between the control and the motor.",
+    "Replace the blower control module on the motor (follow its instructions to see if the whole motor needs replacing) or replace the furnace control, as the manual's test steps show."
+   ],
+   "parts": [
+    {
+     "name": "Blower motor control module",
+     "number": null
+    },
+    {
+     "name": "Furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection."
+   ],
+   "keywords": [
+    "blower",
+    "motor",
+    "ecm",
+    "rpm",
+    "communication",
+    "no airflow"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-4-2",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "4+2",
+   "altCodes": [
+    "4 + 2",
+    "4 short 2 long"
+   ],
+   "title": "Inducer motor fault",
+   "appliesTo": "ICP-built (F/G)9MAE modulating, variable-speed 35 in. condensing gas furnace only. Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "The inducer did not start within 20 seconds after a call for heat, its RPM is out of range, or the RPM signal was lost for 5 seconds.",
+   "checks": [
+    "Proper vent sizing.",
+    "Failed inducer motor.",
+    "Restricted combustion air supply.",
+    "Improper motor wiring."
+   ],
+   "steps": [
+    "Fix the vent/air supply or wiring; replace the inducer motor if it has failed."
+   ],
+   "parts": [
+    {
+     "name": "Inducer motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection."
+   ],
+   "keywords": [
+    "inducer",
+    "draft motor",
+    "vent",
+    "rpm"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-4-3",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "code",
+   "code": "4+3",
+   "altCodes": [
+    "4 + 3",
+    "4 short 3 long"
+   ],
+   "title": "Low or medium pressure switch open while medium or high switch closed",
+   "appliesTo": "ICP-built (F/G)9MAE modulating, variable-speed 35 in. condensing gas furnace only. Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "The low or medium pressure switch is open while a higher pressure switch is closed.",
+   "checks": [
+    "Low or medium pressure switch stuck open.",
+    "Disconnected or obstructed pressure tubing.",
+    "Improper pressure switch wiring.",
+    "Low inlet gas pressure (if LGPS used).",
+    "Plugged condensate drain.",
+    "Water in vent piping, possible sagging pipe."
+   ],
+   "steps": [
+    "Correct the tubing, wiring, drain or vent problem; replace a stuck switch."
+   ],
+   "parts": [
+    {
+     "name": "Pressure switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection."
+   ],
+   "keywords": [
+    "pressure switch",
+    "condensate",
+    "drain",
+    "tubing",
+    "vent"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-led-on-solid",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "Status light on solid (steady)",
+   "appliesTo": "ICP-built 35 in. condensing gas furnaces (F/G)9MXE, (F/G)9MXT, N9MSB, N9MSE, (F/G)9MVE and (F/G)9MAE (F = Tempstar/Arcoaire, G = Heil/Comfortmaker/Day & Night/KeepRite, N = all ICP brands). Status code = short flashes, then (after the + sign) long flashes of the control status LED, seen through the door view port.",
+   "meaning": "The control is locked out and resets itself after 1 hour. Causes: flame sense circuit failure, gas valve relay stuck open, or software check error.",
+   "checks": [
+    "Reset power to clear the lockout."
+   ],
+   "steps": [
+    "Replace the furnace control if the code comes back."
+   ],
+   "parts": [
+    {
+     "name": "Furnace control",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: turn off main power to the furnace and install a lockout tag before service; the unit may have more than one power switch.",
+    "Fire or explosion hazard: never test for gas leaks with an open flame; use a soap solution made for leak detection."
+   ],
+   "keywords": [
+    "led on",
+    "steady",
+    "solid",
+    "lockout",
+    "control"
+   ],
+   "sources": [
+    {
+     "title": "ICP service and technical support manual 440 04 4311 12, (F/G)9MXE single-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/02/44004431112.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4321 10, (F/G)9MXT two-stage ECM 35 in. condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/09/44004432110.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4413 02, N9MSB single-stage PSC condensing gas furnace (B and C series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/03/44004441302.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4402 02, N9MSE single-stage PSC condensing gas furnace (A series)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/01/44004440202_ICP_27392.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4801 03, (F/G)9MVE two-stage variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0A/44004480103.pdf"
+    },
+    {
+     "title": "ICP service and technical support manual 440 04 4700 04, (F/G)9MAE modulating variable-speed condensing gas furnace",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/0E/44004470004.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-pkg-igc-led-off",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace",
+    "air_conditioner"
+   ],
+   "kind": "symptom",
+   "code": null,
+   "altCodes": [],
+   "title": "IGC LED off - no power or hardware failure",
+   "appliesTo": "ICP-built 14 SEER single-packaged air conditioner / gas furnace units PGD4 and PGS4 Series E (also WPG4 Series B), R-410A, 2-5 ton. Code = number of flashes of the LED on the integrated gas unit controller (IGC); LED on steady = normal. If more than one error exists they show in sequence.",
+   "meaning": "The integrated gas unit controller (IGC) has lost power.",
+   "checks": [
+    "5-amp fuse on the IGC.",
+    "Power to the unit.",
+    "24 V circuit breaker and transformer.",
+    "Units without a 24 V breaker have an internal overload in the transformer: if it tripped, allow 10 minutes for automatic reset."
+   ],
+   "steps": [
+    "Restore power / replace the fuse once the cause is found."
+   ],
+   "parts": [
+    {
+     "name": "5 A fuse",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: before servicing, turn off main power to the system and install a lockout tag; there may be more than one disconnect switch (also turn off accessory heater power).",
+    "Improper installation, adjustment, alteration, service or use can cause explosion, fire, electrical shock or carbon monoxide poisoning; consult a qualified installer or service agency.",
+    "If the IGC must be replaced, ground yourself first - the board is sensitive to static electricity."
+   ],
+   "keywords": [
+    "no power",
+    "led off",
+    "fuse",
+    "transformer",
+    "packaged unit"
+   ],
+   "sources": [
+    {
+     "title": "ICP installation instructions 462 01 2004 03, 14 SEER single-packaged air conditioner and gas furnace PGD4/PGS4 Series E, WPG4 Series B (Table 7 LED indications, Table 18 LED status code troubleshooting)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/06/46201200403.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-pkg-igc-1",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace",
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "1",
+   "altCodes": [
+    "1 flash",
+    "LED 1 flash"
+   ],
+   "title": "Check fuse / low-voltage circuit",
+   "appliesTo": "ICP-built 14 SEER single-packaged air conditioner / gas furnace units PGD4 and PGS4 Series E (also WPG4 Series B), R-410A, 2-5 ton. Code = number of flashes of the LED on the integrated gas unit controller (IGC); LED on steady = normal. If more than one error exists they show in sequence.",
+   "meaning": "The fuse is blown or missing, or there is a short in the 24 VAC wiring.",
+   "checks": [
+    "Fuse.",
+    "Short circuit in low-voltage (24 VAC) wiring."
+   ],
+   "steps": [
+    "Replace the fuse if needed after making sure there is no short in the 24 VAC wiring."
+   ],
+   "parts": [
+    {
+     "name": "5 A fuse",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: before servicing, turn off main power to the system and install a lockout tag; there may be more than one disconnect switch (also turn off accessory heater power).",
+    "Improper installation, adjustment, alteration, service or use can cause explosion, fire, electrical shock or carbon monoxide poisoning; consult a qualified installer or service agency.",
+    "If the IGC must be replaced, ground yourself first - the board is sensitive to static electricity."
+   ],
+   "keywords": [
+    "fuse",
+    "24v",
+    "short",
+    "low voltage",
+    "packaged unit"
+   ],
+   "sources": [
+    {
+     "title": "ICP installation instructions 462 01 2004 03, 14 SEER single-packaged air conditioner and gas furnace PGD4/PGS4 Series E, WPG4 Series B (Table 7 LED indications, Table 18 LED status code troubleshooting)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/06/46201200403.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-pkg-igc-2",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace",
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "2",
+   "altCodes": [
+    "2 flashes",
+    "LED 2 flashes"
+   ],
+   "title": "Limit switch fault",
+   "appliesTo": "ICP-built 14 SEER single-packaged air conditioner / gas furnace units PGD4 and PGS4 Series E (also WPG4 Series B), R-410A, 2-5 ton. Code = number of flashes of the LED on the integrated gas unit controller (IGC); LED on steady = normal. If more than one error exists they show in sequence.",
+   "meaning": "The high temperature limit switch is open.",
+   "checks": [
+    "Indoor (evaporator) fan motor operation.",
+    "Supply-air temperature rise within the range on the unit nameplate.",
+    "Dirty filters."
+   ],
+   "steps": [
+    "Clean or replace filters.",
+    "Correct airflow so the temperature rise is within the nameplate range."
+   ],
+   "parts": [
+    {
+     "name": "Air filter",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: before servicing, turn off main power to the system and install a lockout tag; there may be more than one disconnect switch (also turn off accessory heater power).",
+    "Improper installation, adjustment, alteration, service or use can cause explosion, fire, electrical shock or carbon monoxide poisoning; consult a qualified installer or service agency.",
+    "If the IGC must be replaced, ground yourself first - the board is sensitive to static electricity."
+   ],
+   "keywords": [
+    "limit",
+    "overheat",
+    "filter",
+    "airflow",
+    "temperature rise",
+    "packaged unit"
+   ],
+   "sources": [
+    {
+     "title": "ICP installation instructions 462 01 2004 03, 14 SEER single-packaged air conditioner and gas furnace PGD4/PGS4 Series E, WPG4 Series B (Table 7 LED indications, Table 18 LED status code troubleshooting)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/06/46201200403.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-pkg-igc-3",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace",
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "3",
+   "altCodes": [
+    "3 flashes",
+    "LED 3 flashes"
+   ],
+   "title": "Flame sense fault",
+   "appliesTo": "ICP-built 14 SEER single-packaged air conditioner / gas furnace units PGD4 and PGS4 Series E (also WPG4 Series B), R-410A, 2-5 ton. Code = number of flashes of the LED on the integrated gas unit controller (IGC); LED on steady = normal. If more than one error exists they show in sequence.",
+   "meaning": "The IGC sensed flame that should not be there.",
+   "checks": [
+    "Reset the unit and see whether the code returns."
+   ],
+   "steps": [
+    "If the problem persists, replace the control board (IGC)."
+   ],
+   "parts": [
+    {
+     "name": "Integrated gas unit controller (IGC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: before servicing, turn off main power to the system and install a lockout tag; there may be more than one disconnect switch (also turn off accessory heater power).",
+    "Improper installation, adjustment, alteration, service or use can cause explosion, fire, electrical shock or carbon monoxide poisoning; consult a qualified installer or service agency.",
+    "If the IGC must be replaced, ground yourself first - the board is sensitive to static electricity."
+   ],
+   "keywords": [
+    "flame sensed",
+    "flame sense",
+    "packaged unit"
+   ],
+   "sources": [
+    {
+     "title": "ICP installation instructions 462 01 2004 03, 14 SEER single-packaged air conditioner and gas furnace PGD4/PGS4 Series E, WPG4 Series B (Table 7 LED indications, Table 18 LED status code troubleshooting)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/06/46201200403.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-pkg-igc-4",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace",
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "4",
+   "altCodes": [
+    "4 flashes",
+    "LED 4 flashes"
+   ],
+   "title": "Four consecutive limit switch faults",
+   "appliesTo": "ICP-built 14 SEER single-packaged air conditioner / gas furnace units PGD4 and PGS4 Series E (also WPG4 Series B), R-410A, 2-5 ton. Code = number of flashes of the LED on the integrated gas unit controller (IGC); LED on steady = normal. If more than one error exists they show in sequence.",
+   "meaning": "Four limit trips in a row - inadequate airflow to the unit.",
+   "checks": [
+    "Indoor (evaporator) fan motor operation.",
+    "Supply-air temperature rise agrees with the nameplate range."
+   ],
+   "steps": [
+    "Correct the airflow problem (fan, filters, ducts)."
+   ],
+   "parts": [],
+   "safety": [
+    "Electrical shock hazard: before servicing, turn off main power to the system and install a lockout tag; there may be more than one disconnect switch (also turn off accessory heater power).",
+    "Improper installation, adjustment, alteration, service or use can cause explosion, fire, electrical shock or carbon monoxide poisoning; consult a qualified installer or service agency.",
+    "If the IGC must be replaced, ground yourself first - the board is sensitive to static electricity."
+   ],
+   "keywords": [
+    "limit",
+    "airflow",
+    "overheat",
+    "lockout",
+    "packaged unit"
+   ],
+   "sources": [
+    {
+     "title": "ICP installation instructions 462 01 2004 03, 14 SEER single-packaged air conditioner and gas furnace PGD4/PGS4 Series E, WPG4 Series B (Table 7 LED indications, Table 18 LED status code troubleshooting)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/06/46201200403.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-pkg-igc-5",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace",
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "5",
+   "altCodes": [
+    "5 flashes",
+    "LED 5 flashes"
+   ],
+   "title": "Ignition lockout fault",
+   "appliesTo": "ICP-built 14 SEER single-packaged air conditioner / gas furnace units PGD4 and PGS4 Series E (also WPG4 Series B), R-410A, 2-5 ton. Code = number of flashes of the LED on the integrated gas unit controller (IGC); LED on steady = normal. If more than one error exists they show in sequence.",
+   "meaning": "The unit tried to ignite for 15 minutes without success.",
+   "checks": [
+    "Igniter and flame sensor electrode spacing and gaps.",
+    "Flame sense and ignition wires properly terminated.",
+    "Unit is getting the proper amount of gas."
+   ],
+   "steps": [
+    "Correct the electrode, wiring or gas supply problem, then reset."
+   ],
+   "parts": [
+    {
+     "name": "Igniter",
+     "number": null
+    },
+    {
+     "name": "Flame sensor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: before servicing, turn off main power to the system and install a lockout tag; there may be more than one disconnect switch (also turn off accessory heater power).",
+    "Improper installation, adjustment, alteration, service or use can cause explosion, fire, electrical shock or carbon monoxide poisoning; consult a qualified installer or service agency.",
+    "If the IGC must be replaced, ground yourself first - the board is sensitive to static electricity."
+   ],
+   "keywords": [
+    "ignition",
+    "lockout",
+    "no heat",
+    "flame sensor",
+    "igniter",
+    "packaged unit"
+   ],
+   "sources": [
+    {
+     "title": "ICP installation instructions 462 01 2004 03, 14 SEER single-packaged air conditioner and gas furnace PGD4/PGS4 Series E, WPG4 Series B (Table 7 LED indications, Table 18 LED status code troubleshooting)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/06/46201200403.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-pkg-igc-6",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace",
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "6",
+   "altCodes": [
+    "6 flashes",
+    "LED 6 flashes"
+   ],
+   "title": "Pressure switch fault",
+   "appliesTo": "ICP-built 14 SEER single-packaged air conditioner / gas furnace units PGD4 and PGS4 Series E (also WPG4 Series B), R-410A, 2-5 ton. Code = number of flashes of the LED on the integrated gas unit controller (IGC); LED on steady = normal. If more than one error exists they show in sequence.",
+   "meaning": "The pressure switch is open.",
+   "checks": [
+    "Wiring to the pressure switch and inducer motor.",
+    "Pressure switch hose tight at both the inducer housing and the switch.",
+    "Inducer wheel properly attached to the motor shaft.",
+    "Inducer motor shaft turning."
+   ],
+   "steps": [
+    "Repair the hose, wiring or inducer as found."
+   ],
+   "parts": [
+    {
+     "name": "Pressure switch",
+     "number": null
+    },
+    {
+     "name": "Inducer motor",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: before servicing, turn off main power to the system and install a lockout tag; there may be more than one disconnect switch (also turn off accessory heater power).",
+    "Improper installation, adjustment, alteration, service or use can cause explosion, fire, electrical shock or carbon monoxide poisoning; consult a qualified installer or service agency.",
+    "If the IGC must be replaced, ground yourself first - the board is sensitive to static electricity."
+   ],
+   "keywords": [
+    "pressure switch",
+    "inducer",
+    "hose",
+    "draft motor",
+    "packaged unit"
+   ],
+   "sources": [
+    {
+     "title": "ICP installation instructions 462 01 2004 03, 14 SEER single-packaged air conditioner and gas furnace PGD4/PGS4 Series E, WPG4 Series B (Table 7 LED indications, Table 18 LED status code troubleshooting)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/06/46201200403.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-pkg-igc-7",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace",
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "7",
+   "altCodes": [
+    "7 flashes",
+    "LED 7 flashes"
+   ],
+   "title": "Rollout switch fault",
+   "appliesTo": "ICP-built 14 SEER single-packaged air conditioner / gas furnace units PGD4 and PGS4 Series E (also WPG4 Series B), R-410A, 2-5 ton. Code = number of flashes of the LED on the integrated gas unit controller (IGC); LED on steady = normal. If more than one error exists they show in sequence.",
+   "meaning": "The flame rollout switch opened. It resets itself, but the IGC keeps the unit locked out. The indoor fan and inducer keep running until reset.",
+   "checks": [
+    "Gas valve operation.",
+    "Induced-draft blower wheel properly secured to the motor shaft.",
+    "Heat exchanger condition."
+   ],
+   "steps": [
+    "Fix the cause, then reset the unit at the unit disconnect."
+   ],
+   "parts": [
+    {
+     "name": "Rollout switch",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: before servicing, turn off main power to the system and install a lockout tag; there may be more than one disconnect switch (also turn off accessory heater power).",
+    "Improper installation, adjustment, alteration, service or use can cause explosion, fire, electrical shock or carbon monoxide poisoning; consult a qualified installer or service agency.",
+    "If the IGC must be replaced, ground yourself first - the board is sensitive to static electricity."
+   ],
+   "keywords": [
+    "rollout",
+    "flame rollout",
+    "heat exchanger",
+    "lockout",
+    "packaged unit"
+   ],
+   "sources": [
+    {
+     "title": "ICP installation instructions 462 01 2004 03, 14 SEER single-packaged air conditioner and gas furnace PGD4/PGS4 Series E, WPG4 Series B (Table 7 LED indications, Table 18 LED status code troubleshooting)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/06/46201200403.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-pkg-igc-8",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace",
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "8",
+   "altCodes": [
+    "8 flashes",
+    "LED 8 flashes"
+   ],
+   "title": "Internal control fault",
+   "appliesTo": "ICP-built 14 SEER single-packaged air conditioner / gas furnace units PGD4 and PGS4 Series E (also WPG4 Series B), R-410A, 2-5 ton. Code = number of flashes of the LED on the integrated gas unit controller (IGC); LED on steady = normal. If more than one error exists they show in sequence.",
+   "meaning": "The IGC microprocessor sensed a software or hardware error.",
+   "checks": [
+    "Reset unit power and see if the code clears."
+   ],
+   "steps": [
+    "If the code does not clear after a power reset, replace the IGC."
+   ],
+   "parts": [
+    {
+     "name": "Integrated gas unit controller (IGC)",
+     "number": null
+    }
+   ],
+   "safety": [
+    "Electrical shock hazard: before servicing, turn off main power to the system and install a lockout tag; there may be more than one disconnect switch (also turn off accessory heater power).",
+    "Improper installation, adjustment, alteration, service or use can cause explosion, fire, electrical shock or carbon monoxide poisoning; consult a qualified installer or service agency.",
+    "If the IGC must be replaced, ground yourself first - the board is sensitive to static electricity."
+   ],
+   "keywords": [
+    "control board",
+    "igc",
+    "internal fault",
+    "packaged unit"
+   ],
+   "sources": [
+    {
+     "title": "ICP installation instructions 462 01 2004 03, 14 SEER single-packaged air conditioner and gas furnace PGD4/PGS4 Series E, WPG4 Series B (Table 7 LED indications, Table 18 LED status code troubleshooting)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/06/46201200403.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  },
+  {
+   "id": "icp-furnace-pkg-igc-9",
+   "brands": [
+    "heil",
+    "tempstar",
+    "comfortmaker",
+    "arcoaire",
+    "day_night",
+    "keeprite"
+   ],
+   "types": [
+    "furnace",
+    "air_conditioner"
+   ],
+   "kind": "code",
+   "code": "9",
+   "altCodes": [
+    "9 flashes",
+    "LED 9 flashes"
+   ],
+   "title": "Temporary 1-hour auto reset",
+   "appliesTo": "ICP-built 14 SEER single-packaged air conditioner / gas furnace units PGD4 and PGS4 Series E (also WPG4 Series B), R-410A, 2-5 ton. Code = number of flashes of the LED on the integrated gas unit controller (IGC); LED on steady = normal. If more than one error exists they show in sequence.",
+   "meaning": "Internal processor fault from electrical interference (for example stray RF signals in or near the building). It resets itself in one hour.",
+   "checks": [
+    "Possible sources of electrical/RF interference."
+   ],
+   "steps": [
+    "Reset 24 V to the control board, or turn the thermostat off and on again; otherwise it resets in 1 hour."
+   ],
+   "parts": [],
+   "safety": [
+    "Electrical shock hazard: before servicing, turn off main power to the system and install a lockout tag; there may be more than one disconnect switch (also turn off accessory heater power).",
+    "Improper installation, adjustment, alteration, service or use can cause explosion, fire, electrical shock or carbon monoxide poisoning; consult a qualified installer or service agency.",
+    "If the IGC must be replaced, ground yourself first - the board is sensitive to static electricity."
+   ],
+   "keywords": [
+    "interference",
+    "rf",
+    "auto reset",
+    "packaged unit"
+   ],
+   "sources": [
+    {
+     "title": "ICP installation instructions 462 01 2004 03, 14 SEER single-packaged air conditioner and gas furnace PGD4/PGS4 Series E, WPG4 Series B (Table 7 LED indications, Table 18 LED status code troubleshooting)",
+     "url": "https://www.shareddocs.com/hvac/docs/1011/Public/06/46201200403.pdf"
+    }
+   ],
+   "verified": "2026-11-30"
+  }
+ ]
+}

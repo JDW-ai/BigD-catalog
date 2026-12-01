@@ -1,0 +1,9 @@
+2026-11-30 21:27 | https://www.shareddocs.com/hvac/docs/1011/Public/0F/N96MSN-03SI.pdf | current-model status code table (service label figure, troubleshooting guide) is an image; codes not in text, not used
+2026-11-30 21:27 | https://www.shareddocs.com/hvac/docs/1011/Public/0D/N96VSN2-03SI.pdf | status code table is an image; not used
+2026-11-30 21:27 | https://www.shareddocs.com/hvac/docs/1011/Public/06/FG96VTN2-03SI.pdf | status code table is an image; not used
+2026-11-30 21:27 | https://www.shareddocs.com/hvac/docs/1011/Public/01/FG96CTN2-03SI.pdf | status code table is an image; not used
+2026-11-30 21:27 | https://www.shareddocs.com/hvac/docs/1011/Public/0C/R96MSN-03SI.pdf | status code table is an image; not used
+2026-11-30 21:29 | https://www.shareddocs.com/hvac/docs/1011/Public/0D/N80MSU-02SI.pdf | status code table is an image; not used
+2026-11-30 21:31 | https://www.shareddocs.com/hvac/docs/1011/Public/0C/44001430004.pdf | (F/G)9MAE installation instructions have no text code table; service manual 440 04 4700 04 used instead
+2026-11-30 21:31 | https://www.shareddocs.com/hvac/docs/1011/Public/07/44001440000_ICP_25869.pdf | (F/G)9MVE installation instructions have no text code table; service manual 440 04 4801 03 used instead
+2026-11-30 21:30 | https://www.icpusa.com/en/us/ | no literature/document search on ICP or brand sites (brand product pages list owner's manuals only); service manuals found by searching shareddocs.com
